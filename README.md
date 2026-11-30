@@ -65,4 +65,11 @@ python3 tools/soda-theme.py goethe-b1/index.html --kind index
 - Goethe B1 작문 연습(`goethe-b1/Goethe B1 Modelltest N 작문 연습.html`)의 「선생님께 제출하기」도 같은 주소로 보냅니다. 학습 기록 형식(`app: 'lehrwerk'`)이라 메일 제목은 「[SODA 학습 기록] Goethe B1 Modelltest N 작문 연습 · 이름」입니다. `set-submit-url.py`가 이 페이지들의 주소도 함께 바꿉니다.
 - Goethe A2 작문 연습(`goethe-a2/Goethe A2 Modelltest N 작문 연습.html`)도 같은 방식으로 보냅니다. 메일 제목은 「[SODA 학습 기록] Goethe A2 Modelltest N 작문 연습 · 이름」입니다.
 
-디지털 시험은 끝나면(Abgeben을 누르거나 시간이 다 되면) 결과가 선생님께 자동으로 제출됩니다. 이름을 적지 않으면 「(이름 없음)」으로 가고, 결과 화면의 「선생님께 제출하기」는 이름을 고치거나 Hören Teil 3 ✓/✗를 바꾼 뒤 다시 제출하는 용도입니다. 새 앱 폴더에는 `python3 tools/add-auto-submit.py <폴더>`로 넣습니다(add-submit.py 다음에 실행).
+디지털 시험은 끝나면(Abgeben을 누르거나 시간이 다 되면) 결과가 선생님께 자동으로 제출됩니다. 학습 포탈에 로그인하지 않은 브라우저에서는 자동 제출하지 않고 안내만 보입니다. 결과 화면의 「선생님께 제출하기」는 로그인한 뒤 제출하거나 Hören Teil 3 ✓/✗를 바꾼 뒤 다시 제출하는 용도입니다. 새 앱 폴더에는 `python3 tools/add-auto-submit.py <폴더>`로 넣습니다(add-submit.py 다음에 실행).
+
+### 학습 포탈 로그인 (2026.11.30)
+
+모든 제출 버튼(디지털 시험 결과 화면, 시험 종료 때의 자동 제출, 페이퍼 시험 「풀이 PDF 제출하기」, 작문 연습)은 학습 포탈(`SODA-LERNPORTAL`)에 로그인한 브라우저에서만 동작하고, 보내는 이름은 학습 포탈 아이디입니다. 이름 칸은 없앴고, 그 자리에 「학습 포탈에 로그인해야 보낼 수 있습니다. 학습 포탈에서 로그인」 또는 「제출 이름 ○○」 줄이 나옵니다. 디지털 시험 시작 화면의 이름 칸에는 로그인했을 때 포탈 아이디가 들어가고 고칠 수 없습니다.
+
+- 로그인 확인은 `assets/portal-login.js`가 합니다. SODA-Lehrwerk의 `assets/portal-login.js`와 같은 파일이며, 고칠 때는 SODA-Lehrwerk README 「선생님께 제출하기와 학습 포탈 로그인」을 보고 세 저장소의 파일을 함께 바꾸고 `?v=` 값을 올립니다.
+- 각 페이지는 `<head>` 끝의 `<script id="soda-portal-login" src="../assets/portal-login.js?v=…">`로 불러옵니다. 디지털 시험은 `digital-src/template.html`, 작문 연습은 `digital-src/schreibuebung/build.py`와 `app.js`, 페이퍼 제출은 `tools/add-paper-submit.py`에 들어 있어 다시 만들어도 유지됩니다.
