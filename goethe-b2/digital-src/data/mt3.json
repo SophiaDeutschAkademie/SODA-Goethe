@@ -781,5 +781,706 @@
    "diskussion": "Sollten Geschäfte auch sonntags öffnen dürfen?"
   }
  },
- "notes": "Aus dem PDF Goethe B2 Modelltest 3 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+ "notes": "Aus dem PDF Goethe B2 Modelltest 3 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+ "kommentar": {
+  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Das Niveau B2+ entsteht durch freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten. Die Lösung ist nicht auffällig oft die längste Option.",
+  "fallen": {
+   "P": "Paraphrase – die Lösung steht nie wörtlich im Text (schätzen … zu positiv ein → überschätzt die eigene Leistung).",
+   "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
+   "A": "Erwartung und Wirklichkeit – Lange galt …, heute …; Man könnte meinen …, in Wirklichkeit.",
+   "K": "Konzession – Eigentlich …, aber …; zwar … aber: Erst der zweite Teil zählt.",
+   "I": "Implikation – die Aussage muss erschlossen werden (eigene Tests → Abschlüsse verlieren an Wert).",
+   "N": "Negation / Einschränkung – nicht, kaum, keineswegs, weder … noch, statt.",
+   "S": "Sprecher / Quelle – wer sagt es? Die Moderatorin äußert eine eigene Meinung und ist zweimal die Lösung.",
+   "T": "Textgrammatik – Lesen 2: Verweiswörter (das, so) und Konnektoren (dennoch, außerdem) entscheiden."
+  },
+  "lesen": {
+   "1": {
+    "answer": "b",
+    "type": "P",
+    "note": "„erspart mir … jeden Abend eine Stunde Arbeit“ – Vorkochen am Sonntag."
+   },
+   "2": {
+    "answer": "c",
+    "type": "P",
+    "note": "Mittagstisch: „Das Essen ist dabei fast Nebensache“, wichtiger ist die Gesellschaft."
+   },
+   "3": {
+    "answer": "d",
+    "type": "I",
+    "note": "Man müsse sich „nicht … schämen“, Bestellen sei „kaum teurer“."
+   },
+   "4": {
+    "answer": "a",
+    "type": "A",
+    "note": "Nach dem halben Jahr in Italien: „Seitdem sehe ich das Kochen völlig anders“."
+   },
+   "5": {
+    "answer": "c",
+    "type": "P",
+    "note": "Profis in „riesigen Küchen“ mit Zutaten, die es im Supermarkt nicht gibt."
+   },
+   "6": {
+    "answer": "b",
+    "type": "W",
+    "note": "Carla ärgert sich über weggeworfenen Salat; bei d ist „nichts übrig, was verdirbt“ nur ein Vorteil des Bestellens."
+   },
+   "7": {
+    "answer": "d",
+    "type": "K",
+    "note": "„Zeit hätte ich eigentlich genug … Mir fehlt einfach die Motivation“."
+   },
+   "8": {
+    "answer": "a",
+    "type": "P",
+    "note": "Wie die Nonna: „nie etwas abgewogen“, „nach Gefühl“."
+   },
+   "9": {
+    "answer": "d",
+    "type": "P",
+    "note": "„die Behauptung, alles Selbstgekochte sei automatisch gesund“ – Nudeln mit Sahnesoße."
+   },
+   "10": {
+    "answer": "c",
+    "type": "T",
+    "note": "„Außerdem“ ergänzt die Gründe; „weite Strecken“ → „mehrere Hundert Kilometer“."
+   },
+   "11": {
+    "answer": "e",
+    "type": "T",
+    "note": "„die Betroffenen“ = die Schäfer; danach folgt die Kostenerstattung als Beispiel."
+   },
+   "12": {
+    "answer": "g",
+    "type": "T",
+    "note": "„Und die laufenden Kosten für Hunde“ greift die Herdenschutzhunde auf – eine weitere Grenze."
+   },
+   "13": {
+    "answer": "a",
+    "type": "T",
+    "note": "„das“ = die neuen Abschussregeln; „dagegen“ stellt die Naturschützer den Landwirten gegenüber. b: nur einzelne Tiere."
+   },
+   "14": {
+    "answer": "d",
+    "type": "T",
+    "note": "„dennoch“ = obwohl niemand angegriffen wurde; f passt nicht zum Rat, Abstand zu halten."
+   },
+   "15": {
+    "answer": "h",
+    "type": "T",
+    "note": "„So“ fasst zusammen: Er jagt Rehe, junge Bäume wachsen."
+   },
+   "16": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Es sortiert, was wir tagsüber erlebt haben“; c: Es entscheidet nur, „welche“ Erinnerungen bleiben."
+   },
+   "17": {
+    "answer": "a",
+    "type": "P",
+    "note": "„schätzen ihre eigene Leistungsfähigkeit viel zu positiv ein“; die Folgen bemerken sie also gerade nicht (b)."
+   },
+   "18": {
+    "answer": "c",
+    "type": "N",
+    "note": "Blaues Licht (a) ist „überschätzt“; entscheidend ist, „was man auf dem Bildschirm tut“."
+   },
+   "19": {
+    "answer": "b",
+    "type": "N",
+    "note": "„nicht einfach länger wach, sondern schlafen tatsächlich mehr“ – a ist die Falle."
+   },
+   "20": {
+    "answer": "a",
+    "type": "P",
+    "note": "„nur in Ausnahmefällen“; Flug (b) und Wochenende (c) stammen aus dem Satz davor."
+   },
+   "21": {
+    "answer": "c",
+    "type": "P",
+    "note": "„nach etwa zwanzig Minuten lieber aufstehen“; b verbindet die zwanzig Minuten mit einem Medikament."
+   },
+   "22": {
+    "answer": "g",
+    "type": "I",
+    "note": "Firmen brauchen „vergleichbare Kriterien“, sonst eigene Tests – das Zeugnis zählt weniger."
+   },
+   "23": {
+    "answer": "d",
+    "type": "P",
+    "note": "„woran man als Nächstes arbeiten muss“."
+   },
+   "24": {
+    "answer": "h",
+    "type": "P",
+    "note": "„ständig bewertet“, „scheitert später an der ersten Kritik“."
+   },
+   "25": {
+    "answer": "e",
+    "type": "P",
+    "note": "Für jedes Kind einen Bericht zu schreiben, „würde mich … mehrere Wochenenden kosten“."
+   },
+   "26": {
+    "answer": "b",
+    "type": "P",
+    "note": "„auf einen Blick sehen, wo sie stehen“."
+   },
+   "27": {
+    "answer": "f",
+    "type": "P",
+    "note": "Er lernt „nur noch für die Zahl im Zeugnis“; c beschreibt das Gegenteil, ohne sich festzulegen."
+   },
+   "28": {
+    "answer": "d",
+    "type": "W",
+    "note": "Stunden auf den Gemeinschaftsflächen; „10 Euro pro Stunde“ lockt zu a, „Rasenmähen“ zu f."
+   },
+   "29": {
+    "answer": "e",
+    "type": "W",
+    "note": "Chemische Mittel verboten; „Geräteschuppen“ lockt zu f."
+   },
+   "30": {
+    "answer": "h",
+    "type": "P",
+    "note": "Hunde an der Leine, keine Katzen; „Beete“ lockt zu b, das bereits das Beispiel ist."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "answer": "R",
+    "type": "P",
+    "note": "Als Kind kein Geld für Unterricht, später Beruf und Familie – er nennt Gründe."
+   },
+   "2": {
+    "answer": "c",
+    "type": "P",
+    "note": "„nur gespielt, wenn niemand zu Hause war“; statt Unterricht (a) Videos aus dem Internet, das Klavier war gebraucht (b)."
+   },
+   "3": {
+    "answer": "F",
+    "type": "W",
+    "note": "Das Ticket kostet 15 Euro; nur Kinder unter zwölf haben freien Eintritt."
+   },
+   "4": {
+    "answer": "a",
+    "type": "P",
+    "note": "Es gilt in den Shuttlebussen; nicht in normalen Bussen (b), für einige Konzerte braucht man eine Extrakarte (c)."
+   },
+   "5": {
+    "answer": "F",
+    "type": "K",
+    "note": "Das Essen ist besser, „aber“ Preise und Schlange."
+   },
+   "6": {
+    "answer": "b",
+    "type": "S",
+    "note": "Online vorbestellen; beschweren will sich der Mann (a)."
+   },
+   "7": {
+    "answer": "F",
+    "type": "N",
+    "note": "„es geht um das Gegenteil: um Langsamkeit“."
+   },
+   "8": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Ein Park um die Ecke … genügt völlig“; Führungen (a) sind nicht nötig, man soll sich nichts vornehmen (b)."
+   },
+   "9": {
+    "answer": "R",
+    "type": "K",
+    "note": "„Eigentlich habe ich Samstag Dienst. Aber …“ – er tauscht."
+   },
+   "10": {
+    "answer": "a",
+    "type": "P",
+    "note": "Er bringt seinen Bruder mit; neun statt acht (b), den Transporter hat die Frau gemietet (c)."
+   },
+   "11": {
+    "answer": "a",
+    "type": "A",
+    "note": "„verschwinden nicht, sie verwandeln sich“; gewarnt wird „seit über hundert Jahren“ (b)."
+   },
+   "12": {
+    "answer": "c",
+    "type": "P",
+    "note": "„als ungebildet oder provinziell zu gelten“; verboten ist Dialekt „in kaum einem Beruf“ (b)."
+   },
+   "13": {
+    "answer": "b",
+    "type": "A",
+    "note": "„Lange galt Dialekt dort als unseriös“ (a) – „Heute … ganz bewusst“."
+   },
+   "14": {
+    "answer": "c",
+    "type": "P",
+    "note": "„beim Englisch- oder Französischlernen oft einen Vorsprung“; mehr Rechtschreibfehler (a) werden verneint."
+   },
+   "15": {
+    "answer": "a",
+    "type": "P",
+    "note": "App mit Aufnahmen „von ganz normalen Leuten“; die Dörfer (b) gehören zu den Vorgängern."
+   },
+   "16": {
+    "answer": "b",
+    "type": "N",
+    "note": "Ein Schulfach (a) ist „übertrieben“; „beides können … Wer wechseln kann“."
+   },
+   "17": {
+    "answer": "c",
+    "type": "P",
+    "note": "„auf jede Lehrstelle fünf, sechs Bewerbungen“; bei Okafor „fehlt“ Personal."
+   },
+   "18": {
+    "answer": "b",
+    "type": "P",
+    "note": "„nicht     einfach        auf     weniger    Tage zusammenschieben“."
+   },
+   "19": {
+    "answer": "a",
+    "type": "S",
+    "note": "Die Moderatorin: „wenn ich dafür weniger verdienen würde, wäre das Thema … erledigt“; Okafor würde verzichten."
+   },
+   "20": {
+    "answer": "b",
+    "type": "I",
+    "note": "„irgendwann streikt der Rücken, und die Krankmeldungen häufen sich“."
+   },
+   "21": {
+    "answer": "c",
+    "type": "P",
+    "note": "„unsere Zahlen sind genauso gut wie vorher“; bei Okafor heißt weniger Zeit weniger Pflege."
+   },
+   "22": {
+    "answer": "a",
+    "type": "S",
+    "note": "Fazit der Moderatorin; Okafor spricht nur über ihre Dienstpläne."
+   },
+   "23": {
+    "answer": "a",
+    "type": "P",
+    "note": "„Wir überschätzen uns also gewaltig“; an der Konzentration (c) liegt es „selten“."
+   },
+   "24": {
+    "answer": "c",
+    "type": "P",
+    "note": "„in Gedanken schon unsere Antwort formulieren“; das Handy (a) ist „nicht die Ursache“."
+   },
+   "25": {
+    "answer": "a",
+    "type": "P",
+    "note": "„will der andere das gar nicht hören“."
+   },
+   "26": {
+    "answer": "b",
+    "type": "N",
+    "note": "Nicht „aufdringlich“ (a), sondern „Zeichen echter Anteilnahme“."
+   },
+   "27": {
+    "answer": "b",
+    "type": "A",
+    "note": "Viele füllen die Lücke (a); der andere kann in Ruhe „seine Gedanken ordnen“."
+   },
+   "28": {
+    "answer": "c",
+    "type": "I",
+    "note": "„verhindert, dass zwei Menschen … aneinander vorbeireden“; es „kostet ein paar Sekunden“ (b)."
+   },
+   "29": {
+    "answer": "c",
+    "type": "A",
+    "note": "„Man könnte meinen …“ (a); „In Wirklichkeit“ hört der andere sofort, dass man nicht bei der Sache ist."
+   },
+   "30": {
+    "answer": "b",
+    "type": "P",
+    "note": "„jeden Tag ein einziges Gespräch …, ohne zu unterbrechen“; kein Kurs (a)."
+   }
+  },
+  "teile": {
+   "lesen1": "a 2 ×, b 2 ×, c 2 ×, d 3 ×",
+   "lesen2": "b und f bleiben übrig",
+   "lesen3": "",
+   "lesen4": "c bleibt ohne Überschrift",
+   "lesen5": "a, c, f, g nicht gebraucht",
+   "hoeren1": "jeder Text nur einmal",
+   "hoeren2": "zweimal",
+   "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+   "hoeren4": "zweimal · a 2 ×, b 3 ×, c 3 ×"
+  },
+  "anhang": [
+   "Textlängen im Vergleich · Wörter",
+   "Teil                                hier Modellsatz           andere",
+   "Lesen 1, je Beitrag             138–149    127–156           138–160",
+   "Lesen 2, ohne Lückensätze           311         310          330–360",
+   "Lesen 3, Artikel                    404         406          480–490",
+   "Lesen 4, je Äußerung              36–44      33–44             55–70",
+   "Lesen 5, § 0 und § 28–30            155         153          205–250",
+   "Hören 1, je Text                  83–94      74–97            82–117",
+   "Hören 2, Interview                  452         443              437",
+   "Hören 3, Gespräch                   513         517              544",
+   "Hören 4, Vortrag                    431         415              580",
+   "Lesen 3, Aufgaben                   117         118                –",
+   "Hören 4, Aufgaben                   119         121                –",
+   "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+   "Hören 1        Wie im Modellsatz: drei Dialoge mit etwa gleich lan-",
+   "gen Beiträgen (Beispiel, Text 3, 5), zwei kurze Fra-",
+   "gen mit langer Antwort (Text 1, 4), ein Monolog (Text",
+   "2).",
+   "Hören 2        Moderatorin 21 % (7) · Gast 79 % (7). Modellsatz 35",
+   ": 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+   "beziehen sich auf den Gast.",
+   "Hören 3        Moderatorin 40 % (10) · Okafor 28 % (5) · Brandl 32",
+   "% (6). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+   "satz 44 : 29 : 26 (10 : 6 : 5). Die Moderatorin äußert",
+   "eine eigene Meinung und ist zweimal die Lösung; die",
+   "Runde ist gemischt (zwei Frauen, ein Mann), die Na-",
+   "men fallen regelmäßig.",
+   "Optionen       Die Lösung ist in 2 von 25 Fällen die längste Option,",
+   "in 16 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+   "ben a 8 × · b 8 × · c 9 ×."
+  ]
+ },
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+   "example": {
+    "scene": "in einer Reinigung",
+    "turns": [
+     {
+      "who": "Mann",
+      "text": "Guten Tag, was kann ich für Sie tun?"
+     },
+     {
+      "who": "Frau",
+      "text": "Guten Tag. Ich möchte meinen Mantel abholen, hier ist der Abholschein."
+     },
+     {
+      "who": "Mann",
+      "text": "Einen Moment … ah ja, der graue Wollmantel. Da muss ich Sie leider vertrösten. Der Fleck am Ärmel ist beim ersten Mal nicht ganz herausgegangen. Wir behandeln ihn deshalb noch einmal mit einem speziellen Mittel."
+     },
+     {
+      "who": "Frau",
+      "text": "Schade. Und wann kann ich ihn abholen?"
+     },
+     {
+      "who": "Mann",
+      "text": "Morgen ab zwölf Uhr. Und keine Sorge: Am Preis ändert sich dadurch nichts."
+     },
+     {
+      "who": "Frau",
+      "text": "Na gut, dann komme ich morgen in der Mittagspause vorbei."
+     }
+    ]
+   },
+   "texts": [
+    {
+     "scene": "im Radio",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Herr Albers, Sie haben mit fünfzig angefangen, Klavier zu spielen. Wie kam es dazu?"
+      },
+      {
+       "who": "Herr Albers",
+       "text": "Als Kind wollte ich unbedingt Klavier lernen, aber Unterricht konnten sich meine Eltern nicht leisten. Später kamen Beruf und Familie, und irgendwann dachte ich, dafür sei es zu spät. Zu meinem Fünfzigsten habe ich mir dann ein gebrauchtes Klavier gekauft und mit Videos aus dem Internet angefangen. In den ersten Monaten habe ich nur gespielt, wenn niemand zu Hause war – so sehr habe ich mich für die falschen Töne geschämt. Heute spiele ich sogar meiner Enkelin vor."
+      }
+     ]
+    },
+    {
+     "scene": "Veranstaltungstipp im Radio",
+     "turns": [
+      {
+       "who": "Sprecherin",
+       "text": "Und noch ein Tipp fürs Wochenende: Am Samstag ist wieder die Lange Nacht der Museen. Von 18 bis 2 Uhr haben über vierzig Häuser geöffnet. Das Ticket kostet 15 Euro, nur Kinder unter zwölf Jahren haben freien Eintritt. Es gilt in allen beteiligten Museen und in den Shuttlebussen, die alle zehn Minuten zwischen den Häusern pendeln. Für normale Busse und Bahnen gilt es allerdings nicht. Neu ist in diesem Jahr ein Musikprogramm: In mehreren Museen gibt es Konzerte, für einige davon braucht man wegen der begrenzten Platzzahl eine zusätzliche Karte."
+      }
+     ]
+    },
+    {
+     "scene": "in der Mittagspause",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Und, wie findest du die neue Kantine?"
+      },
+      {
+       "who": "Frau",
+       "text": "Das Essen ist viel besser als früher, jeden Tag frisches Gemüse."
+      },
+      {
+       "who": "Mann",
+       "text": "Schon, aber hast du mal auf die Preise geschaut? Fast sieben Euro für ein Hauptgericht! Und dann steht man noch zwanzig Minuten an."
+      },
+      {
+       "who": "Frau",
+       "text": "Die Schlange nervt mich auch. Im Intranet läuft gerade eine Umfrage zur Kantine. Da schreibe ich rein, dass man morgens online bestellen können sollte."
+      },
+      {
+       "who": "Mann",
+       "text": "Gute Idee. Ich überlege ja, mich wegen der Preise bei der Geschäftsleitung zu beschweren."
+      },
+      {
+       "who": "Frau",
+       "text": "Mach das ruhig. Das alte Essen will ich aber trotzdem nicht zurück."
+      }
+     ]
+    },
+    {
+     "scene": "Interview im Radio",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Herr Hofer, Sie sind Förster und bieten Waldbaden an. Was ist das eigentlich?"
+      },
+      {
+       "who": "Herr Hofer",
+       "text": "Viele denken dabei an Wandern oder Joggen, aber es geht um das Gegenteil: um Langsamkeit. Man legt in einer Stunde vielleicht einen Kilometer zurück, bleibt stehen, riecht am Moos, hört den Vögeln zu. Ich biete zwar Führungen an, aber eigentlich braucht man dafür weder eine Anleitung noch einen großen Wald. Ein Park um die Ecke mit ein paar alten Bäumen genügt völlig. Wichtig ist nur, dass man sich nichts vornimmt. Wer auf die Uhr schaut oder Schritte zählt, hat schon verloren."
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Freunden",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Sag mal, Jan, hast du am Samstag schon was vor? Ich ziehe um und suche noch Leute zum Tragen."
+      },
+      {
+       "who": "Mann",
+       "text": "Eigentlich habe ich Samstag Dienst. Aber ein Kollege schuldet mir noch einen Gefallen, mit dem tausche ich einfach."
+      },
+      {
+       "who": "Frau",
+       "text": "Das wäre super! Wir wollen um acht anfangen."
+      },
+      {
+       "who": "Mann",
+       "text": "Um acht schaffe ich es nicht, ich muss vorher noch den Hund zu meinen Eltern bringen. Aber um neun bin ich da. Und meinen Bruder bringe ich auch mit, der packt gern mit an."
+      },
+      {
+       "who": "Frau",
+       "text": "Perfekt. Den Transporter habe ich bis vierzehn Uhr gemietet."
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Willkommen bei der „Sprachzeit“. Mein Gast ist heute der Sprachwissenschaftler Dr. Paul Wendel, der seit über zwanzig Jahren Dialekte erforscht. Herr Wendel, man hört oft, die Dialekte würden bald aussterben. Stimmt das?"
+    },
+    {
+     "who": "Wendel",
+     "text": "Diese Warnung gibt es seit über hundert Jahren, und bisher hat sie sich nicht bestätigt. Richtig ist, dass viele alte Wörter verloren gehen; manches, was meine Großeltern gesagt haben, verstehen junge Leute heute nicht mehr. Aber die Dialekte verschwinden nicht, sie verwandeln sich. Es entstehen regionale Umgangssprachen, die näher am Hochdeutschen liegen und trotzdem sofort verraten, woher jemand kommt. Und gesprochen werden sie keineswegs nur von Älteren."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Trotzdem legen viele ihren Dialekt ab, sobald sie in eine Großstadt ziehen."
+    },
+    {
+     "who": "Wendel",
+     "text": "Das beobachten wir tatsächlich häufig. Am Telefon mit der Mutter oder beim Besuch in der Heimat ist der Dialekt sofort wieder da – verlernt haben ihn die meisten also nicht. Verboten ist er auch in kaum einem Beruf. Aber viele haben Sorge, im Büro als ungebildet oder provinziell zu gelten. Das ist schade, denn am Dialekt ist sprachlich nichts falsch. Er hat genauso feste Regeln wie die Standardsprache, nur stehen sie in keinem Grammatikbuch."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Gleichzeitig hört man in der Werbung immer öfter Dialekt."
+    },
+    {
+     "who": "Wendel",
+     "text": "Eine spannende Entwicklung. Lange galt Dialekt dort als unseriös, man hat ihn höchstens komischen Figuren in den Mund gelegt. Heute setzen Firmen ihn ganz bewusst ein, für Käse und Bier, aber auch für Banken und Energieversorger. Dialekt steht für Nähe und Ehrlichkeit – und genau das möchte man mit einer Marke verbinden."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Viele Eltern fragen sich, ob ihre Kinder in der Schule Nachteile haben, wenn zu Hause Dialekt gesprochen wird."
+    },
+    {
+     "who": "Wendel",
+     "text": "Diese Sorge kann ich den meisten nehmen. In den Studien, die ich kenne, machen Dialektkinder nicht mehr Rechtschreibfehler als andere. Mehr noch: Wer von klein auf zwischen Dialekt und Hochdeutsch hin und her wechselt, wächst gewissermaßen zweisprachig auf. Diese Kinder haben später beim Englisch- oder Französischlernen oft einen Vorsprung, weil sie früh gelernt haben, auf feine Unterschiede zu achten."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Wie arbeiten Sie eigentlich? Reisen Sie mit dem Mikrofon übers Land?"
+    },
+    {
+     "who": "Wendel",
+     "text": "So haben es meine Vorgänger gemacht. Die sind in abgelegene Dörfer gefahren und haben alte Bauern befragt. Wir haben heute eine App, in die jeder ein paar Sätze in seinem Dialekt sprechen kann. Dadurch bekommen wir Tausende Aufnahmen von ganz normalen Leuten, vom Schüler bis zur Rentnerin, und sehen fast in Echtzeit, wie sich die Sprache verändert."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Was wünschen Sie sich für die Zukunft?"
+    },
+    {
+     "who": "Wendel",
+     "text": "Ein eigenes Schulfach „Dialekt“, wie es manche fordern, halte ich für übertrieben. Mir würde es schon reichen, wenn die Leute beides können: im Vorstellungsgespräch Hochdeutsch und am Küchentisch Dialekt, ohne sich für das eine oder das andere zu schämen. Wer wechseln kann, hat mehr Möglichkeiten, nicht weniger."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Wendel, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Wendel",
+     "text": "Sehr gern."
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über die Vier-Tage-Woche. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend und willkommen bei „Arbeitswelten“. Vier Tage arbeiten, drei Tage frei – für viele klingt das wie ein Traum. In Deutschland haben inzwischen mehrere Dutzend Firmen die Vier-Tage-Woche in einem Pilotprojekt getestet, und die meisten wollen dabei bleiben. Darüber spreche ich heute mit Grace Okafor, die als Pflegekraft in einem Krankenhaus arbeitet, und mit Martin Brandl, der einen Betrieb für Heizungstechnik mit sechzig Beschäftigten leitet. Herr Brandl, Sie haben die Vier-Tage-Woche vor zwei Jahren eingeführt. Warum eigentlich?"
+    },
+    {
+     "who": "Brandl",
+     "text": "Ganz ehrlich: aus Not. Wir haben jahrelang kaum noch Auszubildende gefunden, die jungen Leute sind lieber in die Industrie gegangen. Seit wir die Vier-Tage-Woche anbieten, bekommen wir auf jede Lehrstelle fünf, sechs Bewerbungen. Das hätte ich selbst nicht erwartet."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Davon träumen viele Handwerksbetriebe. Aber schaffen Sie die Arbeit in vier Tagen überhaupt?"
+    },
+    {
+     "who": "Brandl",
+     "text": "Das war meine größte Sorge. Aber unsere Zahlen sind genauso gut wie vorher. Wir haben überflüssige Besprechungen gestrichen, und die Leute arbeiten konzentrierter, weil sie wissen, dass danach drei freie Tage kommen. Für die Kunden sind wir trotzdem an fünf Tagen erreichbar, nur ist eben nicht jeder jeden Tag da."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Und wie reagieren die Kunden darauf?"
+    },
+    {
+     "who": "Brandl",
+     "text": "Erstaunlich entspannt. Beschwert hat sich bisher kaum jemand. Viele merken gar nicht, dass wir anders arbeiten."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Okafor, klingt das für Sie verlockend?"
+    },
+    {
+     "who": "Okafor",
+     "text": "Verlockend schon, aber mit meinem Berufsalltag hat das wenig zu tun. Ein Patient braucht auch am fünften Tag Pflege, und am Wochenende genauso. Im Krankenhaus kann man die Arbeit nicht einfach auf weniger Tage zusammenschieben. Bei uns heißt weniger Zeit auch weniger Pflege, denn ein Verbandswechsel dauert so lange, wie er dauert. Dafür bräuchten wir mehr Personal, und genau das fehlt überall."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Manche Kliniken lösen das mit vier Schichten zu je zehn Stunden."
+    },
+    {
+     "who": "Okafor",
+     "text": "Das haben wir auf meiner Station ein halbes Jahr lang ausprobiert. Zehn Stunden Pflege, das heißt heben, laufen, ständig aufmerksam sein. Ein paar Wochen hält man das durch, aber irgendwann streikt der Rücken, und die Krankmeldungen häufen sich."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Und dann?"
+    },
+    {
+     "who": "Okafor",
+     "text": "Dann sind wir zum alten Modell zurückgekehrt. Zwei Kolleginnen hatten bis dahin schon gekündigt."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ich muss gestehen, dass mich die Idee auch reizt. Einen freien Tag mehr hätte ich schon gern – aber wenn ich dafür weniger verdienen würde, wäre das Thema für mich erledigt. Herr Brandl, zahlen Sie das volle Gehalt?"
+    },
+    {
+     "who": "Brandl",
+     "text": "Ja, bei uns bekommt niemand einen Euro weniger. Anders würde es auch nicht funktionieren. Wer weniger verdient, sucht sich einen Nebenjob, und dann ist nichts gewonnen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Okafor, was würde Ihnen stattdessen helfen?"
+    },
+    {
+     "who": "Okafor",
+     "text": "Verlässliche Dienstpläne. Im Moment klingelt mehrmals im Monat an meinem freien Tag das Telefon, weil jemand ausgefallen ist. Dafür würde ich sogar auf ein bisschen Gehalt verzichten."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Brandl, gibt es bei Ihnen auch Schattenseiten?"
+    },
+    {
+     "who": "Brandl",
+     "text": "Die Planung ist aufwendiger geworden. Wenn ein Kunde am Freitag anruft und ausgerechnet der Monteur frei hat, der seine Anlage kennt, muss ein Kollege einspringen. Das klappt nicht immer reibungslos."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Vielleicht geht es am Ende gar nicht so sehr um die Zahl der Arbeitstage. Wichtiger scheint mir, wer bestimmt, wann man frei hat – man selbst oder der Dienstplan. Frau Okafor, Herr Brandl, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Brandl",
+     "text": "Sehr gern."
+    },
+    {
+     "who": "Okafor",
+     "text": "Danke für die Einladung."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Richtig zuhören“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+   "paragraphs": [
+    "Guten Abend, meine Damen und Herren. Mein Name ist Stefan Kolb. Ich bin Kommunikationstrainer und arbeite seit vielen Jahren mit Teams in Unternehmen und Kliniken. Heute geht es um etwas, das wir alle täglich tun und trotzdem selten beherrschen: um richtiges Zuhören.",
+    "Wenn ich in meinen Seminaren frage, wer sich für einen guten Zuhörer hält, gehen fast alle Hände hoch. Frage ich anschließend die Kolleginnen und Kollegen derselben Personen, fällt das Ergebnis deutlich bescheidener aus. Wir überschätzen uns also gewaltig. An mangelnder Konzentration liegt das übrigens selten. Das eigentliche Problem ist, dass wir in Gedanken schon unsere Antwort formulieren, während unser Gegenüber noch spricht. Wir hören nicht zu, um zu verstehen, sondern um zu reagieren. Das Handy auf dem Tisch macht es nicht besser, aber es ist nicht die Ursache.",
+    "Ein typisches Beispiel: Jemand erzählt von einem Streit mit seinem Chef, und wir sagen sofort: „An deiner Stelle würde ich …“ Das ist gut gemeint, aber in den meisten Fällen will der andere das gar nicht hören. Wer von seinen Sorgen erzählt, sucht meist keine Lösung, sondern jemanden, der ihm zuhört.",
+    "Was hilft stattdessen? Erstens: nachfragen. Und zwar nicht so, dass wir das Gespräch auf uns selbst lenken, sondern so, dass der andere merkt, dass wir ihm folgen: „Was genau hat dich daran geärgert?“ Manche fürchten, solche Fragen seien aufdringlich. Meine Erfahrung ist eine andere: Die meisten empfinden sie als Zeichen echter Anteilnahme.",
+    "Zweitens: Pausen aushalten. Viele von uns werden nervös, wenn es einen Moment still ist, und füllen die Lücke sofort mit dem nächsten Satz. Dabei bedeutet Stille nicht, dass das Gespräch langweilig geworden ist. Oft sagt der andere gerade nach einer kurzen Pause das Wichtigste, weil er in Ruhe seine Gedanken ordnen konnte.",
+    "Drittens: zusammenfassen. Sagen Sie ab und zu mit eigenen Worten, was Sie verstanden haben: „Du meinst also, dass …“ Das klingt zunächst vielleicht etwas künstlich und kostet ein paar Sekunden. Aber es verhindert, dass zwei Menschen eine halbe Stunde lang aneinander vorbeireden.",
+    "Ein Wort noch zum Telefon. Man könnte meinen, dort sei Zuhören einfacher, weil man sich ganz auf die Stimme konzentrieren kann. In Wirklichkeit lesen viele nebenbei ihre E-Mails und glauben, das falle nicht auf. Ein Irrtum: Ihr Gesprächspartner hört an kleinen Verzögerungen und an einem zerstreuten „Mhm“ sofort, dass Sie nicht bei der Sache sind.",
+    "Zum Schluss ein Vorschlag, für den Sie weder einen Kurs noch ein Buch brauchen. Führen Sie ab morgen jeden Tag ein einziges Gespräch, in dem Sie nur zuhören – ohne zu unterbrechen, ohne Ratschläge zu geben, ohne von sich selbst zu erzählen. Sie werden überrascht sein, was Sie dabei erfahren. Vielen Dank."
+   ]
+  }
+ },
+ "sprechen": {
+  "vortrag": [
+   {
+    "kandidat": "A",
+    "thema": 1,
+    "title": "Sport in der Freizeit",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten (z. B. Vereinssport).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "A",
+    "thema": 2,
+    "title": "Geld sparen",
+    "points": [
+     "Beschreiben Sie mehrere Sparmöglichkeiten (z. B. ein Haushaltsbuch führen).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Sparmöglichkeit genauer."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 1,
+    "title": "Kinder und Medien",
+    "points": [
+     "Beschreiben Sie mehrere Medien (z. B. Hörspiele).",
+     "Beschreiben Sie ein Medium genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 2,
+    "title": "Gesunde Ernährung",
+    "points": [
+     "Beschreiben Sie mehrere Ernährungsformen (z. B. vegetarische Ernährung).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Ernährungsform genauer."
+    ]
+   }
+  ],
+  "diskussion": {
+   "frage": "Sollten Geschäfte auch sonntags öffnen dürfen?",
+   "stichpunkte": [
+    "Mehr Zeit zum Einkaufen?",
+    "Ruhetag für Familie und Freunde?",
+    "Arbeitsbedingungen im Verkauf?",
+    "Konkurrenz durch den Onlinehandel?"
+   ]
+  }
+ }
 }

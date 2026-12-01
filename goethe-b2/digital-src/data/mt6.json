@@ -781,5 +781,721 @@
       "diskussion": "Sollte die Zeitumstellung abgeschafft werden?"
     }
   },
-  "notes": "Aus dem PDF Goethe B2 Modelltest 6 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+  "notes": "Aus dem PDF Goethe B2 Modelltest 6 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungsbestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch dichtere Sätze, freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (Bürgerversammlungen im Rathaus → Veranstaltungen vor Ort; Röntgenaufnahmen und Infrarotkameras → mit technischen Geräten untersucht).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (in keiner Statistik auftaucht verleitet zu nicht erfasst, gemeint ist aber der Freizeitlärm).",
+      "A": "Erwartung vs. Ergebnis – Besser als befürchtet; Mit weniger Geld hatte ich ja gerechnet, aber nicht damit …",
+      "K": "Konzession – Im Zweifel ja, denn …; Das stimmt, … Sie können allerdings …; Das Argument verstehe ich. Aber …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (auf dem Aussichtsturm im Sommer bin ich dir keine drei Stockwerke weit gefolgt → hat im Sommer aus Angst aufgegeben).",
+      "N": "Negation/Einschränkung – nicht … sondern, nur, kaum, nicht mehr, keineswegs, nie vollständig.",
+      "S": "Sprecher/Quelle – wer sagt es? Der Moderator berichtet von seinem eigenen Wechsel; manche Aussagen klingen nach einem Gast, stammen aber von ihm.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (Sie, er, das), Konnektoren (deshalb, daher, Also) und die Zeitstufe entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Die Benachrichtigungen auf dem Handy habe ich inzwischen komplett abgeschaltet“; a hat nie eine App installiert."
+      },
+      "2": {
+        "answer": "b",
+        "type": "P",
+        "note": "„suche ich sie auf zwei oder drei anderen Nachrichtenseiten, bevor ich sie weiterschicke“."
+      },
+      "3": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Ich verstehe heute mehr von dem, was in der Welt passiert, obwohl ich deutlich weniger lese“; b prüft nur genauer."
+      },
+      "4": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Dafür zu bezahlen ist für mich keine Großzügigkeit, sondern eine Selbstverständlichkeit“; d liest ein kostenloses Blatt."
+      },
+      "5": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Mit meinen beiden Kindern spreche ich beim Abendessen darüber“."
+      },
+      "6": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Viel wichtiger ist mir, was in meiner Kleinstadt passiert“."
+      },
+      "7": {
+        "answer": "b",
+        "type": "P",
+        "note": "„habe ich eine erfundene Geschichte über einen Supermarkt in meiner Straße weitergeleitet“."
+      },
+      "8": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Dort beschimpfen sich Leute, die den Text offensichtlich gar nicht gelesen haben“; b stören nur die Eilmeldungen."
+      },
+      "9": {
+        "answer": "d",
+        "type": "P",
+        "note": "„ich gehe regelmäßig zu den Bürgerversammlungen im Rathaus. Dort kann man nachfragen“."
+      },
+      "10": {
+        "answer": "d",
+        "type": "T",
+        "note": "„Sie“ im Folgesatz = die Mönche; „Sicher ist nur“ antwortet auf „unbekannt“."
+      },
+      "11": {
+        "answer": "h",
+        "type": "T",
+        "note": "„dadurch“ = der Buchdruck; „deshalb“ im Folgesatz braucht die gestiegene Nachfrage."
+      },
+      "12": {
+        "answer": "g",
+        "type": "T",
+        "note": "„daher“ = Modelle ohne Bügel; e: Für „Deshalb“ fehlt ein Grund; f: 1730 liegt vor dem 20. Jahrhundert."
+      },
+      "13": {
+        "answer": "a",
+        "type": "T",
+        "note": "„er“ = Benjamin Franklin, „die Gläser beider Brillen“ = Nähe und Ferne; danach „war“ die Zweistärkenbrille „geboren“."
+      },
+      "14": {
+        "answer": "f",
+        "type": "T",
+        "note": "„Das“ = die Scham, eine Brille zu tragen; „erst“ bereitet die Wende der „Designer“ vor."
+      },
+      "15": {
+        "answer": "c",
+        "type": "T",
+        "note": "„das“ im Folgesatz = die Zunahme der Kurzsichtigkeit; b widerspricht dem „Modeartikel“, den viele tragen."
+      },
+      "16": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Für das eigentliche Problem hält Hoffmann, dass man davon nicht aufwacht“; b behauptet das Gegenteil."
+      },
+      "17": {
+        "answer": "c",
+        "type": "W",
+        "note": "„Der Straßenverkehr steht dabei mit Abstand an erster Stelle“; a: „in keiner Statistik“ betrifft den Freizeitlärm."
+      },
+      "18": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ob man ein Geräusch beeinflussen könne“; a: Der eigene Rasenmäher „stört einen selbst nicht“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "„warnt aber vor zu hohen Erwartungen“; „verringere die empfundene Lautstärke nur wenig“."
+      },
+      "20": {
+        "answer": "a",
+        "type": "P",
+        "note": "„die Schlafzimmer nicht zur Straße hin zu planen“; b: Parks nennt er nur als Rückzugsort."
+      },
+      "21": {
+        "answer": "b",
+        "type": "I",
+        "note": "„Sie schläft jetzt im früheren Arbeitszimmer zum Hof“; a: „Umziehen will sie aber auf keinen Fall“; c: nur die Fenster zur Straße."
+      },
+      "22": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Ohne diese Unterstützung wäre ich längst im Pflegeheim“; e: Bei den Eltern wurde alles abgebaut."
+      },
+      "23": {
+        "answer": "f",
+        "type": "P",
+        "note": "„Niemand kann mir sicher sagen, wo diese Daten gespeichert werden“."
+      },
+      "24": {
+        "answer": "b",
+        "type": "P",
+        "note": "„fiel unsere Internetverbindung zwei Tage aus“ – Heizung, Rollläden und Klingel streikten."
+      },
+      "25": {
+        "answer": "h",
+        "type": "P",
+        "note": "„Die Stunde, die ich dadurch täglich gewinne, gehört meinen Kindern“."
+      },
+      "26": {
+        "answer": "g",
+        "type": "P",
+        "note": "„Nachhaltig ist daran wenig“; a spricht vom Geld."
+      },
+      "27": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Entspannter bin ich noch nie verreist“; a ist nur „länger unterwegs“."
+      },
+      "28": {
+        "answer": "e",
+        "type": "W",
+        "note": "„nachgeholt oder durch eine andere Lehrkraft erteilt“; „anteilige Gebühr erstattet“ verleitet zu c."
+      },
+      "29": {
+        "answer": "d",
+        "type": "W",
+        "note": "„für höchstens zwei Jahre bei der Musikschule ausgeliehen“; „haften die Erziehungsberechtigten“ verleitet zu h."
+      },
+      "30": {
+        "answer": "f",
+        "type": "W",
+        "note": "„zum Ende eines Schulhalbjahres beendet“; „Gebühren werden anteilig zurückerstattet“ verleitet zu c."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "R",
+        "type": "P",
+        "note": "Die Frau hat beide „für den Kletterkurs angemeldet“ und überredet den Mann zur „Probestunde“."
+      },
+      "2": {
+        "answer": "a",
+        "type": "I",
+        "note": "„auf dem Aussichtsturm im Sommer bin ich dir keine drei Stockwerke weit gefolgt“; b: Geld zurück nur, „wenn es dir nicht gefällt“."
+      },
+      "3": {
+        "answer": "R",
+        "type": "P",
+        "note": "„ihre ersten öffentlichen Trinkbrunnen“; das Wasser „kostet nichts“."
+      },
+      "4": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Wer einen weiteren Standort vorschlagen möchte“; a: „von November bis März abgestellt“; b: Die Hälfte zahlt das Land."
+      },
+      "5": {
+        "answer": "F",
+        "type": "W",
+        "note": "Thema ist der Urlaubsplan („gleichzeitig dürfen wir ja nicht fehlen“), keine Reise."
+      },
+      "6": {
+        "answer": "b",
+        "type": "P",
+        "note": "„ich nehme die Woche davor“; a: Die Einschulung „kann ich unmöglich verschieben“."
+      },
+      "7": {
+        "answer": "R",
+        "type": "P",
+        "note": "„was hat sich in dieser Zeit verändert?“"
+      },
+      "8": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Geblieben sind die Menschen auf meiner Tour, und die bedeuten mir am meisten“; a: Die Arbeitszeiten lassen sich „schlechter planen“."
+      },
+      "9": {
+        "answer": "F",
+        "type": "W",
+        "note": "Thema ist der Nebenjob; wegen des Statistikkurses kann er samstags nicht arbeiten."
+      },
+      "10": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Ich habe dem Chef deshalb zwei Abende unter der Woche angeboten“; b: Die Übungsgruppe „bringt mir am meisten“."
+      },
+      "11": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ein Restaurator malt nicht, sondern bewahrt, was vorhanden ist“; b: Die Stellen müssen „aus der Nähe aber erkennbar bleiben“."
+      },
+      "12": {
+        "answer": "a",
+        "type": "P",
+        "note": "„niemand weiß, welche Methoden in fünfzig Jahren zur Verfügung stehen“; c: Alte Übermalungen lassen sich „kaum entfernen“."
+      },
+      "13": {
+        "answer": "b",
+        "type": "P",
+        "note": "„mit Röntgenaufnahmen und Infrarotkameras erkennen wir nämlich, was unter der Oberfläche liegt“; a: Von einem Bericht ist keine Rede."
+      },
+      "14": {
+        "answer": "b",
+        "type": "P",
+        "note": "„grundsätzlich nur an winzigen Stellen“; a: Ob die kräftigen Farben das Original zeigen, ist umstritten."
+      },
+      "15": {
+        "answer": "a",
+        "type": "P",
+        "note": "„jeder von ihnen arbeitete nach eigenen Regeln“; b: „mindestens fünf Jahren“; c: Das Praktikum kommt vor dem Studium."
+      },
+      "16": {
+        "answer": "c",
+        "type": "P",
+        "note": "„wer genau hinschaut, entdeckt Risse und reparierte Stellen“; a: Sie sollen „näher herangehen“."
+      },
+      "17": {
+        "answer": "b",
+        "type": "P",
+        "note": "Jansen: „Mein Vater lag wochenlang im Krankenhaus“; Brenner nennt Krankheit nur allgemein als Auslöser."
+      },
+      "18": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „dass es fast zehn Jahre dauern würde, bis ich wieder auf dem alten Stand war“."
+      },
+      "19": {
+        "answer": "c",
+        "type": "P",
+        "note": "Brenner: „weil viele nur das erste Jahr berechnen und die Rente vergessen“; der Moderator spricht nur von sich."
+      },
+      "20": {
+        "answer": "b",
+        "type": "P",
+        "note": "Jansen: „Mir hilft sogar einiges, was ich in der Bank gelernt habe“."
+      },
+      "21": {
+        "answer": "c",
+        "type": "P",
+        "note": "Brenner: „ein paar Probetage sagen mehr als jeder Test“; die anderen berichten nur von sich."
+      },
+      "22": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „wer gezielt nach Quereinsteigern sucht, bekommt Leute, die wissen, was sie wollen“; Brenner nennt nur Branchen."
+      },
+      "23": {
+        "answer": "b",
+        "type": "N",
+        "note": "„keineswegs nur Anfänger betrifft“; „seit Jahrzehnten auf der Bühne stehen“."
+      },
+      "24": {
+        "answer": "b",
+        "type": "P",
+        "note": "„unser Gehirn stammt aus einer Zeit, in der es lebensgefährlich war, aus der Gruppe ausgeschlossen zu werden“."
+      },
+      "25": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Menschen mit mittlerer Anspannung bessere Vorträge halten“; c: Das gilt erst bei zu großer Angst."
+      },
+      "26": {
+        "answer": "c",
+        "type": "P",
+        "note": "„die Zuhörer bewerteten die Nervosität anschließend wesentlich niedriger“."
+      },
+      "27": {
+        "answer": "a",
+        "type": "P",
+        "note": "„dass Sie die ersten Sätze auswendig können“."
+      },
+      "28": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Ich bin aufgeregt, weil mir das wichtig ist“; c: „nicht gegen die Symptome kämpfen“."
+      },
+      "29": {
+        "answer": "c",
+        "type": "N",
+        "note": "„verschwindet nie vollständig“, „aber es lässt nach“."
+      },
+      "30": {
+        "answer": "a",
+        "type": "P",
+        "note": "„jede Gelegenheit zu nutzen, bei der Sie vor kleinen Gruppen sprechen können“."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 3 ×, c 2 ×, d 2 ×",
+      "lesen2": "b und e bleiben übrig",
+      "lesen3": "",
+      "lesen4": "e bleibt ohne Überschrift",
+      "lesen5": "b, c, g, h nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 3 ×, b 3 ×, c 2 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz           andere",
+      "Lesen 1, je Beitrag             131–150    127–156           138–160",
+      "Lesen 2, ohne Lückensätze           317         310          330–360",
+      "Lesen 3, Artikel                    404         406          480–490",
+      "Lesen 4, je Äußerung              38–44      33–44             55–70",
+      "Lesen 5, § 0 und § 28–30            160         153          205–250",
+      "Hören 1, je Text                  80–94      74–97            82–117",
+      "Hören 2, Interview                  460         443              437",
+      "Hören 3, Gespräch                   530         517              544",
+      "Hören 4, Vortrag                    418         415              580",
+      "Lesen 3, Aufgaben                   122         118                –",
+      "Hören 4, Aufgaben                   134         121                –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderatorin 34 % (8) · Gast 66 % (8). Modellsatz 35",
+      ": 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+      "beziehen sich auf den Gast.",
+      "Hören 3        Moderator 47 % (12) · Jansen 32 % (6) · Brenner 21",
+      "% (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+      "satz 44 : 29 : 26 (10 : 6 : 5). Der Moderator bringt ei-",
+      "gene Erfahrungen und Meinungen ein und ist zwei-",
+      "mal die Lösung; die Namen fallen regelmäßig, und",
+      "die drei Stimmen (zwei Männer, eine Frau) sind gut",
+      "zu unterscheiden.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 18 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+      "ben a 9 × · b 8 × · c 8 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "Anruf beim Bürgeramt",
+        "turns": [
+          {
+            "who": "Mitarbeiterin",
+            "text": "Bürgeramt Mitte, guten Tag."
+          },
+          {
+            "who": "Kunde",
+            "text": "Guten Tag, mein Personalausweis läuft nächsten Monat ab, und im Internet finde ich keinen freien Termin mehr."
+          },
+          {
+            "who": "Mitarbeiterin",
+            "text": "Das stimmt, die Termine sind für die nächsten vier Wochen vollständig vergeben; Sie können allerdings donnerstags ab acht Uhr ohne Anmeldung vorbeikommen, müssen dann aber mit längerer Wartezeit rechnen."
+          },
+          {
+            "who": "Kunde",
+            "text": "Gut, und kann ich das Foto mitbringen, das ich noch vom Führerschein übrig habe?"
+          },
+          {
+            "who": "Mitarbeiterin",
+            "text": "Das ist nicht mehr möglich, denn die Fotos werden inzwischen direkt bei uns am Automaten aufgenommen."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Frau",
+              "text": "Du, ich habe uns für den Kletterkurs angemeldet, der nächsten Dienstag anfängt."
+            },
+            {
+              "who": "Mann",
+              "text": "Wieso uns? Wolltest du das nicht zusammen mit deiner Schwester machen?"
+            },
+            {
+              "who": "Frau",
+              "text": "Sie hat abgesagt, weil sie dienstags Spätdienst hat, und man braucht einen Partner zum Sichern."
+            },
+            {
+              "who": "Mann",
+              "text": "Ich habe doch Höhenangst, und auf dem Aussichtsturm im Sommer bin ich dir keine drei Stockwerke weit gefolgt."
+            },
+            {
+              "who": "Frau",
+              "text": "Das war ja draußen und ohne Seil, in der Halle bist du gesichert. Außerdem ist der erste Abend eine Probestunde, und wenn es dir nicht gefällt, bekommen wir die Kursgebühr zurück."
+            },
+            {
+              "who": "Mann",
+              "text": "Na gut, einen Abend probiere ich es."
+            }
+          ]
+        },
+        {
+          "scene": "Meldung im Radio",
+          "turns": [
+            {
+              "who": "Sprecherin",
+              "text": "In diesem Sommer bekommt die Innenstadt ihre ersten öffentlichen Trinkbrunnen; zwölf Stück will die Stadt bis Ende Juni aufstellen, vor allem an Spielplätzen und Haltestellen. Das Wasser kommt aus der Leitung, kostet nichts und wird einmal pro Woche kontrolliert. Ursprünglich sollten die Brunnen das ganze Jahr über laufen, wegen der Frostgefahr werden sie aber von November bis März abgestellt. Die Kosten übernimmt zur Hälfte ein Förderprogramm des Landes. Wer einen weiteren Standort vorschlagen möchte, kann das bis Freitag auf der Internetseite der Stadt tun."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollegin",
+              "text": "Hast du deinen Urlaub schon eingetragen? Die Liste muss bis morgen bei der Chefin sein."
+            },
+            {
+              "who": "Kollege",
+              "text": "Noch nicht – ich wollte die erste Augustwoche nehmen, aber da stehst du schon drin, und gleichzeitig dürfen wir ja nicht fehlen."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Stimmt, aber in der Woche hat meine Tochter Einschulung, und das kann ich unmöglich verschieben."
+            },
+            {
+              "who": "Kollege",
+              "text": "Das verstehe ich, deshalb hätte ich einen Vorschlag – ich nehme die Woche davor, wenn du dafür zwischen Weihnachten und Neujahr für mich einspringst."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Einverstanden, da verreisen wir sowieso nicht."
+            },
+            {
+              "who": "Kollege",
+              "text": "Gut, dann trage ich es gleich ein."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporterin",
+              "text": "Frau Nowak, Sie tragen seit zwanzig Jahren Post aus – was hat sich in dieser Zeit verändert?"
+            },
+            {
+              "who": "Briefträgerin",
+              "text": "Fast alles – früher war meine Tasche voller Briefe, heute sind es vor allem Pakete. Dafür habe ich jetzt ein Elektrofahrrad mit Anhänger, das bei den Steigungen hilft; die Arbeitszeiten lassen sich allerdings schlechter planen, weil ich erst Feierabend habe, wenn das letzte Paket zugestellt ist. Geblieben sind die Menschen auf meiner Tour, und die bedeuten mir am meisten – für manche ältere Leute bin ich der einzige Besuch am Tag."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Studierenden",
+          "turns": [
+            {
+              "who": "Studentin",
+              "text": "Und, hast du den Nebenjob im Café bekommen?"
+            },
+            {
+              "who": "Student",
+              "text": "Ja, aber es gibt einen Haken – sie möchten, dass ich auch samstags arbeite, und samstags habe ich den Statistikkurs. Den könnte ich zwar auch als Onlinekurs belegen, aber die Übungsgruppe gibt es nur im Präsenzkurs, und die bringt mir am meisten. Ich habe dem Chef deshalb zwei Abende unter der Woche angeboten, und er überlegt es sich bis Montag. Wenn er ablehnt, suche ich weiter – das Geld brauche ich, aber nicht um jeden Preis."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Herzlich willkommen bei „Kunst und Leben“. Wer im Museum vor einem Gemälde aus dem 17. Jahrhundert steht, ahnt selten, wie viel Arbeit dahintersteckt. Mein Gast kennt diese Arbeit genau, denn Martin Fuchs ist Restaurator und leitet die Werkstatt eines großen Museums. Herr Fuchs, viele stellen sich Ihren Beruf wie den eines Malers vor – stimmt das?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Das ist der häufigste Irrtum, denn ein Restaurator malt nicht, sondern bewahrt, was vorhanden ist. Wir befestigen lose Farbe, nehmen alte Schutzschichten ab und füllen beschädigte Stellen so, dass sie aus einem Meter Abstand nicht mehr auffallen, aus der Nähe aber erkennbar bleiben. Außerdem muss sich alles, was wir hinzufügen, später wieder entfernen lassen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Warum ist es Ihnen so wichtig, dass sich alles wieder entfernen lässt, wenn das Ergebnis doch gelungen ist?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Weil jede Generation Fehler macht – im 19. Jahrhundert wurden Gemälde übermalt und mit Materialien behandelt, die sich heute kaum entfernen lassen, und niemand weiß, welche Methoden in fünfzig Jahren zur Verfügung stehen. Deshalb verwenden wir ausschließlich Farben und Klebstoffe, die sich später problemlos wieder ablösen lassen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wie muss ich mir Ihren Arbeitstag vorstellen – acht Stunden mit der Lupe vor einem Gemälde?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Manchmal, aber die meiste Zeit verbringen wir mit der Untersuchung, bevor wir das Bild anfassen; mit Röntgenaufnahmen und Infrarotkameras erkennen wir nämlich, was unter der Oberfläche liegt. Erst danach entscheiden wir gemeinsam mit den Kunsthistorikern, und oft heißt es dann, dass wir so wenig wie möglich verändern."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Dann ist Zurückhaltung in Ihrem Beruf offenbar das Wichtigste, also lieber ein dunkles, gelb gewordenes Bild als ein zu stark gereinigtes?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Im Zweifel ja, denn eine Reinigung lässt sich nicht rückgängig machen; es gibt berühmte Fälle, in denen danach kräftige Farben auftauchten und Fachleute darüber stritten, ob das Original tatsächlich so ausgesehen hat. Wir arbeiten deshalb grundsätzlich nur an winzigen Stellen und unterbrechen die Arbeit, sobald wir unsicher werden."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Welche Ausbildung braucht man heute, um in diesem Beruf zu arbeiten?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Ein Studium von mindestens fünf Jahren mit Chemie, Kunstgeschichte und viel Praxis; vorher ist ein einjähriges Praktikum nötig. Früher lernte man das Handwerk in den Werkstätten älterer Kollegen, aber jeder von ihnen arbeitete nach eigenen Regeln."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Gibt es aus all den Jahren ein Werk, das Ihnen besonders in Erinnerung geblieben ist?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Ein unauffälliges Porträt, das jahrzehntelang im Museumslager lag, weil man es für eine Kopie hielt; bei der Untersuchung haben wir unter einer späteren Farbschicht die Unterschrift eines berühmten Malers entdeckt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und was wünschen Sie sich von den Besucherinnen und Besuchern?"
+        },
+        {
+          "who": "Fuchs",
+          "text": "Dass sie näher herangehen, natürlich ohne die Absperrung zu überschreiten, denn wer genau hinschaut, entdeckt Risse und reparierte Stellen, also die Spuren von vierhundert Jahren. Ein Gemälde ist kein perfektes Produkt, sondern ein alter Gegenstand, der viel erlebt hat."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Fuchs, vielen Dank für diesen Blick hinter die Kulissen."
+        },
+        {
+          "who": "Fuchs",
+          "text": "Sehr gern, ich danke Ihnen."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über einen Berufswechsel in der Mitte des Lebens. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Willkommen zu unserer Gesprächsrunde. Heute geht es um Menschen, die mitten im Berufsleben neu anfangen. Ich habe das selbst getan – mit achtunddreißig habe ich die Anwaltskanzlei verlassen und bin zum Radio gegangen, und ich weiß noch, wie viel Mut mich das gekostet hat. Bei mir sind Frau Jansen, die nach zwanzig Jahren in einer Bank heute als Pflegefachfrau arbeitet, und Herr Brenner, der als Karrierecoach Berufswechsler berät. Frau Jansen, wie kam es zu Ihrer Entscheidung?"
+        },
+        {
+          "who": "Jansen",
+          "text": "Mein Vater lag wochenlang im Krankenhaus, und ich habe täglich gesehen, wie die Pflegekräfte mit ihm umgegangen sind. Abends saß ich über Kreditanträgen und dachte: Was die machen, hat einen Sinn – und meine Arbeit? Ein Jahr später habe ich gekündigt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Brenner, ist so ein Auslöser typisch?"
+        },
+        {
+          "who": "Brenner",
+          "text": "Sehr typisch. Die meisten wechseln nicht nach Plan, sondern weil etwas die Routine unterbricht – eine Krankheit, eine Kündigung, manchmal ein einziges Gespräch."
+        },
+        {
+          "who": "Moderator",
+          "text": "Mich haben damals die meisten Kollegen für verrückt gehalten – wie hat denn Ihr Umfeld reagiert, Frau Jansen?"
+        },
+        {
+          "who": "Jansen",
+          "text": "Gemischt – mein Mann hat mich unterstützt, meine Mutter hat geweint, und am schwersten war der erste Tag in der Berufsschule zwischen lauter Neunzehnjährigen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was mich am meisten überrascht hat, war die finanzielle Seite: Mit weniger Geld hatte ich ja gerechnet, aber nicht damit, dass es fast zehn Jahre dauern würde, bis ich wieder auf dem alten Stand war."
+        },
+        {
+          "who": "Brenner",
+          "text": "Über das Finanzielle spreche ich in der Beratung am häufigsten, weil viele nur das erste Jahr berechnen und die Rente vergessen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Jansen, bereuen Sie den Schritt manchmal, zum Beispiel nach einer Nachtschicht?"
+        },
+        {
+          "who": "Jansen",
+          "text": "Nach einer Nachtschicht bereue ich vieles, auch das Aufstehen. Im Ernst – nein. Mir hilft sogar einiges, was ich in der Bank gelernt habe; ich kann mit Angehörigen über Kosten sprechen und bleibe ruhig, wenn es Streit gibt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Brenner, gibt es etwas, wovor Sie warnen?"
+        },
+        {
+          "who": "Brenner",
+          "text": "Davor, den alten Beruf schlechtzumachen – wer nur erzählt, wie schrecklich alles war, wirkt wie jemand, der davonläuft. Und ich rate dazu, einige Tage im neuen Beruf mitzuarbeiten, denn ein paar Probetage sagen mehr als jeder Test."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ich habe damals zwei Wochen unbezahlt in der Redaktion gearbeitet, bevor ich gekündigt habe."
+        },
+        {
+          "who": "Jansen",
+          "text": "Bei mir war es ein Praktikum im Pflegeheim. Danach wusste ich, dass ich die Gerüche, den Schichtdienst und die körperliche Arbeit aushalte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und wie haben die jüngeren Kollegen auf eine Auszubildende reagiert, die ihre Mutter sein könnte?"
+        },
+        {
+          "who": "Jansen",
+          "text": "Besser als befürchtet – für die Jungen war ich bald die, die man fragt, wenn es mit dem Dienstplan Probleme gibt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ich finde, die Arbeitgeber sind hier genauso gefragt. Sie klagen über fehlende Fachkräfte, sprechen aber nur Schulabgänger an; wer gezielt nach Quereinsteigern sucht, bekommt Leute, die wissen, was sie wollen."
+        },
+        {
+          "who": "Brenner",
+          "text": "Einige Branchen tun das inzwischen, zum Beispiel die Pflege und das Handwerk."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was müsste sich ändern, damit mehr Menschen diesen Weg gehen können?"
+        },
+        {
+          "who": "Brenner",
+          "text": "Vor allem die Finanzierung, denn wer mit vierzig eine Familie ernährt, kann nicht drei Jahre von einem Ausbildungsgehalt leben."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Jansen, was raten Sie zum Schluss jemandem, der gerade mit dem Gedanken spielt, neu anzufangen?"
+        },
+        {
+          "who": "Jansen",
+          "text": "Nicht zu lange zögern – ich habe ein Jahr überlegt, und das lange Warten hat mir nichts gebracht. Reden Sie mit Leuten aus dem Beruf, und dann entscheiden Sie sich."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Jansen, Herr Brenner, herzlichen Dank für dieses Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Lampenfieber“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren, vielen Dank für die Einladung. Mein Name ist Kerstin Mahler, ich bin Psychologin und begleite seit fünfzehn Jahren Menschen, die vor Publikum sprechen müssen und sich davor fürchten. Mein heutiges Thema ist das Lampenfieber – was es ist, woher es kommt und wie man vernünftig damit umgeht.",
+        "Beginnen möchte ich mit einer beruhigenden Feststellung, nämlich dass Lampenfieber normal ist und keineswegs nur Anfänger betrifft. Ich arbeite mit Schauspielerinnen, Managern und Politikern, die seit Jahrzehnten auf der Bühne stehen und vor jedem Auftritt feuchte Hände bekommen. Woher diese Reaktion kommt, lässt sich erklären, denn unser Gehirn stammt aus einer Zeit, in der es lebensgefährlich war, aus der Gruppe ausgeschlossen zu werden. Wenn viele Augen auf uns gerichtet sind, meldet ein sehr alter Teil des Gehirns Gefahr, und der Körper bereitet sich automatisch auf die Flucht vor – das Herz schlägt schneller, die Atmung wird flach, die Muskeln spannen sich an.",
+        "Dabei ist etwas Aufregung ausgesprochen nützlich. Untersuchungen zeigen, dass Menschen mit mittlerer Anspannung bessere Vorträge halten als völlig entspannte oder sehr ängstliche, weil die Aufregung die Aufmerksamkeit erhöht. Problematisch wird es erst, wenn die Angst so groß wird, dass man nicht mehr klar denken kann; das Ziel ist also nicht, die Aufregung loszuwerden, sondern sie so weit zu verringern, dass sie uns unterstützt, statt uns zu behindern. Hinzu kommt, dass wir überschätzen, was das Publikum wahrnimmt. In einem bekannten Experiment sollten Redner einschätzen, wie nervös sie gewirkt hatten; die Zuhörer bewerteten die Nervosität anschließend wesentlich niedriger. Was wir überdeutlich spüren, bemerken die Zuhörer kaum, weil sie sich hauptsächlich auf den Inhalt konzentrieren. Bleibt die Frage, was konkret hilft. Bereiten Sie die ersten zwei Minuten gründlich vor, am besten so, dass Sie die ersten Sätze auswendig können, denn gerade am Anfang ist die Angst besonders groß. Atmen Sie vor dem Auftritt langsam aus, und zwar länger, als Sie einatmen; das wirkt schneller als alle beruhigenden Worte. Und vor allem sollten Sie nicht gegen die Symptome kämpfen, also sagen Sie sich nicht „Ich darf nicht nervös sein“, sondern „Ich bin aufgeregt, weil mir das wichtig ist“. Wer seine Aufregung so versteht, bei dem reagiert auch der Körper ruhiger.",
+        "Zum Schluss will ich ehrlich zu Ihnen sein – Lampenfieber verschwindet nie vollständig, aber es lässt nach, wenn man regelmäßig vor Publikum spricht. Deshalb rate ich Ihnen, jede Gelegenheit zu nutzen, bei der Sie vor kleinen Gruppen sprechen können, zum Beispiel im Verein, bei Familienfeiern oder in Besprechungen, denn jede dieser Gelegenheiten ist ein Training. Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Werbung im Alltag",
+        "points": [
+          "Beschreiben Sie mehrere Formen von Werbung (z. B. Plakate).",
+          "Beschreiben Sie eine Form genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Allein verreisen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, allein zu verreisen (z. B. eine Sprachreise).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Computerspiele",
+        "points": [
+          "Beschreiben Sie mehrere Arten von Computerspielen (z. B. Lernspiele).",
+          "Beschreiben Sie eine Art genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Jung und Alt gemeinsam",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, wie junge und ältere Menschen Zeit miteinander verbringen können (z. B. gemeinsames Kochen).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollte die Zeitumstellung abgeschafft werden?",
+      "stichpunkte": [
+        "Wie reagiert der Körper auf die Umstellung?",
+        "Was spricht für lange helle Abende?",
+        "Welche Zeit sollte dauerhaft gelten?",
+        "Was bedeutet eine Änderung für die Nachbarländer?"
+      ]
+    }
+  }
 }

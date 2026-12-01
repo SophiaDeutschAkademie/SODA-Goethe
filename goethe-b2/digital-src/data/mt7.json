@@ -781,5 +781,723 @@
       "diskussion": "Sollten Handys an Schulen verboten werden?"
     }
   },
-  "notes": "Aus dem PDF Goethe B2 Modelltest 7 (Text per Spaltenextraktion) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+  "notes": "Aus dem PDF Goethe B2 Modelltest 7 (Text per Spaltenextraktion) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungsbestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch dichtere Sätze, freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (bei der Regel meines Vaters → Regel aus dem Elternhaus; wie weit sie herausschauen → Markierungen im Eis).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (das Geschlecht eindeutig erkennen lässt verleitet zu das Geschlecht nicht erkennbar ist, das ist aber gerade kein Grund mehr).",
+      "A": "Erwartung vs. Ergebnis – Anstrengender als gedacht; womit kaum jemand gerechnet hatte; von der ich mir am meisten versprochen hatte.",
+      "K": "Konzession – Na gut, das überzeugt mich, aber …; Früher ja, aber …; Das stimmt, und …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (an höchstens zwanzig Tagen im Jahr auf dem Eis → arbeitet vor allem im Büro).",
+      "N": "Negation/Einschränkung – nicht … sondern, nur, kaum, keineswegs, weder … noch, höchstens.",
+      "S": "Sprecher/Quelle – wer sagt es? Die Moderatorin berichtet von ihrem Sohn und ihren Eltern; ihre Meinungen klingen nach Expertenrat, stammen aber von ihr.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (sie, er, dabei), Konnektoren (Außerdem, Inzwischen, Trotzdem) und die Zeitstufe entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "b",
+        "type": "P",
+        "note": "„während die Bedienung danebensteht und zuschaut“; c geht es bei der Kartenzahlung um den Weg des Geldes."
+      },
+      "2": {
+        "answer": "c",
+        "type": "P",
+        "note": "„habe ich immer etwas Kleingeld dabei und lege es direkt auf den Tisch“."
+      },
+      "3": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Auch der Friseur, die Taxifahrerin und der junge Mann“; b gibt in der Bäckerei gerade nichts."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„ist dafür der Arbeitgeber verantwortlich und nicht der Gast“."
+      },
+      "5": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Für mich ist Trinkgeld eine Rückmeldung und keine Steuer“; a gibt unabhängig vom Service."
+      },
+      "6": {
+        "answer": "a",
+        "type": "P",
+        "note": "„eine Rechnung über 49,20 Euro mit einem Fünfzigeuroschein bezahlen“."
+      },
+      "7": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Schwierig wird es für mich nur auf Reisen“ – Japan und New York."
+      },
+      "8": {
+        "answer": "a",
+        "type": "P",
+        "note": "„meistens liegt die Verzögerung an der Küche oder an zu wenig Personal“; c gibt nach langem Warten „keinen Cent extra“."
+      },
+      "9": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Mein Vater hat mir beigebracht, dass man ungefähr ein Zehntel dazulegt“."
+      },
+      "10": {
+        "answer": "c",
+        "type": "T",
+        "note": "„Mitte der Nullerjahre“ setzt den Niedergang fort; danach „mussten“ Presswerke „schließen“. f widerspricht dem."
+      },
+      "11": {
+        "answer": "f",
+        "type": "T",
+        "note": "„Inzwischen“ führt „stiegen wieder“ weiter; „dieser Aufschwung“ im Folgesatz braucht die hohe Zahl."
+      },
+      "12": {
+        "answer": "h",
+        "type": "T",
+        "note": "„sie“ im Folgesatz = die Platte; „Wichtiger“ antwortet auf „selten etwas über den Klang“. e: Eine CD dreht man nicht um."
+      },
+      "13": {
+        "answer": "a",
+        "type": "T",
+        "note": "Besitz und Cover begründen das „deshalb“ im Folgesatz; in Lücke 12 passt „das“ Cover nicht zu „sie“."
+      },
+      "14": {
+        "answer": "d",
+        "type": "T",
+        "note": "„Außerdem“ nennt nach der Wartezeit den zweiten Nachteil; der Folgesatz liefert den Preis."
+      },
+      "15": {
+        "answer": "g",
+        "type": "T",
+        "note": "„er“ = Schuster, „dabei“ = bei seiner Zuversicht; b widerspricht dem Zitat danach."
+      },
+      "16": {
+        "answer": "c",
+        "type": "P",
+        "note": "„verbinde dagegen kaum noch jemand eine bestimmte Person“; a und b stehen nicht im Text."
+      },
+      "17": {
+        "answer": "a",
+        "type": "N",
+        "note": "„nur an ein bis zwei Prozent der Kinder eines Jahrgangs“, früher „ein Mehrfaches“."
+      },
+      "18": {
+        "answer": "b",
+        "type": "P",
+        "note": "„eine Menge über Alter, Bildung und Herkunft derer, die ihn ausgesucht haben“; a: „fast nichts über den Menschen“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "„ordneten Lehrkräfte bestimmten Vornamen gute Leistungen und anderen schlechtes Benehmen zu“."
+      },
+      "20": {
+        "answer": "c",
+        "type": "W",
+        "note": "„lächerlich machen oder ihm auf andere Weise schaden würde“; b: „nicht mehr erforderlich“."
+      },
+      "21": {
+        "answer": "a",
+        "type": "P",
+        "note": "„eine Ärztin oder einen Handwerker von vierzig Jahren“; c: Von ungewöhnlichen Schreibweisen „rät sie entschieden ab“."
+      },
+      "22": {
+        "answer": "d",
+        "type": "P",
+        "note": "„eine sechsstellige Summe aus Steuergeldern“ – auch von denen, die „überhaupt nichts gezündet haben“."
+      },
+      "23": {
+        "answer": "g",
+        "type": "P",
+        "note": "„so viel wie sonst in zwei Monaten“; „ein kleiner Betrieb wie meiner“."
+      },
+      "24": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Ein Tier kann schließlich nicht wissen“, wann der Lärm endet."
+      },
+      "25": {
+        "answer": "f",
+        "type": "P",
+        "note": "„Regeln, die sich nicht überwachen lassen“."
+      },
+      "26": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Nachbarn, die sich sonst kaum grüßen, stoßen miteinander an“."
+      },
+      "27": {
+        "answer": "e",
+        "type": "P",
+        "note": "„eine Lichtshow mit Musik am Flussufer“ statt einzelner Raketen; h schaut nur zu."
+      },
+      "28": {
+        "answer": "d",
+        "type": "W",
+        "note": "„Offene Flammen“, „Holzkohle“, „Gasgeräte“; „Wassereimer“ verleitet zu f."
+      },
+      "29": {
+        "answer": "g",
+        "type": "W",
+        "note": "„Schmutzwasser aus Wohnmobilen“; „trägt sämtliche Kosten“ verleitet zu h."
+      },
+      "30": {
+        "answer": "c",
+        "type": "W",
+        "note": "„Vierbeiner“, „angeleint“, „Bellen“; „zwischen 22 und 7 Uhr“ verleitet zu b."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "F",
+        "type": "W",
+        "note": "Thema sind Küche und Spülmaschine; „Ich ziehe doch im Sommer aus“ ist nur ein Einwand."
+      },
+      "2": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Du bezahlst nur einen kleinen Anteil“ – „Damit kann ich leben“."
+      },
+      "3": {
+        "answer": "R",
+        "type": "P",
+        "note": "„fahren wir heute nicht bis zur Insel“; die Rundfahrt dauert „nur neunzig Minuten“."
+      },
+      "4": {
+        "answer": "a",
+        "type": "P",
+        "note": "„erhält deshalb an der Kasse einen Teil des Fahrpreises zurück“; b: „Das Oberdeck bleibt geöffnet“; c: „ausschließlich bar“."
+      },
+      "5": {
+        "answer": "R",
+        "type": "P",
+        "note": "„Für die Messe in Hamburg müssen wir noch die Fahrt buchen“."
+      },
+      "6": {
+        "answer": "c",
+        "type": "P",
+        "note": "„dann reisen wir schon am Abend vorher an“; a: Der Stau spricht gegen den Firmenwagen."
+      },
+      "7": {
+        "answer": "F",
+        "type": "W",
+        "note": "Er spricht über Erwachsene; Kinder kommen nur in der Erinnerung vor („als Kind keinen Schwimmunterricht“)."
+      },
+      "8": {
+        "answer": "b",
+        "type": "P",
+        "note": "„nicht die Technik, sondern der erste Schritt in die Schwimmhalle“."
+      },
+      "9": {
+        "answer": "R",
+        "type": "P",
+        "note": "„wie war dein erster Stand auf dem Flohmarkt?“"
+      },
+      "10": {
+        "answer": "a",
+        "type": "P",
+        "note": "„setze die Preise von Anfang an höher an“; b: Die Kinderkleidung „wollte kaum jemand haben“."
+      },
+      "11": {
+        "answer": "a",
+        "type": "P",
+        "note": "„wie weit sie herausschauen“; b: „Dazu kommen Satellitenbilder“, sie ersetzen die Messung nicht."
+      },
+      "12": {
+        "answer": "b",
+        "type": "I",
+        "note": "„an höchstens zwanzig Tagen im Jahr“; „die übrige Zeit sitze ich vor dem Bildschirm“."
+      },
+      "13": {
+        "answer": "c",
+        "type": "P",
+        "note": "„sinken die Pegel genau dann, wenn Schiffe, Kraftwerke und Landwirte das Wasser am dringendsten benötigen“."
+      },
+      "14": {
+        "answer": "a",
+        "type": "N",
+        "note": "„Auf kleinen Flächen“ ja, „für einen ganzen Gletscher wäre es jedoch unbezahlbar“."
+      },
+      "15": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Ich habe meine letzte Zahl in die Tabelle eingetragen und die Messreihe beendet“; b: Der Fund kommt erst danach zur Sprache."
+      },
+      "16": {
+        "answer": "b",
+        "type": "P",
+        "note": "„nicht allein, sondern mit einer Bergführerin oder einem Bergführer“."
+      },
+      "17": {
+        "answer": "c",
+        "type": "P",
+        "note": "Arnold: „Inzwischen haben alle drei begriffen, dass es bis zum nächsten Samstag reichen muss“."
+      },
+      "18": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „ich halte das bis heute für falsch, weil Geld keine Strafe sein sollte“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "Petersen: „Mithelfen gehört zum Familienleben und nicht zum Geschäft“; Arnold zahlt fünfzig Cent."
+      },
+      "20": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „lieber etwas zu wenig als zu viel“; Petersen betont nur die Regelmäßigkeit."
+      },
+      "21": {
+        "answer": "c",
+        "type": "P",
+        "note": "Arnold: „heute vergleicht er Preise und wartet auf Angebote“."
+      },
+      "22": {
+        "answer": "b",
+        "type": "P",
+        "note": "Petersen: „auch über das, was sich die Familie nicht leisten kann“."
+      },
+      "23": {
+        "answer": "a",
+        "type": "P",
+        "note": "„sondern die Menschen, die zufällig danebenstehen“."
+      },
+      "24": {
+        "answer": "c",
+        "type": "N",
+        "note": "„haftet nicht für Fehler und ist dabei sogar selbst versichert“."
+      },
+      "25": {
+        "answer": "b",
+        "type": "P",
+        "note": "„weil jeder Einzelne annimmt, ein anderer habe längst den Notruf gewählt“."
+      },
+      "26": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Wenden Sie sich deshalb an eine bestimmte Person“."
+      },
+      "27": {
+        "answer": "a",
+        "type": "P",
+        "note": "„die Leitstelle bleibt am Telefon und erklärt Ihnen Schritt für Schritt, was zu tun ist“."
+      },
+      "28": {
+        "answer": "b",
+        "type": "P",
+        "note": "„dürfen Ungeübte verzichten“; a: Entscheidend ist das Drücken."
+      },
+      "29": {
+        "answer": "a",
+        "type": "P",
+        "note": "„trotzdem frischen die wenigsten ihre Kenntnisse jemals auf“."
+      },
+      "30": {
+        "answer": "c",
+        "type": "P",
+        "note": "„sondern zu Hause, für die eigene Partnerin oder die eigenen Eltern“."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 2 ×, d 3 ×",
+      "lesen2": "b und e bleiben übrig",
+      "lesen3": "",
+      "lesen4": "h bleibt ohne Überschrift",
+      "lesen5": "a, b, f, h nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 3 ×, b 2 ×, c 3 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz         andere",
+      "Lesen 1, je Beitrag             136–148    127–156         138–160",
+      "Lesen 2, ohne Lückensätze           314         310        330–360",
+      "Lesen 3, Artikel                    406         406        480–490",
+      "Lesen 4, je Äußerung              38–44      33–44           55–70",
+      "Lesen 5, § 0 und § 28–30            157         153        205–250",
+      "Hören 1, je Text                  79–93      74–97          82–117",
+      "Hören 2, Interview                  454         443            437",
+      "Hören 3, Gespräch                   531         517            544",
+      "Hören 4, Vortrag                    431         415            580",
+      "Lesen 3, Aufgaben                   128         118              –",
+      "Hören 4, Aufgaben                   132         121              –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderator 34 % (8) · Gast 66 % (8). Modellsatz 35 :",
+      "65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+      "beziehen sich auf den Gast.",
+      "Hören 3        Moderatorin 47 % (12) · Petersen 32 % (6) · Arnold",
+      "21 % (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Ver-",
+      "gleichssatz 44 : 29 : 26 (10 : 6 : 5). Die Moderatorin",
+      "bringt eigene Erfahrungen und Meinungen ein und",
+      "ist zweimal die Lösung; die Namen fallen regelmä-",
+      "ßig, und die beiden Gäste sind beim Bezahlen fürs",
+      "Mithelfen gegensätzlicher Ansicht.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 19 die mittlere, in 6 die kürzeste; Lösungsbuchsta-",
+      "ben a 9 × · b 8 × · c 8 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "in der Apotheke",
+        "turns": [
+          {
+            "who": "Apothekerin",
+            "text": "Guten Tag, was kann ich für Sie tun?"
+          },
+          {
+            "who": "Kunde",
+            "text": "Guten Tag, meine Ärztin hat mir heute dieses Medikament gegen Heuschnupfen verschrieben, hier ist das Rezept."
+          },
+          {
+            "who": "Apothekerin",
+            "text": "Das haben wir leider nicht vorrätig, ich kann es aber bestellen, dann wäre es heute Nachmittag um drei abholbereit."
+          },
+          {
+            "who": "Kunde",
+            "text": "Das wird knapp, weil ich bis sechs arbeite und morgen früh in den Urlaub fahre – könnten Sie es mir auch nach Hause liefern?"
+          },
+          {
+            "who": "Apothekerin",
+            "text": "Selbstverständlich, unser Botendienst fährt gegen halb sieben los, sodass Sie es spätestens um acht haben."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch in einer Wohngemeinschaft",
+          "turns": [
+            {
+              "who": "Mitbewohnerin",
+              "text": "Hast du gesehen, wie die Küche wieder aussieht, obwohl ich erst gestern alles geputzt habe?"
+            },
+            {
+              "who": "Mitbewohner",
+              "text": "Das war nicht nur ich, aber du hast recht, unser Putzplan funktioniert nicht mehr."
+            },
+            {
+              "who": "Mitbewohnerin",
+              "text": "Dann sollten wir zu dritt eine gebrauchte Spülmaschine kaufen, schließlich geht es bei jedem Streit um das Geschirr."
+            },
+            {
+              "who": "Mitbewohner",
+              "text": "Ich ziehe doch im Sommer aus, da lohnt sich eine solche Anschaffung für mich kaum noch."
+            },
+            {
+              "who": "Mitbewohnerin",
+              "text": "Du bezahlst nur einen kleinen Anteil, den Rest übernimmt später dein Nachfolger."
+            },
+            {
+              "who": "Mitbewohner",
+              "text": "Damit kann ich leben, also frag du Felix, während ich nach Angeboten suche."
+            }
+          ]
+        },
+        {
+          "scene": "Ansage auf einem Ausflugsschiff",
+          "turns": [
+            {
+              "who": "Kapitän",
+              "text": "Guten Tag, meine Damen und Herren, und herzlich willkommen an Bord der „Seeschwalbe“. Wegen des starken Windes fahren wir heute nicht bis zur Insel, sondern bleiben in der Nähe des Ufers, sodass unsere Rundfahrt nur neunzig Minuten statt der geplanten zwei Stunden dauert. Wer möchte, erhält deshalb an der Kasse einen Teil des Fahrpreises zurück. Das Oberdeck bleibt geöffnet; halten Sie dort bitte Hüte und Kinder gut fest. Kaffee und Kuchen bekommen Sie im Salon, bezahlen können Sie dort allerdings ausschließlich bar."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollegin",
+              "text": "Für die Messe in Hamburg müssen wir noch die Fahrt buchen, und ich wäre für den Frühzug um sechs."
+            },
+            {
+              "who": "Kollege",
+              "text": "Mit dem Firmenwagen könnten wir aber eine Stunde später losfahren und hätten außerdem die Prospekte gleich dabei."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Dann stehen wir wie letztes Jahr zwei Stunden im Stau, und die Kartons schicke ich lieber mit der Post."
+            },
+            {
+              "who": "Kollege",
+              "text": "Na gut, das überzeugt mich, aber dann reisen wir schon am Abend vorher an, denn ein Hotelzimmer kostet weniger als ein verpasster Messetag."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Einverstanden, die Übernachtung muss allerdings noch die Chefin genehmigen."
+            },
+            {
+              "who": "Kollege",
+              "text": "Das bespreche ich gleich mit ihr."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporterin",
+              "text": "Herr Busch, in Ihren Kursen lernen Erwachsene schwimmen – wer meldet sich bei Ihnen an?"
+            },
+            {
+              "who": "Schwimmlehrer",
+              "text": "Ganz unterschiedliche Menschen – die Jüngste ist zweiundzwanzig, der Älteste über siebzig. Viele hatten als Kind keinen Schwimmunterricht, andere ein schlechtes Erlebnis im Wasser, und fast alle haben das jahrelang verschwiegen. Das Schwierigste ist deshalb nicht die Technik, sondern der erste Schritt in die Schwimmhalle. Ich beginne im flachen Becken, in dem jeder stehen kann, und nach zehn Abenden schwimmen die meisten Teilnehmer ihre erste Bahn."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Mann",
+              "text": "Und, wie war dein erster Stand auf dem Flohmarkt?"
+            },
+            {
+              "who": "Frau",
+              "text": "Anstrengender als gedacht, aber es hat sich gelohnt. Ich musste um fünf aufstehen, weil die besten Standplätze schon um sieben vergeben sind, und dann hat es bis mittags geregnet. Die Kinderkleidung, von der ich mir am meisten versprochen hatte, wollte kaum jemand haben; dafür waren die alten Comics meines Bruders nach einer Stunde verkauft. Nächstes Mal nehme ich einen großen Schirm mit und setze die Preise von Anfang an höher an, weil sowieso gehandelt wird."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Herzlich willkommen bei „Aus der Forschung“. In den Alpen verschwinden die Gletscher schneller als erwartet, und kaum jemand beobachtet das aus so großer Nähe wie mein heutiger Gast, die Gletscherforscherin Elena Winkler, die seit fünfzehn Jahren das Eis im Hochgebirge misst. Frau Winkler, wie stellt man eigentlich fest, wie viel Eis ein Gletscher verliert?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Mit einer erstaunlich einfachen Methode – im Frühjahr bohren wir meterlange Stangen senkrecht ins Eis, und im Herbst lesen wir ab, wie weit sie herausschauen. Dazu kommen Satellitenbilder, aber ohne die Messung vor Ort wüssten wir nicht, ob deren Daten stimmen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das klingt nach viel Bergsteigen und wenig Büro – stimmt dieser Eindruck, oder täuscht er?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Er täuscht leider, denn auf dem Eis stehe ich an höchstens zwanzig Tagen im Jahr; die übrige Zeit sitze ich vor dem Bildschirm, werte Zahlen aus und schreibe Berichte, sodass jeder enttäuscht wird, der dieses Fach nur wegen der Berge wählt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Warum sollte uns das Schmelzen beunruhigen, wenn Gletscher für viele doch vor allem eine schöne Kulisse sind?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Weil sie in erster Linie Wasserspeicher sind, die in heißen, trockenen Sommern Schmelzwasser für Flüsse wie den Rhein liefern; fehlt es, sinken die Pegel genau dann, wenn Schiffe, Kraftwerke und Landwirte das Wasser am dringendsten benötigen. Das betrifft Menschen, die Hunderte Kilometer vom Gebirge entfernt leben."
+        },
+        {
+          "who": "Moderator",
+          "text": "In manchen Skigebieten deckt man das Eis im Sommer mit weißen Planen ab – lässt sich das Schmelzen auf diese Weise aufhalten?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Auf kleinen Flächen, etwa rund um eine Liftstation, funktioniert das tatsächlich; für einen ganzen Gletscher wäre es jedoch unbezahlbar, zumal die Planen jedes Frühjahr neu verlegt werden müssten. Wirklich helfen würde nur, die Erwärmung zu bremsen, und selbst dann werden wir viele der kleineren Gletscher verlieren."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gab es in all den Jahren einen Moment, der Sie besonders bewegt hat?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Ja, vor drei Jahren, als ein Gletscher, den ich seit meinem ersten Berufsjahr jeden Herbst vermessen hatte, so dünn geworden war, dass er sich nicht mehr bewegte und deshalb offiziell nicht mehr als Gletscher gilt. Ich habe meine letzte Zahl in die Tabelle eingetragen und die Messreihe beendet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das Eis gibt beim Schmelzen manchmal auch Dinge frei, die lange verborgen waren."
+        },
+        {
+          "who": "Winkler",
+          "text": "Das stimmt, und für Archäologen ist das ein Wettlauf gegen die Zeit, denn sobald Holzreste, Lederstücke oder ein hundert Jahre alter Ski, wie wir ihn einmal gefunden haben, an der Luft liegen, zerfallen sie innerhalb weniger Sommer."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was raten Sie zum Schluss Menschen, die die Gletscher noch mit eigenen Augen sehen möchten?"
+        },
+        {
+          "who": "Winkler",
+          "text": "Gehen Sie hin, aber nicht allein, sondern mit einer Bergführerin oder einem Bergführer, denn Spalten erkennt man oft erst, wenn es zu spät ist. Wer einmal auf dem Eis gestanden hat, spricht danach anders über Klimaschutz."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Winkler, herzlichen Dank für dieses Gespräch."
+        },
+        {
+          "who": "Winkler",
+          "text": "Ich danke Ihnen für die Einladung."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über Taschengeld für Kinder und Jugendliche. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Willkommen zu unserer Gesprächsrunde über Taschengeld, ein Thema, bei dem viele Eltern unsicher sind. Mein Sohn ist acht und hat mich neulich gefragt, warum sein Freund doppelt so viel bekommt wie er, und ich hatte keine gute Antwort. Bei mir sind Frau Petersen, die als Pädagogin Familien berät, und Herr Arnold, Vater von drei Kindern. Frau Petersen, ab welchem Alter sollten Kinder eigenes Geld bekommen?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Sobald sie zählen können, also ungefähr mit dem Schulanfang, wobei die Regelmäßigkeit wichtiger ist als die Höhe – ein fester Tag und ein fester Betrag, um den das Kind nicht bitten muss."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Arnold, wie läuft das bei Ihnen zu Hause?"
+        },
+        {
+          "who": "Arnold",
+          "text": "Bei uns gibt es samstags Geld, und anfangs war es am Sonntag schon ausgegeben. Inzwischen haben alle drei begriffen, dass es bis zum nächsten Samstag reichen muss."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bei meinen Eltern wurde das Taschengeld gestrichen, wenn das Zeugnis schlecht war, und ich halte das bis heute für falsch, weil Geld keine Strafe sein sollte. Frau Petersen, wie stehen Sie dazu, Kinder für Hausarbeit zu bezahlen?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Skeptisch, denn wer fürs Tischdecken Geld bekommt, fragt bald bei jeder Kleinigkeit, was er dafür kriegt. Mithelfen gehört zum Familienleben und nicht zum Geschäft."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Arnold, bezahlen Sie Ihre Kinder fürs Mithelfen?"
+        },
+        {
+          "who": "Arnold",
+          "text": "Ehrlich gesagt ja – wer bei uns den Müll hinunterbringt, bekommt fünfzig Cent, und bisher hat das niemandem geschadet."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Viele Kinder bezahlen inzwischen mit dem Handy – ist Taschengeld per App eine gute Idee, Frau Petersen?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Für Jugendliche ja, für Grundschulkinder nein, weil kleine Kinder sehen und fühlen müssen, dass das Geld weniger wird, während ihnen eine Zahl auf dem Bildschirm nichts sagt. Ab zwölf Jahren ist ein eigenes Konto sinnvoll."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bei der Höhe habe ich mich an einer Tabelle des Jugendamts orientiert, und ich finde, lieber etwas zu wenig als zu viel, denn nur wer nicht alles kaufen kann, lernt auszuwählen. Herr Arnold, mischen Sie sich ein, wenn Ihre Kinder Unsinn kaufen?"
+        },
+        {
+          "who": "Arnold",
+          "text": "Früher ja, aber als mein Sohn das Taschengeld von drei Monaten für ein Computerspiel ausgeben wollte, habe ich mit Mühe geschwiegen. Nach einer Woche fand er es langweilig, und heute vergleicht er Preise und wartet auf Angebote."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und wenn das Geld schon am Mittwoch ausgegeben ist, Frau Petersen?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Dann bleibt man freundlich und gibt trotzdem nichts dazu, denn ein Vorschuss ist der erste Kredit im Leben, und Schulden sollte niemand mit acht Jahren kennenlernen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das fällt mir schwer, das gebe ich zu. Herr Arnold, gibt es bei drei Kindern Streit darüber, wer wie viel bekommt?"
+        },
+        {
+          "who": "Arnold",
+          "text": "Ständig – deshalb hängt am Kühlschrank eine Liste mit Beträgen, die mit jedem Geburtstag steigen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zurück zu meinem Sohn, Frau Petersen – was antworte ich, wenn die Freunde deutlich mehr bekommen?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Die Wahrheit, nämlich dass jede Familie anders entscheidet und mehr Geld nicht mehr Liebe bedeutet, was Kinder besser verstehen, als wir glauben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Arnold, sparen Ihre Kinder eigentlich?"
+        },
+        {
+          "who": "Arnold",
+          "text": "Der Älteste ja, seit wir alles verdoppeln, was er ein halbes Jahr lang nicht anrührt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zum Schluss, Frau Petersen – was ist Ihr wichtigster Rat?"
+        },
+        {
+          "who": "Petersen",
+          "text": "Sprechen Sie zu Hause offen über Geld, auch über das, was sich die Familie nicht leisten kann, denn Kinder, die wissen, was Miete und Lebensmittel kosten, gehen später vernünftiger mit ihrem eigenen Einkommen um."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Petersen, Herr Arnold, vielen Dank für das Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Erste Hilfe“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren, ich freue mich, dass Sie so zahlreich erschienen sind. Mein Name ist Christian Lorenz, ich fahre seit achtzehn Jahren im Rettungsdienst und bilde nebenbei Ersthelfer aus. Heute möchte ich Ihnen erklären, warum so viele Menschen im Notfall zögern – und warum das, was wirklich nötig ist, wesentlich einfacher ist, als die meisten glauben.",
+        "Wenn in Deutschland das Herz eines Menschen stehen bleibt, vergehen im Durchschnitt acht bis neun Minuten, bis wir mit dem Rettungswagen eintreffen. Das Gehirn nimmt aber bereits nach drei bis fünf Minuten Schaden, und jede Minute ohne Hilfe verringert die Überlebenschance um ungefähr zehn Prozent, sodass nicht wir entscheidend sind, sondern die Menschen, die zufällig danebenstehen.",
+        "Warum greifen trotzdem so viele nicht ein? Der häufigste Grund ist die Angst, etwas falsch zu machen und dafür womöglich bestraft zu werden. Diese Sorge ist unbegründet, denn wer nach bestem Wissen hilft, haftet nicht für Fehler und ist dabei sogar selbst versichert; strafbar macht sich allein, wer überhaupt nichts unternimmt.",
+        "Der zweite Grund klingt zunächst merkwürdig – je mehr Menschen einen Unfall beobachten, desto seltener hilft jemand, weil jeder Einzelne annimmt, ein anderer habe längst den Notruf gewählt. Wenden Sie sich deshalb an eine bestimmte Person, etwa mit den Worten „Sie mit der roten Jacke, rufen Sie bitte die 112“, denn wer persönlich angesprochen wird, fühlt sich verantwortlich.",
+        "Der dritte Grund ist, dass die meisten ihren letzten Erste-Hilfe-Kurs vor der Führerscheinprüfung besucht haben, also vor Jahrzehnten. Niemand verlangt jedoch, dass Sie sich an alles erinnern, denn die Leitstelle bleibt am Telefon und erklärt Ihnen Schritt für Schritt, was zu tun ist, bis Hilfe kommt. Merken müssen Sie sich lediglich die drei Wörter prüfen, rufen und drücken. Reagiert jemand nicht und atmet nicht normal, drücken Sie nach dem Notruf kräftig und schnell auf die Mitte des Brustkorbs, etwa zweimal pro Sekunde, und machen Sie ohne Unterbrechung weiter. Auf die Beatmung, vor der sich manche fürchten, dürfen Ungeübte verzichten, und Angst vor zu festem Drücken ist unnötig, denn eine gebrochene Rippe heilt wieder, ein Herzstillstand ohne Hilfe endet dagegen tödlich. Hängt in der Nähe ein Defibrillator, lassen Sie ihn von jemandem holen, denn das Gerät spricht mit Ihnen und sagt jeden Handgriff an.",
+        "Zum Schluss bitte ich Sie, wieder einmal einen Erste-Hilfe-Kurs zu besuchen. Er dauert einen Tag und kostet kaum mehr als ein Abendessen im Restaurant; trotzdem frischen die wenigsten ihre Kenntnisse jemals auf. Dabei brauchen Sie diese höchstwahrscheinlich nicht für einen Unbekannten auf der Straße, sondern zu Hause, für die eigene Partnerin oder die eigenen Eltern, weil dort die meisten Notfälle geschehen. Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Soziale Netzwerke",
+        "points": [
+          "Beschreiben Sie mehrere Arten von sozialen Netzwerken (z. B. berufliche Netzwerke).",
+          "Beschreiben Sie eine Art genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Musik im Alltag",
+        "points": [
+          "Beschreiben Sie mehrere Situationen, in denen Menschen Musik hören (z. B. beim Sport).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Situation genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Filme und Serien",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, Filme und Serien zu sehen (z. B. im Kino).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Für Prüfungen lernen",
+        "points": [
+          "Beschreiben Sie mehrere Lernmethoden (z. B. Lerngruppen).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Methode genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollten Handys an Schulen verboten werden?",
+      "stichpunkte": [
+        "Wie beeinflussen Handys die Konzentration?",
+        "Was bedeutet ein Verbot für die Pausen?",
+        "Wie erreichen Eltern ihre Kinder im Notfall?",
+        "Wer soll die Regel kontrollieren?"
+      ]
+    }
+  }
 }

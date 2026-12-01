@@ -782,5 +782,714 @@
    "diskussion": "Sollte es für alle jungen Erwachsenen ein verpflichtendes Gesellschaftsjahr geben?"
   }
  },
- "notes": "Aus dem PDF Goethe B2 Modelltest 1 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+ "notes": "Aus dem PDF Goethe B2 Modelltest 1 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+ "kommentar": {
+  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Das Niveau B2+ entsteht nicht durch längere Texte, sondern durch tiefere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+  "fallen": {
+   "P": "Paraphrase – die Lösung steht nie wörtlich im Text (übernachtet in der Küche → nachts in einem anderen Raum).",
+   "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
+   "A": "Erwartung vs. Ergebnis – man hatte erwartet, eigentlich wollten wir, am Anfang nur.",
+   "K": "Konzession – zwar … aber, Das verstehe ich, trotzdem: Erst der zweite Teil zählt.",
+   "I": "Implikation – die Aussage muss erschlossen werden (nur Leute mit Vertretung → Privileg).",
+   "N": "Negation / Einschränkung – nicht etwa, kein … sondern, vorerst nicht, selten.",
+   "S": "Sprecher / Quelle – wer sagt es? Die Moderatorin äußert eigene Meinungen; manche Angaben stammen aus einer anderen Quelle, als das Item nahelegt.",
+   "T": "Textgrammatik – Lesen 2: Verweiswörter (das, dann, genau das) und Konnektoren entscheiden."
+  },
+  "lesen": {
+   "1": {
+    "answer": "b",
+    "type": "P",
+    "note": "Die Tochter, „die sich beschwert hat, dass ich beim Essen ständig E-Mails beantworte“; bei c meldet sich der Freundeskreis gar nicht."
+   },
+   "2": {
+    "answer": "d",
+    "type": "W",
+    "note": "„mit dem Wort ‚Entgiftung‘ ein Problem“; a kritisiert die Angebote („Geschäftsmodell“), nicht den Begriff."
+   },
+   "3": {
+    "answer": "c",
+    "type": "I",
+    "note": "Phantomvibrieren, dann „nach etwa zwei Wochen wurde ich ruhiger“; bei b bleibt die Schwäche („ab und zu ertappe ich mich“)."
+   },
+   "4": {
+    "answer": "a",
+    "type": "K",
+    "note": "Erreichbarkeit ist „sogar beruhigend“, „was mich nervt, ist etwas anderes“; b und d wollen seltener erreichbar sein."
+   },
+   "5": {
+    "answer": "b",
+    "type": "A",
+    "note": "Angst, Kunden an die Konkurrenz zu verlieren – „siehe da: Mir ist dadurch kein einziger Auftrag entgangen“."
+   },
+   "6": {
+    "answer": "c",
+    "type": "P",
+    "note": "Von zwei Geburtstagsfeiern „erst hinterher erfahren“."
+   },
+   "7": {
+    "answer": "d",
+    "type": "I",
+    "note": "„können sich … nur Leute leisten, die im Job eine Vertretung haben“; „teure Enttäuschung“ bei a ist Wortfalle zu leisten."
+   },
+   "8": {
+    "answer": "a",
+    "type": "P",
+    "note": "„Das Handy übernachtet in der Küche“; bei b liegen die Handys nur „während des Abendessens“ im Flur."
+   },
+   "9": {
+    "answer": "c",
+    "type": "I",
+    "note": "Apps „gezielt so entwickelt, dass man möglichst lange dranbleibt“; d verlangt Regeln vom Betrieb, nicht von Anbietern."
+   },
+   "10": {
+    "answer": "c",
+    "type": "T",
+    "note": "Konjunktiv I „lohne“ + „hieß es damals“ kündigen die Gründe im nächsten Satz an."
+   },
+   "11": {
+    "answer": "e",
+    "type": "T",
+    "note": "„riskante Wette“ = Entscheidung der ÖBB; b passt zu „Seitdem“, widerspricht aber dem Text (die DB hat aufgegeben)."
+   },
+   "12": {
+    "answer": "a",
+    "type": "T",
+    "note": "„Genau das“ nimmt „ohne dafür einen ganzen Reisetag zu opfern“ auf."
+   },
+   "13": {
+    "answer": "h",
+    "type": "T",
+    "note": "„dann“ verweist auf ausgetauschte Wagen; g passt thematisch, aber nicht zu „Das liegt auch daran …“."
+   },
+   "14": {
+    "answer": "g",
+    "type": "T",
+    "note": "„das“ = der hohe Preis; f behauptet das Gegenteil von „billig … selten“."
+   },
+   "15": {
+    "answer": "d",
+    "type": "T",
+    "note": "„allerdings“ bremst das Wachstum; Anschluss: „ob die neuen Wagen pünktlich geliefert werden“."
+   },
+   "16": {
+    "answer": "b",
+    "type": "N",
+    "note": "„kein Problem des Zeitmanagements, sondern eines der Gefühlsregulation“ – a ist ausdrücklich verneint."
+   },
+   "17": {
+    "answer": "a",
+    "type": "P",
+    "note": "„Das Gehirn merkt sich, dass Ausweichen belohnt wird“; der Druck wächst (b)."
+   },
+   "18": {
+    "answer": "c",
+    "type": "N",
+    "note": "„nicht etwa die Nachlässigen, sondern Menschen mit hohen Ansprüchen an sich selbst“."
+   },
+   "19": {
+    "answer": "b",
+    "type": "W",
+    "note": "„wie eine fremde Person“ ist Wortfalle: Die Aufgaben gehen an das eigene spätere Ich, nicht an andere (a)."
+   },
+   "20": {
+    "answer": "c",
+    "type": "P",
+    "note": "„den Einstieg so klein wie möglich zu machen“; Appelle an die Willenskraft „bringen wenig“ (a), feste Zeiten statt täglich neu (b)."
+   },
+   "21": {
+    "answer": "a",
+    "type": "S",
+    "note": "Wer nachsichtig mit sich war, schob beim nächsten Mal weniger auf. b steht im Text, stammt aber aus den Umfragen, nicht aus der Studie."
+   },
+   "22": {
+    "answer": "e",
+    "type": "W",
+    "note": "Gebühren bei Kleinbeträgen für den Kiosk; „bequem“ lockt zu g, das aber keine Kosten nennt."
+   },
+   "23": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Spuren“, „Daten“, „anonym zu bleiben“; f sieht die Rückverfolgbarkeit positiv."
+   },
+   "24": {
+    "answer": "h",
+    "type": "I",
+    "note": "Münzen, Sparglas, „in der Hand gehabt“; a ist ähnlich, aber schon als Beispiel vergeben."
+   },
+   "25": {
+    "answer": "d",
+    "type": "I",
+    "note": "Stromausfall: Terminals und Automaten fallen aus – das Wort „Technik“ steht nicht im Text."
+   },
+   "26": {
+    "answer": "f",
+    "type": "P",
+    "note": "„schwarz bezahlt“ = illegale Arbeit; „lässt sich zurückverfolgen“."
+   },
+   "27": {
+    "answer": "c",
+    "type": "I",
+    "note": "„nimmt Menschen wie ihr ein Stück Selbstständigkeit“ = zurücklassen."
+   },
+   "28": {
+    "answer": "e",
+    "type": "W",
+    "note": "Abmeldefrist, Ersatzperson; „volle Gebühr fällig“ lockt zu a (Zahlung)."
+   },
+   "29": {
+    "answer": "d",
+    "type": "W",
+    "note": "„Nachlass von 50 Prozent“; „mit der Anmeldung zu stellen“ lockt zu b (Beispiel)."
+   },
+   "30": {
+    "answer": "g",
+    "type": "W",
+    "note": "Mindestzahl, Ausfall der Kursleitung; „weitergehende Ansprüche … ausgeschlossen“ lockt zu f (Haftung)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "answer": "R",
+    "type": "I",
+    "note": "„mein fester Termin, den ich für nichts absage“ – die Bedeutung des Chors muss erschlossen werden."
+   },
+   "2": {
+    "answer": "b",
+    "type": "A",
+    "note": "„am Anfang nur darum, ein paar Leute kennenzulernen“; Entspannung (c) ist der heutige Nutzen, nicht das Motiv."
+   },
+   "3": {
+    "answer": "R",
+    "type": "P",
+    "note": "Roller nur noch in markierten Zonen abstellen."
+   },
+   "4": {
+    "answer": "c",
+    "type": "N",
+    "note": "Beenden ist möglich (a), Bußgelder „vorerst nicht vorgesehen“ (b), zehn Euro an den Anbieter."
+   },
+   "5": {
+    "answer": "F",
+    "type": "A",
+    "note": "„Ab Januar“ – die Regel gilt noch nicht; die Freude der Kollegin täuscht."
+   },
+   "6": {
+    "answer": "a",
+    "type": "K",
+    "note": "„bevor die Chefin es für uns entscheidet“ – b ist genau das, was er vermeiden will."
+   },
+   "7": {
+    "answer": "F",
+    "type": "K",
+    "note": "Sie rät ausdrücklich zum Tierheim und verlangt nur Geduld."
+   },
+   "8": {
+    "answer": "b",
+    "type": "N",
+    "note": "„liegt übrigens selten am Geld, wie viele glauben“ – die verbreitete Meinung (a) ist die Falle."
+   },
+   "9": {
+    "answer": "R",
+    "type": "A",
+    "note": "Die Bewerbung war für Samstag geplant, er verschiebt sie auf Sonntag."
+   },
+   "10": {
+    "answer": "c",
+    "type": "W",
+    "note": "„Sonst frage ich Jana“; die Karten sind gewonnen, nicht gekauft (a)."
+   },
+   "11": {
+    "answer": "b",
+    "type": "N",
+    "note": "„gar nicht die Mittagshitze … gefährlich wird es, wenn es nachts nicht mehr abkühlt“."
+   },
+   "12": {
+    "answer": "c",
+    "type": "W",
+    "note": "Hochhäuser werden genannt und ausgeschlossen; „Dachwohnungen alter Häuser, die kaum gedämmt sind“."
+   },
+   "13": {
+    "answer": "a",
+    "type": "P",
+    "note": "„brauchen Jahrzehnte, bis ihre Krone groß genug ist“; helle Dächer wirken schneller (b)."
+   },
+   "14": {
+    "answer": "c",
+    "type": "K",
+    "note": "„In Krankenhäusern und Pflegeheimen … unverzichtbar“, „als Lösung für alle … skeptisch“."
+   },
+   "15": {
+    "answer": "a",
+    "type": "P",
+    "note": "Anrufe von Freiwilligen haben „mehr bewirkt als jede Broschüre“."
+   },
+   "16": {
+    "answer": "b",
+    "type": "I",
+    "note": "„Die Technik dafür haben wir längst“ (a); es fehlt der „Mut, … Parkplätze in Grünflächen umzuwandeln“; Geld (c) wird nicht erwähnt."
+   },
+   "17": {
+    "answer": "b",
+    "type": "P",
+    "note": "Wohnung gekündigt, nichts Bezahlbares gefunden; „Sehnsucht nach der Natur“ ist nur die Vermutung der Moderatorin."
+   },
+   "18": {
+    "answer": "c",
+    "type": "S",
+    "note": "Behrendt: Mieten gestiegen für junge Einheimische; Yilmaz spricht von Hamburg."
+   },
+   "19": {
+    "answer": "a",
+    "type": "S",
+    "note": "Die Moderatorin: „das war mir zu eng“; Yilmaz erlebt die Nähe positiv."
+   },
+   "20": {
+    "answer": "c",
+    "type": "P",
+    "note": "Kinderärztin ohne Nachfolge; die Politik kümmert sich zu wenig darum, „dass die Versorgung mitwächst“."
+   },
+   "21": {
+    "answer": "b",
+    "type": "A",
+    "note": "Auto gekauft, obwohl es „das Letzte, was wir wollten“ war."
+   },
+   "22": {
+    "answer": "a",
+    "type": "S",
+    "note": "Fazit der Moderatorin; die Feuerwehr (Yilmaz, Behrendt) ist nur ein Beispiel dafür."
+   },
+   "23": {
+    "answer": "c",
+    "type": "A",
+    "note": "Erwartet: klügste Köpfe, beste Ausstattung (a, b) – Ergebnis: psychologische Sicherheit."
+   },
+   "24": {
+    "answer": "a",
+    "type": "K",
+    "note": "„ist das Vertrauen oft sogar besonders gering … schweigen die Leute lieber“."
+   },
+   "25": {
+    "answer": "c",
+    "type": "W",
+    "note": "Der Kletterpark wird genannt und abgelehnt (a); „Hält die Kollegin ihre Zusagen ein?“"
+   },
+   "26": {
+    "answer": "b",
+    "type": "P",
+    "note": "Monate Aufbau, ein einziger Bruch zerstört alles; „Gibt der Chef Informationen weiter …?“ ist Wortfalle (c)."
+   },
+   "27": {
+    "answer": "c",
+    "type": "N",
+    "note": "„kostet sie nicht etwa Autorität, wie viele befürchten“."
+   },
+   "28": {
+    "answer": "a",
+    "type": "P",
+    "note": "„rate ich dringend ab“ – eine Ausnahme (c) nennt er nicht."
+   },
+   "29": {
+    "answer": "b",
+    "type": "P",
+    "note": "Gesprächsrunden, „in denen es ausdrücklich nicht nur um Aufgaben geht“; Treffen im Büro (a) empfiehlt er nicht."
+   },
+   "30": {
+    "answer": "a",
+    "type": "P",
+    "note": "Mit „Was hat letzte Woche nicht funktioniert?“ beginnen; „Halten Sie diese Stille aus“ widerspricht b."
+   }
+  },
+  "teile": {
+   "lesen1": "a 2 ×, b 2 ×, c 3 ×, d 2 ×",
+   "lesen2": "b und f bleiben übrig",
+   "lesen3": "",
+   "lesen4": "g bleibt ohne Überschrift",
+   "lesen5": "a, c, f, h nicht gebraucht",
+   "hoeren1": "jeder Text nur einmal",
+   "hoeren2": "zweimal",
+   "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+   "hoeren4": "zweimal · a 3 ×, b 2 ×, c 3 ×"
+  },
+  "anhang": [
+   "Textlängen im Vergleich · Wörter",
+   "Teil                                hier Modellsatz         andere",
+   "Lesen 1, je Beitrag             144–155    127–156         138–160",
+   "Lesen 2, ohne Lückensätze           310         310        330–360",
+   "Lesen 3, Artikel                    407         406        480–490",
+   "Lesen 4, je Äußerung              35–43      33–44           55–70",
+   "Lesen 5, § 0 und § 28–30            153         153        205–250",
+   "Hören 1, je Text                  77–98      74–97          82–117",
+   "Hören 2, Interview                  442         443            437",
+   "Hören 3, Gespräch                   520         517            544",
+   "Hören 4, Vortrag                    417         415            580",
+   "Lesen 3, Aufgaben                   120         118              –",
+   "Hören 4, Aufgaben                   131         121              –",
+   "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+   "Hören 1        Wie im Modellsatz: zwei Dialoge mit etwa gleich lan-",
+   "gen Beiträgen (Text 3, 5), zwei kurze Fragen mit lan-",
+   "ger Antwort (Text 1, 4), ein Monolog (Text 2).",
+   "Hören 2        Moderator 24 % (8) · Gast 76 % (8). Modellsatz 35 :",
+   "65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+   "beziehen sich auf den Gast.",
+   "Hören 3        Moderatorin 41 % (10) · Yilmaz 29 % (6) · Behrendt",
+   "31 % (6). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Ver-",
+   "gleichssatz 44 : 29 : 26 (10 : 6 : 5). Die Moderatorin",
+   "äußert eigene Meinungen und ist zweimal die Lö-",
+   "sung; die Namen fallen regelmäßig, und die drei",
+   "Stimmen (zwei Frauen, ein Mann) sind gut zu",
+   "unterscheiden.",
+   "Optionen       Die Lösung ist in 8 von 25 Fällen die längste Option,",
+   "in 11 die mittlere, in 6 die kürzeste; Lösungsbuchsta-",
+   "ben a 8 × · b 8 × · c 9 ×."
+  ]
+ },
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+   "example": {
+    "scene": "im Handygeschäft",
+    "turns": [
+     {
+      "who": "Frau",
+      "text": "Guten Tag, ich möchte meinen Handyvertrag kündigen. Geht das hier im Laden?"
+     },
+     {
+      "who": "Mann",
+      "text": "Kündigen können Sie bei uns leider nicht, das läuft nur schriftlich über den Kundenservice. Darf ich fragen, warum Sie wechseln wollen?"
+     },
+     {
+      "who": "Frau",
+      "text": "Ich zahle seit Jahren vierzig Euro im Monat, und meine Kollegin bekommt zum halben Preis mehr Datenvolumen."
+     },
+     {
+      "who": "Mann",
+      "text": "Da kann ich Ihnen vielleicht helfen. Wenn Sie in einen unserer neuen Tarife wechseln, zahlen Sie fünfundzwanzig Euro – und die Umstellung erledigen wir sofort, hier am Tresen."
+     }
+    ]
+   },
+   "texts": [
+    {
+     "scene": "Gespräch unter Freunden",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Und, wie läuft’s eigentlich mit deinem Chor?"
+      },
+      {
+       "who": "Frau",
+       "text": "Gut, richtig gut sogar. Weißt du, als ich vor zwei Jahren hierhergezogen bin, kannte ich niemanden, und ehrlich gesagt ging es mir am Anfang nur darum, ein paar Leute kennenzulernen. Dass ich überhaupt singen kann, wusste ich gar nicht. Inzwischen ist der Donnerstagabend mein fester Termin, den ich für nichts absage. Nach der Probe bin ich total entspannt, sogar nach richtig stressigen Tagen – das schafft nicht mal mein Yogakurs. Unsere Chorleiterin ist allerdings ziemlich streng, und beim Konzert im Dezember singe ich ein Solo. Da wird mir jetzt schon ganz anders."
+      }
+     ]
+    },
+    {
+     "scene": "Meldung im Regionalradio",
+     "turns": [
+      {
+       "who": "Sprecherin",
+       "text": "Und nun die Nachrichten aus der Region. Wer in der Innenstadt mit einem Leihroller unterwegs ist, muss sich ab dem ersten Oktober umstellen: Die Roller dürfen dann nur noch in rund achtzig fest markierten Zonen abgestellt werden. Damit reagiert die Stadt auf zahlreiche Beschwerden über Roller, die Gehwege und Hauseingänge blockieren. Technisch lässt sich eine Fahrt zwar auch außerhalb der Zonen beenden, die Anbieter berechnen dafür aber künftig zehn Euro extra. Bußgelder der Stadt sind vorerst nicht vorgesehen. Die neuen Abstellzonen sind in den Apps der Anbieter bereits eingezeichnet."
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Kollegen",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Hast du die Mail von der Personalabteilung gelesen? Ab Januar gibt es keine Kernarbeitszeit mehr."
+      },
+      {
+       "who": "Frau",
+       "text": "Ja, endlich! Dann muss ich morgens nicht mehr um halb neun im Stau stehen."
+      },
+      {
+       "who": "Mann",
+       "text": "Na ja, ganz so frei wird es nicht. Jedes Team soll selbst festlegen, zu welchen Zeiten alle erreichbar sind."
+      },
+      {
+       "who": "Frau",
+       "text": "Das wird bei uns schwierig. Die eine Hälfte fängt um sieben an, die andere kommt nicht vor zehn."
+      },
+      {
+       "who": "Mann",
+       "text": "Eben. Deshalb würde ich das gern beim nächsten Teamtreffen klären – bevor die Chefin es für uns entscheidet."
+      },
+      {
+       "who": "Frau",
+       "text": "Gute Idee. Ich setze es gleich auf die Tagesordnung."
+      }
+     ]
+    },
+    {
+     "scene": "Interview im Radio",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Frau Albers, Sie vermitteln seit Jahren Hunde und Katzen aus dem Tierheim. Worauf kommt es an, wenn man ein Tier adoptieren möchte?"
+      },
+      {
+       "who": "Frau Albers",
+       "text": "Zunächst einmal kann ich jedem nur raten, sich im Tierheim umzusehen, statt im Internet einen Welpen zu bestellen. Aber man sollte sich Zeit lassen. Viele verlieben sich in ein Foto und wollen das Tier sofort mitnehmen. Wir laden Interessenten deshalb mindestens dreimal ein, bevor wir ein Tier abgeben. Dass Tiere zurückgebracht werden, liegt übrigens selten am Geld, wie viele glauben. Meistens haben die Leute unterschätzt, wie viele Stunden am Tag ein junger Hund braucht."
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Freunden",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Kommst du am Samstag mit zu der Fotoausstellung im Hafen? Ich habe bei einem Gewinnspiel zwei Karten gewonnen."
+      },
+      {
+       "who": "Mann",
+       "text": "Samstag? Da wollte ich eigentlich endlich meine Bewerbung fertigschreiben."
+      },
+      {
+       "who": "Frau",
+       "text": "Die Ausstellung ist doch erst abends, ab acht. Und danach gibt es noch ein Gespräch mit dem Fotografen."
+      },
+      {
+       "who": "Mann",
+       "text": "Hm. Wenn ich bis dahin mit dem Anschreiben durch bin … Kann ich dir morgen Bescheid sagen?"
+      },
+      {
+       "who": "Frau",
+       "text": "Klar, aber nicht zu spät. Sonst frage ich Jana, die wollte auch unbedingt hin."
+      },
+      {
+       "who": "Mann",
+       "text": "Weißt du was? Ich komme mit. Das Anschreiben mache ich dann am Sonntag."
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Willkommen bei „Wissen am Mittag“. Unser Thema heute: Hitze in der Stadt. Im Studio begrüße ich Dr. Sabine Hartung, die als Stadtklimaforscherin untersucht, wie sich Städte an heißere Sommer anpassen können. Frau Hartung, im letzten Sommer fiel das Thermometer in vielen Innenstädten auch nachts nicht unter zwanzig Grad. Warum kühlt die Stadt so schlecht ab?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Weil Asphalt, Beton und Stein tagsüber enorm viel Wärme speichern und sie nachts wieder abgeben. Auf dem Land ist es nach Sonnenuntergang oft acht, neun Grad kühler. Das eigentliche Problem ist gar nicht die Mittagshitze – die kennen wir aus dem Süden Europas. Gefährlich wird es, wenn es nachts nicht mehr abkühlt. Dann kann sich der Körper im Schlaf nicht erholen, und nach drei, vier solchen Nächten ist er erschöpft."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wen trifft das besonders?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Ältere Menschen, kleine Kinder und chronisch Kranke, das ist bekannt. Überraschend ist für viele, wo die Gefahr am größten ist: nicht in den Hochhäusern, sondern in Dachwohnungen alter Häuser, die kaum gedämmt sind. Und viele Hitzetote sterben nicht auf der Straße, sondern allein in der eigenen Wohnung."
+    },
+    {
+     "who": "Moderator",
+     "text": "Viele Städte pflanzen jetzt Bäume. Reicht das?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Bäume sind wunderbar, aber sie brauchen Jahrzehnte, bis ihre Krone groß genug ist, um wirklich Schatten zu spenden. Außerdem müssen sie in trockenen Sommern gegossen werden, sonst verdunsten sie kein Wasser und kühlen nicht. Schneller wirken helle Oberflächen: Ein weiß gestrichenes Dach heizt sich um bis zu dreißig Grad weniger auf als ein dunkles."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und Klimaanlagen? Die verkaufen sich gerade glänzend."
+    },
+    {
+     "who": "Hartung",
+     "text": "In Krankenhäusern und Pflegeheimen sind sie aus meiner Sicht unverzichtbar. Als Lösung für alle sehe ich sie skeptisch. Sie verbrauchen viel Strom, und ihre warme Abluft landet genau dort, wo wir sie nicht brauchen: auf der Straße. Wenn einer kühlt, schwitzen gewissermaßen die Nachbarn dafür."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sie haben für eine Großstadt einen Hitzeaktionsplan mitentwickelt. Was steht darin?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Vieles ist erstaunlich einfach. In einem Pilotprojekt haben Freiwillige an heißen Tagen ältere Nachbarn angerufen und gefragt, ob sie genug trinken. Das hat nach unserer Auswertung mehr bewirkt als jede Broschüre, die wir verteilt haben. Außerdem öffnen Kirchen und Bibliotheken ihre Räume als kühle Orte, an denen man sich tagsüber aufhalten kann."
+    },
+    {
+     "who": "Moderator",
+     "text": "Was kann jeder Einzelne tun?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Früh am Morgen lüften und dann die Fenster schließen, tagsüber die Rollläden unten lassen. Das klingt banal, senkt die Temperatur in der Wohnung aber um mehrere Grad."
+    },
+    {
+     "who": "Moderator",
+     "text": "Zum Schluss: Werden unsere Städte in zwanzig Jahren im Sommer unbewohnbar sein?"
+    },
+    {
+     "who": "Hartung",
+     "text": "Nein. Aber sie werden anders aussehen müssen: mehr Grün, mehr Wasser, weniger Asphalt. Die Technik dafür haben wir längst. Was oft fehlt, ist der Mut, zum Beispiel Parkplätze in Grünflächen umzuwandeln – damit macht man sich nicht überall Freunde."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Hartung, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Hartung",
+     "text": "Sehr gern."
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Leben in kleinen Städten. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend und willkommen bei „Stadt, Land, Leute“ auf Radio Mitte. Jahrzehntelang zog es junge Menschen in die Großstädte. Inzwischen melden viele Kleinstädte wieder mehr Zuzüge als Wegzüge. Bei mir im Studio sind zwei Gäste, die das aus eigener Erfahrung kennen: Deniz Yilmaz, Grafikdesigner, der vor zwei Jahren von Hamburg nach Lindenhagen gezogen ist – und Karin Behrendt, die dort seit dreißig Jahren eine Buchhandlung führt."
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Guten Abend."
+    },
+    {
+     "who": "Behrendt",
+     "text": "Hallo, schön, dass ich hier sein darf."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Yilmaz, fangen wir mit Ihnen an. Warum haben Sie Hamburg verlassen? Aus Sehnsucht nach der Natur?"
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Das denken viele, aber nein. Unsere Wohnung wurde gekündigt, weil der Eigentümer selbst einziehen wollte, und in anderthalb Jahren Suche haben wir nichts gefunden, was wir uns leisten konnten. Dass ich meine Aufträge fast komplett online abwickle, hat die Entscheidung dann leichter gemacht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Also eher eine Notlösung?"
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Am Anfang schon, ja."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ich selbst bin ja auf dem Dorf groß geworden und konnte mit achtzehn gar nicht schnell genug weg. Da wusste jeder, mit wem man am Samstag unterwegs war – das war mir zu eng. Frau Behrendt, wie erleben Sie die Neuen? Sind sie in Lindenhagen willkommen?"
+    },
+    {
+     "who": "Behrendt",
+     "text": "Überwiegend ja. Die Zugezogenen haben die Stadt lebendiger gemacht – in meinem Laden gibt es jetzt sogar einen Lesekreis. Aber es gibt auch Spannungen, zum Beispiel weil die Mieten gestiegen sind. Das spüren vor allem die jungen Leute, die hier aufgewachsen sind."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Yilmaz, fühlen Sie sich denn inzwischen angekommen?"
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Mittlerweile ja, aber das hat gedauert. Im ersten Jahr war ich der Typ aus Hamburg, der morgens mit dem Laptop im Café sitzt. Geändert hat sich das erst, als ich in die freiwillige Feuerwehr eingetreten bin. Seitdem grüßen mich Leute, die ich gar nicht kenne."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Behrendt, Sie lachen?"
+    },
+    {
+     "who": "Behrendt",
+     "text": "Weil das genau so ist. Wer bei der Feuerwehr ist, gehört dazu."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Was fehlt in Lindenhagen denn am meisten?"
+    },
+    {
+     "who": "Behrendt",
+     "text": "Ganz klar: Ärzte. Unsere Kinderärztin ist letztes Jahr in Rente gegangen, und niemand hat die Praxis übernommen. Jetzt fahren junge Familien vierzig Kilometer bis zur nächsten Praxis. Da hilft auch das schnellste Internet nichts. Die Politik feiert den Zuzug, kümmert sich aber zu wenig darum, dass die Versorgung mitwächst."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Yilmaz, Sie nicken. Wie ist es mit dem Verkehr – geht es ohne Auto?"
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Kaum. Der Zug nach Berlin fährt zwar jede Stunde, aber der letzte Bus vom Bahnhof in unseren Ortsteil geht schon um halb acht. Wir haben deshalb doch wieder ein Auto gekauft. Dabei war das eigentlich das Letzte, was wir wollten, als wir aus Hamburg weggezogen sind. Dort hatten wir zehn Jahre lang keins gebraucht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Behrendt, Ihre eigenen Kinder sind zum Studium weggegangen. Glauben Sie, dass sie zurückkommen?"
+    },
+    {
+     "who": "Behrendt",
+     "text": "Meine Tochter vielleicht, sie ist Lehrerin und hätte hier sofort eine Stelle. Mein Sohn eher nicht, der ist mit Leib und Seele Berliner geworden. Und das ist in Ordnung. Eine Kleinstadt muss nicht jeden halten. Sie muss nur so attraktiv sein, dass die, die gehen, gern zu Besuch kommen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ein schöner Gedanke. Mir scheint, am Ende entscheidet weniger die Größe eines Ortes als die Frage, ob man dort Menschen findet, die einen aufnehmen. Frau Behrendt, Herr Yilmaz, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Behrendt",
+     "text": "Danke Ihnen."
+    },
+    {
+     "who": "Yilmaz",
+     "text": "Gern."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Vertrauen im Team“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+   "paragraphs": [
+    "Guten Abend, meine Damen und Herren, und willkommen zu unserer Vortragsreihe „Arbeit im Wandel“. Mein Name ist Markus Feldhaus. Ich beschäftige mich als Organisationspsychologe seit fünfzehn Jahren mit der Frage, warum manche Teams hervorragend zusammenarbeiten und andere nicht – obwohl die einzelnen Mitglieder gleich gut qualifiziert sind.",
+    "Eine bekannte Untersuchung dazu stammt von einem amerikanischen Technologieunternehmen. Man hatte erwartet, dass die erfolgreichsten Teams diejenigen mit den klügsten Köpfen oder der besten Ausstattung sind. Das Ergebnis war ein anderes: Entscheidend war vor allem, ob sich die Mitglieder trauten, Fragen zu stellen, Fehler zuzugeben und ungewöhnliche Ideen zu äußern, ohne dafür belächelt zu werden. In der Fachsprache nennt man das psychologische Sicherheit.",
+    "Ein häufiges Missverständnis möchte ich gleich ausräumen: Psychologische Sicherheit bedeutet nicht, dass alle immer nett zueinander sind. In Teams, in denen nie gestritten wird, ist das Vertrauen oft sogar besonders gering. Dort schweigen die Leute lieber, als eine unbequeme Meinung zu vertreten. Vertrauen zeigt sich gerade darin, dass man offen widersprechen kann.",
+    "Wie entsteht Vertrauen also? Sicher nicht durch einen Ausflug in den Kletterpark. Es wächst im Alltag, durch viele kleine Erfahrungen: Hält die Kollegin ihre Zusagen ein? Gibt der Chef Informationen weiter, oder behält er sie für sich? Was über Monate aufgebaut wurde, kann ein einziger Vertrauensbruch zerstören.",
+    "Den größten Einfluss haben dabei die Führungskräfte. In unseren eigenen Studien war ein Verhalten besonders wirksam, das viele Vorgesetzte eher vermeiden: eigene Fehler offen anzusprechen. Wenn die Abteilungsleiterin in der Besprechung sagt: „Da habe ich mich verschätzt“, signalisiert sie allen anderen, dass Irrtümer erlaubt sind. Das kostet sie nicht etwa Autorität, wie viele befürchten. Solche Vorgesetzten wurden von ihren Teams sogar als kompetenter eingeschätzt.",
+    "Schwierig ist das in Teams, die überwiegend von zu Hause arbeiten. Das kurze Gespräch in der Teeküche, bei dem man nebenbei erfährt, wie es dem anderen geht, fällt weg. Manche Unternehmen reagieren darauf mit Programmen, die messen, wie lange jemand am Rechner aktiv ist. Davon rate ich dringend ab. Wer kontrolliert wird, hat das Gefühl, dass man ihm misstraut – und verhält sich irgendwann entsprechend. Sinnvoller sind feste, kurze Gesprächsrunden, in denen es ausdrücklich nicht nur um Aufgaben geht.",
+    "Zum Schluss ein praktischer Vorschlag. Beginnen Sie Ihre nächste Besprechung nicht mit dem ersten Tagesordnungspunkt, sondern mit der Frage: Was hat letzte Woche nicht funktioniert, und was lernen wir daraus? Sie werden merken, dass es beim ersten Mal still wird. Halten Sie diese Stille aus. Vertrauen beginnt oft damit, dass einer den ersten Schritt macht – am besten derjenige mit der meisten Verantwortung.",
+    "Vielen Dank für Ihre Aufmerksamkeit."
+   ]
+  }
+ },
+ "sprechen": {
+  "vortrag": [
+   {
+    "kandidat": "A",
+    "thema": 1,
+    "title": "Weiterbildung neben dem Beruf",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten (z. B. Online-Kurse).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "A",
+    "thema": 2,
+    "title": "Kinderbetreuung",
+    "points": [
+     "Beschreiben Sie mehrere Alternativen (z. B. Kita).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Alternative genauer."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 1,
+    "title": "Sich ehrenamtlich engagieren",
+    "points": [
+     "Beschreiben Sie mehrere Formen (z. B. im Sportverein).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 2,
+    "title": "Mit Stress umgehen",
+    "points": [
+     "Beschreiben Sie mehrere Strategien (z. B. Sport).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Strategie genauer."
+    ]
+   }
+  ],
+  "diskussion": {
+   "frage": "Sollte es für alle jungen Erwachsenen ein verpflichtendes Gesellschaftsjahr geben?",
+   "stichpunkte": [
+    "Zusammenhalt in der Gesellschaft?",
+    "Eingriff in die persönliche Freiheit?",
+    "Orientierung für Studium und Beruf?",
+    "Personalmangel in Pflege und Sozialwesen?"
+   ]
+  }
+ }
 }

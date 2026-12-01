@@ -781,5 +781,728 @@
    "diskussion": "Sollten Autofahrer für die Fahrt in die Innenstadt bezahlen müssen?"
   }
  },
- "notes": "Aus dem PDF Goethe B2 Modelltest 2 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+ "notes": "Aus dem PDF Goethe B2 Modelltest 2 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+ "kommentar": {
+  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Das Niveau B2+ entsteht durch tiefere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten. Die Lösung ist nicht systematisch die längste Option.",
+  "fallen": {
+   "P": "Paraphrase – die Lösung steht nie wörtlich im Text (geduldiger → gelassener).",
+   "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
+   "A": "Erwartung vs. Ergebnis – Am Anfang …, inzwischen …; Viele glauben …, aber.",
+   "K": "Konzession – Das mag sein, aber …; zwar … aber: Erst der zweite Teil zählt.",
+   "I": "Implikation – die Aussage muss erschlossen werden (zehn Kilometer pro Stunde weniger → Sicherheit).",
+   "N": "Negation / Einschränkung – nicht, kaum, eher … als, statt, leider nicht.",
+   "S": "Sprecher / Quelle – wer sagt es? Der Moderator äußert eigene Erfahrungen und ist zweimal die Lösung.",
+   "T": "Textgrammatik – Lesen 2: Verweiswörter (deshalb, damit, so, er) und Konnektoren entscheiden."
+  },
+  "lesen": {
+   "1": {
+    "answer": "a",
+    "type": "A",
+    "note": "„Angefangen … aus Geldmangel … Inzwischen geht es mir um etwas anderes“ – Motiv hat sich geändert."
+   },
+   "2": {
+    "answer": "c",
+    "type": "P",
+    "note": "Tauschparty: „Bezahlt wird nichts“; b kauft auf dem Flohmarkt, also mit Geld."
+   },
+   "3": {
+    "answer": "d",
+    "type": "P",
+    "note": "Kleid „einmal für ein Foto“ getragen, dann verkauft = kurz getragen."
+   },
+   "4": {
+    "answer": "b",
+    "type": "I",
+    "note": "Für die Kinder gebraucht, „bei mir selbst ist das anders“."
+   },
+   "5": {
+    "answer": "c",
+    "type": "I",
+    "note": "„der Konsum insgesamt nicht sinkt“; d sagt Ähnliches, aber als Beobachtung im Laden, nicht als Befürchtung."
+   },
+   "6": {
+    "answer": "a",
+    "type": "P",
+    "note": "Vintage-Läden verlangen „so viel wie für eine neue“, seit Second Hand „als schick gilt“."
+   },
+   "7": {
+    "answer": "d",
+    "type": "P",
+    "note": "„lieber wenige, dafür gute Sachen zu kaufen und sie jahrelang zu tragen“; c setzt aufs Reparieren."
+   },
+   "8": {
+    "answer": "a",
+    "type": "P",
+    "note": "Verkauf über eine App: „ein paar Hundert Euro im Jahr“."
+   },
+   "9": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Dort kann ich die Sachen anfassen, die Nähte prüfen“."
+   },
+   "10": {
+    "answer": "d",
+    "type": "T",
+    "note": "„diese Geschäftsidee“ = Spielecafés; danach der Beweis für den Erfolg."
+   },
+   "11": {
+    "answer": "a",
+    "type": "T",
+    "note": "„deshalb“ knüpft an das verstaubte Image an; „sie“ = Brettspiele."
+   },
+   "12": {
+    "answer": "g",
+    "type": "T",
+    "note": "Erklärt die „Gegenbewegung“; f widerspricht „anfassen“ und „Handy beiseite“."
+   },
+   "13": {
+    "answer": "e",
+    "type": "T",
+    "note": "„So passt eine Runde … in die Mittagspause“ braucht kurze Spiele und schnelle Regeln."
+   },
+   "14": {
+    "answer": "h",
+    "type": "T",
+    "note": "„damit“ = die Flut an Titeln; b widerspricht dem Boom."
+   },
+   "15": {
+    "answer": "c",
+    "type": "T",
+    "note": "„er“ = der Preis „Spiel des Jahres“."
+   },
+   "16": {
+    "answer": "c",
+    "type": "N",
+    "note": "„nicht die Zahl der Kontakte, sondern ihre Qualität“ – b ist die Falle."
+   },
+   "17": {
+    "answer": "a",
+    "type": "P",
+    "note": "Umzüge, befristete Verträge, Freundschaften „immer wieder neu“; b ist das Gegenteil."
+   },
+   "18": {
+    "answer": "b",
+    "type": "P",
+    "note": "„reagiert … mit Stress, als befände er sich ständig in Alarmbereitschaft“; c: nur „ähnlich wie“."
+   },
+   "19": {
+    "answer": "c",
+    "type": "K",
+    "note": "„Kritiker bezweifeln“; eine Wirkung in Großbritannien (a) wird nicht genannt, b dreht die zeitliche Reihenfolge um."
+   },
+   "20": {
+    "answer": "b",
+    "type": "W",
+    "note": "„durch Wiederholung“; „beim ersten Treffen“ (c) ist Wortfalle, Broschüren (a) helfen „wenig“."
+   },
+   "21": {
+    "answer": "a",
+    "type": "P",
+    "note": "„alte Kontakte wiederzubeleben“; warten (c) tun laut Albrecht die anderen."
+   },
+   "22": {
+    "answer": "h",
+    "type": "P",
+    "note": "„es ist einfach normal“, „Fast alle Länder der Welt“; d nennt auch andere Länder, meint aber den Stress."
+   },
+   "23": {
+    "answer": "b",
+    "type": "P",
+    "note": "„billigste Klimamaßnahme“, „so viel für so wenig Geld“."
+   },
+   "24": {
+    "answer": "f",
+    "type": "P",
+    "note": "„kaum kontrolliert“, „ohne mehr Personal … Symbolpolitik“."
+   },
+   "25": {
+    "answer": "e",
+    "type": "I",
+    "note": "Stau durch Baustellen und Brücken, „nicht ein paar Raser“."
+   },
+   "26": {
+    "answer": "d",
+    "type": "P",
+    "note": "„kam ich entspannter an“; c fährt auch langsam, spricht aber über Freiheit."
+   },
+   "27": {
+    "answer": "g",
+    "type": "I",
+    "note": "Kunden kaufen deutsche Autos wegen hoher Geschwindigkeit – ein Limit wäre ein negatives Signal."
+   },
+   "28": {
+    "answer": "f",
+    "type": "W",
+    "note": "Unterbrechung bei Krankheit; „keine Beiträge“ lockt zu a."
+   },
+   "29": {
+    "answer": "h",
+    "type": "W",
+    "note": "Begleitpersonen, Tageskarte; „8 Euro“ lockt zu a."
+   },
+   "30": {
+    "answer": "e",
+    "type": "W",
+    "note": "Wertsachen, Schäden; „Geräte“ lockt zu d."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "answer": "R",
+    "type": "I",
+    "note": "„die einzige Stunde am Tag, die wirklich mir gehört“."
+   },
+   "2": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Schneller bin ich … nicht geworden, aber viel geduldiger“ = gelassener."
+   },
+   "3": {
+    "answer": "F",
+    "type": "W",
+    "note": "Bauarbeiten, kein Unfall."
+   },
+   "4": {
+    "answer": "a",
+    "type": "N",
+    "note": "„zwanzig Minuten länger“; Fahrräder „leider nicht“ – „ohne Aufpreis“ gilt nur für Tickets."
+   },
+   "5": {
+    "answer": "R",
+    "type": "P",
+    "note": "Paket „ziemlich nass“ = beschädigt."
+   },
+   "6": {
+    "answer": "c",
+    "type": "S",
+    "note": "Er leert den Briefkasten; die Blumen übernimmt die Schwester."
+   },
+   "7": {
+    "answer": "F",
+    "type": "A",
+    "note": "„Erstaunlich gut sogar“ – in der Stadt besser als auf dem Land."
+   },
+   "8": {
+    "answer": "b",
+    "type": "A",
+    "note": "„Viele glauben …“, aber „oft sauberer“."
+   },
+   "9": {
+    "answer": "R",
+    "type": "K",
+    "note": "„Geld finde ich eigentlich unpersönlich. Aber … na gut, einverstanden.“"
+   },
+   "10": {
+    "answer": "a",
+    "type": "A",
+    "note": "Zuerst Gutschein, dann Schuhe; Geld findet sie „eigentlich unpersönlich“."
+   },
+   "11": {
+    "answer": "a",
+    "type": "A",
+    "note": "„Früher schon, inzwischen … eher als Kompliment“."
+   },
+   "12": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Erst wenn ich den Ton eines Buches im Ohr habe“; Probekapitel (a) nennt sie nicht, mit dem Autor (b) spricht sie erst am Ende."
+   },
+   "13": {
+    "answer": "b",
+    "type": "P",
+    "note": "„erfinde ich an einer anderen Stelle einen Witz“."
+   },
+   "14": {
+    "answer": "b",
+    "type": "K",
+    "note": "Bei Literatur „gelassener“, Sorgen „eher um unsere Honorare“."
+   },
+   "15": {
+    "answer": "a",
+    "type": "P",
+    "note": "Wörter „auf Märkten, in Zügen oder bei meiner Großmutter aufgeschnappt“."
+   },
+   "16": {
+    "answer": "c",
+    "type": "I",
+    "note": "„vor allem auf Deutsch“ lesen, im Deutschen „den richtigen Ton treffen“."
+   },
+   "17": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Sprung mit Anlauf“: zwei Jahre Probebacken, Gründerkurs."
+   },
+   "18": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Wer für Geld spielt, spielt, was andere hören wollen“."
+   },
+   "19": {
+    "answer": "a",
+    "type": "S",
+    "note": "Der Moderator: „privat keine Kamera mehr angefasst“; Neumann spielt heute mehr denn je."
+   },
+   "20": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Ich backe viel weniger, als ich dachte“; Büroarbeit nimmt die Hälfte der Zeit."
+   },
+   "21": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Mein Job … finanziert gewissermaßen meine Freiheit als Musiker“."
+   },
+   "22": {
+    "answer": "a",
+    "type": "S",
+    "note": "Fazit des Moderators; Neumann stellt nur die Frage nach dem Montagmorgen."
+   },
+   "23": {
+    "answer": "b",
+    "type": "K",
+    "note": "„klingt zunächst beunruhigend, ist aber ein Segen“ – a ist nur der erste Eindruck."
+   },
+   "24": {
+    "answer": "c",
+    "type": "P",
+    "note": "„ein Ort …, eine Uhrzeit oder ein Gefühl“; Hunger (a) wird ausdrücklich verneint."
+   },
+   "25": {
+    "answer": "c",
+    "type": "N",
+    "note": "„keine wissenschaftliche Grundlage“; die Londoner Studie widerlegt die Zahl (a)."
+   },
+   "26": {
+    "answer": "a",
+    "type": "P",
+    "note": "„muss nicht von vorn anfangen“."
+   },
+   "27": {
+    "answer": "b",
+    "type": "P",
+    "note": "„ihre Umgebung so gestalten“; Willenskraft (a) ist „wie ein Akku“."
+   },
+   "28": {
+    "answer": "a",
+    "type": "P",
+    "note": "„eine neue Gewohnheit an eine alte anzuhängen“."
+   },
+   "29": {
+    "answer": "c",
+    "type": "N",
+    "note": "„kaum löschen, sondern nur überschreiben“ – b ist die Falle."
+   },
+   "30": {
+    "answer": "a",
+    "type": "P",
+    "note": "„genau eine Sache …, eine einzige“; Bestrafen (b) lehnt sie ab."
+   }
+  },
+  "teile": {
+   "lesen1": "a 3 ×, b 2 ×, c 2 ×, d 2 ×",
+   "lesen2": "b und f bleiben übrig",
+   "lesen3": "",
+   "lesen4": "c bleibt ohne Überschrift",
+   "lesen5": "a, b, d, g nicht gebraucht",
+   "hoeren1": "jeder Text nur einmal",
+   "hoeren2": "zweimal",
+   "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+   "hoeren4": "zweimal · a 3 ×, b 2 ×, c 3 ×"
+  },
+  "anhang": [
+   "Textlängen im Vergleich · Wörter",
+   "Teil                                hier Modellsatz           andere",
+   "Lesen 1, je Beitrag             143–158    127–156           138–160",
+   "Lesen 2, ohne Lückensätze           323         310          330–360",
+   "Lesen 3, Artikel                    407         406          480–490",
+   "Lesen 4, je Äußerung              40–44      33–44             55–70",
+   "Lesen 5, § 0 und § 28–30            153         153          205–250",
+   "Hören 1, je Text                  77–96      74–97            82–117",
+   "Hören 2, Interview                  451         443              437",
+   "Hören 3, Gespräch                   516         517              544",
+   "Hören 4, Vortrag                    426         415              580",
+   "Lesen 3, Aufgaben                   111         118                –",
+   "Hören 4, Aufgaben                   130         121                –",
+   "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+   "Hören 1        Wie im Modellsatz: drei Dialoge mit etwa gleich lan-",
+   "gen Beiträgen (Beispiel, Text 3, 5), zwei kurze Fra-",
+   "gen mit langer Antwort (Text 1, 4), ein Monolog (Text",
+   "2).",
+   "Hören 2        Moderator 23 % (8) · Gast 77 % (8). Modellsatz 35 :",
+   "65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+   "beziehen sich auf den Gast.",
+   "Hören 3        Moderator 42 % (10) · Kramer 33 % (7) · Neumann",
+   "25 % (6). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Ver-",
+   "gleichssatz 44 : 29 : 26 (10 : 6 : 5). Der Moderator er-",
+   "zählt eigene Erfahrungen und ist zweimal die Lö-",
+   "sung; die Runde ist gemischt (zwei Männer, eine",
+   "Frau), die Namen fallen regelmäßig.",
+   "Optionen       Die Lösung ist in 6 von 25 Fällen die längste Option,",
+   "in 12 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+   "ben a 9 × · b 7 × · c 9 ×."
+  ]
+ },
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+   "example": {
+    "scene": "Anruf in einer Arztpraxis",
+    "turns": [
+     {
+      "who": "Frau",
+      "text": "Praxis Dr. Lorenz, guten Morgen."
+     },
+     {
+      "who": "Mann",
+      "text": "Guten Morgen, Weber hier. Ich bräuchte einen Termin zur Blutabnahme."
+     },
+     {
+      "who": "Frau",
+      "text": "Dafür brauchen Sie keinen Termin. Kommen Sie einfach montags bis freitags zwischen sieben und neun vorbei – aber bitte nüchtern."
+     },
+     {
+      "who": "Mann",
+      "text": "Also ohne Frühstück? Auch ohne Kaffee?"
+     },
+     {
+      "who": "Frau",
+      "text": "Wasser dürfen Sie trinken, auf Kaffee sollten Sie lieber verzichten. Und bringen Sie bitte Ihre Versichertenkarte mit, falls Sie in diesem Quartal noch nicht bei uns waren."
+     },
+     {
+      "who": "Mann",
+      "text": "Gut, dann komme ich morgen gleich um sieben. Vielen Dank!"
+     }
+    ]
+   },
+   "texts": [
+    {
+     "scene": "Umfrage am Flussufer",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Sie laufen jeden Morgen um sechs am Fluss entlang. Warum so früh?"
+      },
+      {
+       "who": "Frau",
+       "text": "Ehrlich gesagt nicht, weil ich so besonders diszipliniert wäre. Ich habe zwei kleine Kinder, und das ist die einzige Stunde am Tag, die wirklich mir gehört. Am Anfang habe ich es gehasst, im Dunkeln loszulaufen. Inzwischen freue ich mich richtig darauf, gerade im Winter, wenn die Stadt noch schläft. Schneller bin ich in den zwei Jahren übrigens nicht geworden, aber viel geduldiger, sagt mein Mann. Einen Wettkampf will ich trotzdem nie laufen – mir reicht die Ruhe am Morgen."
+      }
+     ]
+    },
+    {
+     "scene": "Verkehrsmeldung im Radio",
+     "turns": [
+      {
+       "who": "Sprecher",
+       "text": "Eine Meldung für alle, die am Wochenende mit der S-Bahn fahren wollen: Wegen Bauarbeiten an den Gleisen fahren zwischen Hauptbahnhof und Flughafen von Samstag, 22 Uhr, bis Montag, 4 Uhr, keine Züge. Stattdessen setzt die Bahn Ersatzbusse ein, die alle zehn Minuten fahren; sie brauchen allerdings rund zwanzig Minuten länger. Fluggäste sollten deshalb früher losfahren. Die Fahrkarten gelten in den Bussen ohne Aufpreis. Fahrräder dürfen in den Ersatzbussen leider nicht mitgenommen werden. Aktuelle Informationen finden Sie in der App der Bahn und auf den Anzeigetafeln an den Bahnhöfen."
+      }
+     ]
+    },
+    {
+     "scene": "im Treppenhaus",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Entschuldigung, Herr Brandt, haben Sie vielleicht ein Paket für mich angenommen?"
+      },
+      {
+       "who": "Mann",
+       "text": "Ja, sogar zwei. Moment … hier. Das große war allerdings ziemlich nass; es hat wohl eine Weile im Regen vor der Haustür gelegen."
+      },
+      {
+       "who": "Frau",
+       "text": "Oh nein, da sind Bücher drin. Das schicke ich zurück."
+      },
+      {
+       "who": "Mann",
+       "text": "Machen Sie aber vorher ein Foto, sonst glaubt Ihnen das der Händler nicht."
+      },
+      {
+       "who": "Frau",
+       "text": "Gute Idee. Übrigens bin ich ab Montag zwei Wochen weg. Könnten Sie in der Zeit meinen Briefkasten leeren?"
+      },
+      {
+       "who": "Mann",
+       "text": "Klar, wenn Sie mir den Schlüssel geben. Und was ist mit Ihren Blumen?"
+      },
+      {
+       "who": "Frau",
+       "text": "Um die kümmert sich schon meine Schwester."
+      }
+     ]
+    },
+    {
+     "scene": "Interview im Radio",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Frau Seidel, Sie halten Bienen auf dem Dach eines Bürohauses mitten in Frankfurt. Geht das überhaupt gut?"
+      },
+      {
+       "who": "Frau Seidel",
+       "text": "Erstaunlich gut sogar. In der Stadt blüht vom Frühjahr bis in den Herbst immer irgendetwas, auf Balkonen und in Parks, und es wird kaum gespritzt. Auf dem Land finden Bienen nach der Rapsblüte dagegen oft wochenlang kaum Nahrung. Viele glauben, Honig aus der Stadt sei voller Abgase. Untersuchungen zeigen aber meist das Gegenteil: Er ist oft sauberer als der vom Land. Das eigentliche Problem ist, dass zu viele Leute Bienen halten wollen. Dann reicht das Futter auch hier nicht."
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Freunden",
+     "turns": [
+      {
+       "who": "Mann",
+       "text": "Hast du schon eine Idee für Tinas Geburtstag?"
+      },
+      {
+       "who": "Frau",
+       "text": "Ich dachte an einen Gutschein für den Kletterkurs, von dem sie ständig erzählt."
+      },
+      {
+       "who": "Mann",
+       "text": "Den hat sie letzte Woche selbst gebucht, hat sie mir gestern erzählt."
+      },
+      {
+       "who": "Frau",
+       "text": "Ach, schade. Dann vielleicht etwas fürs Klettern? Schuhe zum Beispiel?"
+      },
+      {
+       "who": "Mann",
+       "text": "Schuhe muss man anprobieren. Wie wäre es, wenn wir zusammenlegen und ihr den Kurs einfach bezahlen?"
+      },
+      {
+       "who": "Frau",
+       "text": "Geld finde ich eigentlich unpersönlich. Aber in einer schönen Karte mit einem Foto von uns … na gut, einverstanden. Ich kümmere mich um die Karte, und du fragst die anderen, ob sie mitmachen."
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "In unserer Reihe „Menschen hinter den Büchern“ ist heute Ulrike Sander zu Gast. Sie übersetzt seit dreißig Jahren Romane aus dem Italienischen und Spanischen ins Deutsche. Frau Sander, viele Leser schauen nie auf den Namen des Übersetzers. Ärgert Sie das?"
+    },
+    {
+     "who": "Sander",
+     "text": "Heute nicht mehr. Früher schon, aber inzwischen sehe ich es eher als Kompliment. Wenn niemand merkt, dass ein Buch übersetzt ist, habe ich meine Arbeit gut gemacht. Ärgerlich finde ich etwas anderes: wenn in einer Kritik steht, der Autor schreibe so wunderbar leicht – und die gelobten Sätze eigentlich von mir stammen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wie gehen Sie an einen neuen Roman heran?"
+    },
+    {
+     "who": "Sander",
+     "text": "Ich lese ihn zuerst zweimal ganz, ohne eine Zeile zu übersetzen. Beim ersten Mal als ganz normale Leserin, beim zweiten Mal mit Bleistift. Erst wenn ich den Ton eines Buches im Ohr habe, fange ich an. Der Ton ist wichtiger als jedes einzelne Wort; wer Wort für Wort übersetzt, verliert die Musik des Textes."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sprechen Sie dabei auch mit den Autoren?"
+    },
+    {
+     "who": "Sander",
+     "text": "Wenn sie noch leben, gern – aber erst ganz am Ende, wenn die Übersetzung fertig ist. Dann schicke ich ihnen eine Liste mit Fragen, meistens zu Anspielungen oder Dialektwörtern. Vorher würde mich das nur ablenken."
+    },
+    {
+     "who": "Moderator",
+     "text": "Was ist am schwersten zu übersetzen?"
+    },
+    {
+     "who": "Sander",
+     "text": "Humor, ganz klar. Ein Wortspiel funktioniert fast nie in beiden Sprachen. Dann erfinde ich an einer anderen Stelle einen Witz, der so nicht im Original steht, damit das Kapitel am Ende genauso komisch ist. Manche Kollegen halten das für Verrat, ich halte es für Treue – gegenüber den Lesern."
+    },
+    {
+     "who": "Moderator",
+     "text": "Übersetzungsprogramme werden immer besser. Macht Ihnen das Angst?"
+    },
+    {
+     "who": "Sander",
+     "text": "Für Gebrauchsanleitungen oder Geschäftsbriefe sind sie großartig, die nutze ich selbst. Bei Literatur bin ich gelassener. Ein Programm kann Sätze korrekt übertragen, aber es weiß nicht, warum eine Figur an einer bestimmten Stelle schweigt. Sorgen mache ich mir eher um unsere Honorare. Manche Verlage lassen Romane inzwischen maschinell übersetzen und bezahlen uns nur noch dafür, das Ergebnis zu korrigieren."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sie haben einmal gesagt, Sie hätten beim Übersetzen mehr über Deutsch gelernt als über Italienisch."
+    },
+    {
+     "who": "Sander",
+     "text": "Das stimmt. Erst beim Übersetzen merkt man, wie viele Möglichkeiten die eigene Sprache bietet und wie wenige davon man im Alltag nutzt. Ich habe Notizbücher voller Wörter, die ich auf Märkten, in Zügen oder bei meiner Großmutter aufgeschnappt habe. Die meisten habe ich nie verwendet, aber wenn ich eines brauche, ist es genau das richtige."
+    },
+    {
+     "who": "Moderator",
+     "text": "Zum Schluss: Was raten Sie jungen Menschen, die literarisch übersetzen möchten?"
+    },
+    {
+     "who": "Sander",
+     "text": "Viel zu lesen, und zwar vor allem auf Deutsch. Die Fremdsprache beherrscht man irgendwann gut genug; schwieriger ist es, im Deutschen den richtigen Ton zu treffen. Und: sich nicht unter Wert zu verkaufen. Wer heute anfängt, sollte vom ersten Auftrag an über das Honorar verhandeln."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Sander, herzlichen Dank für das Gespräch."
+    },
+    {
+     "who": "Sander",
+     "text": "Ich danke Ihnen."
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen darüber, ob man sein Hobby zum Beruf machen sollte. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Hallo und willkommen bei „Feierabend“ auf Radio Nord. Wer würde nicht gern von dem leben, was ihm am meisten Freude macht? Laut einer Umfrage träumt fast jeder Zweite davon, sein Hobby zum Beruf zu machen – getan haben es die wenigsten. Woran liegt das – an fehlendem Mut oder an guten Gründen? Bei mir sind heute Anja Kramer, die vor vier Jahren ihre Stelle in einer Bank gekündigt und eine Tortenmanufaktur eröffnet hat, und Felix Neumann, Softwareentwickler und in seiner Freizeit Jazzpianist."
+    },
+    {
+     "who": "Kramer",
+     "text": "Hallo!"
+    },
+    {
+     "who": "Neumann",
+     "text": "Guten Abend."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Kramer, war das für Sie ein Sprung ins kalte Wasser?"
+    },
+    {
+     "who": "Kramer",
+     "text": "Eher ein Sprung mit Anlauf. Bevor ich gekündigt habe, habe ich zwei Jahre lang an den Wochenenden Hochzeitstorten gebacken und einen Kurs für Gründerinnen besucht. Ohne dieses Polster hätte ich mich nie getraut. Meine Eltern fanden die Idee trotzdem verrückt. Mein Vater hat ein Jahr lang jeden Sonntag gefragt, ob die Bank mich wohl zurücknehmen würde."
+    },
+    {
+     "who": "Moderator",
+     "text": "Mit Anlauf heißt also: nicht von heute auf morgen."
+    },
+    {
+     "who": "Kramer",
+     "text": "Genau – alles andere würde ich auch niemandem empfehlen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und ist der Traum so geworden, wie Sie ihn sich vorgestellt haben?"
+    },
+    {
+     "who": "Kramer",
+     "text": "Ehrlich gesagt nur zur Hälfte. Ich backe viel weniger, als ich dachte. Mindestens die Hälfte meiner Zeit brauche ich für Rechnungen, Bestellungen und Kundengespräche. Das hat mir vorher niemand gesagt. An manchen Tagen stehe ich keine Stunde in der Backstube."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Neumann, Sie sind den umgekehrten Weg gegangen."
+    },
+    {
+     "who": "Neumann",
+     "text": "Genau. Mit Mitte zwanzig habe ich ein Jahr lang versucht, von der Musik zu leben: Hochzeiten, Hotelbars, Klavierunterricht. Nach zwölf Monaten konnte ich kein Klavier mehr sehen. Wer für Geld spielt, spielt, was andere hören wollen, und nicht das, was ihn selbst interessiert. Nach der vierzigsten Hochzeit mit denselben Liedern war ich völlig leer."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das kenne ich. Ich habe früher nebenbei auf Hochzeiten fotografiert, und irgendwann habe ich privat keine Kamera mehr angefasst. Frau Kramer, backen Sie denn privat noch?"
+    },
+    {
+     "who": "Kramer",
+     "text": "Kaum noch. Wenn Freunde Geburtstag haben, bringe ich eine gekaufte Torte mit, und alle lachen darüber. Aber ich bereue nichts. Ich arbeite mehr als früher und verdiene weniger, und trotzdem gehe ich jeden Morgen gern in die Backstube."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Neumann, Sie schmunzeln. Kommt Ihnen das bekannt vor?"
+    },
+    {
+     "who": "Neumann",
+     "text": "Sehr sogar."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und heute? Wie viel Musik ist noch in Ihrem Leben?"
+    },
+    {
+     "who": "Neumann",
+     "text": "Mehr als je zuvor. Ich spiele zweimal im Monat mit einem Trio in einer kleinen Kneipe – für ein Abendessen und ein paar Getränke. Weil ich nicht davon leben muss, können wir spielen, was wir wollen. Mein Job als Entwickler finanziert gewissermaßen meine Freiheit als Musiker."
+    },
+    {
+     "who": "Moderator",
+     "text": "Viele Hörerinnen und Hörer haben uns vorab geschrieben, dass sie genau davon träumen, sich aber nicht trauen. Frau Kramer, was würden Sie jemandem raten, der mit dem Gedanken spielt?"
+    },
+    {
+     "who": "Kramer",
+     "text": "Erst einmal nebenbei auszuprobieren, ob Kunden wirklich bezahlen – und zwar nicht nur Freunde und Familie. Die sagen nämlich immer, dass alles toll ist."
+    },
+    {
+     "who": "Neumann",
+     "text": "Und man sollte sich fragen, ob man das Hobby auch dann noch mag, wenn man es an einem Montagmorgen tun muss, obwohl man keine Lust hat."
+    },
+    {
+     "who": "Moderator",
+     "text": "Vielleicht ist das die eigentliche Frage: Nicht jede Leidenschaft verträgt es, zur Pflicht zu werden. Frau Kramer, Herr Neumann, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Kramer",
+     "text": "Sehr gern."
+    },
+    {
+     "who": "Neumann",
+     "text": "Danke."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Wie Gewohnheiten entstehen“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+   "paragraphs": [
+    "Guten Abend, meine Damen und Herren, und willkommen zu unserer Reihe „Gesund im Alltag“. Mein Name ist Anna Brückner. Ich forsche an einer Universitätsklinik zur Frage, warum es uns so schwerfällt, unser Verhalten zu ändern – obwohl wir genau wissen, was gut für uns wäre.",
+    "Beginnen wir mit einer Zahl: Etwa die Hälfte dessen, was wir an einem normalen Tag tun, geschieht aus Gewohnheit, also ohne bewusste Entscheidung. Das klingt zunächst beunruhigend, ist aber ein Segen. Müssten wir jeden Morgen neu überlegen, wie man sich die Zähne putzt oder welchen Weg wir zur Arbeit nehmen, wären wir schon mittags erschöpft. Jede Gewohnheit folgt demselben Muster: Ein Auslöser setzt ein Verhalten in Gang, und am Ende steht eine Belohnung. Der Auslöser kann ein Ort sein, eine Uhrzeit oder ein Gefühl. Wer nach dem Abendessen automatisch zur Schokolade greift, reagiert also nicht auf Hunger, sondern auf die Situation.",
+    "Wie lange dauert es, bis eine neue Gewohnheit sitzt? In Ratgebern liest man oft von 21 Tagen. Diese Zahl hat keine wissenschaftliche Grundlage. In einer Londoner Studie brauchten die Teilnehmenden im Durchschnitt gut zwei Monate, manche aber auch mehr als acht. Die gute Nachricht: Wer einmal einen Tag auslässt, muss nicht von vorn anfangen. Warum scheitern so viele gute Vorsätze? Meist, weil wir zu viel auf einmal wollen und uns auf unsere Willenskraft verlassen. Willenskraft ist aber wie ein Akku: Nach einem anstrengenden Tag ist er leer. Erfolgreicher sind Menschen, die ihre Umgebung so gestalten, dass ihnen das gewünschte Verhalten leichtfällt. Wer mehr Obst essen möchte, stellt eine Schale auf den Tisch, die Kekse dagegen in den obersten Schrank.",
+    "Ein zweiter Trick besteht darin, eine neue Gewohnheit an eine alte anzuhängen. Sagen Sie nicht: „Ich will mehr Sport machen“, sondern: „Nach dem Zähneputzen mache ich zehn Kniebeugen.“ Die alte Gewohnheit wird so zum Auslöser für die neue. Wichtig ist, dass der neue Schritt anfangs lächerlich klein ist. Zehn Kniebeugen schafft man auch an einem schlechten Tag – eine Stunde Joggen nicht.",
+    "Und schlechte Gewohnheiten? Die lassen sich leider kaum löschen, sondern nur überschreiben. Wer mit dem Rauchen aufhört, braucht für den Moment, in dem er früher zur Zigarette gegriffen hat, ein neues Verhalten: einen kurzen Spaziergang, ein Glas Wasser, einen Anruf. Sonst meldet sich die alte Gewohnheit bei der nächsten Gelegenheit zurück, oft noch Jahre später.",
+    "Zum Schluss eine Bitte: Seien Sie nicht zu streng mit sich. Wer sich für jeden Rückfall bestraft, gibt schneller auf. Nehmen Sie sich für die nächsten Wochen genau eine Sache vor – eine einzige. Und erzählen Sie mir beim nächsten Mal, wie es gelaufen ist. Vielen Dank."
+   ]
+  }
+ },
+ "sprechen": {
+  "vortrag": [
+   {
+    "kandidat": "A",
+    "thema": 1,
+    "title": "Urlaub machen",
+    "points": [
+     "Beschreiben Sie mehrere Formen (z. B. Campingurlaub).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "A",
+    "thema": 2,
+    "title": "Wohnen im Alter",
+    "points": [
+     "Beschreiben Sie mehrere Wohnformen (z. B. Wohngemeinschaft).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Wohnform genauer."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 1,
+    "title": "Eine Fremdsprache lernen",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten (z. B. Sprachtandem).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 2,
+    "title": "Einkaufen",
+    "points": [
+     "Beschreiben Sie mehrere Alternativen (z. B. im Internet).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Alternative genauer."
+    ]
+   }
+  ],
+  "diskussion": {
+   "frage": "Sollten Autofahrer für die Fahrt in die Innenstadt bezahlen müssen?",
+   "stichpunkte": [
+    "Bessere Luft und weniger Lärm?",
+    "Gerecht für Menschen mit wenig Geld?",
+    "Folgen für die Geschäfte im Zentrum?",
+    "Genug Alternativen wie Bus und Bahn?"
+   ]
+  }
+ }
 }

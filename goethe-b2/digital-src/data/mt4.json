@@ -110,7 +110,7 @@
    "source": "aus einer deutschen Zeitschrift",
    "example": {
     "no": "0",
-    "text": "Eine halbe Stunde später verlässt er am Stadtrand die S-Bahn und wandert auf einen Hügel,"
+    "text": "Eine halbe Stunde später verlässt er am Stadtrand die S-Bahn und wandert auf einen Hügel, wo er übernachten will."
    },
    "sentences": {
     "a": "Noch strenger sind die Regeln in Naturschutzgebieten.",
@@ -781,5 +781,720 @@
    "diskussion": "Sollte der Eintritt in öffentliche Museen kostenlos sein?"
   }
  },
- "notes": "Aus dem PDF Goethe B2 Modelltest 4 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+ "notes": "Aus dem PDF Goethe B2 Modelltest 4 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+ "kommentar": {
+  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch tiefere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+  "fallen": {
+   "P": "Paraphrase – die Lösung steht nie wörtlich im Text (Wir fangen pünktlich an → durch eine Regel pünktlicher gemacht).",
+   "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
+   "A": "Erwartung vs. Ergebnis – früher … heute, Ich dachte …, eigentlich wollte ich.",
+   "K": "Konzession – zwar … aber, Ich kann … gut verstehen, aber, Mag sein. Aber: Erst der zweite Teil zählt.",
+   "I": "Implikation – die Aussage muss erschlossen werden (Das klappte genau eine Woche → nur kurzfristig).",
+   "N": "Negation / Einschränkung – nicht … sondern, nur, kaum, gar nicht, nichts mehr.",
+   "S": "Sprecher / Quelle – wer sagt es? Der Moderator äußert eigene Meinungen; manche Aussagen klingen nach einem Gast, stammen aber vom Moderator.",
+   "T": "Textgrammatik – Lesen 2: Verweiswörter (So, ihnen, Seine) und Konnektoren (jedoch, trotzdem) entscheiden."
+  },
+  "lesen": {
+   "1": {
+    "answer": "a",
+    "type": "I",
+    "note": "„Das klappte genau eine Woche“ – der Trick hielt nicht lange; d plant dauerhaft einen Zug früher ein."
+   },
+   "2": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Bei Feiern ist eine Viertelstunde Verspätung eher ein Zeichen von Rücksicht“; a: Neles Freundinnen sind nur nachsichtig."
+   },
+   "3": {
+    "answer": "d",
+    "type": "W",
+    "note": "„auf jemanden zählen zu können, ist mehr wert“; c: Dagmars Vater verbindet „verlassen“ gerade mit Pünktlichkeit."
+   },
+   "4": {
+    "answer": "c",
+    "type": "I",
+    "note": "Die Tochter „erklärte, wie sehr es sie stresst“ – seitdem wartet Dagmar im Auto; a: Kritik kommt vom Chef."
+   },
+   "5": {
+    "answer": "a",
+    "type": "P",
+    "note": "„Schuld daran ist, glaube ich, mein Studium“ (akademisches Viertel); c: die Gewohnheit von zu Hause führt zu Pünktlichkeit."
+   },
+   "6": {
+    "answer": "d",
+    "type": "P",
+    "note": "„als hätte man einfach verschlafen. Das finde ich ziemlich unfair“; a gibt dem Chef recht."
+   },
+   "7": {
+    "answer": "c",
+    "type": "N",
+    "note": "„Ich finde es vor allem bequem“ – die Nachricht macht die Verspätung nicht besser; a sieht es umgekehrt."
+   },
+   "8": {
+    "answer": "b",
+    "type": "P",
+    "note": "„inzwischen sitzen fast alle schon vor Beginn im Raum“; a: Neles Chef hat keine Regel eingeführt."
+   },
+   "9": {
+    "answer": "a",
+    "type": "W",
+    "note": "„dann ist das doch kein Problem, oder?“; c spricht auch über Nachrichten, lehnt sie aber ab."
+   },
+   "10": {
+    "answer": "f",
+    "type": "T",
+    "note": "„jedoch“ stellt die Weltreise („um die Welt fuhr“) gegen die Nähe; danach folgt „Seine Überzeugung“."
+   },
+   "11": {
+    "answer": "c",
+    "type": "T",
+    "note": "Die Aufzählung „Manche … andere“ verlangt „Wieder andere“."
+   },
+   "12": {
+    "answer": "h",
+    "type": "T",
+    "note": "„ihnen“ = die Erschöpften; „trotzdem“ antwortet auf „fehlen ihnen aber Zeit oder Geld“; d widerspricht „nach Feierabend“."
+   },
+   "13": {
+    "answer": "a",
+    "type": "T",
+    "note": "„Noch strenger“ braucht Regeln im Vorsatz: „unterschiedliche Vorschriften“; g widerspricht „fast überall verboten“."
+   },
+   "14": {
+    "answer": "e",
+    "type": "T",
+    "note": "„So“ nimmt die Empfehlung auf: „einen Ort, den man schon bei Tageslicht kennt“."
+   },
+   "15": {
+    "answer": "b",
+    "type": "T",
+    "note": "„Seine Bürokollegen“ verweist auf Brenner, der morgens „wieder im Büro“ sitzt."
+   },
+   "16": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Entscheidend sei nicht das Werkzeug, sondern das, was dabei im Kopf passiere“; b greift „tippt“ auf."
+   },
+   "17": {
+    "answer": "b",
+    "type": "I",
+    "note": "„Er müsse auswählen, zusammenfassen und in eigene Worte fassen“; a und c beschreiben das Tippen."
+   },
+   "18": {
+    "answer": "a",
+    "type": "P",
+    "note": "„dass Kinder überhaupt flüssig schreiben lernten“; b und c greifen das Finnland-Beispiel auf."
+   },
+   "19": {
+    "answer": "c",
+    "type": "P",
+    "note": "„Die Sicherheit komme jedoch schnell zurück“; a: das Tagebuch ist nur ein Beispiel."
+   },
+   "20": {
+    "answer": "a",
+    "type": "I",
+    "note": "„Man sehe ihr an, dass sich jemand Zeit genommen habe“; b: Füller kaufen „vor allem an junge Leute“."
+   },
+   "21": {
+    "answer": "b",
+    "type": "K",
+    "note": "„fordert Kahle trotzdem nicht“ – die Zukunft gehöre „einer klugen Mischung“; c: ihr Buch entstand „am Computer“."
+   },
+   "22": {
+    "answer": "f",
+    "type": "P",
+    "note": "„Ein lebendiges Tier weckt Gefühle“; d: Kinder im Tierpark, aber „weniger für die Löwen“."
+   },
+   "23": {
+    "answer": "c",
+    "type": "P",
+    "note": "Geld für „neue Spielplätze, Restaurants und spektakuläre Anlagen“; g nennt nur Baukosten."
+   },
+   "24": {
+    "answer": "h",
+    "type": "P",
+    "note": "„Kein Zoo der Welt kann ihnen das bieten“; e: dort bekommen die Tiere „mehr Platz“."
+   },
+   "25": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Von diesem Wissen profitieren Tiere in Nationalparks“."
+   },
+   "26": {
+    "answer": "g",
+    "type": "P",
+    "note": "„dort investieren, wo sie zu Hause sind“; f: die Spende ist nur eine Folge des Zoobesuchs."
+   },
+   "27": {
+    "answer": "e",
+    "type": "A",
+    "note": "„Die engen Käfige sind weitgehend verschwunden“."
+   },
+   "28": {
+    "answer": "g",
+    "type": "W",
+    "note": "Jahresgebühr und Säumnisbetrag; „Leihfrist“ lockt zu c."
+   },
+   "29": {
+    "answer": "f",
+    "type": "W",
+    "note": "Räume für Lerngruppen; „Schließung der Bibliothek“ lockt zu a."
+   },
+   "30": {
+    "answer": "e",
+    "type": "W",
+    "note": "„Wiederbeschaffungswert“; „Rückgabekasten“ lockt zu d."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "answer": "F",
+    "type": "A",
+    "note": "„Früher habe ich einfach gekauft, worauf ich Lust hatte“."
+   },
+   "2": {
+    "answer": "c",
+    "type": "P",
+    "note": "„hat meine Tochter … mir erklärt“; a: „Billiger ist das nicht unbedingt“."
+   },
+   "3": {
+    "answer": "F",
+    "type": "N",
+    "note": "Geschlossen werden nur „das Außenbecken und die Liegewiese“."
+   },
+   "4": {
+    "answer": "a",
+    "type": "P",
+    "note": "„erhält an der Kasse einen Gutschein“."
+   },
+   "5": {
+    "answer": "R",
+    "type": "P",
+    "note": "„Ich habe für die Kanutour gestimmt“."
+   },
+   "6": {
+    "answer": "b",
+    "type": "I",
+    "note": "„Dann wäre die Stadtrallye vielleicht doch die fairere Lösung“."
+   },
+   "7": {
+    "answer": "R",
+    "type": "P",
+    "note": "„Manche giftigen Pilze sehen essbaren zum Verwechseln ähnlich“."
+   },
+   "8": {
+    "answer": "c",
+    "type": "K",
+    "note": "Apps sind nur gut, „um einen ersten Eindruck zu bekommen“ – „aber sie irren sich viel zu oft“."
+   },
+   "9": {
+    "answer": "F",
+    "type": "W",
+    "note": "„Das Training ist um sechs, der Kurs fängt erst um halb neun an“."
+   },
+   "10": {
+    "answer": "a",
+    "type": "P",
+    "note": "„ich komme zur ersten Stunde mit – und danach entscheide ich“."
+   },
+   "11": {
+    "answer": "c",
+    "type": "K",
+    "note": "„Überhaupt nicht, darüber bin ich sogar ganz froh“; b übersieht das „sogar“."
+   },
+   "12": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Dann hat mich ein Kollege … mitgenommen“; c: die „Nebenbeschäftigung“ war nur seine Erwartung."
+   },
+   "13": {
+    "answer": "a",
+    "type": "P",
+    "note": "Der Text wird so umgeschrieben, „dass er zu den Lippen passt“."
+   },
+   "14": {
+    "answer": "b",
+    "type": "P",
+    "note": "„meistens stehe ich allein im Studio“; a: den ganzen Film sieht er „erst im Kino“."
+   },
+   "15": {
+    "answer": "a",
+    "type": "K",
+    "note": "„Mehr beunruhigt mich etwas anderes“ – die Verträge; b ist nur eine Prognose."
+   },
+   "16": {
+    "answer": "c",
+    "type": "N",
+    "note": "„Eine schöne Stimme allein reicht nicht“ – zuerst die Ausbildung."
+   },
+   "17": {
+    "answer": "c",
+    "type": "P",
+    "note": "Kowalski: „war mir von Anfang an klar“."
+   },
+   "18": {
+    "answer": "b",
+    "type": "P",
+    "note": "Ahrens: „dringt von unserer Musik praktisch nichts mehr nach draußen“."
+   },
+   "19": {
+    "answer": "a",
+    "type": "S",
+    "note": "Moderator: „dass die Stadt es sich zu leicht macht“; Ahrens widerspricht."
+   },
+   "20": {
+    "answer": "c",
+    "type": "P",
+    "note": "Kowalski: „Solange niemand überprüft, ob die Vereinbarungen eingehalten werden“."
+   },
+   "21": {
+    "answer": "a",
+    "type": "S",
+    "note": "Moderator: „Das Problem ist damit nicht gelöst, es ist nur woanders“; das Verbot schlägt Kowalski vor."
+   },
+   "22": {
+    "answer": "b",
+    "type": "P",
+    "note": "Ahrens: „Wer draußen auf der Straße feiert, hat all das nicht“."
+   },
+   "23": {
+    "answer": "b",
+    "type": "P",
+    "note": "„Das bin ich leider nicht“ – Frau Falk hält diesen Satz für falsch."
+   },
+   "24": {
+    "answer": "a",
+    "type": "A",
+    "note": "„weniger auf ein besonderes Talent … als auf Übung“."
+   },
+   "25": {
+    "answer": "b",
+    "type": "A",
+    "note": "„Gute Ideen kommen selten dann, wenn wir angestrengt nach ihnen suchen“."
+   },
+   "26": {
+    "answer": "c",
+    "type": "P",
+    "note": "„nimmt seinem Kopf genau diesen Raum“."
+   },
+   "27": {
+    "answer": "b",
+    "type": "A",
+    "note": "„wenn jeder zunächst für sich allein nachdenkt“; c: abschaffen will sie die Gruppe nicht."
+   },
+   "28": {
+    "answer": "a",
+    "type": "P",
+    "note": "„die Zurückhaltenden sagen oft gar nichts“."
+   },
+   "29": {
+    "answer": "c",
+    "type": "A",
+    "note": "„Einschränkungen schaden der Kreativität nicht, im Gegenteil“."
+   },
+   "30": {
+    "answer": "b",
+    "type": "N",
+    "note": "„Nicht, um sie alle umzusetzen“ – notieren, nicht umsetzen."
+   }
+  },
+  "teile": {
+   "lesen1": "a 3 ×, b 2 ×, c 2 ×, d 2 ×",
+   "lesen2": "d und g bleiben übrig",
+   "lesen3": "",
+   "lesen4": "d bleibt ohne Überschrift",
+   "lesen5": "a, c, d, h nicht gebraucht",
+   "hoeren1": "jeder Text nur einmal",
+   "hoeren2": "zweimal",
+   "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+   "hoeren4": "zweimal · a 2 ×, b 4 ×, c 2 ×"
+  },
+  "anhang": [
+   "Textlängen im Vergleich · Wörter",
+   "Teil                                hier Modellsatz           andere",
+   "Lesen 1, je Beitrag             130–136    127–156           138–160",
+   "Lesen 2, ohne Lückensätze           310         310          330–360",
+   "Lesen 3, Artikel                    397         406          480–490",
+   "Lesen 4, je Äußerung              38–44      33–44             55–70",
+   "Lesen 5, § 0 und § 28–30            150         153          205–250",
+   "Hören 1, je Text                  88–97      74–97            82–117",
+   "Hören 2, Interview                  445         443              437",
+   "Hören 3, Gespräch                   516         517              544",
+   "Hören 4, Vortrag                    412         415              580",
+   "Lesen 3, Aufgaben                   122         118                –",
+   "Hören 4, Aufgaben                   125         121                –",
+   "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+   "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+   "zen Beiträgen (Text 3, 5), zwei kurze Fragen mit lan-",
+   "ger Antwort (Text 1, 4), ein Monolog (Text 2).",
+   "Hören 2        Moderatorin 24 % (8) · Gast 76 % (8). Modellsatz 35",
+   ": 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+   "beziehen sich auf den Gast.",
+   "Hören 3        Moderator 39 % (10) · Ahrens 30 % (6) · Kowalski 31",
+   "% (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+   "satz 44 : 29 : 26 (10 : 6 : 5). Der Moderator äußert ei-",
+   "gene Meinungen und ist zweimal die Lösung; die Na-",
+   "men fallen regelmäßig, und die drei Stimmen (zwei",
+   "Männer, eine Frau) sind gut zu unterscheiden.",
+   "Optionen       Die Lösung ist in 5 von 25 Fällen die längste Option,",
+   "in 15 die mittlere, in 5 die kürzeste; Lösungsbuchsta-",
+   "ben a 8 × · b 9 × · c 8 ×."
+  ]
+ },
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+   "example": {
+    "scene": "im Fahrradladen",
+    "turns": [
+     {
+      "who": "Mechaniker",
+      "text": "Guten Tag, was kann ich für Sie tun?"
+     },
+     {
+      "who": "Kundin",
+      "text": "Hallo! Meine Gangschaltung springt ständig, und hinten quietscht die Bremse. Könnten Sie sich das mal ansehen?"
+     },
+     {
+      "who": "Mechaniker",
+      "text": "Klar, zeigen Sie mal her … Hm, die Kette ist ziemlich verschlissen, die müssten wir austauschen. Und die Bremsbeläge sind auch fast runter."
+     },
+     {
+      "who": "Kundin",
+      "text": "Oje. Schaffen Sie das noch bis heute Abend? Ich brauche das Rad morgen früh für den Weg zur Arbeit."
+     },
+     {
+      "who": "Mechaniker",
+      "text": "Heute wird das leider nichts, wir haben gerade sehr viele Aufträge. Aber morgen gegen elf ist es fertig."
+     },
+     {
+      "who": "Kundin",
+      "text": "Na gut, dann nehme ich morgen eben den Bus."
+     }
+    ]
+   },
+   "texts": [
+    {
+     "scene": "Umfrage auf dem Wochenmarkt",
+     "turns": [
+      {
+       "who": "Reporterin",
+       "text": "Entschuldigung, darf ich Sie kurz etwas fragen? Achten Sie beim Einkaufen darauf, was gerade Saison hat?"
+      },
+      {
+       "who": "Mann",
+       "text": "Inzwischen schon. Früher habe ich einfach gekauft, worauf ich Lust hatte, auch Erdbeeren im Dezember. Dann hat meine Tochter in der Schule ein Projekt über Lebensmittel gemacht und mir erklärt, wie weit manche Früchte transportiert werden. Das hat mich ehrlich gesagt nachdenklich gemacht. Heute kaufe ich hier auf dem Markt fast nur Obst und Gemüse aus der Region. Billiger ist das nicht unbedingt, aber es schmeckt einfach besser. Nur auf Bananen kann ich nicht verzichten – da bin ich inkonsequent."
+      }
+     ]
+    },
+    {
+     "scene": "Durchsage im Freizeitbad",
+     "turns": [
+      {
+       "who": "Durchsage",
+       "text": "Liebe Badegäste, bitte beachten Sie folgenden Hinweis: Wegen eines Gewitters, das in etwa zwanzig Minuten unsere Region erreichen wird, schließen wir ab sofort das Außenbecken und die Liegewiese. Bitte verlassen Sie den Außenbereich zügig. Das Hallenbad, die Rutschen und die Sauna bleiben selbstverständlich geöffnet. Wer heute vor allem wegen des Außenbereichs gekommen ist und jetzt lieber nach Hause gehen möchte, erhält an der Kasse einen Gutschein für einen weiteren Besuch. Der Gutschein gilt bis zum Ende der Saison. Vielen Dank für Ihr Verständnis und noch einen schönen Aufenthalt!"
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Kollegen",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Hast du schon bei der Umfrage zum Betriebsausflug mitgemacht?"
+      },
+      {
+       "who": "Mann",
+       "text": "Ja, gestern Abend. Ich habe für die Kanutour gestimmt."
+      },
+      {
+       "who": "Frau",
+       "text": "Echt? Ich dachte, du magst kein Wasser."
+      },
+      {
+       "who": "Mann",
+       "text": "Ich schwimme nur nicht gern. In einem Kanu sitzt man ja trocken – meistens jedenfalls. Und alles ist besser als wieder dieses Weinfest. Letztes Jahr haben wir drei Stunden herumgestanden und nur über die Arbeit geredet."
+      },
+      {
+       "who": "Frau",
+       "text": "Stimmt, das war langweilig. Aber beim Kanufahren könnte Herr Petersen aus der Buchhaltung nicht mitmachen. Der hat doch Probleme mit dem Rücken."
+      },
+      {
+       "who": "Mann",
+       "text": "Daran habe ich gar nicht gedacht. Dann wäre die Stadtrallye vielleicht doch die fairere Lösung."
+      }
+     ]
+    },
+    {
+     "scene": "Interview im Radio",
+     "turns": [
+      {
+       "who": "Moderator",
+       "text": "Frau Keller, Sie sind Pilzsachverständige. Was raten Sie Leuten, die jetzt im Herbst zum ersten Mal Pilze sammeln wollen?"
+      },
+      {
+       "who": "Frau Keller",
+       "text": "Vor allem eines: Nehmen Sie nur mit, was Sie hundertprozentig kennen. Viele verlassen sich auf Apps, die Pilze anhand eines Fotos bestimmen. Die sind ganz praktisch, um einen ersten Eindruck zu bekommen, aber sie irren sich viel zu oft. Manche giftigen Pilze sehen essbaren zum Verwechseln ähnlich. Wenn Sie unsicher sind, bringen Sie Ihren Korb zu einer Pilzberatung. Wir schauen uns jeden Fund kostenlos an. Und ganz wichtig: Sammeln Sie nur so viel, wie Sie selbst essen können."
+      }
+     ]
+    },
+    {
+     "scene": "Gespräch unter Freunden",
+     "turns": [
+      {
+       "who": "Frau",
+       "text": "Sag mal, hättest du Lust, im Oktober mit mir einen Salsakurs zu machen? Meine Schwester ist leider abgesprungen."
+      },
+      {
+       "who": "Mann",
+       "text": "Salsa? Ich weiß nicht. Ich habe zwei linke Füße."
+      },
+      {
+       "who": "Frau",
+       "text": "Ach, das sagen alle. Es ist ein Kurs für Anfänger, zehn Abende, immer donnerstags."
+      },
+      {
+       "who": "Mann",
+       "text": "Donnerstags? Da habe ich doch Volleyball."
+      },
+      {
+       "who": "Frau",
+       "text": "Das Training ist um sechs, der Kurs fängt erst um halb neun an."
+      },
+      {
+       "who": "Mann",
+       "text": "Hm, dann wäre ich ziemlich kaputt. Na gut, ich komme zur ersten Stunde mit – und danach entscheide ich."
+      },
+      {
+       "who": "Frau",
+       "text": "Die erste Stunde kann man sogar kostenlos ausprobieren. Super, ich schreibe gleich der Tanzschule!"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Herzlich willkommen zu „Hinter den Kulissen“. Mein Gast ist heute Tilman Laux. Seine Stimme kennen Sie aus zahllosen Kinofilmen und Serien, sein Gesicht vermutlich nicht. Herr Laux, stört Sie das eigentlich?"
+    },
+    {
+     "who": "Laux",
+     "text": "Überhaupt nicht, darüber bin ich sogar ganz froh. Ich kann in Ruhe einkaufen gehen, niemand will ein Foto mit mir. Nur manchmal dreht sich beim Bäcker jemand um und sagt: „Die Stimme kenne ich doch!“ Woher, fällt den Leuten aber meistens nicht ein."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Wie sind Sie zu diesem Beruf gekommen?"
+    },
+    {
+     "who": "Laux",
+     "text": "Eher zufällig. Eigentlich wollte ich ans Theater, und dort habe ich auch einige Jahre gespielt. Dann hat mich ein Kollege zu einem Probesprechen ins Studio mitgenommen. Ich dachte, das sei eine nette Nebenbeschäftigung für die Zeit zwischen zwei Proben. Da habe ich mich gründlich getäuscht: Synchronsprechen ist ein eigenes Handwerk."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das klingt nach einem Handwerk, das man leicht unterschätzt. Was ist denn so schwierig daran?"
+    },
+    {
+     "who": "Laux",
+     "text": "Man muss auf den Bildschirm schauen, den Text lesen und dabei so spielen, als würde man die Szene zum ersten Mal erleben. Außerdem müssen die Lippen stimmen. Öffnet der Schauspieler im Original den Mund weit, kann ich an dieser Stelle kein „m“ sprechen. Deshalb wird der deutsche Text vorher so umgeschrieben, dass er zu den Lippen passt."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Und nehmen Sie die Dialoge dann gemeinsam mit Ihren Filmpartnern auf?"
+    },
+    {
+     "who": "Laux",
+     "text": "Das glauben viele, aber meistens stehe ich allein im Studio. Meine Partnerin in einer Liebesszene treffe ich oft gar nicht – sie hat ihren Teil vielleicht eine Woche früher aufgenommen. Ich höre dann nur ihre Stimme über Kopfhörer. Den ganzen Film sehe ich übrigens meist erst im Kino, wie alle anderen auch."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Sie sprechen seit vielen Jahren denselben amerikanischen Schauspieler. Warum eigentlich immer Sie und nicht einmal ein Kollege?"
+    },
+    {
+     "who": "Laux",
+     "text": "Weil das Publikum meine Stimme mit seinem Gesicht verbindet. Würde er plötzlich anders klingen, wären viele irritiert. Deshalb achten die Studios darauf, dass es bei einer Stimme bleibt."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Inzwischen können Computer Stimmen täuschend echt nachahmen. Macht Ihnen das Sorgen?"
+    },
+    {
+     "who": "Laux",
+     "text": "Natürlich beschäftigt uns das. In der Werbung wird man künstliche Stimmen sicher bald häufiger hören. Aber in einem Spielfilm geht es um Gefühle, um Pausen, um kleine Unsicherheiten. Das kann eine Maschine bisher nur nachahmen, nicht spielen. Mehr beunruhigt mich etwas anderes: Manche Firmen wollen sich in Verträgen das Recht sichern, unsere Aufnahmen später für solche Programme zu nutzen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Was raten Sie jungen Leuten, die Synchronsprecher werden wollen?"
+    },
+    {
+     "who": "Laux",
+     "text": "Zuerst eine gründliche Schauspielausbildung. Eine schöne Stimme allein reicht nicht – ich kenne viele wunderbare Stimmen, die im Studio gescheitert sind, weil sie nichts Glaubwürdiges daraus machen konnten. Und man braucht Geduld: Am Anfang bekommt man oft nur einen einzigen Satz im Hintergrund."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Laux, vielen Dank für das Gespräch."
+    },
+    {
+     "who": "Laux",
+     "text": "Sehr gern, es hat mir Spaß gemacht."
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Nachtleben in der Stadt. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend und willkommen zu unserer Gesprächsrunde. Heute geht es um das Nachtleben in unserer Stadt – und um den Streit, den es immer wieder auslöst. Bei mir sind Frau Ahrens, die in der Altstadt den Musikclub „Tonfabrik“ betreibt, und Herr Kowalski, Lehrer und Anwohner in der Altstadt. Ich gebe gleich zu: Ich wohne selbst an einer Kneipenstraße und kann im Sommer nur mit Ohrstöpseln schlafen. Herr Kowalski, gehören Sie zu denen, die ständig die Polizei rufen?"
+    },
+    {
+     "who": "Kowalski",
+     "text": "Nein, ganz sicher nicht. Ich bin vor zwanzig Jahren bewusst in die Altstadt gezogen, weil ich das Leben dort mag. Dass es abends nicht so still ist wie auf dem Dorf, war mir von Anfang an klar. Aber inzwischen kaufen viele ihr Bier am Kiosk und bleiben bis vier Uhr früh auf der Straße. Und ich muss um sechs aufstehen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Ahrens, erkennen Sie sich in dieser Beschreibung wieder?"
+    },
+    {
+     "who": "Ahrens",
+     "text": "Ich kann Herrn Kowalski gut verstehen, aber das Problem sind nicht die Clubs. Wir haben vor drei Jahren fast achtzigtausend Euro in Schallschutz gesteckt: neue Fenster, eine zweite Tür, gedämmte Wände. Seitdem dringt von unserer Musik praktisch nichts mehr nach draußen. Einen Teil der Kosten hat übrigens die Stadt übernommen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das klingt erst einmal gut. Ehrlich gesagt finde ich aber, dass die Stadt es sich zu leicht macht. Sie verteilt ein bisschen Geld, und den Rest sollen Clubs und Anwohner unter sich ausmachen."
+    },
+    {
+     "who": "Ahrens",
+     "text": "Das sehe ich etwas anders. Die Stadt kann nicht jeden Streit schlichten. Wir haben deshalb selbst einen runden Tisch gegründet, an dem sich Clubs, Anwohner und Kioskbesitzer einmal im Monat treffen. Die meisten Konflikte lassen sich lösen, wenn man miteinander redet."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Kowalski, Sie sitzen an diesem Tisch mit. Bringt das etwas?"
+    },
+    {
+     "who": "Kowalski",
+     "text": "Reden ist immer gut. Aber oft einigt man sich, alle gehen zufrieden nach Hause, und zwei Wochen später ist alles wie vorher. Solange niemand überprüft, ob die Vereinbarungen eingehalten werden, bleiben sie auf dem Papier. Ich wäre zum Beispiel dafür, dass die Kioske nach Mitternacht keinen Alkohol mehr verkaufen dürfen."
+    },
+    {
+     "who": "Ahrens",
+     "text": "Damit würden Sie aber auch die Kioskbesitzer treffen, die davon leben."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und ob das wirklich hilft? Ich fürchte, dann kaufen die Leute ihr Bier eben früher oder ziehen in den Park weiter. Das Problem ist damit nicht gelöst, es ist nur woanders."
+    },
+    {
+     "who": "Kowalski",
+     "text": "Mag sein. Aber für uns Anwohner wäre schon viel gewonnen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Ahrens, Sie wollten noch etwas ergänzen."
+    },
+    {
+     "who": "Ahrens",
+     "text": "Ja. Man vergisst oft, was ein Club eigentlich leistet. Bei uns gibt es Personal, das auf die Gäste achtet, ein Team, an das man sich wenden kann, wenn man belästigt wird, und kostenloses Trinkwasser. Wer draußen auf der Straße feiert, hat all das nicht."
+    },
+    {
+     "who": "Moderator",
+     "text": "Also sind die Clubs eher Teil der Lösung als Teil des Problems?"
+    },
+    {
+     "who": "Ahrens",
+     "text": "Genau so sehe ich das."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Kowalski, sehen Sie das auch so?"
+    },
+    {
+     "who": "Kowalski",
+     "text": "Da widerspreche ich gar nicht. Ich will ja keinen Club schließen. Ich wünsche mir nur, dass auch die Menschen gehört werden, die hier wohnen und morgens zur Arbeit müssen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wäre denn ein Kompromiss denkbar?"
+    },
+    {
+     "who": "Ahrens",
+     "text": "Darüber rede ich jederzeit."
+    },
+    {
+     "who": "Kowalski",
+     "text": "Ich auch – solange am Ende jemand darauf achtet, dass die Regeln gelten."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Ahrens, Herr Kowalski, vielen Dank für dieses Gespräch."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Wie neue Ideen entstehen“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+   "paragraphs": [
+    "Guten Abend, meine Damen und Herren, und vielen Dank für die Einladung. Mein Name ist Miriam Falk. Ich bin Psychologin und beschäftige mich seit über fünfzehn Jahren mit der Frage, wie neue Ideen entstehen. Wenn ich erzähle, womit ich mich beruflich befasse, höre ich oft den Satz: „Kreativ? Das bin ich leider nicht.“ Heute möchte ich Ihnen zeigen, warum dieser Satz fast immer falsch ist.",
+    "Erstens: Kreativität ist keine Gabe, die nur Künstlern oder Genies vorbehalten ist. Wer aus Resten im Kühlschrank ein Abendessen zaubert oder im Büro einen umständlichen Ablauf vereinfacht, ist kreativ. Kinder halten sich übrigens fast immer für kreativ – erst mit den Jahren verlieren wir dieses Selbstvertrauen. Die Forschung zeigt, dass es weniger auf ein besonderes Talent ankommt als auf Übung – und auf den Mut, auch einmal eine schlechte Idee auszusprechen. Zweitens: Gute Ideen kommen selten dann, wenn wir angestrengt nach ihnen suchen. Viele Menschen haben ihre besten Einfälle unter der Dusche, beim Spazierengehen oder kurz vor dem Einschlafen. Das ist kein Zufall. Wenn wir entspannt sind, arbeitet das Gehirn im Hintergrund weiter und verknüpft Informationen, die scheinbar nichts miteinander zu tun haben. Viele Entdeckungen sind genau so entstanden: nicht am Schreibtisch, sondern in einem Moment der Ruhe.",
+    "Pausen sind also keine verlorene Zeit. Wer allerdings in jeder freien Minute zum Handy greift, nimmt seinem Kopf genau diesen Raum.",
+    "Drittens möchte ich mit einem verbreiteten Irrtum aufräumen: dem klassischen Brainstorming. Viele Unternehmen glauben, dass eine Gruppe, die gemeinsam Ideen sammelt, besonders kreativ ist. Zahlreiche Studien belegen jedoch das Gegenteil: Dieselben Menschen finden mehr und originellere Ideen, wenn jeder zunächst für sich allein nachdenkt. In der Gruppe orientieren sich viele an den ersten Vorschlägen, und die Zurückhaltenden sagen oft gar nichts. Die Gruppe ist trotzdem wichtig – aber erst danach, um die Ideen zu prüfen und weiterzuentwickeln.",
+    "Viertens: Einschränkungen schaden der Kreativität nicht, im Gegenteil. Wer unbegrenzt Zeit und Geld hat, greift gern zur erstbesten Lösung. Wer dagegen mit wenig auskommen muss, wird erfinderisch. Eine Designerin, die ein Möbelstück aus einem einzigen Brett bauen soll, kommt oft auf überraschendere Lösungen als jemand, dem das ganze Lager zur Verfügung steht.",
+    "Zum Schluss möchte ich Ihnen einen ganz praktischen Vorschlag machen: Legen Sie sich ein kleines Heft zu und notieren Sie darin jeden Tag drei Ideen, egal wie verrückt sie Ihnen vorkommen. Nicht, um sie alle umzusetzen, sondern um Ihren Kopf daran zu gewöhnen, Möglichkeiten zu sehen. Nach ein paar Wochen werden Sie überrascht sein, was dabei herauskommt.",
+    "Vielen Dank für Ihre Aufmerksamkeit."
+   ]
+  }
+ },
+ "sprechen": {
+  "vortrag": [
+   {
+    "kandidat": "A",
+    "thema": 1,
+    "title": "Mobilität in der Stadt",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten, sich in der Stadt fortzubewegen (z. B. Carsharing).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "A",
+    "thema": 2,
+    "title": "Arbeiten im Ausland",
+    "points": [
+     "Beschreiben Sie mehrere Formen, im Ausland Berufserfahrung zu sammeln (z. B. ein Auslandspraktikum).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Form genauer."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 1,
+    "title": "Neue Kontakte knüpfen",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten, in einer neuen Stadt Menschen kennenzulernen (z. B. Sprachcafés).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   },
+   {
+    "kandidat": "B",
+    "thema": 2,
+    "title": "Umweltschutz im Alltag",
+    "points": [
+     "Beschreiben Sie mehrere Möglichkeiten, im Alltag die Umwelt zu schützen (z. B. Mülltrennung).",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+     "Beschreiben Sie eine Möglichkeit genauer."
+    ]
+   }
+  ],
+  "diskussion": {
+   "frage": "Sollte der Eintritt in öffentliche Museen kostenlos sein?",
+   "stichpunkte": [
+    "Wer finanziert die Ausstellungen?",
+    "Kommen dann wirklich mehr Besucher?",
+    "Wie wichtig ist kulturelle Bildung?",
+    "Welche Rolle spielen Touristen?"
+   ]
+  }
+ }
 }

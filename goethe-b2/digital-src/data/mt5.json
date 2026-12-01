@@ -781,5 +781,717 @@
       "diskussion": "Sollten Kurzstreckenflüge verboten werden?"
     }
   },
-  "notes": "Aus dem PDF Goethe B2 Modelltest 5 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18."
+  "notes": "Aus dem PDF Goethe B2 Modelltest 5 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nie wörtlich im Text (Fahrten zum Arzt oder zum Einkaufen → Hilfsangebot für Ältere).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
+      "A": "Erwartung vs. Ergebnis – Ich dachte …; früher … heute; Das war vielleicht vor vierzig Jahren so.",
+      "K": "Konzession – zwar … aber; Das Füttern ist nicht verboten, aber; Da haben Sie nicht ganz unrecht. Aber: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (inzwischen wache ich davon gar nicht mehr auf → an die Störung gewöhnt).",
+      "N": "Negation / Einschränkung – nicht … sondern, nur, kaum, nicht unbedingt, gar nicht.",
+      "S": "Sprecher / Quelle – wer sagt es? Die Moderatorin äußert eigene Meinungen; manche Aussagen klingen nach einem Gast, stammen aber von ihr.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (sie, Solche, So) und Konnektoren (deshalb, jedenfalls) entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "d",
+        "type": "A",
+        "note": "„man muss heute darum bitten – früher kam sie von allein“; c vergleicht Dorf und Stadt, nicht früher und heute."
+      },
+      "2": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ging am nächsten Tag mit einem selbst gebackenen Kuchen zu ihr“ – nach der Beschwerde über die Musik."
+      },
+      "3": {
+        "answer": "a",
+        "type": "I",
+        "note": "„Irgendwann machte ich die Tür einfach nicht mehr auf“ – die neugierige Nachbarin."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Ein kurzes Gespräch am Zaun löst die meisten Probleme schneller“; a nutzt die App gern."
+      },
+      "5": {
+        "answer": "d",
+        "type": "I",
+        "note": "Der Hahn: „inzwischen wache ich davon gar nicht mehr auf“; c: die WG stört selbst, von Gewöhnung ist keine Rede."
+      },
+      "6": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Das habe ich als Kind eher als anstrengend empfunden“; d lebt gern im Dorf."
+      },
+      "7": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Gestritten wird bei uns am häufigsten um Parkplätze“."
+      },
+      "8": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Man hilft, wenn man Zeit und Lust hat, und danach ist man niemandem etwas schuldig“."
+      },
+      "9": {
+        "answer": "d",
+        "type": "I",
+        "note": "Verein mit „Fahrten zum Arzt oder zum Einkaufen“ für die Älteren; c hilft nur einer Nachbarin."
+      },
+      "10": {
+        "answer": "e",
+        "type": "T",
+        "note": "„sie“ = Martine Postma, „Das Konzept“ = die Idee; danach „Allein in Deutschland“."
+      },
+      "11": {
+        "answer": "g",
+        "type": "T",
+        "note": "„die Besucher“ greift „Die Besucher sollen“ auf; wer die Helfer kennt, kommt wieder, „um selbst zu helfen“."
+      },
+      "12": {
+        "answer": "b",
+        "type": "T",
+        "note": "„Solche Hürden“ = verklebtes Gehäuse, fehlende Ersatzteile; „deshalb“ braucht diesen Grund. c: „Trotzdem“ passt nicht zum Scheitern."
+      },
+      "13": {
+        "answer": "h",
+        "type": "T",
+        "note": "„sie“ = die Erfolgsquote; f widerspricht „Bezahlen müssen die Besucher nichts“."
+      },
+      "14": {
+        "answer": "d",
+        "type": "T",
+        "note": "„der Maschine“ = die Nähmaschine; „aber die hier hat Geschichte“ führt den Gedanken fort."
+      },
+      "15": {
+        "answer": "a",
+        "type": "T",
+        "note": "„als Jugendlicher“ verweist auf die Reparatur-AG; „jedenfalls“ leitet zum Beispiel über."
+      },
+      "16": {
+        "answer": "a",
+        "type": "P",
+        "note": "„nicht die Freude, sondern die Angst, etwas Falsches zu wählen“; b greift „Freude“ auf."
+      },
+      "17": {
+        "answer": "b",
+        "type": "P",
+        "note": "„hat abends kaum noch Energie für die wichtigen Fragen“; a: man bemerke die Erschöpfung „meist gar nicht“."
+      },
+      "18": {
+        "answer": "c",
+        "type": "P",
+        "note": "„selbst dann unzufrieden, wenn sie sich für ein gutes Produkt entschieden haben“."
+      },
+      "19": {
+        "answer": "a",
+        "type": "P",
+        "note": "„würden ihr Angebot absichtlich vergrößern“; c: nur „Erste Anbieter“ und „Manche Supermärkte“ denken um."
+      },
+      "20": {
+        "answer": "c",
+        "type": "P",
+        "note": "„nach einer Entscheidung nicht mehr zurückzublicken“; b: die Frist gilt vor der Entscheidung."
+      },
+      "21": {
+        "answer": "b",
+        "type": "I",
+        "note": "„Ich wollte nur nicht mehr davorstehen müssen“; c: „gar kein besseres Müsli“."
+      },
+      "22": {
+        "answer": "g",
+        "type": "P",
+        "note": "„wie Parlamente und Parteien eigentlich funktionieren“; d nennt die Parteien, spricht aber von der Wahlbeteiligung."
+      },
+      "23": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Niemand wird am achtzehnten Geburtstag über Nacht vernünftig“."
+      },
+      "24": {
+        "answer": "h",
+        "type": "P",
+        "note": "„Ein paar junge Stimmen mehr sorgen für Ausgleich“ gegenüber der Mehrheit der Älteren."
+      },
+      "25": {
+        "answer": "b",
+        "type": "P",
+        "note": "„geht auch später eher regelmäßig zur Wahl“; d spricht über niedrige Beteiligung, nicht über Gewohnheit."
+      },
+      "26": {
+        "answer": "f",
+        "type": "P",
+        "note": "„braucht man Erfahrung mit Miete, Arbeit und Behörden“; „Die kommt nun einmal erst später“."
+      },
+      "27": {
+        "answer": "e",
+        "type": "I",
+        "note": "„Mit 16 darf man keinen Handyvertrag abschließen“ – Wahlrecht und Volljährigkeit „gehören zusammen“."
+      },
+      "28": {
+        "answer": "h",
+        "type": "W",
+        "note": "Kaution und Verbrauch; „Ende des Mietverhältnisses“ lockt zu b."
+      },
+      "29": {
+        "answer": "c",
+        "type": "W",
+        "note": "Übernachtungsgäste; „Ab 22 Uhr“ lockt zu d."
+      },
+      "30": {
+        "answer": "f",
+        "type": "W",
+        "note": "Putzplan und Container; „Gemeinschaftsküche“ lockt zu e."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "R",
+        "type": "P",
+        "note": "„Gelernt habe ich das nicht, ich bin Buchhalterin“."
+      },
+      "2": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ein halbes Jahr auf einen Handwerker gewartet habe – und dann kam niemand“; b: „Billiger war das nicht unbedingt“."
+      },
+      "3": {
+        "answer": "F",
+        "type": "P",
+        "note": "„das hat 380 Euro gekostet, also genau wie im Angebot“."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Bitte geben Sie uns bis 15 Uhr Bescheid“; c: das Teil besorgt die Werkstatt selbst."
+      },
+      "5": {
+        "answer": "R",
+        "type": "P",
+        "note": "„ich habe mich schon beschwert“."
+      },
+      "6": {
+        "answer": "c",
+        "type": "I",
+        "note": "„Dann sollten wir zusammen mit der Chefin reden“ – „Gute Idee“; b: die Pflanze gibt sie „jedenfalls nicht her“."
+      },
+      "7": {
+        "answer": "F",
+        "type": "N",
+        "note": "„Nur etwa ein Drittel der Sachen holen die Besitzer wieder ab“."
+      },
+      "8": {
+        "answer": "c",
+        "type": "P",
+        "note": "„schreiben Sie Ihren Namen und Ihre Telefonnummer in die Jacke“; b: „Melden Sie sich nicht erst nach Wochen“."
+      },
+      "9": {
+        "answer": "R",
+        "type": "P",
+        "note": "„ich habe meiner Mutter versprochen, am Samstag den Keller mit auszuräumen“."
+      },
+      "10": {
+        "answer": "b",
+        "type": "I",
+        "note": "„nehme am Samstag den ersten Zug“; a: „Um Mitternacht fährt kein Zug mehr“; c: der Bruder soll nur früher anfangen."
+      },
+      "11": {
+        "answer": "b",
+        "type": "P",
+        "note": "„es gibt kaum natürliche Feinde, und Nahrung liegt sozusagen auf der Straße“; c: Füttern „kommt dagegen eher selten vor“."
+      },
+      "12": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Jahre später wurden Menschen mit genau dieser Maske noch immer beschimpft“; c: es reagieren auch Vögel, „die damals gar nicht dabei waren“."
+      },
+      "13": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Sie warten, bis ein Auto darübergefahren ist“; a: mit dem Schnabel „nicht aufbekommen“; b: versteckt wird Futter allgemein."
+      },
+      "14": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Lärm und eine Menge Kot auf Autos und Gehwegen“; a: Angriffe „gibt es dagegen praktisch nicht“."
+      },
+      "15": {
+        "answer": "c",
+        "type": "K",
+        "note": "„Nester zu zerstören ist verboten“; a: Füttern „ist nicht verboten, aber auch nicht sinnvoll“."
+      },
+      "16": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Man kann den Vögeln einen Ersatz anbieten“; b: „Bäume zu fällen bringt dagegen nichts“."
+      },
+      "17": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „Die Uni ist für sie erst einmal ein Aufschub“; Baumann relativiert nur („Das mag sein, aber“)."
+      },
+      "18": {
+        "answer": "c",
+        "type": "P",
+        "note": "Baumann: „Ein Abbruch ist in den meisten Fällen eine Korrektur und keine Niederlage“; Sommer berichtet nur von ihrem eigenen Abbruch."
+      },
+      "19": {
+        "answer": "b",
+        "type": "A",
+        "note": "Sommer: „Das war vielleicht vor vierzig Jahren so“ – „Das Bild in den Köpfen passt einfach nicht mehr zur Wirklichkeit“."
+      },
+      "20": {
+        "answer": "b",
+        "type": "P",
+        "note": "Sommer: „Eine Ausbildung verschließt keine Tür, sie öffnet eher welche“."
+      },
+      "21": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „An meinem Gymnasium kam das Handwerk überhaupt nicht vor“; Sommer berichtet nur von Besuchen in ihrer Werkstatt."
+      },
+      "22": {
+        "answer": "c",
+        "type": "P",
+        "note": "Baumann: „Mütter und Väter, die für ihre Kinder sprechen, bevor die überhaupt den Mund aufmachen“; Sommer: ihre Eltern „waren entsetzt“."
+      },
+      "23": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Vergessen ist eine Leistung des Gehirns, kein Fehler“; b greift „Fehler“ auf."
+      },
+      "24": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Sie beschreibt das nicht als Geschenk, sondern als Last“."
+      },
+      "25": {
+        "answer": "a",
+        "type": "P",
+        "note": "„bauen wir die Szene neu zusammen – und verändern sie dabei ein bisschen“."
+      },
+      "26": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Vor Gericht sind sich Zeugen oft völlig sicher, dabei haben sie Details“ eingebaut, „ohne es zu merken“."
+      },
+      "27": {
+        "answer": "c",
+        "type": "P",
+        "note": "„überträgt das Wichtige ins Langzeitgedächtnis“; vom Löschen ist nicht die Rede."
+      },
+      "28": {
+        "answer": "b",
+        "type": "P",
+        "note": "„speichern wir nicht den Inhalt, sondern den Ort, an dem er zu finden ist“."
+      },
+      "29": {
+        "answer": "a",
+        "type": "N",
+        "note": "„Besser ist es, sich selbst abzufragen“; b: wiederholtes Lesen ist „die schlechteste“ Methode."
+      },
+      "30": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Lernen Sie abends eine halbe Stunde, schlafen Sie darüber“; a: am Morgen wird nur geprüft."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 2 ×, d 3 ×",
+      "lesen2": "c und f bleiben übrig",
+      "lesen3": "a 2 ×, b 2 ×, c 2 ×",
+      "lesen4": "d bleibt ohne Überschrift",
+      "lesen5": "b, d, e, g nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 3 ×, b 3 ×, c 2 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz          andere",
+      "Lesen 1, je Beitrag             137–149    127–156          138–160",
+      "Lesen 2, ohne Lückensätze           310         310         330–360",
+      "Lesen 3, Artikel                    412         406         480–490",
+      "Lesen 4, je Äußerung              36–44      33–44            55–70",
+      "Lesen 5, § 0 und § 28–30            153         153         205–250",
+      "Hören 1, je Text                  82–98      74–97           82–117",
+      "Hören 2, Interview                  457         443             437",
+      "Hören 3, Gespräch                   520         517             544",
+      "Hören 4, Vortrag                    419         415             580",
+      "Lesen 3, Aufgaben                   111         118               –",
+      "Hören 4, Aufgaben                   133         121               –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 3, 5), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 1, 4), ein Monolog (Text 2).",
+      "Hören 2        Moderator 23 % (8) · Gast 77 % (8). Modellsatz 35 :",
+      "65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle Items",
+      "beziehen sich auf den Gast.",
+      "Hören 3        Moderatorin 38 % (10) · Sommer 33 % (5) · Bau-",
+      "mann 29 % (4). Modellsatz 47 : 32 : 19 (12 : 6 : 5),",
+      "Vergleichssatz 44 : 29 : 26 (10 : 6 : 5). Die Moderato-",
+      "rin äußert eigene Meinungen und ist zweimal die Lö-",
+      "sung; die Namen fallen regelmäßig, und die drei",
+      "Stimmen (zwei Frauen, ein Mann) sind gut zu",
+      "unterscheiden.",
+      "Optionen       Die Lösung ist in 5 von 25 Fällen die längste Option,",
+      "in 13 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+      "ben a 8 × · b 9 × · c 8 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "an der Hotelrezeption",
+        "turns": [
+          {
+            "who": "Rezeptionistin",
+            "text": "Guten Abend, kann ich Ihnen helfen?"
+          },
+          {
+            "who": "Gast",
+            "text": "Ja, ich habe Zimmer 214, das liegt direkt zur Straße. Die Straßenbahn fährt bis nach Mitternacht, ich habe kaum geschlafen. Hätten Sie ein Zimmer zum Hof?"
+          },
+          {
+            "who": "Rezeptionistin",
+            "text": "Heute leider nicht, wir sind komplett belegt. Morgen reist eine Gruppe ab, dann kann ich Ihnen ein ruhiges Zimmer im vierten Stock geben."
+          },
+          {
+            "who": "Gast",
+            "text": "Na gut, eine Nacht halte ich noch durch."
+          },
+          {
+            "who": "Rezeptionistin",
+            "text": "Für heute gebe ich Ihnen Ohrstöpsel mit, und das Frühstück geht morgen aufs Haus."
+          },
+          {
+            "who": "Gast",
+            "text": "Das ist nett, vielen Dank."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Umfrage vor einem Baumarkt",
+          "turns": [
+            {
+              "who": "Reporter",
+              "text": "Entschuldigung, eine kurze Frage: Renovieren Sie selbst, oder lassen Sie das machen?"
+            },
+            {
+              "who": "Frau",
+              "text": "Inzwischen alles selbst. Gelernt habe ich das nicht, ich bin Buchhalterin. Angefangen hat es, als ich für mein Bad ein halbes Jahr auf einen Handwerker gewartet habe – und dann kam niemand. Da habe ich mir Videos im Internet angesehen und die Fliesen selbst gelegt. Billiger war das nicht unbedingt, weil ich Werkzeug kaufen musste und zweimal Material verschwendet habe. Aber jetzt bin ich unabhängig. Heute hole ich Farbe fürs Kinderzimmer. Nur die Elektrik lasse ich weiterhin vom Fachmann machen."
+            }
+          ]
+        },
+        {
+          "scene": "Nachricht auf dem Anrufbeantworter",
+          "turns": [
+            {
+              "who": "Werkstatt",
+              "text": "Guten Tag, Frau Berger, hier ist die Werkstatt Winter und Sohn. Wir haben Ihren Wagen durchgesehen. Die Bremsen haben wir erneuert, das hat 380 Euro gekostet, also genau wie im Angebot. Uns ist aber aufgefallen, dass der Auspuff an einer Stelle durchgerostet ist. Den müssten wir auch austauschen, das kostet etwa 250 Euro. Das Teil hätten wir morgen früh hier. Bitte geben Sie uns bis 15 Uhr Bescheid, ob wir es bestellen sollen. Wenn wir nichts hören, können Sie den Wagen heute ab 16 Uhr abholen. Auf Wiederhören!"
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kolleginnen",
+          "turns": [
+            {
+              "who": "Erste Frau",
+              "text": "Hast du die Mail gelesen? Ab Januar sitzen wir alle im Großraumbüro im dritten Stock."
+            },
+            {
+              "who": "Zweite Frau",
+              "text": "Ja, und ich habe mich schon beschwert. Ich telefoniere den halben Tag mit Kunden, dafür brauche ich Ruhe."
+            },
+            {
+              "who": "Erste Frau",
+              "text": "Ich sehe das lockerer. Ich bin sowieso nur drei Tage die Woche hier."
+            },
+            {
+              "who": "Zweite Frau",
+              "text": "Das sagst du jetzt. Feste Plätze soll es auch nicht mehr geben."
+            },
+            {
+              "who": "Erste Frau",
+              "text": "Das wusste ich nicht. Meine Fotos und meine Pflanze gebe ich jedenfalls nicht her."
+            },
+            {
+              "who": "Zweite Frau",
+              "text": "Dann sollten wir zusammen mit der Chefin reden, bevor die Sitzordnung feststeht."
+            },
+            {
+              "who": "Erste Frau",
+              "text": "Gute Idee, am besten noch diese Woche."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Moderatorin",
+              "text": "Herr Lemke, Sie leiten das Fundbüro der Stadt. Was wird am häufigsten abgegeben?"
+            },
+            {
+              "who": "Herr Lemke",
+              "text": "Schirme, Schlüssel und Handys, davon kommen jeden Tag Dutzende. Was viele nicht wissen: Nur etwa ein Drittel der Sachen holen die Besitzer wieder ab. Wir bewahren alles sechs Monate auf. Danach kann der Finder das Fundstück haben, wenn er möchte – sonst versteigern wir es. Mein Tipp: Melden Sie sich nicht erst nach Wochen. Und schreiben Sie Ihren Namen und Ihre Telefonnummer in die Jacke oder auf den Schirm. Dann rufen wir Sie an – das ist für uns am einfachsten."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Mann",
+              "text": "Ich habe noch eine Karte für das Konzert am Freitag. Marie hat Nachtschicht. Willst du mit?"
+            },
+            {
+              "who": "Frau",
+              "text": "Freitag? Da wollte ich eigentlich zu meinen Eltern fahren."
+            },
+            {
+              "who": "Mann",
+              "text": "Fahr doch am Samstagmorgen."
+            },
+            {
+              "who": "Frau",
+              "text": "Die Band finde ich super. Aber ich habe meiner Mutter versprochen, am Samstag den Keller mit auszuräumen."
+            },
+            {
+              "who": "Mann",
+              "text": "Dann fährst du eben nach dem Konzert, ich bringe dich zum Bahnhof."
+            },
+            {
+              "who": "Frau",
+              "text": "Um Mitternacht fährt kein Zug mehr. Aber ich frage meinen Bruder, ob er schon früh mit dem Ausräumen anfangen kann. Dann komme ich mit und nehme am Samstag den ersten Zug."
+            },
+            {
+              "who": "Mann",
+              "text": "Super, dann hebe ich die Karte für dich auf."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Tag und willkommen bei „Nachgefragt“. Wer morgens durch die Stadt geht, hört sie fast überall: Krähen. Bei mir ist die Verhaltensbiologin Franziska Heller, die diese Vögel seit vielen Jahren erforscht. Frau Heller, sind es wirklich mehr geworden, oder bilden wir uns das ein?"
+        },
+        {
+          "who": "Heller",
+          "text": "Nein, das bilden Sie sich nicht ein. Vor allem die Saatkrähen haben in den letzten dreißig Jahren viele Städte erobert. In der Stadt ist es im Winter ein paar Grad wärmer, es gibt kaum natürliche Feinde, und Nahrung liegt sozusagen auf der Straße: Essensreste, offene Mülltonnen, Haustierfutter auf dem Balkon. Dass Menschen die Vögel absichtlich füttern, kommt dagegen eher selten vor."
+        },
+        {
+          "who": "Moderator",
+          "text": "Krähen gelten als besonders intelligent. Woran macht man das fest?"
+        },
+        {
+          "who": "Heller",
+          "text": "An vielen Dingen. Berühmt geworden ist ein Versuch aus den USA: Forscher, die eine Maske trugen, haben Krähen eingefangen, kurz untersucht und wieder freigelassen. Jahre später wurden Menschen mit genau dieser Maske noch immer beschimpft und verfolgt – und zwar auch von Vögeln, die damals gar nicht dabei waren. Die Alten hatten die Warnung offenbar weitergegeben. Krähen merken sich also Gesichter, und sie lernen voneinander."
+        },
+        {
+          "who": "Moderator",
+          "text": "Man hört auch, dass sie Werkzeuge benutzen."
+        },
+        {
+          "who": "Heller",
+          "text": "Einige Arten, ja. Manche nutzen sogar den Verkehr: In Japan hat man Krähen beobachtet, die Walnüsse auf die Straße legen, weil sie die Schale mit dem Schnabel nicht aufbekommen. Sie warten, bis ein Auto darübergefahren ist, und holen sich den Kern, wenn die Ampel rot ist. Außerdem verstecken Krähen Futter an Hunderten von Stellen und finden es Wochen später wieder."
+        },
+        {
+          "who": "Moderator",
+          "text": "Trotzdem hält sich die Begeisterung bei den Anwohnern in Grenzen."
+        },
+        {
+          "who": "Heller",
+          "text": "Das Problem sind weniger die einzelnen Vögel als die Kolonien. Saatkrähen brüten zu Hunderten in denselben Bäumen, und das bedeutet ab vier Uhr morgens Lärm und eine Menge Kot auf Autos und Gehwegen. Angriffe auf Menschen gibt es dagegen praktisch nicht. Krähen sind uns gegenüber eher vorsichtig."
+        },
+        {
+          "who": "Moderator",
+          "text": "Darf man die Nester dann einfach entfernen?"
+        },
+        {
+          "who": "Heller",
+          "text": "Nein. Saatkrähen sind in Deutschland streng geschützt, und Nester zu zerstören ist verboten. Das Füttern ist nicht verboten, aber auch nicht sinnvoll, weil es die Kolonien nur vergrößert."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was raten Sie einer Stadt, in der die Beschwerden zunehmen?"
+        },
+        {
+          "who": "Heller",
+          "text": "Rechtzeitig handeln, also vor der Brutzeit, spätestens im Februar. Man kann den Vögeln einen Ersatz anbieten, zum Beispiel eine Baumgruppe in einem Park, weit weg von den Wohnhäusern. Oft ziehen die Kolonien dann von selbst um. Bäume zu fällen bringt dagegen nichts: Dann verteilen sich die Vögel nur über das ganze Viertel."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und was fasziniert Sie persönlich an diesen Tieren?"
+        },
+        {
+          "who": "Heller",
+          "text": "Dass sie uns so ähnlich sind. Sie leben in Familien, sie spielen, sie trauern sogar: Wenn eine Krähe stirbt, versammeln sich oft Dutzende um sie und rufen minutenlang laut. Wer das einmal gesehen hat, sieht die Vögel mit anderen Augen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Heller, vielen Dank für das Gespräch."
+        },
+        {
+          "who": "Heller",
+          "text": "Sehr gern."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über die Frage, ob man nach der Schule eine Ausbildung machen oder studieren sollte. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Herzlich willkommen zu unserer Gesprächsrunde. Heute geht es um eine Entscheidung, vor der jedes Jahr Hunderttausende stehen: Ausbildung oder Studium? Bei mir sind Frau Sommer, Tischlermeisterin mit eigenem Betrieb, und Herr Baumann, Berufsberater bei der Agentur für Arbeit. Ich sage es gleich vorweg: Bei mir zu Hause stand nie zur Debatte, dass es auch etwas anderes als die Universität sein könnte. Frau Sommer, bei Ihnen war das anders?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Ein bisschen. Mein Onkel ist Tischler und hat mir vom Studium abgeraten. Trotzdem habe ich Architektur studiert, weil meine Eltern das erwartet haben. Nach zwei Semestern habe ich abgebrochen und eine Tischlerlehre begonnen. Meine Eltern waren entsetzt. Heute habe ich zwölf Angestellte und könnte sofort drei Lehrlinge einstellen – wenn ich welche fände."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Baumann, erleben Sie das oft, dass junge Leute erst den falschen Weg einschlagen?"
+        },
+        {
+          "who": "Baumann",
+          "text": "Ständig. Fast jeder dritte Studienanfänger bricht ab, bei den Ausbildungen sieht es ähnlich aus. Ich halte das nicht für eine Katastrophe. Ein Abbruch ist in den meisten Fällen eine Korrektur und keine Niederlage. Schlimmer finde ich, wenn jemand aus Angst zehn Jahre in einem Beruf bleibt, der ihm nicht gefällt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ehrlich gesagt glaube ich, dass sich viele nur einschreiben, weil sie die Entscheidung noch nicht treffen wollen. Die Uni ist für sie erst einmal ein Aufschub."
+        },
+        {
+          "who": "Baumann",
+          "text": "Das mag sein, aber ich würde es den jungen Leuten nicht vorwerfen. Mit achtzehn weiß kaum jemand, was er sein Leben lang machen will. Was mich mehr stört, ist der Einfluss der Eltern. In meiner Beratung sitzen oft Mütter und Väter, die für ihre Kinder sprechen, bevor die überhaupt den Mund aufmachen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Sommer, Ihre Eltern waren entsetzt, sagten Sie. Was haben sie gegen das Handwerk?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Dasselbe wie viele andere: Es gilt als schmutzig, anstrengend und schlecht bezahlt. Das war vielleicht vor vierzig Jahren so. Heute arbeiten wir mit computergesteuerten Maschinen, und ein Geselle verdient bei mir mehr als mancher Hochschulabsolvent in seinem ersten Job. Das Bild in den Köpfen passt einfach nicht mehr zur Wirklichkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Trotzdem bleibt die Sorge, dass man mit einer Ausbildung später weniger Möglichkeiten hat."
+        },
+        {
+          "who": "Sommer",
+          "text": "Das ist ein Irrtum. Wer den Meister macht, kann damit an jede Hochschule gehen, ganz ohne Abitur. Zwei meiner ehemaligen Lehrlinge studieren inzwischen Holztechnik."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ohne Abitur?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Ohne Abitur. Das wissen erstaunlich wenige. Eine Ausbildung verschließt keine Tür, sie öffnet eher welche."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Baumann, was raten Sie jemandem, der heute vor dieser Entscheidung steht?"
+        },
+        {
+          "who": "Baumann",
+          "text": "Ausprobieren, bevor man sich festlegt. Ein Praktikum von zwei Wochen sagt mehr als zehn Informationsabende. Und mit Leuten reden, die den Beruf tatsächlich ausüben – nicht nur mit den Eltern."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ich sehe da aber auch die Schule in der Pflicht. Ich finde, beide Wege sollten im Unterricht gleich ausführlich vorgestellt werden. An meinem Gymnasium kam das Handwerk überhaupt nicht vor."
+        },
+        {
+          "who": "Sommer",
+          "text": "Wir laden übrigens jedes Jahr Schulklassen in die Werkstatt ein. Die meisten Jugendlichen haben noch nie ein Stück Holz in der Hand gehabt – und viele wollen danach gar nicht mehr gehen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Baumann, kommen die jungen Leute mit solchen Erfahrungen zu Ihnen?"
+        },
+        {
+          "who": "Baumann",
+          "text": "Leider selten. Die meisten kennen Berufe nur aus dem Internet. Deshalb wiederhole ich mich gern: Hingehen, anfassen, ausprobieren."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Sommer, Herr Baumann, vielen Dank für dieses Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Warum wir vergessen“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren. Mein Name ist Henrik Sauer, ich bin Gedächtnisforscher und leite ein Forschungslabor an einer Universität. Wenn ich sage, was ich beruflich mache, höre ich fast immer dieselbe Frage: „Was kann ich gegen mein schlechtes Gedächtnis tun?“ Heute möchte ich Ihnen zeigen, dass Vergessen kein Defekt ist – und was Sie trotzdem tun können.",
+        "Erstens: Vergessen ist eine Leistung des Gehirns, kein Fehler. Jeden Tag nehmen wir Tausende Eindrücke auf: Gesichter in der Straßenbahn, Preise, Nachrichten, Gespräche. Wenn wir alles behalten würden, fänden wir in dem Durcheinander nichts mehr wieder. Es gibt tatsächlich Menschen, die kaum etwas vergessen. Eine Frau in Kalifornien kann zu fast jedem Tag ihres Lebens sagen, was sie gegessen und worüber sie sich geärgert hat. Sie beschreibt das nicht als Geschenk, sondern als Last: Jede alte Kränkung ist so frisch wie am ersten Tag.",
+        "Zweitens: Erinnerungen sind keine Videoaufnahmen. Jedes Mal, wenn wir uns an etwas erinnern, bauen wir die Szene neu zusammen – und verändern sie dabei ein bisschen. Deshalb sind Zeugenaussagen so problematisch. Vor Gericht sind sich Zeugen oft völlig sicher, dabei haben sie Details aus Gesprächen, aus Zeitungen oder aus dem Fernsehen in ihre Erinnerung eingebaut, ohne es zu merken.",
+        "Drittens: Das Gedächtnis arbeitet vor allem nachts. Im Schlaf wiederholt das Gehirn, was wir tagsüber gelernt haben, und überträgt das Wichtige ins Langzeitgedächtnis. Wer vor einer Prüfung die Nacht durcharbeitet, verzichtet genau auf diesen Schritt. Mit vier Stunden Schlaf weiß man am nächsten Morgen weniger als mit sieben – auch wenn man drei Stunden länger gelernt hat.",
+        "Viertens: Das Internet verändert, wie wir uns erinnern. Forscher sprechen vom Google-Effekt: Wenn wir wissen, dass eine Information jederzeit abrufbar ist, speichern wir nicht den Inhalt, sondern den Ort, an dem er zu finden ist. Das ist nicht schlimm, solange das Netz erreichbar ist. Es bedeutet aber, dass wir heute bewusst entscheiden müssen, was wir wirklich im Kopf haben wollen – und was nicht.",
+        "Zum Schluss ein Rat für alle, die lernen müssen. Die beliebteste Methode ist leider auch die schlechteste: einen Text immer wieder zu lesen. Es fühlt sich gut an, weil uns alles bekannt vorkommt – behalten haben wir trotzdem wenig. Besser ist es, sich selbst abzufragen: das Buch zuklappen und aufschreiben, was man noch weiß – auch wenn das erst mal unangenehm ist. Und verteilen Sie das Lernen über mehrere Tage. Mein Vorschlag: Lernen Sie abends eine halbe Stunde, schlafen Sie darüber, und prüfen Sie sich am nächsten Morgen. Sie werden überrascht sein, wie viel hängen geblieben ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Energie sparen zu Hause",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, im Haushalt Energie zu sparen (z. B. sparsame Haushaltsgeräte).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Lesen in der Freizeit",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, Bücher zu lesen (z. B. E-Books).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Eine Arbeitsstelle finden",
+        "points": [
+          "Beschreiben Sie mehrere Wege, eine neue Stelle zu finden (z. B. Jobmessen).",
+          "Beschreiben Sie einen Weg genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Feste feiern",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, einen besonderen Anlass zu feiern (z. B. ein Fest im Garten).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollten Kurzstreckenflüge verboten werden?",
+      "stichpunkte": [
+        "Wie viel Zeit spart man wirklich?",
+        "Sind Bahntickets bezahlbar?",
+        "Welche Rolle spielt das Klima?",
+        "Wer braucht beruflich schnelle Verbindungen?"
+      ]
+    }
+  }
 }
