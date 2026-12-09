@@ -283,8 +283,8 @@ KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p 
        + krow("Hören Teil 1", "#h1", ks(H["t1"]["items"])).replace('href="#a', 'href="#ha') + krow("Hören Teil 2", "#h2", ks(H2_ITEMS)).replace('href="#a', 'href="#ha')
        + krow("Hören Teil 3", "#h3", ks(H["t3"]["items"])).replace('href="#a', 'href="#ha') + krow("Hören Teil 4", "#h4", ks(H["t4"]["items"])).replace('href="#a', 'href="#ha')
        + """<table class="tbl pts"><thead><tr><th>모듈</th><th>구성</th><th>점수</th></tr></thead><tbody>
-<tr><td>Lesen</td><td>20문항 × 1,25점</td><td>25점</td></tr>
-<tr><td>Hören</td><td>20문항 × 1,25점</td><td>25점</td></tr>
+<tr><td>Lesen</td><td>20문항 × 1.25점</td><td>25점</td></tr>
+<tr><td>Hören</td><td>20문항 × 1.25점</td><td>25점</td></tr>
 <tr><td>Schreiben</td><td>선생님 채점</td><td>25점</td></tr>
 <tr><td>Sprechen</td><td>선생님 채점</td><td>25점</td></tr>
 </tbody></table><p class="note">100점 만점에 60점 이상이면 합격입니다.</p></section>""")

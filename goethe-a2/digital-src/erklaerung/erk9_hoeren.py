@@ -8,10 +8,10 @@ HOEREN1 = {
   "items": [
     {"no": "1", "ans": "b",
      "stko": "브레멘으로 가는 승객은 무엇을 알아야 합니까?",
-     "basis": [["Reisende nach Bremen müssen sich nicht beeilen, denn ihr Anschlusszug wartet auf uns.", "브레멘으로 가시는 승객은 서두르실 필요가 없습니다. 갈아타실 기차가 저희를 기다립니다."]],
-     "why": "갈아탈 기차(Anschlusszug)가 기다리므로 서두르지 않아도 됩니다. 곧 갈아탈 시간이 충분합니다. sich nicht beeilen müssen(서두를 필요가 없다)을 보기 b에서는 genug Zeit zum Umsteigen(갈아탈 시간이 충분하다)으로 바꿔 말했습니다.",
+     "basis": [["Reisende nach Bremen müssen sich nicht beeilen, denn ihr Anschlusszug wartet auf uns.", "브레멘으로 가시는 승객은 서두르실 필요가 없습니다. 갈아타실 기차가 이 열차를 기다립니다."]],
+     "why": "갈아탈 기차(Anschlusszug)가 기다리므로 서두르지 않아도 됩니다. 그러니까 갈아탈 시간이 충분합니다. sich nicht beeilen müssen(서두를 필요가 없다)을 보기 b에서는 genug Zeit zum Umsteigen(갈아탈 시간이 충분하다)으로 바꿔 말했습니다.",
      "wrong": {"a": "„Wir kommen heute nicht auf Gleis 8 an, sondern auf Gleis 11.“ 기차는 8번이 아니라 11번 선로에 도착합니다. nicht A, sondern B에서는 B가 맞는 정보입니다.",
-               "c": "„Unser Bordbistro ist ab jetzt leider geschlossen.“ 기차 안 식당은 지금부터 문을 닫았습니다. 더 이상 살 수 없습니다."}},
+               "c": "„Unser Bordbistro ist ab jetzt leider geschlossen.“ 기차 안 식당은 지금부터 문을 닫습니다. 더 이상 살 수 없습니다."}},
     {"no": "2", "ans": "b",
      "stko": "미용실은 왜 전화합니까?",
      "basis": [["Ihr Termin am Donnerstag um 16 Uhr muss leider ausfallen, denn Ihre Friseurin ist krank.", "목요일 16시 예약은 아쉽게도 취소해야 합니다. 담당 미용사가 아프기 때문입니다."]],
@@ -83,7 +83,7 @@ HOEREN3 = {
     {"no": "12", "ans": "c",
      "stko": "남자는 무엇을 삽니까?",
      "basis": [
-       ["Aber gegen die Sonne hätte ich noch eine Kappe. Die sitzt auch beim Radfahren fest.", "하지만 햇빛을 막는 모자라면 캡 모자가 있습니다. 자전거를 탈 때도 단단히 고정됩니다."],
+       ["Aber gegen die Sonne hätte ich noch eine Kappe. Die sitzt auch beim Radfahren fest.", "하지만 햇빛을 막는 모자라면 캡 모자가 있습니다. 자전거를 탈 때도 잘 벗겨지지 않습니다."],
        ["Prima, dann nehme ich die dunkelblaue Kappe.", "좋습니다, 그럼 남색 캡 모자로 하겠습니다."]],
      "why": "캡 모자는 자전거를 탈 때도 벗겨지지 않습니다. 남자는 남색 캡 모자를 삽니다.",
      "wrong": {"a": "Strohhut(밀짚모자): 가볍지만 자전거를 타면 바로 날아간다고 합니다(fliegt beim Radfahren sofort weg).",
@@ -131,8 +131,8 @@ HOEREN4 = {
      "why": "진행자가 ‘겨울에는 할 일이 많지 않지요?’라고 묻자 Doch, sogar mehr!(아니요, 오히려 더 많아요!)라고 답합니다. 부정 질문에 Doch로 답하면 반대라는 뜻입니다. 식물을 옮기고 물도 더 자주 줘야 하므로 Nein입니다."},
     {"no": "19", "ans": "Ja",
      "stko": "Albrecht 씨는 정기적으로 학생들에게 자기 일터를 보여 줍니다.",
-     "basis": [["Einmal im Monat führe ich Schulklassen durch das Tropenhaus.", "한 달에 한 번 저는 학교 학급을 데리고 열대 온실을 안내합니다."]],
-     "why": "einmal im Monat(한 달에 한 번)는 regelmäßig(정기적으로)와 같은 뜻입니다. Albrecht 씨는 주로 열대 온실에서 일하므로 열대 온실이 그녀의 일터(Arbeitsplatz)입니다. Schulklassen durch das Tropenhaus führen(학급을 데리고 온실을 안내하다)을 Schülern ihren Arbeitsplatz zeigen(학생들에게 일터를 보여 주다)으로 바꿔 말했습니다."},
+     "basis": [["Einmal im Monat führe ich Schulklassen durch das Tropenhaus.", "한 달에 한 번 학교 학급을 데리고 열대 온실을 안내합니다."]],
+     "why": "einmal im Monat(한 달에 한 번)는 regelmäßig(정기적으로)와 같은 뜻입니다. Albrecht 씨는 주로 열대 온실에서 일하므로 열대 온실이 Albrecht 씨의 일터(Arbeitsplatz)입니다. Schulklassen durch das Tropenhaus führen(학급을 데리고 온실을 안내하다)을 Schülern ihren Arbeitsplatz zeigen(학생들에게 일터를 보여 주다)으로 바꿔 말했습니다."},
     {"no": "20", "ans": "Nein",
      "stko": "Albrecht 씨는 집에 큰 정원이 있습니다.",
      "basis": [["Leider nicht. Ich wohne mitten in der Stadt und habe nur einen kleinen Balkon.", "아쉽게도 없습니다. 저는 도심에 살고 작은 발코니만 있습니다."]],
@@ -156,7 +156,7 @@ SCHREIBEN = {
      "model_ko": [
        "Jule에게,",
        "콘서트 표 두 장에 당첨됐어요. 같이 갈래요?\n콘서트는 토요일 20시에 시작해요.\n19시에 역에서 만날까요?",
-       "그럼 안녕히, Alex"],
+       "안부를 전해요, Alex"],
      "redemittel": [
        ["Ich habe zwei Karten für … gewonnen.", "…의 표 두 장에 당첨됐어요."],
        ["Kommst du mit? / Hast du Lust mitzukommen?", "같이 갈래요? / 같이 갈 마음 있어요?"],
@@ -180,7 +180,7 @@ SCHREIBEN = {
        "제목: Sofia가 아픕니다",
        "Seidel 선생님께,",
        "제 딸 Sofia가 감기에 걸려 열이 높습니다.\n의사 선생님이 금요일까지 집에 있어야 한다고 합니다.\n숙제를 이메일로 보내 주실 수 있습니까?",
-       "안녕히 계십시오.\nAlex Hartung 드림"],
+       "Alex Hartung 드림"],
      "redemittel": [
        ["Sehr geehrte Frau …, / Sehr geehrter Herr …,", "… 선생님께 (격식 있는 인사말)"],
        ["Meine Tochter / Mein Sohn ist krank / erkältet.", "제 딸/아들이 아픕니다/감기에 걸렸습니다."],
@@ -188,7 +188,7 @@ SCHREIBEN = {
        ["Sie kann bis Freitag nicht zur Schule kommen.", "금요일까지 학교에 갈 수 없습니다."],
        ["Der Arzt sagt, dass …", "의사 선생님이 …라고 합니다."],
        ["Können Sie mir bitte … schicken?", "…를 보내 주실 수 있습니까?"],
-       ["Mit freundlichen Grüßen", "안녕히 계십시오 (격식 있는 끝인사)"]]},
+       ["Mit freundlichen Grüßen", "격식 있는 메일의 끝인사"]]},
   ],
   "criteria": [
     ["Erfüllung", "Aufgabenerfüllung", "과제 수행(5점): 세 가지 내용을 모두 알맞게 썼는가(Sprachfunktion), du/Sie와 인사말이 받는 사람에게 맞는가(Register), 단어 수가 맞는가(Textumfang)."],
@@ -208,13 +208,13 @@ SPRECHEN = {
       "지난 일은 현재완료(Perfekt)로 말합니다: Ich bin in einer kleinen Stadt zur Schule gegangen.",
       "짝에게는 Sie를 쓰는 것이 안전합니다. 짧게 Und Sie? / Warum?으로 되물으면 대화가 자연스럽습니다."],
     "redemittel": [
-      ["Wann haben Sie Geburtstag?", "생일이 언제입니까?"],
+      ["Wann haben Sie Geburtstag?", "생일이 언제이십니까?"],
       ["Wie oft gehen Sie ins Kino?", "영화관에 얼마나 자주 가십니까?"],
       ["Wo sind Sie zur Schule gegangen?", "어디서 학교를 다니셨습니까?"],
       ["Was ziehen Sie am liebsten an?", "무엇을 가장 즐겨 입으십니까?"],
       ["Wohin reisen Sie gern?", "어디로 여행 가는 것을 좋아하십니까?"],
       ["Kochen Sie gern? Was kochen Sie oft?", "요리하는 것을 좋아하십니까? 무엇을 자주 요리하십니까?"],
-      ["Haben Sie ein Haustier?", "반려동물이 있습니까?"],
+      ["Haben Sie ein Haustier?", "반려동물이 있으십니까?"],
       ["Was machen Sie morgen?", "내일 무엇을 하십니까?"]]},
   "t2": {
     "task": "카드의 질문에 대해 약 2분 동안 혼자 이야기하고, 시험관의 질문 한두 개에 답합니다. A의 카드: „Wie lernen Sie Deutsch?“(Wann? Wo? Was ist schwer? Warum?). B의 카드: „Wo und wie kaufen Sie ein?“(Supermarkt? Markt? Internet? Wann?).",
@@ -227,10 +227,10 @@ SPRECHEN = {
     "redemittel": [
       ["Ich lerne seit … Deutsch.", "…부터 독일어를 배우고 있습니다."],
       ["Ich lerne in einer Sprachschule / zu Hause mit einer App.", "어학원에서 / 집에서 앱으로 배웁니다."],
-      ["Schwer finde ich …, weil …", "…가 어렵다고 생각합니다, 왜냐하면 …"],
-      ["Meistens kaufe ich im Supermarkt ein, weil …", "대개 슈퍼마켓에서 장을 봅니다, 왜냐하면 …"],
+      ["Schwer finde ich …, weil …", "… 때문에 …가 어렵다고 생각합니다."],
+      ["Meistens kaufe ich im Supermarkt ein, weil …", "… 때문에 대개 슈퍼마켓에서 장을 봅니다."],
       ["Kleidung bestelle ich oft im Internet.", "옷은 인터넷으로 자주 주문합니다."],
-      ["Am liebsten kaufe ich am Abend ein, denn …", "저녁에 장 보는 것을 가장 좋아합니다, 왜냐하면 …"],
+      ["Am liebsten kaufe ich am Abend ein, denn …", "저녁에 장 보는 것을 가장 좋아합니다. …이기 때문입니다."],
       ["Gestern habe ich … gekauft.", "어제 …를 샀습니다."]]},
   "t3": {
     "task": "아이들 학교에서 토요일에 크리스마스 시장이 열립니다. 짝과 함께 쿠키(Plätzchen)를 굽기로 했고, 약 2시간이 걸립니다. 12월 11일 금요일에 두 사람 모두 2시간 비는 때를 찾습니다.",
@@ -247,7 +247,7 @@ SPRECHEN = {
     "redemittel": [
       ["Wann hast du am Freitag Zeit?", "금요일에 언제 시간 있어요?"],
       ["Wie wäre es um …?", "…시는 어때요?"],
-      ["Am Nachmittag kann ich leider nicht, ich …", "오후에는 아쉽게도 안 돼요, 저는 …"],
+      ["Am Nachmittag kann ich leider nicht, ich …", "오후에는 아쉽지만 안 돼요. 저는 …"],
       ["Um halb vier hole ich meine Tochter vom Turnen ab.", "3시 반에 딸을 체조 수업에서 데려와요."],
       ["Aber am Abend habe ich Zeit.", "하지만 저녁에는 시간이 있어요."],
       ["Zwei Stunden – dann sind wir um … fertig.", "2시간이면 …시에 끝나요."],

@@ -14,7 +14,7 @@ HOEREN1 = {
                "b": "남쪽(Süd) 출구로도 나갈 수 있습니다. 북쪽과 남쪽이 함께 먼저 나와서 헷갈리기 쉽습니다."}},
     {"no": "2", "ans": "b",
      "stko": "Lehmann 씨는 언제부터 고양이를 다시 집에 데려갈 수 있습니까?",
-     "basis": [["Sie können sie heute ab 17 Uhr abholen, nicht schon um 15 Uhr wie geplant, denn sie schläft noch.", "고양이는 오늘 17시부터 데려가실 수 있습니다. 예정했던 15시가 아닙니다. 고양이가 아직 자고 있기 때문입니다."]],
+     "basis": [["Sie können sie heute ab 17 Uhr abholen, nicht schon um 15 Uhr wie geplant, denn sie schläft noch.", "고양이는 예정했던 15시가 아니라 오늘 17시부터 데려가실 수 있습니다. 아직 자고 있거든요."]],
      "why": "처음 계획은 15시였지만 고양이가 아직 자고 있어서 17시로 바뀌었습니다. 바뀐 시간이 정답입니다.",
      "wrong": {"a": "15시는 원래 계획한 시간입니다. nicht schon um 15 Uhr(15시가 아니라)라고 분명히 말합니다.",
                "c": "내일 아침(morgen früh)이라는 말은 없습니다. 오늘(heute) 데려갈 수 있습니다."}},
@@ -26,7 +26,7 @@ HOEREN1 = {
                "c": "방송에 밭(Feld)은 나오지만 신발(Schuhe)에 대한 말은 없습니다."}},
     {"no": "4", "ans": "b",
      "stko": "마드리드행 승객은 지금 무엇을 해야 합니까?",
-     "basis": [["Ihr Flug geht heute nicht von Gate B 14, sondern von Gate C 3.", "여러분의 비행기는 오늘 B 14 게이트가 아니라 C 3 게이트에서 출발합니다."],
+     "basis": [["Ihr Flug geht heute nicht von Gate B 14, sondern von Gate C 3.", "오늘 이 항공편은 B 14 게이트가 아니라 C 3 게이트에서 출발합니다."],
                ["Bitte gehen Sie sofort zum neuen Gate.", "지금 바로 새 게이트로 가십시오."]],
      "why": "게이트가 B 14에서 C 3으로 바뀌었습니다. sofort(바로)가 보기 b의 gleich와 같고, zum neuen Gate(새 게이트로)가 zu einem anderen Gate(다른 게이트로)와 같습니다.",
      "wrong": {"a": "B 14는 원래 게이트입니다. nicht von Gate B 14(B 14가 아니라)라고 말합니다.",
@@ -34,7 +34,7 @@ HOEREN1 = {
     {"no": "5", "ans": "b",
      "stko": "Niklas는 일곱 시에 어디에서 어머니를 기다립니까?",
      "basis": [["Ich gehe jetzt zu Moritz, der wohnt ja nur zwei Straßen weiter. Kannst du mich um sieben dort abholen?", "지금 Moritz네 집에 가요. Moritz는 두 골목 떨어진 곳에 살아요. 일곱 시에 거기로 데리러 와 줄 수 있어요?"]],
-     "why": "dort(거기)는 Moritz의 집입니다. Moritz가 그의 친구(Freund)라는 말은 직접 나오지 않으므로 추론해야 합니다. 주소(Lindenweg 4)도 Moritz의 주소입니다.",
+     "why": "dort(거기)는 Moritz의 집입니다. Moritz가 Niklas의 친구(Freund)라는 말은 직접 나오지 않으므로 추론해야 합니다. 주소(Lindenweg 4)도 Moritz의 주소입니다.",
      "wrong": {"a": "Niklas는 버스를 놓쳤고 다음 버스는 한 시간 뒤에 옵니다. 그래서 정류장에서 기다리지 않습니다.",
                "c": "Training(운동)은 이미 끝났습니다(nach dem Training). Niklas는 운동하는 곳에 남지 않고 Moritz네 집으로 갑니다."}},
   ]}
@@ -53,7 +53,7 @@ HOEREN2 = {
      "why": "jeden Tag Pizza essen würde(매일이라도 피자를 먹을 것이다)는 피자를 아주 좋아한다는 뜻입니다. am liebsten이라는 말 없이 다른 말로 표현했습니다.",
      "trap": "Leon 부분에는 다른 그림 음식이 나오지 않습니다. 뒤에 나오는 Käse(치즈)와 Frühstück(아침 식사)는 피자 이야기입니다."},
     {"no": "8", "ans": "h",
-     "basis": [["Pfannkuchen macht sie oft für die Kinder, aber selbst isst sie am liebsten ihren Apfelkuchen.", "팬케이크는 아이들을 위해 자주 만들지만, 자기는 자기가 만든 사과 케이크를 가장 좋아해요."]],
+     "basis": [["Pfannkuchen macht sie oft für die Kinder, aber selbst isst sie am liebsten ihren Apfelkuchen.", "팬케이크는 아이들한테 자주 해 주지만, 이모 자신은 직접 구운 사과 케이크를 가장 좋아해요."]],
      "why": "Rita 이모가 다른 사람(아이들)을 위해 만드는 것과 자기가 가장 좋아하는 것(selbst … am liebsten)을 구별하십시오. 마지막에 David가 „bitte keinen Apfelkuchen, sonst ist Tante Rita beleidigt“라고 말해서 한 번 더 확인할 수 있습니다.",
      "trap": "e(Pfannkuchen)는 Rita 이모가 아이들을 위해 만드는 음식입니다. 이모 자신이 가장 좋아하는 음식이 아닙니다."},
     {"no": "9", "ans": "i",
@@ -114,7 +114,7 @@ HOEREN4 = {
   "items": [
     {"no": "16", "ans": "Ja",
      "stko": "Bianchi 씨보다 먼저 그의 할아버지와 아버지가 이 가게를 운영했습니다.",
-     "basis": [["Mein Großvater ist vor sechzig Jahren aus Italien nach Würzburg gekommen und hat das Café eröffnet. Später hat mein Vater es übernommen, und seit fünf Jahren gehört es mir.", "제 할아버지가 60년 전에 이탈리아에서 뷔르츠부르크로 와서 카페를 열었습니다. 나중에 아버지가 물려받았고, 5년 전부터는 제 것입니다."]],
+     "basis": [["Mein Großvater ist vor sechzig Jahren aus Italien nach Würzburg gekommen und hat das Café eröffnet. Später hat mein Vater es übernommen, und seit fünf Jahren gehört es mir.", "제 할아버지가 60년 전에 이탈리아에서 뷔르츠부르크로 와서 카페를 열었습니다. 나중에 아버지가 물려받았고, 5년 전부터는 제 가게가 되었습니다."]],
      "why": "할아버지가 카페를 열었고 아버지가 물려받았습니다. 그래서 Bianchi 씨 전에 할아버지(문장의 Opa)와 아버지가 가게를 운영했습니다(das Geschäft geführt). 5년 전부터는 Bianchi 씨의 것입니다."},
     {"no": "17", "ans": "Nein",
      "stko": "아이스크림 카페는 겨울 내내 문을 닫습니다.",
@@ -149,7 +149,7 @@ SCHREIBEN = {
        "지난 일은 현재완료로 씁니다: Ich habe … geschüttet. haben이 두 번째 자리, 과거분사 geschüttet가 문장 끝에 옵니다.",
        "Anja에게는 du를 씁니다. dein Buch, dir처럼 du의 형태를 끝까지 맞추십시오. Sie와 섞어 쓰면 안 됩니다."],
      "model_ko": [
-       "Anja, 안녕하세요,",
+       "안녕하세요, Anja,",
        "정말 미안해요! 어제 빌려준 책에 커피를 쏟았어요. 지금 여러 페이지가 갈색이 됐어요. 주말에 새 책을 사 줄게요, 괜찮아요?",
        "안부를 전하며, Alex"],
      "redemittel": [
@@ -174,12 +174,12 @@ SCHREIBEN = {
      "model_ko": [
        "제목: 위층 집의 소음",
        "Wolff 님께,",
-       "제 위층 집에 사는 이웃이 매일 밤 두 시까지 큰 소리로 음악을 듣습니다. 벌써 3주째 이렇습니다. 그분과 이야기해 주실 수 있겠습니까?",
-       "안녕히 계십시오. Alex Winter 드림"],
+       "위층에 사는 이웃이 매일 밤 두 시까지 음악을 크게 틀어 놓습니다. 벌써 3주째 이렇습니다. 그분과 이야기해 주실 수 있겠습니까?",
+       "Alex Winter 드림"],
      "redemittel": [
        ["Sehr geehrte Frau Wolff,", "Wolff 님께(공식 인사)"],
        ["ich habe ein Problem mit meinem Nachbarn.", "이웃 때문에 문제가 있습니다."],
-       ["Er hört jede Nacht sehr laut Musik.", "그는 매일 밤 아주 큰 소리로 음악을 듣습니다."],
+       ["Er hört jede Nacht sehr laut Musik.", "그 이웃은 매일 밤 음악을 아주 크게 틀어 놓습니다."],
        ["Ich kann deshalb nicht schlafen.", "그래서 잠을 잘 수 없습니다."],
        ["Das geht schon seit … so.", "벌써 … 전부터 이렇습니다."],
        ["Könnten Sie bitte …?", "…해 주실 수 있겠습니까?"],
@@ -212,7 +212,7 @@ SPRECHEN = {
       ["Welche Spiele spielen Sie gern?", "어떤 게임을 즐겨 하십니까?"],
       ["Wie gefällt Ihnen Ihre Stadt?", "사시는 도시가 마음에 드십니까?"],
       ["Schreiben Sie manchmal Briefe?", "가끔 편지를 쓰십니까?"],
-      ["Und Sie?", "당신은요?"]]},
+      ["Und Sie?", "○○ 씨는요?"]]},
   "t2": {
     "task": "카드의 질문과 네 가지 단어를 보고 약 2분 동안 자기 이야기를 합니다. 그다음 시험관이 한두 가지를 더 묻습니다. 짝은 질문하지 않습니다.",
     "a": "„Was machen Sie in Ihrer Freizeit?“ 단어: Sport? Hobbys? Mit wem? Wie oft? 시험관 질문 예: Was haben Sie letzten Sonntag gemacht? Möchten Sie gern ein neues Hobby anfangen?",
@@ -232,7 +232,7 @@ SPRECHEN = {
       ["Ich war im … in …", "저는 …월에 …에 있었습니다."],
       ["Ich bin mit … gefahren.", "…와 함께 갔습니다."],
       ["Das Wetter war …, aber …", "날씨는 …했지만 …"],
-      ["Abends haben wir oft … gegessen, denn …", "저녁에는 자주 …를 먹었습니다. 왜냐하면 …"],
+      ["Abends haben wir oft … gegessen, denn …", "저녁에는 자주 …를 먹었습니다. …였거든요."],
       ["Am besten hat mir … gefallen.", "…가 가장 마음에 들었습니다."]]},
   "t3": {
     "task": "짝과 한집에 삽니다. 냉장고가 고장 나서 토요일(3월 13일)에 함께 새 냉장고를 사러 갑니다. 가는 시간과 고르는 시간을 합쳐 약 3시간이 걸립니다. 두 사람이 모두 3시간 동안 비는 시간을 찾고 마지막에 시각을 정합니다.",

@@ -13,7 +13,7 @@ HOEREN1 = {
         "why": "20 Prozent Rabatt(20퍼센트 할인)가 문장의 zahlt weniger als an anderen Tagen(다른 날보다 덜 낸다)입니다. 오늘은 ‘정원의 날(Gartentag)’입니다."},
        {"no": "2", "ans": "c",
         "stko": "주운 열쇠는 …",
-        "basis": [["Außerdem wurde an Kasse 3 ein Autoschlüssel mit einem blauen Anhänger gefunden. Der Besitzer kann ihn am Servicepunkt am Eingang abholen.", "그리고 3번 계산대에서 파란 열쇠고리가 달린 자동차 열쇠를 주웠습니다. 주인은 입구의 서비스 창구에서 찾아가실 수 있습니다."]],
+        "basis": [["Außerdem wurde an Kasse 3 ein Autoschlüssel mit einem blauen Anhänger gefunden. Der Besitzer kann ihn am Servicepunkt am Eingang abholen.", "그리고 3번 계산대에서 파란 열쇠고리가 달린 자동차 열쇠를 주웠습니다. 열쇠 주인께서는 입구의 서비스 창구에서 찾아가시면 됩니다."]],
         "why": "am Servicepunkt am Eingang abholen(입구의 서비스 창구에서 찾아가다)이 보기 c의 vorne beim Kundenservice abholen(앞쪽 고객 서비스 창구에서 찾아가다)입니다. Servicepunkt가 Kundenservice이고, am Eingang(입구에서)이 vorne(앞쪽에)입니다.",
         "wrong": {"a": "3번 계산대는 열쇠를 주운 곳입니다. 찾아가는 곳은 입구의 서비스 창구입니다.",
                   "b": "목재 재단 코너(Holzzuschnitt)는 오늘 수리 때문에 닫는다는 다른 안내에 나옵니다. 그곳에서 열쇠를 찾아간다는 말은 없습니다. abholen(찾아가다)이라는 낱말만 대본과 같습니다."}},
@@ -35,7 +35,7 @@ HOEREN1 = {
      "items": [
        {"no": "5", "ans": "R",
         "stko": "투표하는 데 투표 안내문이 꼭 필요하지는 않습니다.",
-        "basis": [["Welches Wahllokal für Sie zuständig ist, steht auf Ihrer Wahlbenachrichtigung. Wer diese verloren hat, kann trotzdem wählen – es reicht der Personalausweis oder der Reisepass.", "어느 투표소로 가야 하는지는 투표 안내문에 적혀 있습니다. 이것을 잃어버린 분도 투표할 수 있습니다. 신분증이나 여권이면 됩니다."]],
+        "basis": [["Welches Wahllokal für Sie zuständig ist, steht auf Ihrer Wahlbenachrichtigung. Wer diese verloren hat, kann trotzdem wählen – es reicht der Personalausweis oder der Reisepass.", "어느 투표소로 가야 하는지는 투표 안내문에 적혀 있습니다. 안내문을 잃어버린 분도 투표하실 수 있습니다. 신분증이나 여권이면 됩니다."]],
         "why": "diese는 앞 문장의 Wahlbenachrichtigung(투표 안내문)입니다. 잃어버려도 kann trotzdem wählen(그래도 투표할 수 있다)이고 신분증이나 여권이면 되므로, 안내문은 nicht unbedingt nötig(꼭 필요하지는 않다)입니다. Stimmabgabe는 ‘투표’입니다."},
        {"no": "6", "ans": "b",
         "stko": "우편 투표는 …",
@@ -117,7 +117,7 @@ HOEREN3 = {
   "items": [
     {"no": "16", "ans": "R",
      "stko": "Nadine의 가족은 덴마크에서 숙소에 돈을 쓰지 않아도 되었습니다.",
-     "basis": [["Die Anreise und die Verpflegung mussten wir natürlich selbst bezahlen, aber die Unterkunft war kostenlos.", "가는 비용과 먹는 것은 물론 우리가 내야 했지만, 숙소는 무료였어요."]],
+     "basis": [["Die Anreise und die Verpflegung mussten wir natürlich selbst bezahlen, aber die Unterkunft war kostenlos.", "교통비와 식비는 물론 우리가 냈지만, 숙소는 공짜였어요."]],
      "why": "die Unterkunft war kostenlos(숙소는 무료였다)가 문장의 nichts ausgeben(돈을 쓰지 않다)입니다. 가는 비용과 먹는 것은 냈지만, 문장이 묻는 것은 숙소(Unterkunft)뿐입니다."},
     {"no": "17", "ans": "R",
      "stko": "Nadine의 남편은 처음에 집 바꾸기를 미심쩍게 여겼습니다.",
@@ -142,7 +142,7 @@ HOEREN3 = {
      "why": "남편은 열두 문제 만에 네 개를 틀리고(vier Fehler) 그만두었습니다. 문장의 alle Testfragen fehlerfrei(모든 문제를 틀리지 않고)가 틀립니다. 모든 문제를 맞힌 사람은 Elena입니다."},
     {"no": "22", "ans": "F",
      "stko": "Elena는 스페인 여권을 가지고 있을 수 없습니다.",
-     "basis": [["Nein, zum Glück nicht. Seit einiger Zeit darf man beide behalten. Das war mir sehr wichtig, schon wegen meiner Familie.", "아니요, 다행히 아니에요. 얼마 전부터는 둘 다 가지고 있을 수 있어요. 그게 저한테는 아주 중요했어요. 가족을 생각해서라도요."]],
+     "basis": [["Nein, zum Glück nicht. Seit einiger Zeit darf man beide behalten. Das war mir sehr wichtig, schon wegen meiner Familie.", "아니요, 다행히 반납하지 않아도 돼요. 얼마 전부터는 둘 다 가지고 있을 수 있어요. 그게 저한테는 아주 중요했어요. 가족을 생각해서라도요."]],
      "why": "Nadine이 „Musst du den abgeben?“이라고 묻고, Elena는 Nein, zum Glück nicht(아니요, 다행히 아니에요)라고 답합니다. beide behalten(둘 다 가지고 있다)이므로 스페인 여권도 가지고 있을 수 있습니다. 문장의 nicht behalten(가지고 있을 수 없다)이 틀립니다."},
   ]}
 
@@ -153,12 +153,12 @@ HOEREN4 = {
   "items": [
     {"no": "23", "ans": "c",
      "stko": "담배 피우는 사람들은 지금도 이미 많은 곳에서 밀려나 있습니다.",
-     "basis": [["Ich verstehe den Gedanken dahinter, aber wir Raucher stehen ja heute schon vor jeder Tür im Regen. Im Restaurant dürfen wir nicht rauchen, am Bahnhof nur noch in einem gelb markierten Bereich, und selbst vor dem Kino schickt man uns auf die andere Straßenseite.", "그 뒤에 있는 생각은 이해하지만, 우리 담배 피우는 사람들은 지금도 벌써 문마다 그 앞에서 비를 맞고 서 있어요. 식당에서는 피우면 안 되고, 역에서는 노랗게 표시한 구역에서만 되고, 영화관 앞에서조차 길 건너편으로 가라고 해요."]],
-     "why": "vor jeder Tür im Regen stehen(문마다 그 앞에서 비를 맞고 서 있다)은 안에 들어가지 못한다는 뜻으로, 문장의 ausgeschlossen werden(밀려나다)입니다. 식당, 역, 영화관이 an vielen Orten(많은 곳에서)입니다.",
+     "basis": [["Ich verstehe den Gedanken dahinter, aber wir Raucher stehen ja heute schon vor jeder Tür im Regen. Im Restaurant dürfen wir nicht rauchen, am Bahnhof nur noch in einem gelb markierten Bereich, und selbst vor dem Kino schickt man uns auf die andere Straßenseite.", "왜 그러는지는 이해하지만, 우리 흡연자들은 지금도 이미 어디서나 문밖에서 비를 맞으며 서 있어요. 식당에서는 피우면 안 되고, 역에서는 노랗게 표시한 구역에서만 되고, 영화관 앞에서조차 길 건너편으로 가라고 해요."]],
+     "why": "vor jeder Tür im Regen stehen(어디서나 문밖에서 비를 맞고 서 있다)은 안에 들어가지 못한다는 뜻으로, 문장의 ausgeschlossen werden(밀려나다)입니다. 식당, 역, 영화관이 an vielen Orten(많은 곳에서)입니다.",
      "trap": "진행자도 처음에 실내에서는 거의 어디서나 담배가 금지되어 있다고 말합니다. 하지만 그것은 규칙을 소개하는 말입니다. 담배 피우는 사람이 밀려나 있다고 말하는 사람은 Brenner입니다."},
     {"no": "24", "ans": "a",
      "stko": "쓰레기 줍기 행사에서는 담배꽁초보다 자주 나오는 쓰레기가 없습니다.",
-     "basis": [["Bei Aufräumaktionen in Parks und an Flussufern sammeln Helfer regelmäßig nichts so häufig ein wie Zigarettenreste – noch vor Plastikverpackungen.", "공원과 강가에서 하는 치우기 행사에서 돕는 사람들이 늘 가장 자주 줍는 것이 담배꽁초입니다. 플라스틱 포장재보다도 많습니다."]],
+     "basis": [["Bei Aufräumaktionen in Parks und an Flussufern sammeln Helfer regelmäßig nichts so häufig ein wie Zigarettenreste – noch vor Plastikverpackungen.", "공원과 강가 청소 행사에서 자원봉사자들이 가장 많이 줍는 쓰레기는 늘 담배꽁초입니다. 플라스틱 포장재보다도 많습니다."]],
      "why": "nichts so häufig … wie Zigarettenreste(담배꽁초만큼 자주 줍는 것이 없다)가 문장의 keinen Abfall öfter als Zigarettenkippen(담배꽁초보다 자주 나오는 쓰레기가 없다)입니다. Aufräumaktionen이 Sammelaktionen(줍기 행사)이고, Zigarettenreste와 Zigarettenkippen은 둘 다 ‘담배꽁초’입니다.",
      "trap": "Brenner가 바로 „Das ärgert mich auch.“이라고 받고 자기 가게의 재떨이 이야기를 합니다. 하지만 꽁초가 가장 많다는 사실을 말한 사람은 진행자입니다. 이 내용은 25번의 내용(Wolf)보다 뒤에 나옵니다."},
     {"no": "25", "ans": "b",
@@ -168,7 +168,7 @@ HOEREN4 = {
      "why": "auf der Parkbank(공원 벤치에서)가 문장의 im Freien(야외에서)이고, atmen Sie die Schadstoffe genauso ein(해로운 물질을 똑같이 들이마신다)과 gefährlich(위험한)가 schaden(해롭다)입니다.",
      "trap": "진행자는 바로 앞에서 반대로 묻습니다. 바깥에서는 연기가 금방 흩어지지 않느냐는 질문입니다. 문장과 같은 말을 하는 사람은 그 질문에 답하는 Wolf입니다."},
     {"no": "26", "ans": "c",
-     "stko": "금지해도 단속하기는 거의 어려울 것입니다.",
+     "stko": "금지해도 단속은 거의 할 수 없을 것입니다.",
      "basis": [["Außerdem: Wer soll das kontrollieren? Die Stadt hat für den gesamten Park gerade zwei Mitarbeiter vom Ordnungsamt, und die Polizei hat Wichtigeres zu tun, als Raucher auf Parkbänken zu suchen.", "게다가 그걸 누가 단속하겠어요? 시에는 공원 전체에 질서 단속 직원이 딱 두 명 있고, 경찰은 공원 벤치에서 담배 피우는 사람을 찾는 것보다 더 중요한 일이 있어요."]],
      "why": "Wer soll das kontrollieren?(그걸 누가 단속하겠는가)은 정말 묻는 말이 아니라 ‘아무도 단속할 수 없다’는 뜻입니다. kontrollieren이 문장의 überwachen(감시하다, 단속하다)이고, ließe sich kaum überwachen은 ‘거의 단속할 수 없을 것이다’입니다.",
      "trap": ""},
@@ -184,13 +184,13 @@ HOEREN4 = {
      "trap": "Brenner가 바로 이어서 그런 규칙은 종이 위에서만 통한다고 말합니다. 하지만 프랑스에 벌금이 있다는 사실을 소개한 사람은 진행자입니다."},
     {"no": "29", "ans": "b",
      "stko": "담배 피울 기회가 줄면 끊는 데 도움이 됩니다.",
-     "basis": [["Je weniger Orte es gibt, an denen man rauchen darf, desto öfter fällt die eine oder andere Zigarette einfach weg.", "담배를 피워도 되는 곳이 적을수록 담배 한두 개비가 그냥 빠지는 일이 더 잦아져요."],
+     "basis": [["Je weniger Orte es gibt, an denen man rauchen darf, desto öfter fällt die eine oder andere Zigarette einfach weg.", "담배를 피울 수 있는 곳이 적을수록 한두 개비쯤은 그냥 안 피우고 넘어가는 일이 많아져요."],
                ["Das hilft vielen Patienten mehr als jedes Medikament.", "그것이 많은 환자에게 어떤 약보다 더 도움이 돼요."]],
      "why": "Je weniger Orte …, desto öfter …(곳이 적을수록 더 자주)에서 weniger Orte(더 적은 곳)가 문장의 Weniger Gelegenheiten(더 적은 기회)입니다. Wolf는 담배를 끊기가 얼마나 어려운지 날마다 본다고 하고, 이것이 환자들에게 도움이 된다고(hilft) 합니다.",
      "trap": ""},
     {"no": "30", "ans": "c",
      "stko": "금지하는 대신 담배 피우는 사람을 위한 구역을 따로 두어야 합니다.",
-     "basis": [["Man könnte im Park feste Raucherecken einrichten, mit Bänken und großen Aschenbechern, weit weg von den Spielplätzen.", "공원에 정해진 흡연 구역을 만들 수 있어요. 벤치와 큰 재떨이를 두고, 놀이터에서 멀리 떨어진 곳에요."],
+     "basis": [["Man könnte im Park feste Raucherecken einrichten, mit Bänken und großen Aschenbechern, weit weg von den Spielplätzen.", "공원에 흡연 구역을 따로 만들면 어떨까요? 놀이터에서 멀리 떨어진 곳에 벤치와 큰 재떨이를 두고요."],
                ["Das wäre ehrlicher als ein Verbot, an das sich doch keiner hält.", "그게 아무도 지키지 않는 금지보다 솔직한 방법일 거예요."]],
      "why": "feste Raucherecken(정해진 흡연 구역)이 문장의 besondere Bereiche für Raucher(담배 피우는 사람을 위한 구역)이고, ehrlicher als ein Verbot(금지보다 솔직한)가 Statt eines Verbots(금지하는 대신)입니다.",
      "trap": "Wolf도 Raucherecke라는 말을 하지만 반대하는 뜻입니다: „Eine Raucherecke ändert nichts daran, dass Rauchen in der Öffentlichkeit weiterhin als etwas ganz Normales gilt.“"},
@@ -214,7 +214,7 @@ SCHREIBEN = {
        "제목: 저 스키 탈 수 있어요!",
        "Sophie에게,",
        "지난주에 Allgäu에 가서 처음으로 스키를 신어 봤어요! 매일 오전에 작은 그룹으로 세 시간씩 강습을 받았어요. 첫날에는 스무 번쯤 넘어졌지만, 그 주가 끝날 때는 벌써 파란색 슬로프(초급 코스)를 탈 수 있었어요.",
-       "스키를 해 본 이유는 동료들이 해마다 함께 스키를 타는데, 저도 이제는 같이 가고 싶었기 때문이에요.",
+       "스키를 배운 이유는 동료들이 해마다 함께 스키를 타러 가는데, 저도 이제는 같이 가고 싶었기 때문이에요.",
        "2월에 저와 하루 산에 갈 마음 있어요? 그러면 제대로 멈추는 법을 저한테 가르쳐 줄 수 있어요!",
        "Ahmet가"],
      "redemittel": [
@@ -241,7 +241,7 @@ SCHREIBEN = {
        "80단어보다 훨씬 짧으면 감점됩니다. 반응, 의견, 이유와 예, 마무리의 네 부분을 쓰면 80단어가 됩니다."],
      "model_ko": [
        "Jürgen은 좋은 질문을 했어요. 저는 기부가 중요하다고 생각해요. 도움이 없으면 많은 사람이 먹을 것이 모자라거나 학교에 가지 못할 테니까요. 하지만 누구에게 기부하는지 꼼꼼히 확인해야 해요. 돈을 어디에 쓰는지 보여 주는, 기부 인증 표시가 있는 단체들이 있어요.",
-       "하지만 Jürgen의 아내도 이해해요. 슈퍼마켓 앞에서 누군가를 직접 도우면 돈이 전달되는 것을 바로 볼 수 있어요.",
+       "그런데 Jürgen 아내의 마음도 이해가 돼요. 슈퍼마켓 앞에서 누군가를 직접 도우면 돈이 전달되는 것을 바로 볼 수 있어요.",
        "저는 두 가지를 다 해요. 한 단체를 꾸준히 후원하고, 가끔 노숙인에게 커피를 사 줘요."],
      "redemittel": [
        ["… stellt eine gute Frage.", "…는 좋은 질문을 했어요."],
@@ -266,7 +266,7 @@ SCHREIBEN = {
      "model_ko": [
        "Wagner 씨께,",
        "저 때문에 천장에 물 얼룩이 생겨서 정말 죄송합니다. 어제 제 세탁기의 호스가 망가져서 물이 바닥 밑으로 흘러 들어갔습니다. 피해는 제 보험에서 보상합니다. 내일 페인트공과 함께 댁에 들러도 되겠습니까?",
-       "안녕히 계십시오. Clara Hoffmann 드림"],
+       "Clara Hoffmann 드림"],
      "redemittel": [
        ["Sehr geehrter Herr …,", "격식 있는 메일의 호칭(남성)"],
        ["Es tut mir sehr leid, dass Sie meinetwegen … haben.", "저 때문에 …이 생겨서 정말 죄송합니다."],
@@ -293,8 +293,8 @@ SPRECHEN = {
     "muster": "모범 대화에서는 일주일 뒤 토요일에 A의 남자 형제네 마당에서 파티를 하기로 합니다. B의 집은 사람이 많이 오기에 좁기 때문입니다. 비가 올 때를 생각해 청소년 센터의 방을 예약해 두자고 B가 제안합니다. Mira의 가족, 대학 친구들, 예전 독일어 강좌 사람들을 초대하고, 손님 초대는 A가 맡습니다. 음식은 각자 하나씩 가져오고 B가 음료와 큰 케이크를 준비합니다. 선물은 돈을 모아 리스본행 비행기 상품권을 주기로 합니다. 마지막에 A가 정한 내용을 한 번에 정리합니다.",
     "redemittel": [
       ["Ich finde, am Samstag in einer Woche, dann haben alle Zeit.", "일주일 뒤 토요일이 좋겠어요. 그때는 모두 시간이 있어요."],
-      ["In meiner Wohnung ist es für viele Leute zu eng.", "제 집은 사람이 많이 오기에는 너무 좁아요."],
-      ["Ich schlage vor, dass wir zur Sicherheit den Raum im Jugendzentrum reservieren.", "혹시 모르니 청소년 센터의 방을 예약해 두자고 제안해요."],
+      ["In meiner Wohnung ist es für viele Leute zu eng.", "우리 집은 사람이 많이 오기에는 너무 좁아요."],
+      ["Ich schlage vor, dass wir zur Sicherheit den Raum im Jugendzentrum reservieren.", "혹시 모르니 청소년 센터 방을 예약해 두자고 제안할게요."],
       ["Wie wäre es, wenn jeder etwas mitbringt?", "각자 하나씩 가져오면 어때요?"],
       ["Ich kümmere mich um die Getränke und einen großen Kuchen.", "음료와 큰 케이크는 제가 맡을게요."],
       ["Dann sammeln wir Geld und schenken ihr einen Gutschein für den Flug.", "그럼 돈을 모아서 비행기 상품권을 선물해요."],
@@ -310,8 +310,8 @@ SPRECHEN = {
       {"title": "Brauchen wir noch Fernsehen?", "ko": "우리에게 아직 텔레비전 방송이 필요한가?",
        "ideas": [
          ["Als Kind habe ich jeden Abend mit meiner Familie ferngesehen. Heute habe ich keinen Fernseher mehr und sehe Serien und Nachrichten auf dem Laptop oder auf dem Handy.", "어릴 때 저는 매일 저녁 가족과 함께 텔레비전을 보았습니다. 지금은 텔레비전이 없고, 드라마와 뉴스를 노트북이나 휴대 전화로 봅니다."],
-         ["In Korea sehen ältere Menschen noch viel fern, zum Beispiel Nachrichten und Serien am Abend. Junge Leute benutzen lieber Streamingdienste und Videoplattformen. Manche haben zu Hause gar keinen Fernseher mehr.", "한국에서는 나이 든 사람들이 아직 텔레비전을 많이 봅니다. 저녁의 뉴스와 드라마가 그 예입니다. 젊은 사람들은 스트리밍 서비스와 동영상 플랫폼을 더 즐겨 씁니다. 집에 텔레비전이 아예 없는 사람도 있습니다."],
-         ["Ein Vorteil des Fernsehens ist, dass man zusammen schauen kann, zum Beispiel ein Fußballspiel. Ein Nachteil ist, dass man nicht selbst bestimmt, wann eine Sendung kommt. Ich finde, wir brauchen das Fernsehen nicht mehr unbedingt, aber für Nachrichten und Sport ist es immer noch gut.", "텔레비전 방송의 장점은 함께 볼 수 있다는 것입니다. 축구 경기가 그 예입니다. 단점은 방송이 언제 나오는지를 스스로 정하지 못한다는 것입니다. 저는 텔레비전 방송이 이제 꼭 필요하지는 않지만, 뉴스와 스포츠에는 여전히 좋다고 생각합니다."]]}]},
+         ["In Korea sehen ältere Menschen noch viel fern, zum Beispiel Nachrichten und Serien am Abend. Junge Leute benutzen lieber Streamingdienste und Videoplattformen. Manche haben zu Hause gar keinen Fernseher mehr.", "한국에서는 나이 든 사람들이 아직 텔레비전을 많이 봅니다. 예를 들면 저녁에 뉴스와 드라마를 봅니다. 젊은 사람들은 스트리밍 서비스와 동영상 플랫폼을 더 즐겨 씁니다. 집에 텔레비전이 아예 없는 사람도 있습니다."],
+         ["Ein Vorteil des Fernsehens ist, dass man zusammen schauen kann, zum Beispiel ein Fußballspiel. Ein Nachteil ist, dass man nicht selbst bestimmt, wann eine Sendung kommt. Ich finde, wir brauchen das Fernsehen nicht mehr unbedingt, aber für Nachrichten und Sport ist es immer noch gut.", "텔레비전 방송의 장점은 축구 경기처럼 함께 볼 수 있다는 것입니다. 단점은 방송이 언제 나오는지를 스스로 정하지 못한다는 것입니다. 저는 텔레비전 방송이 이제 꼭 필요하지는 않지만, 뉴스와 스포츠에는 여전히 좋다고 생각합니다."]]}]},
   "t3": {
     "muster": "모범 문답에서 B는 감사 인사를 하고, 마음에 든 점(불안했던 것을 솔직하게 이야기한 것)과 흥미로웠던 점(발표자의 나라에서 상황이 바뀌고 있다는 것)을 말합니다. 그다음 발표 내용에 이어지는 질문을 합니다. 외롭다고 느꼈을 때 무엇을 했느냐는 질문입니다. A는 자기가 한 일 두 가지를 들어 답합니다. 시험관의 질문 „Würden Sie auch allein in ein Land reisen, dessen Sprache Sie nicht sprechen?“에는 Ja라고 답한 뒤 방법(낱말 몇 개와 번역 앱)을 덧붙입니다.",
     "fragen": [

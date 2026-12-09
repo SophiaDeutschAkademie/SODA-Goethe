@@ -9,11 +9,11 @@ HOEREN1 = {
      "items": [
        {"no": "1", "ans": "R",
         "stko": "쉬는 시간은 계획보다 짧습니다.",
-        "basis": [["Dort machen wir eine Pause von dreißig Minuten – nicht wie angekündigt von einer Stunde, weil wir wegen des Staus schon etwas spät dran sind.", "거기서 30분 동안 쉽니다. 예고한 한 시간이 아닙니다. 교통 체증 때문에 벌써 조금 늦었기 때문입니다."]],
+        "basis": [["Dort machen wir eine Pause von dreißig Minuten – nicht wie angekündigt von einer Stunde, weil wir wegen des Staus schon etwas spät dran sind.", "거기서 예고한 한 시간이 아니라 30분 동안 쉽니다. 교통 체증 때문에 이미 조금 늦었기 때문입니다."]],
         "why": "dreißig Minuten – nicht wie angekündigt von einer Stunde(30분, 예고한 한 시간이 아님)이므로 쉬는 시간이 계획보다 짧습니다."},
        {"no": "2", "ans": "b",
         "stko": "승객들은 …",
-        "basis": [["Die Toiletten in der Raststätte kosten einen Euro, dafür bekommen Sie aber einen Gutschein für den Shop.", "휴게소 화장실은 1유로입니다. 그 대신 매점에서 쓸 수 있는 상품권을 받습니다."]],
+        "basis": [["Die Toiletten in der Raststätte kosten einen Euro, dafür bekommen Sie aber einen Gutschein für den Shop.", "휴게소 화장실은 1유로를 내야 하지만, 그 대신 매점에서 쓸 수 있는 상품권을 받습니다."]],
         "why": "화장실에 1유로를 내면 그 대신 매점 상품권(Gutschein für den Shop)을 받습니다. 그러니 화장실에 낸 돈을 가게에서 다시 쓸 수 있습니다. 보기 b의 das Toilettengeld im Laden wieder ausgeben(화장실 요금을 가게에서 다시 쓰다)과 같습니다.",
         "wrong": {"a": "„Wertsachen nehmen Sie bitte trotzdem mit“ 버스를 잠가도(abgeschlossen) 귀중품은 가지고 내리라고 합니다.",
                   "c": "12시 15분(Viertel nach zwölf)은 맞지만 모이는 곳은 매점이 아니라 버스입니다: „wieder am Bus“."}},
@@ -22,7 +22,7 @@ HOEREN1 = {
      "items": [
        {"no": "3", "ans": "R",
         "stko": "Lisa는 아이를 자기 집에서 돌봐야 합니다.",
-        "basis": [["Wir würden ihn dir um sieben bringen, dann musst du nicht zu uns kommen.", "7시에 Emil을 그쪽으로 데려다줄게요. 그러면 우리 집에 오지 않아도 돼요."]],
+        "basis": [["Wir würden ihn dir um sieben bringen, dann musst du nicht zu uns kommen.", "Emil은 7시에 우리가 데려다줄게요. 그러면 우리 집까지 오지 않아도 돼요."]],
         "why": "ihn dir … bringen(그 아이를 Lisa에게 데려다주다)이고, Lisa가 Nina의 집에 가지 않아도 됩니다. 아이를 Lisa의 집에서 돌본다는 뜻이므로 문장과 같습니다."},
        {"no": "4", "ans": "a",
         "stko": "Lisa는 … 해야 합니다.",
@@ -48,7 +48,7 @@ HOEREN1 = {
      "items": [
        {"no": "7", "ans": "F",
         "stko": "강연 „Wandern mit Kindern“은 계획대로 3번 전시장에서 열립니다.",
-        "basis": [["beginnt nicht um 14 Uhr in Halle 3, sondern schon um 13 Uhr auf der Bühne in Halle 5", "14시에 3번 전시장이 아니라 13시에 벌써 5번 전시장의 무대에서 시작합니다."]],
+        "basis": [["beginnt nicht um 14 Uhr in Halle 3, sondern schon um 13 Uhr auf der Bühne in Halle 5", "14시에 3번 전시장이 아니라, 한 시간 이른 13시에 5번 전시장 무대에서 시작합니다."]],
         "why": "nicht … in Halle 3, sondern … in Halle 5(3번 전시장이 아니라 5번 전시장)이므로 장소가 바뀌었습니다. 시각도 한 시간 일러졌습니다. 문장의 wie geplant(계획대로)가 틀립니다."},
        {"no": "8", "ans": "b",
         "stko": "경품 행사의 당첨자는 …",
@@ -128,7 +128,7 @@ HOEREN3 = {
      "why": "streichen은 여기서 ‘취소하다’입니다. 스페인 휴가는 취소했고(gestrichen), 그 대신 발트해에 갈지도 모릅니다. 문장의 wie geplant(계획대로)가 틀립니다."},
     {"no": "19", "ans": "R",
      "stko": "Ella의 발명은 여행 중에 본 것에서 시작되었습니다.",
-     "basis": [["Auf die Idee kam sie, weil wir im Urlaub am Strand so viel Plastik gefunden haben", "그 생각은 우리가 휴가 때 바닷가에서 플라스틱을 너무 많이 발견해서 하게 됐어요."]],
+     "basis": [["Auf die Idee kam sie, weil wir im Urlaub am Strand so viel Plastik gefunden haben", "휴가 때 바닷가에서 플라스틱을 너무 많이 봐서 그런 생각을 하게 됐어요."]],
      "why": "Auf die Idee kam sie, weil wir im Urlaub …(휴가 때 … 때문에 그 생각을 했다)가 문장과 같습니다. 바닷가에서 플라스틱을 많이 발견한 것이 Beobachtung(관찰, 본 것)이고, Urlaub가 Reise입니다. 덴마크인지 네덜란드인지를 고쳐 말하는 부분은 답과 관계가 없습니다."},
     {"no": "20", "ans": "F",
      "stko": "Ben은 딸이 필터를 만드는 일을 도왔습니다.",
@@ -140,7 +140,7 @@ HOEREN3 = {
      "why": "Wenn sie dort auch gewinnt(거기서도 우승하면)는 조건입니다. 4월의 주 대회(Landeswettbewerb)에서 우승해야 전국 결선에 갈 수 있으므로 아직 자격을 얻지 못했습니다. 문장의 schon(벌써)이 틀립니다."},
     {"no": "22", "ans": "R",
      "stko": "Ella의 상금은 자기 발명을 개선하는 데 쓰일 것입니다.",
-     "basis": [["Das Geld will sie in neue Teile für ihren Filter stecken.", "그 돈은 필터에 쓸 새 부품에 들이려고 해요."]],
+     "basis": [["Das Geld will sie in neue Teile für ihren Filter stecken.", "그 돈으로 필터에 쓸 새 부품을 사려고 해요."]],
      "why": "Geld in etwas stecken은 ‘~에 돈을 들이다’입니다. 상금을 필터의 새 부품에 쓰려고 하므로 문장의 in die Verbesserung ihrer Erfindung fließen(자기 발명을 개선하는 데 쓰이다)과 같습니다. 상금이 200유로인지 150유로인지를 고쳐 말하는 부분은 답과 관계가 없습니다."},
   ]}
 
@@ -162,8 +162,8 @@ HOEREN4 = {
      "trap": ""},
     {"no": "25", "ans": "a",
      "stko": "비판하는 사람들에 따르면 동물원 동물의 작은 일부만이 멸종 위기 종에 속합니다.",
-     "basis": [["Kritiker rechnen allerdings vor, dass lediglich ein Bruchteil der Tiere in Zoos zu Arten gehört, die wirklich vom Aussterben bedroht sind.", "하지만 비판하는 사람들은 동물원의 동물 가운데 아주 적은 일부만이 실제로 멸종 위기에 있는 종에 속한다고 계산해 보입니다."]],
-     "why": "lediglich ein Bruchteil(아주 적은 일부만)이 문장의 nur ein kleiner Teil(작은 일부만)입니다. 문장의 Laut Kritikern(비판하는 사람들에 따르면)은 Kritiker rechnen … vor(비판하는 사람들이 계산해 보인다)입니다. 비판하는 사람들의 계산을 소개한 사람은 진행자입니다.",
+     "basis": [["Kritiker rechnen allerdings vor, dass lediglich ein Bruchteil der Tiere in Zoos zu Arten gehört, die wirklich vom Aussterben bedroht sind.", "하지만 비판하는 사람들은 동물원의 동물 가운데 아주 적은 일부만이 실제로 멸종 위기에 있는 종에 속한다는 계산을 내놓습니다."]],
+     "why": "lediglich ein Bruchteil(아주 적은 일부만)이 문장의 nur ein kleiner Teil(작은 일부만)입니다. 문장의 Laut Kritikern(비판하는 사람들에 따르면)은 Kritiker rechnen … vor(비판하는 사람들이 계산해서 보여 준다)입니다. 비판하는 사람들의 계산을 소개한 사람은 진행자입니다.",
      "trap": "Seidel이 바로 뒤에 „Genau so ist es.“라고 동의하고 돈 이야기로 넘어갑니다. 그 내용을 말한 사람은 진행자입니다."},
     {"no": "26", "ans": "c",
      "stko": "비싼 새 건물 대신 야생에서의 동물 보호에 돈을 대는 편이 낫습니다.",
@@ -187,7 +187,7 @@ HOEREN4 = {
      "trap": "Möller는 „Das stimmt“라고 동의하고, 동물원마다 스스로 정할 일이라고 덧붙일 뿐입니다."},
     {"no": "30", "ans": "b",
      "stko": "동물원은 달라져야만 미래가 있습니다.",
-     "basis": [["Weniger Arten, aber mehr Platz für jede einzelne. Und Tiere, die wir auch wirklich schützen können. Ein Zoo wie vor fünfzig Jahren, mit kleinen Käfigen und möglichst vielen Arten, hat keine Zukunft – und das ist auch gut so.", "종의 수는 줄이고, 종마다 공간은 더 넓게요. 그리고 우리가 실제로 보호할 수 있는 동물들이요. 작은 우리에 될 수 있는 대로 많은 종을 넣는 50년 전 같은 동물원에는 미래가 없어요. 그리고 그게 옳아요."]],
+     "basis": [["Weniger Arten, aber mehr Platz für jede einzelne. Und Tiere, die wir auch wirklich schützen können. Ein Zoo wie vor fünfzig Jahren, mit kleinen Käfigen und möglichst vielen Arten, hat keine Zukunft – und das ist auch gut so.", "종의 수는 줄이고, 종마다 공간은 더 넓게요. 그리고 우리가 실제로 보호할 수 있는 동물들이요. 작은 우리에 될 수 있는 대로 많은 종을 넣는 50년 전 같은 동물원에는 미래가 없어요. 그리고 그건 잘된 일이에요."]],
      "why": "Ein Zoo wie vor fünfzig Jahren … hat keine Zukunft(50년 전 같은 동물원에는 미래가 없다)는 달라져야 미래가 있다는 뜻입니다. 종은 줄이고 공간은 넓히는 것이 그 변화입니다.",
      "trap": "동물원을 비판하는 사람은 Seidel이므로 c를 고르기 쉽습니다. 하지만 동물원의 미래를 묻는 진행자의 질문에 답한 사람은 동물원장 Möller입니다."},
   ]}
@@ -211,7 +211,7 @@ SCHREIBEN = {
        "Marco에게,",
        "금요일에 팀 사람들과 회사 야유회에 다녀왔어요. 배를 타고 보덴호를 건넜고, 그다음에 클라이밍 공원에서 팀 훈련을 했어요. 저녁에는 다 같이 고기를 구워 먹었어요.",
        "그런 야유회가 우리에게 중요한 이유는 사무실에서는 서로 이야기할 시간이 거의 없기 때문이에요. 저는 IT 부서의 동료 두 명을 처음으로 제대로 알게 됐어요.",
-       "토요일에 시간 있어요? 같이 아침을 먹을 수 있어요. 그때 더 이야기해 줄게요.",
+       "토요일에 시간 있어요? 같이 아침 먹어요. 그때 더 이야기해 줄게요.",
        "Elena가"],
      "redemittel": [
        ["Am Freitag war ich mit meinem Team auf Betriebsausflug.", "금요일에 팀 사람들과 회사 야유회에 다녀왔어요."],
@@ -220,7 +220,7 @@ SCHREIBEN = {
        ["So ein Ausflug ist für uns wichtig, weil …", "그런 야유회가 우리에게 중요한 이유는 … 때문이에요."],
        ["Ich habe … zum ersten Mal richtig kennengelernt.", "…을 처음으로 제대로 알게 됐어요."],
        ["Hast du am Samstag Zeit?", "토요일에 시간 있어요?"],
-       ["Wir könnten zusammen frühstücken.", "같이 아침을 먹을 수 있어요."]]},
+       ["Wir könnten zusammen frühstücken.", "같이 아침을 먹으면 어때요?"]]},
     {"title": "의견 글: „Pünktlichkeit – wie wichtig ist sie heute noch?“",
      "situation": "라디오에서 ‘시간 지키기, 오늘날에도 얼마나 중요한가?’라는 주제의 방송을 들었고, 방송의 온라인 방명록에서 Holger의 글을 읽었습니다. 이 주제에 대한 내 의견을 씁니다. 호칭과 끝인사는 필요 없습니다. Holger는 동료들이 회의에 늘 늦는 것이 무례하다고 생각하고, 동료들은 요즘은 그게 보통이라고 말합니다. 내가 어느 쪽인지, 이유와 예를 써야 합니다.",
      "post_ko": "우리 사무실에서는 동료의 절반이 회의 때마다 5분이나 10분씩 늦게 와요. 제시간에 온 사람은 방에 혼자 앉아서 기다려요. 동료들은 요즘은 그게 보통이고 짧게 메시지를 보내면 된다고 말해요. 저는 그게 무례하다고 생각해요.",
@@ -241,7 +241,7 @@ SCHREIBEN = {
        "저라면 Holger에게 다음 회의에서 그 문제를 터놓고 이야기해 보라고 권하겠어요."],
      "redemittel": [
        ["… spricht ein Thema an, das ich gut kenne.", "…는 제가 잘 아는 주제를 이야기하고 있어요."],
-       ["Ich finde Pünktlichkeit sehr wichtig, weil …", "저는 시간을 지키는 것이 아주 중요하다고 생각해요. 왜냐하면 …"],
+       ["Ich finde Pünktlichkeit sehr wichtig, weil …", "… 때문에 저는 시간을 지키는 것이 아주 중요하다고 생각해요."],
        ["Natürlich kann jeder einmal …", "물론 누구나 한 번쯤 …할 수 있어요."],
        ["Dann ist … in Ordnung.", "그럴 때는 …이 괜찮아요."],
        ["Aber wer immer zu spät kommt, ist unhöflich.", "하지만 늘 늦게 오는 사람은 무례해요."],
@@ -261,11 +261,11 @@ SCHREIBEN = {
        "아들의 이름을 쓰면 코치가 누구 이야기인지 바로 알 수 있습니다: mein Sohn Tim."],
      "model_ko": [
        "Lang 씨께,",
-       "죄송하지만 제 아들 Tim이 토요일 대회에서 뛸 수 없습니다. 어제부터 열이 나기 때문입니다. 아이도 저희도 아쉽습니다. 아이가 이 대회를 무척 기다렸기 때문입니다. 다음 훈련이 언제 있는지 알려 주실 수 있습니까?",
-       "안녕히 계십시오. Sandra Kovač 드림"],
+       "안타깝게도 제 아들 Tim이 토요일 대회에 나갈 수 없습니다. 어제부터 열이 나기 때문입니다. 대회를 무척 기다렸던 터라 아이도 저희도 아쉽습니다. 다음 훈련이 언제 있는지 알려 주실 수 있습니까?",
+       "Sandra Kovač 드림"],
      "redemittel": [
        ["Sehr geehrter Herr …,", "격식 있는 메일의 호칭(남성)"],
-       ["Leider kann mein Sohn … am Samstag nicht …, weil …", "안타깝게도 제 아들 …이 토요일에 …할 수 없습니다. 왜냐하면 …"],
+       ["Leider kann mein Sohn … am Samstag nicht …, weil …", "… 때문에 안타깝게도 제 아들 …이 토요일에 …할 수 없습니다."],
        ["Er hat seit gestern Fieber.", "어제부터 열이 납니다."],
        ["Das tut ihm und uns leid.", "아이도 저희도 아쉽습니다."],
        ["Er hat sich sehr auf … gefreut.", "아이가 …을 무척 기다렸습니다."],
@@ -293,7 +293,7 @@ SPRECHEN = {
       ["Ich würde gern am Fluss entlang bis zum See fahren.", "저는 강을 따라 호수까지 가고 싶어요."],
       ["Wie wäre es, wenn wir am See eine lange Pause machen und mit dem Zug zurückfahren?", "호수에서 길게 쉬고 기차로 돌아오면 어때요?"],
       ["Ich kann vorher anrufen und fragen, ob wir einen Gruppenpreis bekommen.", "제가 미리 전화해서 단체 요금을 받을 수 있는지 물어볼 수 있어요."],
-      ["Ich schlage vor, dass jeder etwas für ein Picknick mitbringt.", "각자 소풍 때 먹을 것을 가져오자고 제안해요."],
+      ["Ich schlage vor, dass jeder etwas für ein Picknick mitbringt.", "각자 소풍 때 먹을 것을 가져오자고 제안할게요."],
       ["Dann verschieben wir die Tour um eine Woche.", "그럼 나들이를 일주일 미뤄요."],
       ["Perfekt, so machen wir es.", "좋아요, 그렇게 해요."]]},
   "t2": {
@@ -301,7 +301,7 @@ SPRECHEN = {
       {"title": "Bücher: gedruckt oder digital?", "ko": "책: 종이책인가, 전자책인가?",
        "ideas": [
          ["Ich lese sehr gern, vor allem Krimis. Seit zwei Jahren habe ich einen E-Book-Reader, weil ich jeden Tag eine Stunde mit der Bahn fahre und keine schweren Bücher mehr tragen wollte.", "저는 책 읽는 것을 아주 좋아합니다. 특히 추리 소설을 좋아합니다. 2년 전부터 전자책 단말기가 있습니다. 매일 한 시간씩 전철을 타는데 무거운 책을 더 들고 다니고 싶지 않았기 때문입니다."],
-         ["In Korea lesen viele Leute in der U-Bahn auf dem Handy, zum Beispiel Romane und Comics im Internet. Gedruckte Bücher kauft man oft online, aber die großen Buchhandlungen in Seoul sind immer noch voll.", "한국에서는 많은 사람이 지하철에서 휴대폰으로 읽습니다. 예를 들어 인터넷의 소설과 만화입니다. 종이책은 온라인에서 사는 일이 많지만, 서울의 큰 서점들은 여전히 붐빕니다."],
+         ["In Korea lesen viele Leute in der U-Bahn auf dem Handy, zum Beispiel Romane und Comics im Internet. Gedruckte Bücher kauft man oft online, aber die großen Buchhandlungen in Seoul sind immer noch voll.", "한국에서는 많은 사람이 지하철에서 휴대폰으로 웹 소설이나 웹툰 같은 것을 읽습니다. 종이책은 온라인에서 사는 일이 많지만, 서울의 큰 서점들은 여전히 붐빕니다."],
          ["Ein Vorteil von E-Books ist, dass man Hunderte Bücher dabeihaben kann. Ein Nachteil ist, dass man ein Gerät braucht, dessen Akku leer werden kann. Meiner Meinung nach haben beide ihren Platz: digital für unterwegs, gedruckt für zu Hause.", "전자책의 장점은 책 수백 권을 가지고 다닐 수 있다는 것입니다. 단점은 배터리가 떨어질 수 있는 기기가 필요하다는 것입니다. 제 생각에는 둘 다 쓰임이 있습니다. 밖에서는 전자책, 집에서는 종이책입니다."]]},
       {"title": "Nebenjobs für Schüler?", "ko": "학생의 아르바이트?",
        "ideas": [

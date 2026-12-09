@@ -6,9 +6,9 @@ LESEN1 = {
   "tip": "문항 순서와 본문 순서가 같습니다. 정답 보기는 본문을 다른 말로 바꾼 경우가 많습니다(Bücherei → Bibliothek, Leseausweis → Karte). 본문의 단어(bestellen, Stadtbücherei, Kurs, Samstag)가 그대로 나오는 보기는 사람이나 때가 다른지 확인하십시오.",
   "items": [
     {"no": "1", "ans": "b",
-     "basis": [["Mehr als 30 Jahre lang hat er Fahrgäste mit dem Linienbus durch Celle gefahren.", "그는 30년 넘게 노선버스로 승객들을 태우고 Celle 시내를 다녔습니다."]],
+     "basis": [["Mehr als 30 Jahre lang hat er Fahrgäste mit dem Linienbus durch Celle gefahren.", "Reimann 씨는 30년 넘게 노선버스를 몰며 Celle 시내에서 승객들을 태웠습니다."]],
      "why": "Reimann 씨는 원래 버스 기사(Busfahrer)이고, 30년 넘게(mehr als 30 Jahre) 노선버스(Linienbus)를 운전했습니다. 보기 b의 ‘오래전부터 직업으로 버스를 운전했다’(schon lange beruflich Bus gefahren)와 같은 뜻입니다.",
-     "wrong": {"a": "„Weil er vorher keine Erfahrung in einer Bücherei hatte“ 그는 전에 도서관에서 일한 경험이 없습니다. 그래서 먼저 강좌를 들었습니다.",
+     "wrong": {"a": "„Weil er vorher keine Erfahrung in einer Bücherei hatte“ Reimann 씨는 전에 도서관에서 일한 경험이 없습니다. 그래서 먼저 강좌를 들었습니다.",
                "c": "drei Jahre(3년)는 본문에 나오지만, 3년 전에 군이 운전기사를 찾았다는 뜻입니다. 일자리가 없었다는 말은 없습니다."},
      "vocab": [["der Fahrgast, ¨-e", "승객"], ["der Linienbus, -se", "노선버스"], ["beruflich", "직업으로"], ["die Erfahrung, -en", "경험"]]},
     {"no": "2", "ans": "c",
@@ -77,11 +77,11 @@ LESEN2 = {
   ]}
 
 LESEN3 = {
-  "intro": "Marta가 친구 Jana에게 쓴 이메일입니다. 유기동물 보호소에서 개 Bruno를 데려온 이야기를 하고, 자매(Schwester)의 결혼식 주말에 Bruno를 맡아 달라고 부탁합니다.",
+  "intro": "Marta가 친구 Jana에게 쓴 이메일입니다. 유기동물 보호소에서 개 Bruno를 데려온 이야기를 하고, 언니(혹은 여동생)의 결혼식이 있는 주말에 Bruno를 맡아 달라고 부탁합니다.",
   "tip": "문항 순서와 문단 순서가 같습니다. 보기에 본문의 단어(nie genug, Vermieter, Stadtpark, Hochzeit, Hundefutter)가 나와도 사람이나 때가 다르면 정답이 아닙니다. 정답은 본문을 다른 말로 바꾼 보기인 경우가 많습니다.",
   "items": [
     {"no": "11", "ans": "c",
-     "basis": [["Ich wollte schon immer einen Hund haben, aber in meiner früheren Wohnung war dafür nie genug Platz.", "저는 늘 개를 키우고 싶었는데, 예전 집에는 그럴 공간이 늘 부족했어요."]],
+     "basis": [["Ich wollte schon immer einen Hund haben, aber in meiner früheren Wohnung war dafür nie genug Platz.", "저는 늘 개를 키우고 싶었는데, 예전 집은 개를 키울 만큼 넓지 않았어요."]],
      "why": "예전 집(frühere Wohnung)에는 공간이 충분하지 않았습니다(nie genug Platz). 보기 c의 ‘예전 집이 너무 좁았다’(in ihrer alten Wohnung zu eng)와 같은 뜻입니다. 봄에 이사한 뒤로는 더 큰 집과 정원이 있습니다.",
      "wrong": {"a": "nie genug(늘 부족한)가 함정입니다. 부족했던 것은 시간(Zeit)이 아니라 공간(Platz)입니다.",
                "b": "Vermieter(집주인)라는 단어는 둘째 문단에 나옵니다. 하지만 그것은 이웃이 집주인에게 항의한 이야기입니다. 집주인이 개를 금지했다는 말은 없습니다."},
@@ -99,10 +99,10 @@ LESEN3 = {
                "c": "„Morgens und abends gehe ich selbst mit ihm im Stadtpark spazieren.“ 아침저녁으로 공원에 가는 사람은 Sabine가 아니라 Marta입니다."},
      "vocab": [["die Arbeitskollegin, -nen", "(여자) 직장 동료"], ["die Nachbarschaft", "이웃, 근처"], ["vorbeikommen", "들르다"], ["sich Zeit nehmen für + Akk.", "~를 위해 시간을 내다"]]},
     {"no": "14", "ans": "c",
-     "basis": [["Bruno kann ich leider nicht mitnehmen, denn in dem Hotel, in dem alle Hochzeitsgäste übernachten, sind keine Hunde erlaubt.", "아쉽게도 Bruno는 데려갈 수 없어요. 결혼식 손님들이 모두 묵는 호텔에서는 개가 허용되지 않거든요."]],
+     "basis": [["Bruno kann ich leider nicht mitnehmen, denn in dem Hotel, in dem alle Hochzeitsgäste übernachten, sind keine Hunde erlaubt.", "아쉽게도 Bruno는 데려갈 수 없어요. 결혼식 손님들이 모두 묵는 호텔에 개를 데려갈 수 없거든요."]],
      "why": "호텔에서 개가 허용되지 않습니다(keine Hunde erlaubt). 보기 c의 ‘호텔에 동물을 데려갈 수 없다’와 같은 뜻입니다. denn 뒤에 이유가 있습니다.",
      "wrong": {"a": "마지막 문단에 따르면 Bruno는 밤에 대개 조용히 잡니다(schläft nachts meistens ruhig).",
-               "b": "자매가 큰 개를 무서워한다는 말은 본문에 없습니다. 이유는 호텔입니다."},
+               "b": "Marta의 언니나 여동생이 큰 개를 무서워한다는 말은 본문에 없습니다. 이유는 호텔입니다."},
      "vocab": [["erlaubt", "허용된"], ["übernachten", "묵다, 자다"], ["der Hochzeitsgast, ¨-e", "결혼식 손님"], ["denn", "왜냐하면(이유)"]]},
     {"no": "15", "ans": "a",
      "basis": [["Hättest du Lust, ihn von Freitag bis Sonntag zu dir zu nehmen?", "금요일부터 일요일까지 Bruno를 집에 데려가 맡아 줄 수 있어요?"],
@@ -115,7 +115,7 @@ LESEN3 = {
 
 LESEN4 = {
   "intro": "",
-  "tip": "상황 문장에는 광고의 단어가 그대로 나오지 않습니다. 먼저 사람마다 조건을 두세 개 찾으십시오(언제, 무엇을, 누구와, 돈). 광고가 조건 하나라도 맞지 않으면 정답이 아닙니다. 예시에서 쓴 광고 b는 다시 고를 수 없고, 맞는 광고가 없는 사람에게는 X를 씁니다.",
+  "tip": "상황 문장에는 광고의 단어가 그대로 나오지 않습니다. 먼저 사람마다 조건을 두세 개 찾으십시오(언제, 무엇을, 누구와, 돈). 조건이 하나라도 맞지 않는 광고는 정답이 아닙니다. 예시에서 쓴 광고 b는 다시 고를 수 없고, 맞는 광고가 없는 사람에게는 X를 씁니다.",
   "unused": "광고 d(자전거 수리 강좌)는 아무도 고르지 않습니다. 토요일 오전 강좌이고 자기 자전거를 고치는 법을 배웁니다. 저녁에 왈츠를 배우고 싶은 Svenja(16번)에게 맞는 광고는 없으므로 16번이 X입니다.",
   "items": [
     {"no": "16", "ans": "X",
@@ -126,7 +126,7 @@ LESEN4 = {
      "why": "왈츠(Walzer)는 춤입니다. 그런데 춤 강좌 광고는 하나도 없습니다. 저녁 강좌는 a 요리 강좌뿐입니다. 맞는 광고가 없으므로 X입니다.",
      "trap": "a는 저녁에 여러 번 모이는 강좌라서 고르기 쉽습니다. 하지만 요리를 배우는 강좌입니다. d도 강좌이지만 토요일 오전에 자전거 고치는 법을 배웁니다."},
     {"no": "17", "ans": "e",
-     "stko": "Novak 씨는 정리하다가 아이들의 옛 장난감을 많이 찾았습니다. 그것으로 일요일에 돈을 조금 벌고 싶어 합니다.",
+     "stko": "Novak 씨는 정리하다가 아이들의 옛 장난감을 많이 찾았습니다. 이 장난감으로 일요일에 돈을 조금 벌고 싶어 합니다.",
      "cond": "안 쓰는 물건으로 돈 벌기(팔기) + 일요일",
      "basis": [["Jeden ersten Sonntag im Monat · 8–16 Uhr Flohmarkt am Hafen Verkaufen Sie, was Sie nicht mehr brauchen!", "매달 첫째 일요일 8시–16시 · 항구 벼룩시장 · 더 이상 필요 없는 물건을 파십시오!"]],
      "why": "장난감으로 돈을 번다는 것은 장난감을 판다는 뜻입니다. 벼룩시장(Flohmarkt)은 일요일에 열리고, 필요 없는 물건을 팔 수 있습니다. 두 조건이 모두 맞습니다.",

@@ -465,8 +465,8 @@ KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p 
        + krow("Hören Teil 2", "#h2", ks(H["t2"]["items"]), "ha") + krow("Hören Teil 3", "#h3", ks(H["t3"]["items"]), "ha")
        + krow("Hören Teil 4", "#h4", ks(H["t4"]["items"]), "ha")
        + """<table class="tbl pts"><thead><tr><th>모듈</th><th>구성</th><th>점수</th></tr></thead><tbody>
-<tr><td>Lesen</td><td>30문항, 문항마다 같은 점수 (18문항 = 60점)</td><td>100점</td></tr>
-<tr><td>Hören</td><td>30문항, 문항마다 같은 점수 (18문항 = 60점)</td><td>100점</td></tr>
+<tr><td>Lesen</td><td>30문항, 문항마다 같은 점수(18문항 = 60점)</td><td>100점</td></tr>
+<tr><td>Hören</td><td>30문항, 문항마다 같은 점수(18문항 = 60점)</td><td>100점</td></tr>
 <tr><td>Schreiben</td><td>Aufgabe 1 40점 · Aufgabe 2 40점 · Aufgabe 3 20점</td><td>100점</td></tr>
 <tr><td>Sprechen</td><td>Teil 1 28점 · Teil 2 40점 · Teil 3 16점 · Aussprache 16점</td><td>100점</td></tr>
 </tbody></table><p class="note">모듈마다 100점 만점에 60점 이상이면 합격입니다. 네 모듈은 따로 채점하고, 떨어진 모듈만 다시 볼 수 있습니다.</p>"""
