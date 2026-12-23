@@ -49,7 +49,7 @@
    "items": [
     {
      "no": "1",
-     "text": "Wer half sich mit einem Trick nur kurzfristig?",
+     "text": "Wem half ein Trick nur für kurze Zeit?",
      "answer": "a"
     },
     {
@@ -181,7 +181,7 @@
    "items": [
     {
      "no": "16",
-     "stem": "Was ist nach Judith Kahle beim Schreiben entscheidend?",
+     "stem": "Was ist laut Judith Kahle beim Schreiben entscheidend?",
      "options": {
       "a": "Ob man mit der Hand schreibt.",
       "b": "Wie schnell man tippt.",
@@ -422,7 +422,7 @@
        "options": {
         "a": "Regionale Produkte sind günstiger.",
         "b": "Er mag im Winter keine Erdbeeren mehr.",
-        "c": "Seine Tochter hat ihn aufgeklärt."
+        "c": "Seine Tochter hat ihn überzeugt."
        },
        "answer": "c"
       }
@@ -644,7 +644,7 @@
     },
     {
      "no": "24",
-     "stem": "Kreativität ist nach Frau Falk vor allem …",
+     "stem": "Kreativität ist laut Frau Falk vor allem …",
      "options": {
       "a": "eine Frage der Übung.",
       "b": "eine seltene Begabung.",
@@ -727,14 +727,14 @@
     ],
     "points": [
      "Äußern Sie Ihre Meinung dazu, ob Schulen eine einheitliche Kleidung vorschreiben sollten.",
-     "Nennen Sie Gründe, warum sich viele Eltern eine Schulkleidung wünschen.",
+     "Nennen Sie Gründe, warum sich viele Eltern eine einheitliche Schulkleidung wünschen.",
      "Nennen Sie andere Möglichkeiten, den Druck durch teure Markenkleidung zu verringern.",
      "Nennen Sie Vorteile dieser anderen Möglichkeiten."
     ],
     "instruction": "Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
     "model": {
      "label": "Forumsbeitrag, ca. 180 Wörter",
-     "text": "Liebe Forumsmitglieder,\n\nIn unserem Forum wird gerade heftig darüber diskutiert, ob Schulen eine einheitliche Kleidung vorschreiben sollten. Auch ich habe mir dazu Gedanken gemacht, denn meine Tochter kommt bald aufs Gymnasium.\n\nEhrlich gesagt halte ich eine Pflicht zur Schulkleidung für übertrieben. Kinder sollten auch über ihre Kleidung zeigen dürfen, wer sie sind.\n\nTrotzdem kann ich gut verstehen, warum sich viele Eltern eine Schuluniform wünschen. Zum einen würden teure Marken keine Rolle mehr spielen, sodass niemand wegen seiner Kleidung ausgelacht wird. Zum anderen fiele morgens die lästige Diskussion weg, was man anziehen soll.\n\nEs gibt allerdings andere Wege, den Druck durch Markenkleidung zu verringern. Eine Schule könnte zum Beispiel freiwillige T-Shirts oder Pullover mit ihrem Logo anbieten. Außerdem wäre es sinnvoll, das Thema im Unterricht zu besprechen, etwa in einem Projekt über Werbung und Konsum.\n\nDer Vorteil solcher Lösungen liegt darin, dass niemand gezwungen wird und trotzdem ein Gemeinschaftsgefühl entstehen kann. Wer sich mit Werbung kritisch auseinandersetzt, fällt außerdem nicht mehr so leicht auf teure Marken herein.\n\nInsgesamt bin ich also gegen eine Pflicht, aber für mehr Gespräche über das Thema. Wie seht ihr das?"
+     "text": "Liebe Forumsmitglieder,\n\nin unserem Forum wird gerade heftig darüber diskutiert, ob Schulen eine einheitliche Kleidung vorschreiben sollten. Auch ich habe mir dazu Gedanken gemacht, denn meine Tochter kommt bald aufs Gymnasium.\n\nEhrlich gesagt halte ich eine Pflicht zur Schulkleidung für übertrieben. Kinder sollten auch über ihre Kleidung zeigen dürfen, wer sie sind.\n\nTrotzdem kann ich gut verstehen, warum sich viele Eltern eine Schuluniform wünschen. Zum einen würden teure Marken keine Rolle mehr spielen, sodass niemand wegen seiner Kleidung ausgelacht würde. Zum anderen fiele morgens die lästige Diskussion weg, was man anziehen soll.\n\nEs gibt allerdings andere Wege, den Druck durch Markenkleidung zu verringern. Eine Schule könnte zum Beispiel freiwillige T-Shirts oder Pullover mit ihrem Logo anbieten. Außerdem wäre es sinnvoll, das Thema im Unterricht zu besprechen, etwa in einem Projekt über Werbung und Konsum.\n\nDer Vorteil solcher Lösungen liegt darin, dass niemand gezwungen wird und trotzdem ein Gemeinschaftsgefühl entstehen kann. Wer sich mit Werbung kritisch auseinandersetzt, fällt außerdem nicht mehr so leicht auf teure Marken herein.\n\nInsgesamt bin ich also gegen eine Pflicht, aber für mehr Gespräche über das Thema. Wie seht ihr das?"
     },
     "typicalErrors": "Punkt 2 verfehlt: eigene Meinung statt der Gründe der Eltern · deutlich weniger als 150 Wörter."
    },

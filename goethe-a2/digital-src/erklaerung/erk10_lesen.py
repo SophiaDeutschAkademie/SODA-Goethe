@@ -80,8 +80,8 @@ LESEN3 = {
   "tip": "문항 순서는 메일의 문단 순서와 같습니다. 이유(weil)를 묻는 문항에서는 원인과 결과를 구별하십시오. 사람이 여럿 나오면(자동차 운전자, 남편, 오빠, 상사, Claudia) 누가 무엇을 하는지 표시하며 읽으십시오. 갈 때(hinbringen)와 올 때(Rückweg)도 구별하십시오.",
   "items": [
     {"no": "11", "ans": "b",
-     "basis": [["Es hatte die ganze Nacht geregnet, und die Straße war sehr nass. In einer Kurve bin ich gerutscht und hingefallen, obwohl ich langsam gefahren bin.", "밤새 비가 와서 길이 아주 젖어 있었어요. 천천히 달렸는데도 커브에서 미끄러져 넘어졌어요."]],
-     "why": "비가 온 뒤 길이 젖어 있었고 그래서 미끄러졌습니다(gerutscht). 보기 b의 glatt(미끄러운)는 nass(젖은)와 rutschen(미끄러지다)을 한 단어로 말한 것입니다.",
+     "basis": [["Es hatte die ganze Nacht geregnet, und die Straße war sehr nass. In einer Kurve bin ich weggerutscht und hingefallen, obwohl ich langsam gefahren bin.", "밤새 비가 와서 길이 아주 젖어 있었어요. 천천히 달렸는데도 커브에서 미끄러져 넘어졌어요."]],
+     "why": "비가 온 뒤 길이 젖어 있었고 그래서 미끄러졌습니다(weggerutscht). 보기 b의 glatt(미끄러운)는 nass(젖은)와 rutschen(미끄러지다)을 한 단어로 말한 것입니다.",
      "wrong": {"a": "„Ein Autofahrer, der hinter mir gefahren ist, hat sofort angehalten“ 자동차 운전자는 Martina 뒤에서 달리다가 바로 멈추고 응급 의사를 불렀습니다. 사고를 낸 사람이 아닙니다.",
                "c": "„obwohl ich langsam gefahren bin“ Martina는 천천히 달렸습니다. zu schnell(너무 빨리)은 본문과 반대입니다."},
      "vocab": [["rutschen", "미끄러지다"], ["hinfallen", "넘어지다"], ["glatt", "미끄러운"], ["der Helm, -e", "헬멧"]]},

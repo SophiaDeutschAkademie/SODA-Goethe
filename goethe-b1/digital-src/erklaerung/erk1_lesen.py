@@ -47,7 +47,7 @@ LESEN2 = {
      "items": [
        {"no": "7", "ans": "a",
         "basis": [["Seit fünf Jahren bepflanzt die Stadtverwaltung Grünstreifen und Brachflächen mit Obst und Gemüse, das alle Bürgerinnen und Bürger unentgeltlich mitnehmen dürfen.", "시청은 5년 전부터 녹지대와 빈 땅에 과일과 채소를 심고 있으며, 시민은 누구나 이를 무료로 가져갈 수 있습니다."]],
-        "why": "글 전체의 주제를 묻는 문항입니다. 시가 공공 녹지에 모두를 위한 먹을거리를 심는다는 내용이 처음부터 끝까지 이어집니다. 보기 a의 eine Stadt, die auf öffentlichen Flächen Essen für alle anbaut(공공 부지에 모두를 위한 먹을거리를 기르는 도시)가 이 내용입니다.",
+        "why": "글 전체의 주제를 묻는 문항입니다. 시가 공공 녹지에 모두를 위한 먹을거리를 심는다는 내용이 처음부터 끝까지 이어집니다. 보기 a의 eine Stadt, die auf öffentlichen Flächen Lebensmittel für alle anbaut(공공 부지에 모두를 위한 먹을거리를 기르는 도시)가 이 내용입니다.",
         "wrong": {"b": "„eine Schulklasse hat die Verantwortung für die Kräuterbeete am Bahnhof übernommen“ 학교 한 반이 역 앞 허브 밭을 맡았다는 말은 글 끝에 한 번 나오는 세부 내용입니다. 글 전체의 주제가 아닙니다.",
                   "c": "„rund 60 Ehrenamtliche“ 자원봉사자들은 물을 주고 수확하는 일을 돕습니다. 어려운 사람들(Bedürftige)에게 채소를 나누어 준다는 내용은 글에 없습니다."},
         "vocab": [["unentgeltlich", "무료로(= kostenlos)"], ["die Brachfläche, -n", "쓰지 않는 빈 땅"], ["die Stadtverwaltung, -en", "시청, 시 행정"]]},

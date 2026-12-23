@@ -41,7 +41,7 @@ LESEN1 = {
     {"no": "5", "ans": "c",
      "basis": [
        ["Das Ergebnis nach zwölf Monaten: Die Familie hat fast 3000 Euro gespart, weil sie nicht mehr tanken und keine Reparaturen bezahlen muss.", "12개월 뒤의 결과: 가족은 기름을 넣거나 수리비를 낼 필요가 없어서 거의 3000유로를 아꼈습니다."]],
-     "why": "가족은 거의 3000유로를 아꼈습니다(gespart). 아꼈다는 것은 돈을 전보다 적게 썼다(weniger Geld ausgegeben)는 뜻입니다. 기름값과 수리비를 내지 않았기 때문입니다.",
+     "why": "가족은 거의 3000유로를 아꼈습니다(gespart). 아꼈다는 것은 돈이 더 남았다(mehr Geld übrig)는 뜻입니다. 기름값과 수리비를 내지 않았기 때문입니다.",
      "wrong": {"a": "„Ein neues Auto möchten die Hartmanns deshalb nicht mehr anschaffen.“ 새 차를 더 이상 사고 싶어 하지 않습니다.",
                "b": "자전거 도로(Radwege)는 가족이 지역에 바라는 것(Wünsche)입니다. 아직 생긴 것이 아닙니다."},
      "vocab": [["das Ergebnis, -se", "결과"], ["sparen", "아끼다, 저축하다"], ["tanken", "(차에) 기름을 넣다"], ["die Reparatur, -en", "수리"], ["(Geld) ausgeben", "(돈을) 쓰다"]]},

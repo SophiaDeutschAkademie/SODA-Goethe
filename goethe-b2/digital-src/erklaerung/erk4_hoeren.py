@@ -16,7 +16,7 @@ HOEREN1 = {
         "stko": "남자는 왜 장보는 습관을 바꾸었습니까?",
         "basis": [["Dann hat meine Tochter in der Schule ein Projekt über Lebensmittel gemacht und mir erklärt, wie weit manche Früchte transportiert werden.", "그러다 딸이 학교에서 식품에 대한 프로젝트를 하고, 어떤 과일은 얼마나 멀리서 실려 오는지 저에게 설명해 줬어요."],
                   ["Das hat mich ehrlich gesagt nachdenklich gemacht.", "솔직히 그 말을 듣고 생각이 많아졌어요."]],
-        "why": "딸이 학교 프로젝트에서 배운 것(과일이 얼마나 멀리서 오는지)을 설명해 주었고, 그 말을 듣고 생각이 바뀌었습니다. 딸이 알려 준 것이 보기 c의 Seine Tochter hat ihn aufgeklärt(딸이 그에게 알려 주었다)입니다.",
+        "why": "딸이 학교 프로젝트에서 배운 것(과일이 얼마나 멀리서 오는지)을 설명해 주었고, 그 말을 듣고 생각이 바뀌었습니다. 보기 c의 Seine Tochter hat ihn überzeugt(딸의 말을 듣고 그도 그렇게 생각하게 되었다)가 이 내용입니다.",
         "wrong": {"a": "„Billiger ist das nicht unbedingt“ 지역 농산물이 꼭 더 싼 것은 아니라고 합니다.",
                   "b": "12월의 딸기는 예전에 사던 것의 예일 뿐입니다. 겨울 딸기가 싫어졌다는 말은 없습니다."}},
      ]},
@@ -233,7 +233,7 @@ SCHREIBEN = {
      "situation": "‘학교의 통일된 옷(교복)’을 주제로 포럼에 의견을 올립니다. 독일 학교에는 대부분 교복이 없습니다. 도입과 마무리를 쓰고, 150단어 이상 씁니다. 네 Inhaltspunkt는 의견 말하기, 부모들이 교복을 원하는 이유, 비싼 브랜드 옷의 압박을 줄이는 다른 방법, 그 방법의 장점입니다.",
      "points": [
        ["Äußern Sie Ihre Meinung dazu, ob Schulen eine einheitliche Kleidung vorschreiben sollten.", "학교가 통일된 옷을 입도록 정해야 하는지 의견을 말하십시오.", "Ehrlich gesagt halte ich eine Pflicht zur Schulkleidung für übertrieben."],
-       ["Nennen Sie Gründe, warum sich viele Eltern eine Schulkleidung wünschen.", "많은 부모가 교복을 원하는 이유를 말하십시오.", "Zum einen würden teure Marken keine Rolle mehr spielen, zum anderen fiele die Diskussion am Morgen weg."],
+       ["Nennen Sie Gründe, warum sich viele Eltern eine einheitliche Schulkleidung wünschen.", "많은 부모가 교복을 원하는 이유를 말하십시오.", "Zum einen würden teure Marken keine Rolle mehr spielen, zum anderen fiele die Diskussion am Morgen weg."],
        ["Nennen Sie andere Möglichkeiten, den Druck durch teure Markenkleidung zu verringern.", "비싼 브랜드 옷 때문에 생기는 압박을 줄이는 다른 방법을 말하십시오.", "Eine Schule könnte zum Beispiel freiwillige T-Shirts mit ihrem Logo anbieten."],
        ["Nennen Sie Vorteile dieser anderen Möglichkeiten.", "그 다른 방법들의 장점을 말하십시오.", "Der Vorteil solcher Lösungen liegt darin, dass niemand gezwungen wird."]],
      "traps": [

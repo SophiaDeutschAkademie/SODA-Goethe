@@ -144,7 +144,7 @@ LESEN3 = {
      "stko": "오래 지속되는 외로움은 …",
      "basis": [["Eine viel zitierte Auswertung zahlreicher Studien kam zu dem Ergebnis, dass chronische Einsamkeit der Gesundheit ähnlich schadet wie das Rauchen.", "많이 인용되는 한 분석은 수많은 연구를 종합해 만성적인 외로움이 흡연과 비슷하게 건강을 해친다는 결론을 냈습니다."],
                ["Der Körper reagiert auf soziale Isolation mit Stress, als befände er sich ständig in Alarmbereitschaft.", "몸은 사회적 고립에 마치 늘 비상 대기 상태에 있는 것처럼 스트레스로 반응합니다."]],
-     "why": "몸은 고립되면 늘 비상 대기 상태인 것처럼(ständig in Alarmbereitschaft) 스트레스로 반응합니다. 보기 b의 stresst den Körper dauerhaft(몸에 계속 스트레스를 준다)가 이것을 줄인 말입니다.",
+     "why": "몸은 고립되면 늘 비상 대기 상태인 것처럼(ständig in Alarmbereitschaft) 스트레스로 반응합니다. 보기 b의 setzt den Körper unter Stress(몸에 스트레스를 준다)가 이것을 줄인 말입니다.",
      "wrong": {"a": "„ein höheres Risiko für Herz-Kreislauf-Erkrankungen, Depressionen und Demenz“ 우울증의 위험이 높아질 뿐입니다. 대부분 우울증으로 이어진다(meist)는 말은 없습니다.",
                "c": "„ähnlich schadet wie das Rauchen“ 흡연과 비슷하게(ähnlich wie) 해롭다고 했지 흡연보다 더 해롭다고 하지 않았습니다."},
      "vocab": [["chronisch", "만성적인"], ["die Alarmbereitschaft", "비상 대기 상태"], ["das Risiko, Risiken", "위험"]]},

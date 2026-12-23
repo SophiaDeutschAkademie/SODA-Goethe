@@ -29,7 +29,7 @@
           "no": "1",
           "stem": "Die Idee, ein Jahr ohne Auto zu leben, …",
           "options": {
-            "a": "hat die Tochter vorgeschlagen.",
+            "a": "kam von der Tochter.",
             "b": "hatten die Eltern, als das alte Auto kaputtging.",
             "c": "hatte Sandra Hartmann im letzten Frühjahr."
           },
@@ -71,7 +71,7 @@
           "options": {
             "a": "möchte die Familie bald wieder eins anschaffen.",
             "b": "gibt es in Bergheim schon mehr Radwege.",
-            "c": "hat die Familie weniger Geld ausgegeben."
+            "c": "hat die Familie mehr Geld übrig."
           },
           "answer": "c"
         }

@@ -31,11 +31,11 @@ LESEN1 = {
      "vocab": [["das Spielzeug", "장난감"], ["die Spielsachen (Pl.)", "장난감"], ["die Ecke, -n", "코너, 구석"], ["eigen", "자기만의, 따로 있는"], ["immer mehr ↔ weniger", "점점 더 많이 ↔ 더 적게"]]},
     {"no": "5", "ans": "c",
      "basis": [["Sie repariert Uhren – und sie ist die Einzige hier, die das kann.", "Voss 씨는 시계를 고칩니다. 이곳에서 시계를 고칠 수 있는 사람은 Voss 씨뿐입니다."],
-               ["Deshalb sucht das Team dringend einen zweiten Uhrmacher, obwohl es dafür keine Bezahlung gibt.", "그래서 팀은 보수가 없는데도 시계공을 한 명 더 급하게 찾고 있습니다."]],
+               ["Deshalb sucht das Team dringend einen zweiten Uhrmacher. Geld gibt es dafür allerdings nicht.", "그래서 팀은 시계공을 한 명 더 급하게 찾고 있습니다. 다만 보수는 없습니다."]],
      "why": "Uhrmacher는 시계를 고치는 사람입니다. Renate Voss 말고 시계를 아는 사람이 한 명 더 필요합니다. 그래서 c noch jemanden, der sich mit Uhren auskennt(시계를 잘 아는 사람을 한 명 더)가 맞습니다.",
      "wrong": {"a": "Spielzeug는 4번의 장난감 코너에 나오는 단어입니다. 장난감을 고칠 사람을 찾는다는 말은 없습니다.",
                "b": "Elektriker는 Krämer 씨가 40년 동안 한 일입니다. 전기 기술자를 더 찾는다는 말은 없습니다."},
-     "vocab": [["der Uhrmacher, -", "시계공"], ["dringend", "급하게"], ["der/die Einzige", "유일한 사람"], ["sich mit etwas auskennen", "~을 잘 알다"], ["die Bezahlung, -en", "보수, 돈을 줌"]]},
+     "vocab": [["der Uhrmacher, -", "시계공"], ["dringend", "급하게"], ["der/die Einzige", "유일한 사람"], ["sich mit etwas auskennen", "~을 잘 알다"], ["allerdings", "다만, 하지만"]]},
   ]}
 
 LESEN2 = {

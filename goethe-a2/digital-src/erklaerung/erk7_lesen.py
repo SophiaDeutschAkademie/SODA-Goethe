@@ -93,7 +93,7 @@ LESEN3 = {
                "c": "Bruno는 자지 않고 몇 시간 동안 짖었습니다."},
      "vocab": [["bellen", "짖다"], ["stundenlang", "몇 시간 동안"], ["laut", "시끄러운"], ["sich beschweren", "항의하다"]]},
     {"no": "13", "ans": "b",
-     "basis": [["Zum Glück wohnt meine Arbeitskollegin Sabine in der Nachbarschaft. Sie kommt jetzt täglich in der Mittagspause vorbei und geht eine halbe Stunde mit ihm spazieren.", "다행히 제 직장 동료 Sabine가 근처에 살아요. 지금은 Sabine가 매일 점심시간에 들러서 Bruno와 30분 동안 산책해요."]],
+     "basis": [["Zum Glück wohnt meine Arbeitskollegin Sabine in der Nachbarschaft. Sie kommt jetzt täglich in der Mittagspause vorbei und geht eine halbe Stunde mit Bruno spazieren.", "다행히 제 직장 동료 Sabine가 근처에 살아요. 지금은 Sabine가 매일 점심시간에 들러서 Bruno와 30분 동안 산책해요."]],
      "why": "Sabine는 매일 점심시간에(täglich in der Mittagspause) 와서 Bruno와 산책합니다. 보기 b의 ‘매일 점심때 Bruno를 위해 시간을 낸다’(sich jeden Mittag Zeit für Bruno nehmen)와 같은 뜻입니다.",
      "wrong": {"a": "Sabine에게 개가 있다는 말은 없습니다. 보호소(Tierheim)는 Marta가 Bruno를 데려온 곳입니다.",
                "c": "„Morgens und abends gehe ich selbst mit ihm im Stadtpark spazieren.“ 아침저녁으로 공원에 가는 사람은 Sabine가 아니라 Marta입니다."},

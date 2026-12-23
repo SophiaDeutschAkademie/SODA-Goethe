@@ -104,7 +104,7 @@
     "Dabei hatten Brettspiele lange ein verstaubtes Image. Man verband sie mit verregneten Nachmittagen bei den Großeltern oder mit endlosem Streit über die Regeln. [11] Moderne Spiele sind dagegen oft kooperativ: Alle am Tisch gewinnen oder verlieren gemeinsam. Statt sich gegenseitig Häuser und Hotels abzunehmen, retten die Spieler zusammen eine Stadt vor einer Epidemie oder bauen gemeinsam ein Raumschiff.",
     "Warum aber greifen ausgerechnet junge Erwachsene, die mit Smartphone und Spielkonsole aufgewachsen sind, zu Würfeln und Karten? Fachleute sprechen von einer Gegenbewegung. [12] Wer spielt, legt das Handy beiseite und schaut seinem Gegenüber in die Augen. Auch die Corona-Jahre haben den Trend verstärkt: Als Kinos und Kneipen geschlossen waren, entdeckten viele Familien alte Spiele wieder – und kauften neue dazu.",
     "Zudem haben sich die Spiele selbst verändert. Früher dauerte eine Partie oft einen ganzen Abend, heute sind viele Spiele nach einer halben Stunde vorbei. [13] So passt eine Runde sogar in die Mittagspause.",
-    "Der Boom hat allerdings auch Schattenseiten. Jedes Jahr kommen allein in Deutschland weit über tausend neue Titel auf den Markt. [14] Kleine Verlage klagen, dass ihre Spiele in der Masse untergehen, bevor sie überhaupt jemand kennt. Hinzu kommt, dass Papier, Holz und Transport teurer geworden sind. Viele von ihnen können ihre Spiele deshalb nur noch in kleinen Auflagen drucken lassen.",
+    "Der Boom hat allerdings auch Schattenseiten. Jedes Jahr kommen allein in Deutschland weit über tausend neue Titel auf den Markt. [14] Kleine Verlage klagen, dass ihre Spiele in der Masse untergehen, bevor sie überhaupt jemand kennt. Hinzu kommt, dass Papier, Holz und Transport teurer geworden sind. Viele dieser Verlage können ihre Spiele deshalb nur noch in kleinen Auflagen drucken lassen.",
     "Umso wichtiger sind Auszeichnungen wie der Preis „Spiel des Jahres“, der seit 1979 vergeben wird. [15] Ein Spiel, das ihn gewinnt, verkauft sich danach oft um ein Vielfaches besser."
    ],
    "source": "aus einer deutschen Zeitschrift",
@@ -173,7 +173,7 @@
     "stem": "Wie viele Menschen einsam sind, …",
     "options": {
      "a": "lässt sich nicht genau bestimmen.",
-     "b": "ist auf dem Land deutlich höher.",
+     "b": "wird in Großstädten genau gezählt.",
      "c": "hängt von der Größe der Stadt ab."
     },
     "answer": "a"
@@ -204,7 +204,7 @@
      "stem": "Dauerhafte Einsamkeit …",
      "options": {
       "a": "führt meist zu Depressionen.",
-      "b": "stresst den Körper dauerhaft.",
+      "b": "setzt den Körper unter Stress.",
       "c": "schadet mehr als Rauchen."
      },
      "answer": "b"
@@ -791,7 +791,7 @@
    "K": "Konzession – Das mag sein, aber …; zwar … aber: Erst der zweite Teil zählt.",
    "I": "Implikation – die Aussage muss erschlossen werden (zehn Kilometer pro Stunde weniger → Sicherheit).",
    "N": "Negation / Einschränkung – nicht, kaum, eher … als, statt, leider nicht.",
-   "S": "Sprecher / Quelle – wer sagt es? Der Moderator äußert eigene Erfahrungen und ist zweimal die Lösung.",
+   "S": "Sprecher / Quelle – wer sagt es? Der Moderator schildert eigene Erfahrungen und ist zweimal die Lösung.",
    "T": "Textgrammatik – Lesen 2: Verweiswörter (deshalb, damit, so, er) und Konnektoren entscheiden."
   },
   "lesen": {

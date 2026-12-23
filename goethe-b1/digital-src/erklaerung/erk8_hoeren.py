@@ -62,8 +62,8 @@ HOEREN1 = {
      "items": [
        {"no": "9", "ans": "F",
         "stko": "Can은 몸 상태가 아주 나빠서 양호실에 누워 있습니다.",
-        "basis": [["Ihr Sohn Can hat Bauchschmerzen und möchte nach Hause. Er liegt gerade bei uns im Krankenzimmer, es geht ihm aber nicht schlimm.", "아드님 Can이 배가 아파서 집에 가고 싶어 합니다. 지금 양호실에 누워 있지만 심하지는 않습니다."]],
-        "why": "Can이 양호실에 누워 있는 것(liegt im Krankenzimmer)은 맞지만, es geht ihm aber nicht schlimm(하지만 심하지는 않다)이라고 합니다. 문장의 sehr schlecht(아주 나쁘다)가 틀립니다. aber 뒤의 말을 놓치지 마십시오."},
+        "basis": [["Ihr Sohn Can hat Bauchschmerzen und möchte nach Hause. Er liegt gerade bei uns im Krankenzimmer, es ist aber nicht schlimm.", "아드님 Can이 배가 아파서 집에 가고 싶어 합니다. 지금 양호실에 누워 있지만 심하지는 않습니다."]],
+        "why": "Can이 양호실에 누워 있는 것(liegt im Krankenzimmer)은 맞지만, es ist aber nicht schlimm(하지만 심하지는 않다)이라고 합니다. 문장의 sehr schlecht(아주 나쁘다)가 틀립니다. aber 뒤의 말을 놓치지 마십시오."},
        {"no": "10", "ans": "a",
         "stko": "Aydın 씨는 …",
         "basis": [["Bitte holen Sie ihn ab oder schicken Sie jemanden, der auf der Abholliste steht.", "아이를 데리러 오시거나, 데려갈 수 있는 사람 명단에 있는 분을 보내 주십시오."]],

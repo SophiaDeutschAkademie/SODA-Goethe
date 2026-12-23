@@ -263,7 +263,7 @@
    "items": [
     {
      "no": "16",
-     "text": "Drei Freunde sind alle 15 Jahre alt. Am Freitag möchten sie nach dem Abendessen zusammen noch etwas Spannendes erleben.",
+     "text": "Drei Freunde, alle 15 Jahre alt, möchten am Freitag nach dem Abendessen noch etwas Spannendes erleben.",
      "answer": "X"
     },
     {
@@ -326,7 +326,7 @@
      "no": "1",
      "stem": "Wo kann Leas Mutter ihre Tochter abholen?",
      "options": {
-      "a": "An der Kasse drei.",
+      "a": "An Kasse drei.",
       "b": "In der ersten Etage.",
       "c": "Am Eingang."
      },

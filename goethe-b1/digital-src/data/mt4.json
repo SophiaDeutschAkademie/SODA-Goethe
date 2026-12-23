@@ -631,7 +631,7 @@
      "stem": "Die Tour …",
      "options": {
       "a": "wird bei Regen abgebrochen.",
-      "b": "endet nicht am selben Ort wie der Start.",
+      "b": "endet nicht dort, wo sie beginnt.",
       "c": "dauert mit allen Pausen etwa vier Stunden."
      },
      "answer": "b"
@@ -642,7 +642,7 @@
      "options": {
       "a": "werden mit dem Gepäck transportiert.",
       "b": "sollte man während der Tour in der Hosentasche tragen.",
-      "c": "kommen in einen Behälter, der nicht nass wird."
+      "c": "kommen in einen Behälter, in dem sie trocken bleiben."
      },
      "answer": "c"
     },
@@ -1054,7 +1054,7 @@
    },
    "3": {
     "type": "N",
-    "note": "„Notenlesen beherrsche ich bis heute nicht“ – gelernt hat er mit Aufnahmen, die Ines ihm als „Mitschnitte aufs Handy“ schickt und die er im Auto hörte."
+    "note": "„Notenlesen beherrsche ich bis heute nicht“ – gelernt hat er mit Aufnahmen, die Ines ihm als „Mitschnitte aufs Handy“ schickte und die er im Auto hörte."
    },
    "4": {
     "type": "A",

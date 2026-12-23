@@ -232,7 +232,7 @@ SCHREIBEN = {
     {"title": "Forumsbeitrag: Lebensmittel im Müll",
      "situation": "‘쓰레기통으로 가는 식품’을 주제로 포럼에 의견을 올립니다. 도입과 마무리를 쓰고, 150단어 이상 씁니다. 네 Inhaltspunkt는 슈퍼마켓이 팔지 못한 식품을 버려도 되는지에 대한 의견, 그렇게 많은 식품이 버려지는 이유, 팔지 못한 식품을 처리하는 다른 방법, 그 방법의 장점입니다.",
      "points": [
-       ["Äußern Sie Ihre Meinung dazu, ob Supermärkte unverkaufte Lebensmittel wegwerfen dürfen.", "슈퍼마켓이 팔지 못한 식품을 버려도 되는지 의견을 말하십시오.", "Meiner Meinung nach sollte es verboten sein, essbare Lebensmittel zu vernichten."],
+       ["Äußern Sie Ihre Meinung dazu, ob Supermärkte unverkaufte Lebensmittel wegwerfen dürfen sollten.", "슈퍼마켓이 팔지 못한 식품을 버려도 되는지 의견을 말하십시오.", "Meiner Meinung nach sollte es verboten sein, essbare Lebensmittel zu vernichten."],
        ["Nennen Sie Gründe, warum so viele Lebensmittel im Müll landen.", "왜 그렇게 많은 식품이 쓰레기통으로 가는지 이유를 말하십시오.", "Zum einen wollen Kunden bis zum Ladenschluss volle Regale sehen, zum anderen orientieren sich viele allein am Mindesthaltbarkeitsdatum."],
        ["Nennen Sie andere Möglichkeiten, mit unverkauften Lebensmitteln umzugehen.", "팔지 못한 식품을 처리하는 다른 방법을 말하십시오.", "Geschäfte könnten Waren kurz vor Ablauf der Mindesthaltbarkeit günstiger anbieten."],
        ["Nennen Sie Vorteile dieser anderen Möglichkeiten.", "그 다른 방법들의 장점을 말하십시오.", "Der Vorteil liegt auf der Hand: Menschen mit wenig Geld werden unterstützt."]],

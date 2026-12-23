@@ -77,7 +77,7 @@
    ],
    "image": "img/mt10-lesen-foto.jpg",
    "imageAlt": "Eine Fahrradrikscha steht vor Bäumen und Häusern in der Stadt.",
-   "quote": "„Man muss nicht sportlich sein“"
+   "quote": "„Man muss nicht sportlich sein.“"
   },
   "t2": {
    "instruction": "Sie wohnen im Hotel am Stadtpark. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. In welchen Stock gehen Sie? Wählen Sie die richtige Lösung a, b oder c.",
@@ -178,7 +178,7 @@
      "deine Martina"
     ],
     "paragraphs": [
-     "ich muss dir unbedingt erzählen, was letzte Woche Schlimmes passiert ist. Am Mittwochmorgen bin ich wie immer mit dem Fahrrad zur Arbeit gefahren. Es hatte die ganze Nacht geregnet, und die Straße war sehr nass. In einer Kurve bin ich gerutscht und hingefallen, obwohl ich langsam gefahren bin. Zum Glück hatte ich einen Helm auf. Ein Autofahrer, der hinter mir gefahren ist, hat sofort angehalten und den Notarzt gerufen.",
+     "ich muss dir unbedingt erzählen, was letzte Woche Schlimmes passiert ist. Am Mittwochmorgen bin ich wie immer mit dem Fahrrad zur Arbeit gefahren. Es hatte die ganze Nacht geregnet, und die Straße war sehr nass. In einer Kurve bin ich weggerutscht und hingefallen, obwohl ich langsam gefahren bin. Zum Glück hatte ich einen Helm auf. Ein Autofahrer, der hinter mir gefahren ist, hat sofort angehalten und den Notarzt gerufen.",
      "Im Krankenhaus haben sie meinen Arm geröntgt. Nach der Untersuchung hat mir der Arzt erklärt, dass der Arm gebrochen ist und ich sechs Wochen lang einen Gips brauche. Auch das Fahrrad ist kaputt, denn das Vorderrad ist total verbogen.",
      "Arbeiten kann ich momentan nicht, weil ich am Computer nicht richtig schreiben kann. Diese E-Mail tippe ich mit der linken Hand, deshalb dauert das Schreiben viel länger als sonst. Mein Chef war aber sehr verständnisvoll und hat gesagt, dass ich mich zuerst ausruhen soll. Am Anfang war mir in der Wohnung langweilig, aber jetzt höre ich viele Hörbücher, und meine Nachbarin bringt mir täglich die Zeitung.",
      "Außerdem habe ich eine Bitte: Ab nächster Woche muss ich zweimal wöchentlich zur Physiotherapie, immer dienstags und freitags um neun Uhr. Die Praxis liegt am anderen Ende der Stadt. Mit dem Bus brauche ich über eine Stunde, weil ich zweimal umsteigen muss. Mein Mann hat leider keine Zeit, weil er morgens arbeiten muss, und mit dem Gips darf ich nicht selbst Auto fahren. Könntest du mich dienstags mit dem Auto hinbringen? Nach der Behandlung nehme ich für den Rückweg ein Taxi, das ist bequemer.",
@@ -753,7 +753,7 @@
      "no": "11",
      "ans": "b",
      "typ": "I",
-     "note": "„die Straße war sehr nass“, „bin ich gerutscht“ = glatt nach dem Regen; a: Der Autofahrer „hat sofort angehalten“; c: Martina ist „langsam gefahren“."
+     "note": "„die Straße war sehr nass“, „bin ich weggerutscht“ = glatt nach dem Regen; a: Der Autofahrer „hat sofort angehalten“; c: Martina ist „langsam gefahren“."
     },
     {
      "no": "12",

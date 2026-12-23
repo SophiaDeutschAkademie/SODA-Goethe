@@ -115,7 +115,7 @@
      "title": "Ein Kaffee für den Nächsten",
      "lead": "In einem Wiener Kaffeehaus zahlen Gäste für Menschen mit, die sich keinen Kaffee leisten können.",
      "paragraphs": [
-      "Wer im Café Moser in Wien-Ottakring die Rechnung begleicht, wird mitunter gefragt: „Möchten Sie einen Kaffee aufschieben?“ Gemeint ist ein Kaffee, den man bezahlt, aber nicht selbst trinkt. Für jeden aufgeschobenen Kaffee macht die Kellnerin einen Strich auf einer Tafel neben dem Eingang. Wer knapp bei Kasse ist, kann an der Theke nach einem aufgeschobenen Kaffee fragen – ohne Begründung und ohne Vorlage eines Ausweises. Der Brauch stammt ursprünglich aus Neapel, wo der „caffè sospeso“ seit mehr als hundert Jahren zur Tradition gehört. Inhaberin Eva Moser hat den Brauch vor drei Jahren nach einem Italienurlaub im Café eingeführt. „Anfangs fürchtete ich, dass sich niemand an der Aktion beteiligt“, berichtet Moser. Mittlerweile werden im Café wöchentlich rund sechzig Kaffees verschenkt, meist eine Melange*. Wer möchte, kann auch ein paar Münzen in eine Spendendose werfen. Sobald genug zusammengekommen ist, wird davon ein weiterer Kaffee bezahlt. Manche Stammgäste bezahlen gleich fünf Kaffees auf einmal. Ein älterer Herr kommt jeden Freitag und bezahlt zehn. Abgeholt werden die aufgeschobenen Kaffees von Studierenden, Rentnerinnen mit kleiner Pension und Menschen, die auf der Straße leben. Ein Missbrauch der Aktion komme kaum vor, versichert Moser: Wer zweimal am Tag kommt, wird freundlich ermahnt, dass die Kaffees für möglichst viele Bedürftige reichen sollen. Seit dem Frühjahr stehen neben Kaffee auch aufgeschobene Suppen auf der Tafel. Zwei benachbarte Kaffeehäuser haben die Aktion bereits übernommen. Moser hofft, dass sich bald weitere Kaffeehäuser anschließen."
+      "Wer im Café Moser in Wien-Ottakring die Rechnung begleicht, wird mitunter gefragt: „Möchten Sie einen Kaffee aufschieben?“ Gemeint ist ein Kaffee, den man bezahlt, aber nicht selbst trinkt. Für jeden aufgeschobenen Kaffee macht die Kellnerin einen Strich auf einer Tafel neben dem Eingang. Wer knapp bei Kasse ist, kann an der Theke nach einem aufgeschobenen Kaffee fragen – ohne Begründung und ohne Vorlage eines Ausweises. Der Brauch stammt ursprünglich aus Neapel, wo der „caffè sospeso“ seit mehr als hundert Jahren zur Tradition gehört. Inhaberin Eva Moser hat den Brauch vor drei Jahren nach einem Italienurlaub im Café eingeführt. „Anfangs fürchtete ich, dass sich niemand an der Aktion beteiligt“, berichtet Moser. Mittlerweile werden im Café wöchentlich rund sechzig Kaffees verschenkt, meist eine Melange*. Wer möchte, kann auch ein paar Münzen in eine Spendendose werfen. Sobald genug zusammengekommen ist, wird davon ein weiterer Kaffee bezahlt. Manche Stammgäste bezahlen gleich fünf Kaffees auf einmal. Ein älterer Herr kommt jeden Freitag und bezahlt zehn. Abgeholt werden die aufgeschobenen Kaffees von Studierenden, Rentnerinnen mit kleiner Pension und Menschen, die auf der Straße leben. Ein Missbrauch der Aktion komme kaum vor, versichert Moser: Wer zweimal am Tag kommt, wird freundlich daran erinnert, dass die Kaffees für möglichst viele Bedürftige reichen sollen. Seit dem Frühjahr stehen neben Kaffee auch aufgeschobene Suppen auf der Tafel. Zwei benachbarte Kaffeehäuser haben die Aktion bereits übernommen. Moser hofft, dass sich bald weitere Kaffeehäuser anschließen."
      ],
      "footnote": "*Melange = österreichischer Standard für „Milchkaffee“",
      "source": "aus einer österreichischen Zeitung",
@@ -637,7 +637,7 @@
     },
     {
      "no": "12",
-     "stem": "Für die Marienkirche …",
+     "stem": "In der Marienkirche …",
      "options": {
       "a": "fallen für die Teilnehmer keine weiteren Kosten an.",
       "b": "muss man an der Kasse zwei Euro bezahlen.",
@@ -866,7 +866,7 @@
     },
     {
      "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
-     "text": "Guten Tag, Frau Aydın, hier ist das Sekretariat der Grundschule am Park. Ihr Sohn Can hat Bauchschmerzen und möchte nach Hause. Er liegt gerade bei uns im Krankenzimmer, es geht ihm aber nicht schlimm. Bitte holen Sie ihn ab oder schicken Sie jemanden, der auf der Abholliste steht. Wenn Sie das nicht schaffen, rufen Sie uns bitte zurück; dann bleibt er bis zum Unterrichtsende bei uns. Vielen Dank."
+     "text": "Guten Tag, Frau Aydın, hier ist das Sekretariat der Grundschule am Park. Ihr Sohn Can hat Bauchschmerzen und möchte nach Hause. Er liegt gerade bei uns im Krankenzimmer, es ist aber nicht schlimm. Bitte holen Sie ihn ab oder schicken Sie jemanden, der auf der Abholliste steht. Wenn Sie das nicht schaffen, rufen Sie uns bitte zurück; dann bleibt er bis zum Unterrichtsende bei uns. Vielen Dank."
     }
    ]
   },
@@ -1208,7 +1208,7 @@
    },
    "9": {
     "type": "N",
-    "note": "Er liegt im Krankenzimmer, „es geht ihm aber nicht schlimm“."
+    "note": "Er liegt im Krankenzimmer, „es ist aber nicht schlimm“."
    },
    "10": {
     "type": "P",

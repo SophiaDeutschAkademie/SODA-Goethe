@@ -137,7 +137,7 @@
        "stem": "Wer nicht allein zu einem kühlen Raum kommen kann, …",
        "options": {
         "a": "wird von der Krankenschwester des Pfarrsaals abgeholt.",
-        "b": "wird nach Anmeldung von Freiwilligen gebracht.",
+        "b": "wird nach Anmeldung von Freiwilligen dorthin gebracht.",
         "c": "wird an heißen Tagen von einer Ärztin angerufen."
        },
        "answer": "b"

@@ -14,7 +14,7 @@
           "Nach einer Woche im Krankenhaus ging es für drei Wochen in eine Reha-Klinik im Schwarzwald. Eigentlich hätte ich lieber eine ambulante Reha in der Nähe gemacht, weil ich dann abends zu Hause gewesen wäre; allerdings hätte ich dafür täglich ein Taxi nehmen müssen. Die Verpflegung in der Klinik war mäßig, das Pflegepersonal dafür unermüdlich. Im Nachhinein bin ich trotzdem froh über diese Entscheidung, denn dort hatte ich täglich Physiotherapie, Wassergymnastik und ausreichend Zeit, mich ausschließlich um mein Knie zu kümmern.",
           "Am schwierigsten war nicht der Schmerz, sondern die Geduld. Ich erwartete täglich Fortschritte, und wenn es zwei Tage lang nicht voranging, kam mir das gleich wie ein Rückschlag vor. An solchen Tagen war ich launisch und schweigsam. Meine Physiotherapeutin Jana hat dann jedes Mal nur gesagt: „Ihr Knie ist nicht im Urlaub, es arbeitet.“",
           "Inzwischen bin ich seit vier Wochen wieder zu Hause. Die Krücken lehnen in der Ecke, nur für längere Strecken nehme ich vorsichtshalber noch eine mit. Treppen steige ich langsam, aber beschwerdefrei, und täglich drehe ich eine kleine Runde um den Häuserblock. Autofahren darf ich allerdings erst nach der nächsten Nachuntersuchung beim Orthopäden. Deshalb bringt mich meine Frau zweimal pro Woche zur Physiotherapie, was für sie eine zusätzliche Belastung ist.",
-          "Und das Wandern? Im Mai möchte ich mit meinem Wanderverein wieder mitgehen, zunächst nur die kurze Runde von acht Kilometern. Die große Alpentour im Sommer lasse ich dieses Jahr aus, denn dafür fehlt mir noch die Kondition. Das schmerzt, aber nicht so sehr wie mein altes Knie. Meine Wanderfreunde haben mir bereits eine Genesungskarte geschickt: Sie warten auf mich."
+          "Und das Wandern? Im Mai möchte ich bei meinem Wanderverein wieder mitgehen, zunächst nur die kurze Runde von acht Kilometern. Die große Alpentour im Sommer lasse ich dieses Jahr aus, denn dafür fehlt mir noch die Kondition. Das schmerzt, aber nicht so sehr wie mein altes Knie. Meine Wanderfreunde haben mir bereits eine Genesungskarte geschickt: Sie warten auf mich."
         ],
         "closing": "Euer Helmut"
       },
@@ -113,7 +113,7 @@
         {
           "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
           "title": "Der Zaun, den man nicht sieht",
-          "lead": "Auf einer Alp* im Kanton Graubünden tragen Kühe GPS-Halsbänder statt Zäune.",
+          "lead": "Auf einer Alp* im Kanton Graubünden ersetzen GPS-Halsbänder die Zäune.",
           "paragraphs": [
             "Auf der Alp Furna im Kanton Graubünden sucht man Zäune vergeblich. Trotzdem bleiben die 80 Kühe von Bauer Reto Casutt zuverlässig auf ihrer Weide, denn jede Kuh trägt ein Halsband mit GPS-Empfänger. Per Smartphone-App legt Casutt fest, in welchem Gebiet die Kühe grasen dürfen. Nähert sich eine Kuh der unsichtbaren Grenze, ertönt zunächst ein Signal; wenn sie trotzdem weitergeht, bekommt sie einen leichten Stromstoss, der etwa so stark ist wie bei einem herkömmlichen Weidezaun. „Nach zwei, drei Tagen haben die meisten Kühe begriffen, dass sie beim Signal umkehren müssen“, sagt Casutt. Früher verbrachte der Bauer jeden Sommer mehrere Wochen damit, kilometerlange Zäune aufzustellen und wieder abzubauen. Diese Arbeit entfällt dank der Halsbänder, und Casutt kann sich stattdessen mehr um die Kühe und die Käserei kümmern. Allerdings kostet ein Halsband rund 300 Franken, hinzu kommen Gebühren für die Nutzung der Software; während der Testphase übernimmt der Kanton die Hälfte der Kosten. Tierschützer beurteilen das Projekt kritisch und verlangen genaue Informationen darüber, wie oft die Kühe einen Stromstoss erhalten; die Auswertung der Daten übernimmt deshalb eine Hochschule. Auch die Wanderer mussten sich an die neue Technik gewöhnen: Da kein Tor mehr anzeigt, wo eine Weide beginnt, stehen sie unvermittelt mitten in der Herde. Hinweisschilder an den Wanderwegen erklären inzwischen das richtige Verhalten: ruhig weitergehen und die Kühe nicht füttern. Fallen die Ergebnisse positiv aus, sollen ab dem nächsten Jahr zehn weitere Alpen am Pilotversuch teilnehmen."
           ],
@@ -357,7 +357,7 @@
           "no": "20",
           "name": "Petra",
           "byline": "Petra, 39, Münster",
-          "text": "Letzten Herbst bin ich auf nassem Laub ausgerutscht und mit dem Kopf auf die Bordsteinkante gestürzt. Die Ärzte stellten eine Gehirnerschütterung fest. Ohne Helm hätte ich den Unfall vermutlich nicht überlebt, sagten sie. Seit dieser Erfahrung fahre ich keinen Meter mehr ohne Helm, und auch meine Kinder fahren nur noch mit Helm Rad. Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen abwenden.",
+          "text": "Letzten Herbst bin ich auf nassem Laub ausgerutscht und mit dem Kopf auf die Bordsteinkante gestürzt. Die Ärzte stellten eine Gehirnerschütterung fest. Ohne Helm hätte ich den Unfall vermutlich nicht überlebt, sagten sie. Seit dieser Erfahrung fahre ich keinen Meter mehr ohne Helm, und auch meine Kinder fahren nur noch mit Helm Rad. Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen verhindern.",
           "answer": "J"
         },
         {
@@ -784,7 +784,7 @@
         "minutes": 20,
         "words": 80,
         "situation": [
-          "Sie haben im Winterurlaub zum ersten Mal Ski fahren gelernt. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
+          "Sie haben im Winterurlaub Ski fahren gelernt. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
         ],
         "points": [
           "Beschreiben Sie: Wie war der Kurs?",
@@ -1089,7 +1089,7 @@
       },
       "11": {
         "type": "Z",
-        "note": "„ertönt zunächst ein Signal“ = zuerst eine Warnung; der Stromstoss folgt erst danach (b); der Kanton zahlt nur „die Hälfte der Kosten“ (a, N)."
+        "note": "„ertönt zunächst ein Signal“ = zuerst eine Warnung; der Stromstoß folgt erst danach (b); der Kanton zahlt nur „die Hälfte der Kosten“ (a, N)."
       },
       "12": {
         "type": "P",
@@ -1125,7 +1125,7 @@
       },
       "20": {
         "type": "P",
-        "note": "„Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen abwenden.“"
+        "note": "„Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen verhindern.“"
       },
       "21": {
         "type": "K",

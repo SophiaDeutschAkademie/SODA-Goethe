@@ -80,7 +80,7 @@
        "no": "7",
        "stem": "In diesem Text geht es um …",
        "options": {
-        "a": "eine Stadt, die auf öffentlichen Flächen Essen für alle anbaut.",
+        "a": "eine Stadt, die auf öffentlichen Flächen Lebensmittel für alle anbaut.",
         "b": "eine Schulklasse, die sich um die Kräuterbeete am Bahnhof kümmert.",
         "c": "Ehrenamtliche, die Obst und Gemüse an Bedürftige verteilen."
        },
@@ -113,7 +113,7 @@
      "title": "Bücher statt Telefonate",
      "lead": "In Aarburg ist aus einer alten Telefonkabine* eine Bibliothek geworden.",
      "paragraphs": [
-      "Seit die Telefongesellschaft vor einigen Jahren die letzten öffentlichen Telefonkabinen abgebaut hat, stehen in vielen Gemeinden leere Kabinen herum. In Aarburg hat ein Verein die ausgediente Kabine am Bahnhofplatz in eine Tauschbibliothek umgewandelt: Wer ein Buch bringt, darf ein anderes mitnehmen – ohne Ausweis, ohne Gebühr, rund um die Uhr. Die Idee hatte die pensionierte Lehrerin Ruth Kessler. „Bei mir zu Hause stapelten sich Hunderte Bücher, die ich nie mehr lesen würde“, erzählt sie. Sie bat die Gemeinde um eine Genehmigung, und die Gemeinde überlässt ihr die Kabine seither für einen Franken pro Jahr zur Nutzung. Die Regale zimmerte ihr Nachbar, ein Schreiner. Ein Jahr nach der Eröffnung ist die Kabine nie leer. Krimis und Kinderbücher sind am gefragtesten, Kochbücher bleiben dagegen lange im Regal stehen. Einmal pro Woche sortiert Kessler die Bücher und räumt beschädigte Bücher aus. In die Kabine passen rund 150 Bücher; die Feuchtigkeit war anfangs das größte Problem, doch seit an der Tür eine neue Dichtung sitzt, bleiben die Regale trocken. „Am Anfang haben zwei Jugendliche ihre Getränkedosen in die Regale gestellt. Ich habe einfach einen Abfalleimer neben die Kabine gestellt, seitdem gibt es keine Probleme mehr.“ Die Kinderbücher stehen inzwischen in einem eigenen, niedrigen Regal, damit die Kinder selbst Bücher aussuchen können. Wie viele Bücher im Jahr durch die Kabine gehen, dokumentiert die Gemeinde: 2023 waren es rund 4000. Wegen dieser Beliebtheit plant die Gemeinde nun eine zweite Kabine beim Schwimmbad; die Betreuung soll diesmal die Schule übernehmen."
+      "Seit die Telefongesellschaft vor einigen Jahren die letzten öffentlichen Telefonkabinen abgebaut hat, stehen in vielen Gemeinden leere Kabinen herum. In Aarburg hat ein Verein die ausgediente Kabine am Bahnhofplatz in eine Tauschbibliothek umgewandelt: Wer ein Buch bringt, darf ein anderes mitnehmen – ohne Ausweis, ohne Gebühr, rund um die Uhr. Die Idee hatte die pensionierte Lehrerin Ruth Kessler. „Bei mir zu Hause stapelten sich Hunderte Bücher, die ich nie mehr lesen würde“, erzählt sie. Sie bat die Gemeinde um eine Genehmigung, und die Gemeinde überlässt ihr die Kabine seither für einen Franken pro Jahr zur Nutzung. Die Regale zimmerte ihr Nachbar, ein Schreiner. Ein Jahr nach der Eröffnung ist die Kabine nie leer. Krimis und Kinderbücher sind am gefragtesten, Kochbücher bleiben dagegen lange im Regal stehen. Einmal pro Woche ordnet Kessler die Bücher und sortiert beschädigte Exemplare aus. In die Kabine passen rund 150 Bücher; die Feuchtigkeit war anfangs das größte Problem, doch seit an der Tür eine neue Dichtung sitzt, bleiben die Regale trocken. „Am Anfang haben zwei Jugendliche ihre Getränkedosen in die Regale gestellt. Ich habe einfach einen Abfalleimer neben die Kabine gestellt, seitdem gibt es keine Probleme mehr.“ Die Kinderbücher stehen inzwischen in einem eigenen, niedrigen Regal, damit die Kinder selbst Bücher aussuchen können. Wie viele Bücher im Jahr durch die Kabine gehen, dokumentiert die Gemeinde: 2023 waren es rund 4000. Wegen dieser Beliebtheit plant die Gemeinde nun eine zweite Kabine beim Schwimmbad; die Betreuung soll diesmal die Schule übernehmen."
      ],
      "footnote": "*Telefonkabine = Schweizer Standard für „Telefonzelle“",
      "source": "aus einer Schweizer Zeitung",
@@ -1227,7 +1227,7 @@
    },
    "15": {
     "type": "W",
-    "note": "Räder „kostenlos ausleihen“ = ohne Bezahlung; Helme stehen ebenfalls in der Scheune (b); im Dorf gibt es nur Freibad und Gasthäuser (a)."
+    "note": "Räder „kostenlos ausleihen“ = ohne Bezahlung; Helme gibt es ebenfalls in der Scheune (b); im Dorf gibt es nur Freibad und Gasthäuser (a)."
    },
    "16": {
     "type": "S",

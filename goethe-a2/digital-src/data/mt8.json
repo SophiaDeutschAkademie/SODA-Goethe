@@ -77,7 +77,7 @@
    ],
    "image": "img/mt8-lesen-foto.jpg",
    "imageAlt": "Eine alte Scheune mit offenen Toren, drinnen eine Leinwand und Stuhlreihen; daneben ein Baum und ein kleines Wohnhaus.",
-   "quote": "„Das nächste Kino ist 40 Kilometer entfernt. Für Jugendliche ohne Auto ist das ein echtes Problem“"
+   "quote": "„Das nächste Kino ist 40 Kilometer entfernt. Für Jugendliche ohne Auto ist das ein echtes Problem.“"
   },
   "t2": {
    "instruction": "Sie sind im Kaufhaus Lindenhof. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. In welchen Stock gehen Sie? Wählen Sie die richtige Lösung a, b oder c.",
@@ -146,7 +146,7 @@
     },
     {
      "no": "9",
-     "stem": "Am Wochenende übernachten Ihre Eltern bei Ihnen im Gästebett. Für das Bett haben Sie aber noch nichts für den Kopf und nichts zum Zudecken.",
+     "stem": "Am Wochenende übernachten Ihre Eltern bei Ihnen im Gästebett. Es fehlt aber noch etwas für den Kopf und etwas zum Zudecken.",
      "options": {
       "a": "2. Stock",
       "b": "3. Stock",

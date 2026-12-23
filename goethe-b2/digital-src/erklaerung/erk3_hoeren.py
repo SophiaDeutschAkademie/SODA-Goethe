@@ -173,7 +173,7 @@ HOEREN4 = {
      "stko": "대부분의 사람은 …",
      "basis": [["Wenn ich in meinen Seminaren frage, wer sich für einen guten Zuhörer hält, gehen fast alle Hände hoch.", "세미나에서 자기가 잘 듣는 사람이라고 생각하는 사람은 손을 들어 보라고 하면 거의 모두 손을 듭니다."],
                ["Wir überschätzen uns also gewaltig.", "그러니까 우리는 자신을 크게 과대평가합니다."]],
-     "why": "거의 모두 자신이 잘 듣는다고 생각하지만 동료들의 평가는 훨씬 낮습니다. 우리는 자신을 과대평가합니다(überschätzen uns). 보기 a의 halten sich für bessere Zuhörer(자신이 실제보다 더 잘 듣는다고 생각한다)가 이것입니다.",
+     "why": "거의 모두 자신이 잘 듣는다고 생각하지만 동료들의 평가는 훨씬 낮습니다. 우리는 자신을 과대평가합니다(überschätzen uns). 보기 a의 halten sich für bessere Zuhörer, als sie sind(자신이 실제보다 더 잘 듣는다고 생각한다)가 이것입니다.",
      "wrong": {"b": "직장에서 더 잘 듣는다는 말은 없습니다. 강연자가 기업과 병원의 팀과 일한다는 말만 나옵니다.",
                "c": "„An mangelnder Konzentration liegt das übrigens selten.“ 집중력이 부족해서인 경우는 드물다고 합니다."}},
     {"no": "24", "ans": "c",

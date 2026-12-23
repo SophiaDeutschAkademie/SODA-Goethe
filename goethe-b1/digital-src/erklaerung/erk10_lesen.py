@@ -145,7 +145,7 @@ LESEN4 = {
   "items": [
     {"no": "20", "ans": "J",
      "basis": [["Ohne Helm hätte ich den Unfall vermutlich nicht überlebt, sagten sie.", "헬멧이 없었다면 그 사고에서 아마 살아남지 못했을 거라고 의사들이 말했어요."],
-               ["Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen abwenden.", "모두가 헬멧을 써야 한다면 큰 부상을 많이 막을 수 있을 거예요."]],
+               ["Müssten alle einen Helm tragen, ließen sich viele schwere Verletzungen verhindern.", "모두가 헬멧을 써야 한다면 큰 부상을 많이 막을 수 있을 거예요."]],
      "why": "Petra는 넘어졌을 때 헬멧 덕분에 살았다고 합니다. 마지막 문장 Müssten alle einen Helm tragen(모두가 헬멧을 써야 한다면)이 의무를 말하고, 그러면 큰 부상을 많이 막을 수 있다고 합니다. Ja입니다. Müssten alle … = Wenn alle … müssten(동사가 맨 앞에 온 조건문)입니다.",
      "trap": "앞부분은 자기 경험과 자기 가족의 이야기입니다. 자기가 헬멧을 쓴다는 것만으로는 의무에 찬성하는지 알 수 없습니다. 의견은 마지막 문장의 alle(모두)에 있습니다."},
     {"no": "21", "ans": "J",

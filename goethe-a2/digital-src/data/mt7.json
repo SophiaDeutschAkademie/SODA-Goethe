@@ -77,7 +77,7 @@
    ],
    "image": "img/mt7-lesen-foto.jpg",
    "imageAlt": "Ein Bücherbus mit offener Seitentür und Bücherregalen steht vor Fachwerkhäusern; zwei Menschen tragen Bücher.",
-   "quote": "„Ich lese selbst sehr gern, deshalb habe ich mich gleich gemeldet“"
+   "quote": "„Ich lese selbst sehr gern, deshalb habe ich mich gleich gemeldet.“"
   },
   "t2": {
    "instruction": "Sie sind im Sportzentrum Seepark. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. In welchen Stock gehen Sie? Wählen Sie die richtige Lösung a, b oder c.",
@@ -126,7 +126,7 @@
     },
     {
      "no": "7",
-     "stem": "Ihre Tochter ist acht Jahre alt und hat noch nie schwimmen gelernt. Das soll sie jetzt endlich mit einer Lehrerin oder einem Lehrer lernen.",
+     "stem": "Ihre Tochter ist acht Jahre alt und kann noch nicht schwimmen. Das soll sie jetzt endlich bei einer Lehrerin oder einem Lehrer lernen.",
      "options": {
       "a": "1. Stock",
       "b": "EG",
@@ -146,7 +146,7 @@
     },
     {
      "no": "9",
-     "stem": "Ihr Rücken tut seit Wochen weh. Ihre Ärztin sagt, Sie sollen regelmäßig zusammen mit anderen Übungen dagegen machen.",
+     "stem": "Ihr Rücken tut seit Wochen weh. Ihre Ärztin sagt, Sie sollen regelmäßig in einer Gruppe Übungen dagegen machen.",
      "options": {
       "a": "3. Stock",
       "b": "2. Stock",
@@ -179,7 +179,7 @@
     ],
     "paragraphs": [
      "stell dir vor: Seit drei Wochen habe ich einen Hund! Er heißt Bruno, ist zwei Jahre alt und kommt aus dem Tierheim. Ich wollte schon immer einen Hund haben, aber in meiner früheren Wohnung war dafür nie genug Platz. Seit dem Umzug im Frühling habe ich endlich eine größere Wohnung mit Garten, in dem Bruno spielen kann. Schon beim ersten Besuch im Tierheim habe ich mich für Bruno entschieden, weil er mich so freundlich angesehen hat.",
-     "Anfangs war es ziemlich schwierig. Wenn ich morgens zur Arbeit gegangen bin, hat Bruno stundenlang gebellt, und die Nachbarn waren gar nicht begeistert. Eine ältere Nachbarin hat sich sogar beim Vermieter beschwert, obwohl ich mich sofort entschuldigt habe. Zum Glück wohnt meine Arbeitskollegin Sabine in der Nachbarschaft. Sie kommt jetzt täglich in der Mittagspause vorbei und geht eine halbe Stunde mit ihm spazieren. Seitdem ist die Situation wirklich viel besser.",
+     "Anfangs war es ziemlich schwierig. Wenn ich morgens zur Arbeit gegangen bin, hat Bruno stundenlang gebellt, und die Nachbarn waren gar nicht begeistert. Eine ältere Nachbarin hat sich sogar beim Vermieter beschwert, obwohl ich mich sofort entschuldigt habe. Zum Glück wohnt meine Arbeitskollegin Sabine in der Nachbarschaft. Sie kommt jetzt täglich in der Mittagspause vorbei und geht eine halbe Stunde mit Bruno spazieren. Seitdem ist die Situation wirklich viel besser.",
      "Morgens und abends gehe ich selbst mit ihm im Stadtpark spazieren. Dort habe ich schon viele nette Hundebesitzer kennengelernt, mit denen ich mich gern unterhalte. Die Spaziergänge tun mir richtig gut, und Bruno ist danach auch viel ruhiger, weil er dort lange mit anderen Hunden spielen kann.",
      "Und jetzt zu meiner Bitte: Meine Schwester feiert ihre Hochzeit am 17. Oktober in Dresden, und ich fahre schon am Freitag hin, damit ich ihr bei den Vorbereitungen helfen kann. Bruno kann ich leider nicht mitnehmen, denn in dem Hotel, in dem alle Hochzeitsgäste übernachten, sind keine Hunde erlaubt. Hättest du Lust, ihn von Freitag bis Sonntag zu dir zu nehmen? Hundefutter, Leine und seine Lieblingsdecke bringe ich natürlich mit.",
      "Sag mir bitte bis zum Wochenende Bescheid. Wenn es bei dir nicht möglich ist, suche ich eine andere Lösung. Bruno ist übrigens sehr lieb und schläft nachts meistens ruhig, wenn man abends noch einmal mit ihm spazieren geht. Ich würde mich freuen, wenn ihr beide euch gut versteht."
@@ -765,7 +765,7 @@
      "no": "13",
      "ans": "b",
      "typ": "P",
-     "note": "„täglich in der Mittagspause vorbei und geht eine halbe Stunde mit ihm spazieren“ = jeden Mittag Zeit für Bruno; c: „Morgens und abends“ geht Marta selbst (falsche Person); a steht nicht im Text."
+     "note": "„täglich in der Mittagspause vorbei und geht eine halbe Stunde mit Bruno spazieren“ = jeden Mittag Zeit für Bruno; c: „Morgens und abends“ geht Marta selbst (falsche Person); a steht nicht im Text."
     },
     {
      "no": "14",
