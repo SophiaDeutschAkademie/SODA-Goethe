@@ -155,6 +155,17 @@ def vocab(v):
     return '<div class="voc"><h5>어휘</h5><ul>' + "".join(f'<li><b lang="de">{e(a)}</b><span>{e(b)}</span></li>' for a, b in v) + "</ul></div>"
 
 
+# 핸드폰에서 칸보다 긴 낱말은 합성어 경계에서만 줄을 바꾼다
+TRENNUNG = {"WOHNUNGSGENOSSENSCHAFT": "WOHNUNGS&shy;GENOSSENSCHAFT"}
+
+
+def trenn(s):
+    s = e(s)
+    for a, b in TRENNUNG.items():
+        s = s.replace(a, b)
+    return s
+
+
 def card(no, ans_html, head, body):
     return (f'<article class="card" id="a{no}"><header><span class="no">{no}</span>'
             f'<span class="ans">{ans_html}</span><div class="hd">{head}</div></header>'
@@ -260,7 +271,7 @@ def adcard(a):
     if a.get("tag"):
         out.append(f'<p class="ad-tag" lang="de">{e(a["tag"])}</p>')
     if a.get("header"):
-        out.append(f'<p class="ad-header" lang="de">{e(a["header"])}</p>')
+        out.append(f'<p class="ad-header" lang="de">{trenn(a["header"])}</p>')
     if a.get("title"):
         out.append(f'<p class="ad-title" lang="de">{e(a["title"])}</p>')
     if a.get("subtitle"):
@@ -282,7 +293,7 @@ for it, q in zip(LESEN3["items"], t3["items"]):
         ans = "<b>0</b><i>맞는 광고 없음</i>"
     else:
         a = next(x for x in t3["ads"] if x["letter"] == it["ans"])
-        ans = f'<b>{it["ans"]}</b><i lang="de">{e(a.get("header") or a.get("title") or "")}</i>'
+        ans = f'<b>{it["ans"]}</b><i lang="de">{trenn(a.get("header") or a.get("title") or "")}</i>'
     lab = lambda b, no=it["no"]: f'<b class="who">{ad_of(b[0], no)}</b>'  # noqa: E731
     p.append(card(it["no"], ans, head, ft("lesen", it["no"]) + quotes(it["basis"], lab) + why(it["why"]) + trap(it.get("trap"))))
 p.append(f'<p class="note">{e(LESEN3["unused"])}</p>')

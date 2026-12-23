@@ -180,3 +180,15 @@ h4.sub3 small{font-weight:500;color:var(--ink-3);font-size:13.5px;margin-left:6p
 .board td:first-child{white-space:nowrap;font-weight:600}
 .jn{font-weight:700}
 body.hide .card:not(.open) .pics figure.ok{border-color:var(--line);background:var(--panel)}
+/* 핸드폰: Hören Teil 3의 그림 세 개는 한 줄에 하나씩, 낱말을 그림 옆에 둔다(긴 낱말이 칸 밖으로 나와 겹치지 않게) */
+@media (max-width:560px){
+  .pics.three{grid-template-columns:minmax(0,1fr);gap:6px}
+  .pics.three figure{grid-template-columns:84px minmax(0,1fr);align-items:center;justify-items:start;gap:14px;padding:6px 12px 6px 6px}
+  .pics.three img{max-height:64px}
+  .pics.three figcaption{font-size:15px;text-align:left}
+  .pics.three figcaption b{margin-right:8px}
+}
+@media (max-width:350px){
+  .pics.three figure{grid-template-columns:70px minmax(0,1fr);gap:10px;padding-right:8px}
+  .pics.three figcaption{font-size:14px}
+}
