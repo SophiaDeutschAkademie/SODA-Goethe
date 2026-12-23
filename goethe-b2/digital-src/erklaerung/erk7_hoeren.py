@@ -309,9 +309,9 @@ SPRECHEN = {
       {"title": "Für Prüfungen lernen", "ko": "시험공부",
        "points_ko": ["여러 가지 공부 방법을 묘사하십시오(예: 스터디 모임).", "장점과 단점을 말하고 평가하십시오.", "한 가지 방법을 더 자세히 묘사하십시오."],
        "ideas": [
-         ["Man kann allein mit Büchern lernen, in einer Lerngruppe üben, Karteikarten benutzen, alte Prüfungen lösen oder einen Vorbereitungskurs besuchen.", "책으로 혼자 공부하거나, 스터디 모임에서 연습하거나, 단어 카드를 쓰거나, 기출 문제를 풀거나, 시험 준비 강좌를 들을 수 있습니다."],
+         ["Man kann allein mit Büchern lernen, in einer Lerngruppe üben, Karteikarten benutzen, alte Prüfungsaufgaben lösen oder einen Vorbereitungskurs besuchen.", "책으로 혼자 공부하거나, 스터디 모임에서 연습하거나, 단어 카드를 쓰거나, 기출 문제를 풀거나, 시험 준비 강좌를 들을 수 있습니다."],
          ["In einer Lerngruppe erklärt man sich gegenseitig den Stoff und bleibt motiviert, aber oft redet man mehr über andere Dinge als über die Prüfung. Mit festen Zeiten und einem Plan überwiegen für mich die Vorteile.", "스터디 모임에서는 서로 내용을 설명해 주고 의욕을 유지하지만, 시험보다 다른 이야기를 더 많이 하는 경우가 많습니다. 정해진 시간과 계획이 있다면 저에게는 장점이 더 큽니다."],
-         ["Mit Modelltests übt man unter echten Bedingungen: Man stellt eine Uhr, löst alle Aufgaben ohne Pause und vergleicht danach mit dem Lösungsschlüssel.", "모의고사로는 실제와 같은 조건에서 연습합니다. 시계를 맞추고, 쉬지 않고 모든 문제를 푼 뒤, 정답표와 맞춰 봅니다."]]},
+         ["Mit Modelltests übt man unter echten Bedingungen: Man stellt sich einen Wecker, löst alle Aufgaben ohne Pause und vergleicht die Antworten danach mit dem Lösungsschlüssel.", "모의고사로는 실제와 같은 조건에서 연습합니다. 시계를 맞추고, 쉬지 않고 모든 문제를 푼 뒤, 정답표와 맞춰 봅니다."]]},
     ],
     "muster": "모범 발표(A, Thema 1)는 도입에서 거의 모든 사람이 날마다 소셜 네트워크를 쓰지만 그것이 우리 시간에 무엇을 하는지 생각하는 사람은 적다고 말한 뒤 순서를 알립니다. 사진과 짧은 영상을 나누는 네트워크, 단체 메신저, 직업 관련 네트워크, 특정 관심사(음악, 게임)의 플랫폼을 소개하고, 직업 관련 네트워크를 자세히 설명합니다(학력과 경력이 담긴 프로필, 동료와 회사와의 연결, 지원하지 않아도 제안을 받는 경우). 도시나 회사를 옮겨도 연락이 이어지고 빈자리를 일찍 안다는 장점, 자기를 실제보다 낫게 보여 주고 늘 남과 비교하게 된다는 단점을 든 뒤, 지금 직장을 그런 네트워크로 찾았다는 경험을 근거로 ‘장점이 더 크다’고 평가합니다. 이 예시에서는 B가 Sie로 묻습니다(Wie viel Zeit verbringen Sie pro Tag in sozialen Netzwerken?). A는 하루 30분 정도이고, 예전에는 훨씬 많아서 앱을 첫 화면에서 지웠다고 답합니다. 시험관 질문에는 막기는 어렵지만 결정할 때는 지원 서류만 봐야 한다고 조건을 붙여 답합니다.",
     "fragen": [

@@ -394,7 +394,7 @@
           "A: Hast du gehört, dass Marco Ende des Monats geht? Ich finde, wir sollten eine Abschiedsfeier für ihn organisieren.",
           "B: Ja, unbedingt! Was hältst du davon, wenn wir sie am letzten Freitag machen?",
           "A: Gute Idee, dann ist er noch da. Und wo sollen wir feiern — im Büro oder in einem Restaurant?",
-          "B: Ich schlage vor, dass wir ein Restaurant reservieren. Im Büro ist es nicht so gemütlich.",
+          "B: Ich schlage vor, dass wir einen Tisch in einem Restaurant reservieren. Im Büro ist es nicht so gemütlich.",
           "A: Da hast du recht. Und was schenken wir ihm? Ich dachte an einen Gutschein.",
           "B: Ein Gutschein ist praktisch, aber ich fände es persönlicher, wenn wir ein Fotobuch mit Bildern aus der Firma machen würden.",
           "A: Das ist eine schöne Idee! Ich könnte die Fotos sammeln. Und du kümmerst dich um das Restaurant?",
@@ -560,7 +560,7 @@
           "A: Stimmt. Und was verkaufen wir? Jeder könnte Sachen von zu Hause mitbringen, die er nicht mehr braucht.",
           "B: Ja, und vielleicht auch Kuchen und Kaffee. Damit verdient man am meisten.",
           "A: Gute Idee! Ich könnte Kuchen backen. Und wer macht die Werbung?",
-          "B: Ich könnte Plakate in der Schule aufhängen und eine Nachricht in der Kursgruppe schreiben.",
+          "B: Ich könnte Plakate in der Schule aufhängen und eine Nachricht in die Kursgruppe schreiben.",
           "A: Perfekt. Also: Samstag vor der Schule, gebrauchte Sachen plus Kuchen, du machst Werbung und ich backe.",
           "B: Genau. Hoffentlich kommen viele Leute!"
         ]
@@ -640,7 +640,7 @@
         "경험 + 변화",
         "Präteritum / Perfekt",
         "Ich esse oft Fast Food.",
-        "Früher habe ich fast jeden Tag Fast Food gegessen, aber seitdem koche ich öfter selbst."
+        "Früher habe ich fast jeden Tag Fast Food gegessen, aber inzwischen koche ich öfter selbst."
       ],
       [
         "고향 상황",
@@ -755,7 +755,7 @@
         "folien": [
           "Ich möchte heute mein Thema präsentieren: „Fast Food — schnelles Essen im Alltag“. Zuerst erzähle ich von meinen persönlichen Erfahrungen, danach spreche ich über die Situation in meinem Heimatland, und zum Schluss nenne ich Vor- und Nachteile und sage meine Meinung.",
           "Ich esse ungefähr einmal pro Woche Fast Food, meistens wenn ich wenig Zeit habe. Früher habe ich fast jeden Tag Hamburger oder Pizza gegessen, aber dann habe ich fünf Kilo zugenommen. Seitdem koche ich öfter selbst. Das dauert zwar länger, aber es schmeckt besser und ist gesünder.",
-          "In Korea ist Fast Food sehr beliebt, besonders bei jungen Leuten. An jeder Ecke gibt es Imbisse, die rund um die Uhr geöffnet sind. Viele Studenten essen dort, weil das Essen billig ist und schnell geht. Auch viele Berufstätige bestellen mittags einfach etwas, weil die Pause kurz ist.",
+          "In Korea ist Fast Food sehr beliebt, besonders bei jungen Leuten. An jeder Ecke gibt es Imbisse, die rund um die Uhr geöffnet sind. Viele Studenten essen dort, weil das Essen billig ist und es schnell geht. Auch viele Berufstätige bestellen mittags einfach etwas, weil die Pause kurz ist.",
           "Fast Food hat Vorteile: Es ist schnell, praktisch und nicht teuer. Aber es gibt auch Nachteile: Es enthält viel Fett und Zucker und ist deshalb ungesund. Meiner Meinung nach ist Fast Food in Ordnung, wenn man es nur selten isst. Man sollte aber so oft wie möglich selbst kochen. Ich koche zum Beispiel am Sonntag oft für die ganze Woche vor — so spare ich Zeit und esse trotzdem gesund.",
           "Zusammenfassend kann ich sagen: Fast Food gehört zu unserem Alltag, aber die Menge ist entscheidend. Vielen Dank für die Aufmerksamkeit! Gibt es noch Fragen?"
         ]
@@ -779,9 +779,9 @@
         "folien": [
           "Mein Thema heute ist „Fremdsprachen lernen“. Ich erzähle zuerst von meinen eigenen Erfahrungen, dann über die Situation in Korea und nenne am Ende Vor- und Nachteile.",
           "Ich lerne seit einem Jahr Deutsch und es macht mir viel Spaß, obwohl die Grammatik manchmal schwierig ist. Besonders die Artikel finde ich schwer, weil es sie im Koreanischen nicht gibt. In der Schule habe ich zehn Jahre Englisch gelernt, aber erst in Deutschland habe ich verstanden, wie wichtig Sprechen ist — nicht nur Grammatik. Deshalb spreche ich jetzt jede Woche mit einem Tandempartner, und mein Deutsch wird langsam besser.",
-          "In Korea lernt jeder ab der Grundschule Englisch. Viele Eltern schicken ihre Kinder auch zu privaten Sprachschulen. Andere Sprachen wie Deutsch oder Japanisch sind weniger verbreitet, aber an den Universitäten werden sie immer beliebter. Viele junge Koreaner möchten nämlich im Ausland studieren oder arbeiten.",
+          "In Korea lernt jeder ab der Grundschule Englisch. Viele Eltern schicken ihre Kinder auch auf private Sprachschulen. Andere Sprachen wie Deutsch oder Japanisch sind weniger verbreitet, aber an den Universitäten werden sie immer beliebter. Viele junge Koreaner möchten nämlich im Ausland studieren oder arbeiten.",
           "Ein Vorteil ist, dass man neue Kulturen versteht und bessere Berufschancen hat. Man wird auch offener und selbstbewusster. Ein Nachteil ist, dass Sprachenlernen viel Zeit und Geduld braucht. Ich bin trotzdem überzeugt, dass sich die Mühe lohnt. Eine neue Sprache ist wie ein Fenster: Man sieht die Welt plötzlich ganz anders.",
-          "Zusammenfassend finde ich, dass jeder mindestens eine Fremdsprache lernen sollte. Es öffnet Türen — beruflich und persönlich. Vielen Dank für die Aufmerksamkeit!"
+          "Zusammenfassend finde ich, dass jeder mindestens eine Fremdsprache lernen sollte. Das öffnet Türen — beruflich und persönlich. Vielen Dank für die Aufmerksamkeit!"
         ]
       },
       {
@@ -802,7 +802,7 @@
         "aufgabe": "Präsentieren Sie das Thema „Leben ohne Smartphone — geht das?“ (5 Folien, ca. 3 Minuten).",
         "folien": [
           "Heute präsentiere ich das Thema „Smartphone im Alltag“. Zuerst erzähle ich von meinen persönlichen Erfahrungen, dann spreche ich über Korea, und am Ende nenne ich Vor- und Nachteile.",
-          "Ich benutze mein Smartphone ungefähr vier Stunden am Tag — für Nachrichten, soziale Medien und Musik. Letztes Jahr habe ich versucht, ein Wochenende ohne Handy zu verbringen. Es war am Anfang schwer, aber danach habe ich mich sehr erholt. Ich habe mehr gelesen und bin viel spazieren gegangen.",
+          "Ich benutze mein Smartphone ungefähr vier Stunden am Tag — für Nachrichten, soziale Medien und Musik. Letztes Jahr habe ich versucht, ein Wochenende ohne Handy zu verbringen. Es war am Anfang schwer, aber danach war ich richtig erholt. Ich habe mehr gelesen und bin viel spazieren gegangen.",
           "In Korea hat fast jeder ein Smartphone, sogar Grundschüler. Man bezahlt damit, kauft Fahrkarten und bestellt Essen. Ohne Smartphone ist der Alltag in Korea tatsächlich sehr schwierig geworden. Zum Beispiel bezahlt man im Café mit dem Handy, und Bustickets kauft man auch in der App.",
           "Ein großer Vorteil ist, dass man immer erreichbar ist und schnell Informationen findet. Andererseits verbringen besonders junge Leute zu viel Zeit am Bildschirm. Ich denke, man sollte bewusst Pausen einlegen und das Handy beim Essen weglegen. In meiner Familie haben wir eine Regel: Beim Abendessen bleiben alle Handys in der Tasche.",
           "Zusammenfassend finde ich: Das Smartphone ist aus unserem Leben nicht mehr wegzudenken, aber wir sollten es kontrollieren — und nicht umgekehrt. Vielen Dank für die Aufmerksamkeit!"
@@ -814,7 +814,7 @@
         "aufgabe": "Präsentieren Sie das Thema „Soziale Netzwerke — Fluch oder Segen?“ (5 Folien, ca. 3 Minuten).",
         "folien": [
           "Ich möchte heute das Thema „Soziale Netzwerke“ präsentieren. Zuerst erzähle ich von meinen persönlichen Erfahrungen, dann spreche ich über die Situation in Korea und zum Schluss nenne ich Vor- und Nachteile.",
-          "Ich benutze Instagram und KakaoTalk jeden Tag, vor allem um mit Freunden in Kontakt zu bleiben. Früher habe ich viel mehr Zeit in sozialen Netzwerken verbracht, aber seitdem ich gemerkt habe, dass ich davon schlechte Laune bekomme, versuche ich es auf eine Stunde pro Tag zu begrenzen.",
+          "Ich benutze Instagram und KakaoTalk jeden Tag, vor allem um mit Freunden in Kontakt zu bleiben. Früher habe ich viel mehr Zeit in sozialen Netzwerken verbracht, aber seitdem ich gemerkt habe, dass ich davon schlechte Laune bekomme, versuche ich, es auf eine Stunde pro Tag zu begrenzen.",
           "In Korea sind soziale Netzwerke extrem beliebt. Fast jeder hat ein Profil bei Instagram oder KakaoStory. Besonders junge Leute teilen fast alles online — vom Essen bis zum Urlaub. Viele Firmen nutzen auch soziale Medien für Werbung, weil sie dort viele Menschen erreichen können.",
           "Ein großer Vorteil ist, dass man mit Freunden und Familie in Kontakt bleibt, auch wenn sie weit weg wohnen. Außerdem kann man schnell Neuigkeiten erfahren. Andererseits vergleichen sich viele Menschen mit anderen und fühlen sich dann schlecht. Meiner Meinung nach sollte man soziale Netzwerke bewusst nutzen und regelmäßig Pausen machen.",
           "Zusammenfassend kann ich sagen: Soziale Netzwerke sind nützlich, aber man sollte aufpassen, dass sie das echte Leben nicht ersetzen. Vielen Dank für die Aufmerksamkeit!"
@@ -838,9 +838,9 @@
         "aufgabe": "Präsentieren Sie das Thema „Braucht man noch einen Fernseher?“ (5 Folien, ca. 3 Minuten).",
         "folien": [
           "Ich spreche heute über die Frage „Braucht man noch einen Fernseher?“. Zuerst erzähle ich von meinen Erfahrungen, dann von der Situation in Korea, und zum Schluss diskutiere ich Vor- und Nachteile.",
-          "Seit zwei Jahren habe ich keinen Fernseher mehr. Ich schaue alles auf meinem Laptop über Streaming-Dienste wie Netflix. Am Anfang war es ungewohnt, aber jetzt finde ich es viel praktischer, weil ich schauen kann, was und wann ich möchte. Nur bei Fußball-Spielen vermisse ich manchmal den großen Bildschirm.",
-          "In Korea hat fast jede Familie einen Fernseher, oft sogar einen sehr großen. Aber immer mehr junge Leute schauen nur noch auf dem Handy oder Tablet. Meine Eltern dagegen schauen jeden Abend die Nachrichten im Fernsehen — das ist für sie wie ein Ritual. Wenn es ein wichtiges Fußballspiel gibt, treffen sich viele Freunde vor dem Fernseher oder in einer Bar.",
-          "Streaming hat viele Vorteile: eine riesige Auswahl, keine Werbung und man kann pausieren. Andererseits schaut man beim Streaming oft allein, während Fernsehen in der Familie ein gemeinsames Erlebnis sein kann. Meiner Meinung nach wird der klassische Fernseher langsam verschwinden, aber das gemeinsame Schauen sollte bleiben.",
+          "Seit zwei Jahren habe ich keinen Fernseher mehr. Ich schaue alles auf meinem Laptop über Streaming-Dienste wie Netflix. Am Anfang war es ungewohnt, aber jetzt finde ich es viel praktischer, weil ich schauen kann, was und wann ich möchte. Nur bei Fußballspielen vermisse ich manchmal den großen Bildschirm.",
+          "In Korea hat fast jede Familie einen Fernseher, oft sogar einen sehr großen. Aber immer mehr junge Leute schauen nur noch auf dem Handy oder Tablet. Meine Eltern dagegen schauen jeden Abend die Nachrichten im Fernsehen — das ist für sie wie ein Ritual. Wenn es ein wichtiges Fußballspiel gibt, treffen sich viele mit Freunden vor dem Fernseher oder in einer Bar.",
+          "Streaming hat viele Vorteile: Die Auswahl ist riesig, es gibt keine Werbung, und man kann jederzeit pausieren. Andererseits schaut man beim Streaming oft allein, während Fernsehen in der Familie ein gemeinsames Erlebnis sein kann. Meiner Meinung nach wird der klassische Fernseher langsam verschwinden, aber das gemeinsame Schauen sollte bleiben.",
           "Zusammenfassend denke ich: Der Fernseher wird unwichtiger, aber das Bedürfnis nach gemeinsamen Erlebnissen bleibt. Vielen Dank für die Aufmerksamkeit!"
         ]
       },
@@ -862,9 +862,9 @@
         "aufgabe": "Präsentieren Sie das Thema „Selbst kochen oder Fertigessen — was ist besser?“ (5 Folien, ca. 3 Minuten).",
         "folien": [
           "Heute präsentiere ich das Thema „Selbst kochen oder Fertigessen“. Ich erzähle zuerst von meinen Erfahrungen, dann von Korea und nenne am Ende Vor- und Nachteile.",
-          "Ich koche ungefähr dreimal pro Woche selbst, meistens am Wochenende. Unter der Woche habe ich oft keine Zeit und bestelle dann Essen oder esse Fertiggerichte. Früher habe ich überhaupt nicht gekocht, aber seit ich in Deutschland lebe, habe ich angefangen, weil deutsches Fertigessen mir nicht so gut schmeckt wie koreanisches.",
+          "Ich koche ungefähr dreimal pro Woche selbst, meistens am Wochenende. Unter der Woche habe ich oft keine Zeit und bestelle dann Essen oder esse Fertiggerichte. Früher habe ich überhaupt nicht gekocht, aber seit ich in Deutschland lebe, koche ich selbst, weil mir deutsches Fertigessen nicht so gut schmeckt wie koreanisches.",
           "In Korea ist Essen bestellen sehr einfach und billig. Man kann zu jeder Tageszeit Essen liefern lassen, manchmal in nur 20 Minuten. Trotzdem kochen viele Koreaner am Wochenende traditionelle Gerichte, weil das in der koreanischen Kultur sehr wichtig ist. Meine Mutter zum Beispiel kocht jeden Sonntag Kimchi-Jjigae für die ganze Familie.",
-          "Selbst kochen ist gesünder, billiger und man weiß genau, was im Essen ist. Außerdem macht es Spaß, wenn man mit Freunden zusammen kocht. Fertigessen spart dagegen viel Zeit, was für berufstätige Menschen praktisch ist. Ich denke, eine Mischung ist am besten: unter der Woche mal schnell etwas Fertiges, am Wochenende selbst kochen und genießen.",
+          "Selbst kochen ist gesünder und billiger, und man weiß genau, was im Essen ist. Außerdem macht es Spaß, wenn man mit Freunden zusammen kocht. Fertigessen spart dagegen viel Zeit, was für berufstätige Menschen praktisch ist. Ich denke, eine Mischung ist am besten: unter der Woche mal schnell etwas Fertiges, am Wochenende selbst kochen und genießen.",
           "Zusammenfassend finde ich: Wer kann, sollte öfter selbst kochen — es ist gesünder, günstiger und macht Spaß. Vielen Dank für die Aufmerksamkeit! Gibt es noch Fragen?"
         ]
       }

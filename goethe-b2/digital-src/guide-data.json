@@ -344,7 +344,7 @@
   "answers": [
    {
     "title": "Smartphones für Kinder",
-    "task": "Sie schreiben einen Forumsbeitrag für Eltern zum Thema „Kinder und Smartphones\".",
+    "task": "Sie schreiben einen Forumsbeitrag für Eltern zum Thema „Kinder und Smartphones“.",
     "points": [
      "Äußern Sie Ihre Meinung, ab welchem Alter ein eigenes Smartphone sinnvoll ist.",
      "Nennen Sie Gründe, warum Kinder ein Smartphone brauchen.",
@@ -355,7 +355,7 @@
    },
    {
     "title": "Homeoffice",
-    "task": "Sie schreiben einen Forumsbeitrag für Berufstätige zum Thema „Arbeiten im Homeoffice\".",
+    "task": "Sie schreiben einen Forumsbeitrag für Berufstätige zum Thema „Arbeiten im Homeoffice“.",
     "points": [
      "Äußern Sie Ihre Meinung zum Arbeiten von zu Hause.",
      "Nennen Sie Vorteile des Homeoffice.",
@@ -366,7 +366,7 @@
    },
    {
     "title": "Autofreie Innenstädte",
-    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Autofreie Innenstädte\".",
+    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Autofreie Innenstädte“.",
     "points": [
      "Äußern Sie Ihre Meinung zu autofreien Innenstädten.",
      "Nennen Sie Vorteile einer Stadt ohne Autos.",
@@ -377,7 +377,7 @@
    },
    {
     "title": "Bargeld abschaffen",
-    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Die Zukunft des Bargelds\".",
+    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Die Zukunft des Bargelds“.",
     "points": [
      "Äußern Sie Ihre Meinung zur Zukunft des Bargelds.",
      "Nennen Sie Vorteile des digitalen Bezahlens.",
@@ -388,7 +388,7 @@
    },
    {
     "title": "Klimaschutz und Verzicht",
-    "task": "Sie schreiben einen Forumsbeitrag für junge Leute zum Thema „Klimaschutz im Alltag\".",
+    "task": "Sie schreiben einen Forumsbeitrag für junge Leute zum Thema „Klimaschutz im Alltag“.",
     "points": [
      "Äußern Sie Ihre Meinung, ob jeder Einzelne verzichten muss.",
      "Nennen Sie Beispiele, worauf man im Alltag verzichten kann.",
@@ -399,40 +399,40 @@
    },
    {
     "title": "Studium oder Ausbildung",
-    "task": "Sie schreiben einen Forumsbeitrag für Schulabgänger zum Thema „Studium oder Ausbildung?\".",
+    "task": "Sie schreiben einen Forumsbeitrag für Schulabgänger zum Thema „Studium oder Ausbildung?“.",
     "points": [
      "Äußern Sie Ihre Meinung, ob ein Studium wichtiger ist als eine Ausbildung.",
      "Nennen Sie Vorteile einer Berufsausbildung.",
      "Nennen Sie Vorteile eines Studiums.",
      "Geben Sie jungen Menschen einen Rat für die Entscheidung."
     ],
-    "body": "In letzter Zeit wird viel darüber diskutiert, ob ein Studium wichtiger ist als eine Berufsausbildung. Meiner Meinung nach sind beide Wege gleichwertig und hängen von den individuellen Zielen ab.\n\nDafür spricht vor allem, dass eine Ausbildung praxisnah ist und den Einstieg ins Berufsleben erleichtert. Ein Beispiel dafür sind Handwerksberufe, in denen händeringend Fachkräfte gesucht werden. Hinzu kommt, dass Auszubildende von Anfang an Geld verdienen, wohingegen Studierende oft auf finanzielle Unterstützung angewiesen sind. Zudem herrscht in vielen handwerklichen Berufen inzwischen ein akuter Fachkräftemangel. Gute Handwerker verdienen deshalb heute nicht selten mehr als manche Akademiker.\n\nNatürlich lässt sich einwenden, dass ein Studium bessere Karrierechancen und höhere Gehälter ermöglicht. Dem ist jedoch entgegenzuhalten, dass auch viele gut ausgebildete Handwerker erfolgreich sind und sich selbstständig machen.\n\nZusammenfassend bin ich der Ansicht, dass nicht der Abschluss, sondern die persönliche Eignung entscheidend ist. Letztlich sollte jeder den Weg wählen, der zu seinen Stärken und Interessen passt."
+    "body": "In letzter Zeit wird viel darüber diskutiert, ob ein Studium wichtiger ist als eine Berufsausbildung. Meiner Meinung nach sind beide Wege gleichwertig; welcher besser passt, hängt von den individuellen Zielen ab.\n\nDafür spricht vor allem, dass eine Ausbildung praxisnah ist und den Einstieg ins Berufsleben erleichtert. Ein Beispiel dafür sind Handwerksberufe, in denen händeringend Fachkräfte gesucht werden. Hinzu kommt, dass Auszubildende von Anfang an Geld verdienen, wohingegen Studierende oft auf finanzielle Unterstützung angewiesen sind. Zudem herrscht in vielen handwerklichen Berufen inzwischen ein akuter Fachkräftemangel. Gute Handwerker verdienen deshalb heute nicht selten mehr als manche Akademiker.\n\nNatürlich lässt sich einwenden, dass ein Studium bessere Karrierechancen und höhere Gehälter ermöglicht. Dem ist jedoch entgegenzuhalten, dass auch viele gut ausgebildete Handwerker erfolgreich sind und sich selbstständig machen.\n\nZusammenfassend bin ich der Ansicht, dass nicht der Abschluss, sondern die persönliche Eignung entscheidend ist. Letztlich sollte jeder den Weg wählen, der zu seinen Stärken und Interessen passt."
    },
    {
     "title": "Soziale Medien regulieren",
-    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Kontrolle sozialer Netzwerke\".",
+    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Kontrolle sozialer Netzwerke“.",
     "points": [
      "Äußern Sie Ihre Meinung zu einer stärkeren Kontrolle.",
      "Nennen Sie Probleme, die in sozialen Medien entstehen.",
      "Nennen Sie Argumente gegen eine staatliche Kontrolle.",
      "Machen Sie Vorschläge für einen guten Mittelweg."
     ],
-    "body": "Das Thema soziale Medien beschäftigt derzeit Politik und Gesellschaft gleichermaßen. Häufig wird gefragt, ob der Staat sie stärker kontrollieren sollte. Ich bin der Ansicht, dass eine gewisse Regulierung notwendig ist.\n\nDafür spricht vor allem, dass sich Falschinformationen und Hassbotschaften ungehindert verbreiten. Ein anschauliches Beispiel ist die Flut an Fake News während Wahlen. Darüber hinaus werden Kinder und Jugendliche kaum vor schädlichen Inhalten geschützt. Auch der Schutz persönlicher Daten wird von den großen Konzernen häufig vernachlässigt. Ohne klare gesetzliche Regeln werden die Konzerne ihr Verhalten erfahrungsgemäß leider nicht von selbst ändern.\n\nNatürlich lässt sich einwenden, dass eine zu strenge Kontrolle die Meinungsfreiheit gefährdet. Dem ist jedoch entgegenzuhalten, dass Freiheit dort endet, wo andere verletzt werden. Es geht nicht um Zensur, sondern um klare Regeln gegen Missbrauch.\n\nAus den genannten Gründen bin ich der Meinung, dass soziale Netzwerke reguliert werden sollten. Wichtig ist allerdings, dass ein Gleichgewicht zwischen Schutz und Freiheit gewahrt bleibt."
+    "body": "Das Thema soziale Medien beschäftigt derzeit Politik und Gesellschaft gleichermaßen. Häufig wird gefragt, ob der Staat sie stärker kontrollieren sollte. Ich bin der Ansicht, dass eine gewisse Regulierung notwendig ist.\n\nDafür spricht vor allem, dass sich Falschinformationen und Hassbotschaften ungehindert verbreiten. Ein anschauliches Beispiel ist die Flut an Fake News vor Wahlen. Darüber hinaus werden Kinder und Jugendliche kaum vor schädlichen Inhalten geschützt. Auch der Schutz persönlicher Daten wird von den großen Konzernen häufig vernachlässigt. Ohne klare gesetzliche Regeln werden die Konzerne ihr Verhalten erfahrungsgemäß leider nicht von selbst ändern.\n\nNatürlich lässt sich einwenden, dass eine zu strenge Kontrolle die Meinungsfreiheit gefährdet. Dem ist jedoch entgegenzuhalten, dass Freiheit dort endet, wo andere verletzt werden. Es geht nicht um Zensur, sondern um klare Regeln gegen Missbrauch.\n\nAus den genannten Gründen bin ich der Meinung, dass soziale Netzwerke reguliert werden sollten. Wichtig ist allerdings, dass ein Gleichgewicht zwischen Schutz und Freiheit gewahrt bleibt."
    },
    {
     "title": "Fernreisen",
-    "task": "Sie schreiben einen Forumsbeitrag für Reisende zum Thema „Fliegen und Klimawandel\".",
+    "task": "Sie schreiben einen Forumsbeitrag für Reisende zum Thema „Fliegen und Klimawandel“.",
     "points": [
      "Äußern Sie Ihre Meinung zu Fernreisen mit dem Flugzeug.",
      "Nennen Sie Gründe, warum Fliegen das Klima belastet.",
      "Nennen Sie Alternativen zum Fliegen.",
      "Machen Sie Vorschläge für verantwortungsvolles Reisen."
     ],
-    "body": "In letzter Zeit wird viel darüber diskutiert, ob weite Flugreisen angesichts des Klimawandels noch vertretbar sind. Meiner Meinung nach sollte man Fernreisen bewusster und seltener unternehmen.\n\nDafür spricht vor allem, dass Flugzeuge enorme Mengen an CO2 ausstoßen und so das Klima stark belasten. Ein Beispiel dafür ist, dass ein einziger Fernflug so viel CO2 verursachen kann wie viele Monate Autofahren. Hinzu kommt, dass viele schöne Reiseziele auch mit Bahn oder Bus erreichbar sind. Häufig entdeckt man auf diese Weise sogar die eigene Region ganz neu. Wer dennoch fliegen muss, kann seinen CO2-Ausstoß wenigstens über anerkannte Projekte kompensieren.\n\nNatürlich lässt sich einwenden, dass Reisen den Horizont erweitert und andere Kulturen näherbringt. Dem ist jedoch entgegenzuhalten, dass man nicht auf jede Reise verzichten, sie aber sorgfältiger planen sollte.\n\nZusammenfassend bin ich der Ansicht, dass Fernreisen nicht grundsätzlich verwerflich sind. Letztlich sollte jeder abwägen, ob eine weite Reise wirklich nötig ist, und häufiger nahe Ziele wählen."
+    "body": "In letzter Zeit wird viel darüber diskutiert, ob weite Flugreisen angesichts des Klimawandels noch vertretbar sind. Meiner Meinung nach sollte man Fernreisen bewusster und seltener unternehmen.\n\nDafür spricht vor allem, dass Flugzeuge enorme Mengen an CO2 ausstoßen und so das Klima stark belasten. Ein Beispiel dafür ist, dass ein einziger Fernflug so viel CO2 verursachen kann wie viele Monate Autofahren. Hinzu kommt, dass viele schöne Reiseziele auch mit Bahn oder Bus erreichbar sind. Häufig entdeckt man auf diese Weise sogar die eigene Region ganz neu. Wer dennoch fliegen muss, kann seinen CO2-Ausstoß wenigstens über anerkannte Projekte kompensieren.\n\nNatürlich lässt sich einwenden, dass Reisen den Horizont erweitert und uns andere Kulturen näherbringt. Dem ist jedoch entgegenzuhalten, dass man nicht auf jede Reise verzichten muss, sie aber sorgfältiger planen sollte.\n\nZusammenfassend bin ich der Ansicht, dass Fernreisen nicht grundsätzlich verwerflich sind. Letztlich sollte jeder abwägen, ob eine weite Reise wirklich nötig ist, und häufiger nahe Ziele wählen."
    },
    {
     "title": "Gesundes Schulessen",
-    "task": "Sie schreiben einen Forumsbeitrag für Eltern zum Thema „Essen in der Schule\".",
+    "task": "Sie schreiben einen Forumsbeitrag für Eltern zum Thema „Essen in der Schule“.",
     "points": [
      "Äußern Sie Ihre Meinung zu gesundem Schulessen.",
      "Nennen Sie Gründe, warum gesunde Ernährung für Kinder wichtig ist.",
@@ -443,7 +443,7 @@
    },
    {
     "title": "Ehrenamt fördern",
-    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Ehrenamt und Anerkennung\".",
+    "task": "Sie schreiben einen Forumsbeitrag zum Thema „Ehrenamt und Anerkennung“.",
     "points": [
      "Äußern Sie Ihre Meinung, ob Engagement stärker belohnt werden sollte.",
      "Nennen Sie Beispiele, warum ehrenamtliche Arbeit wichtig ist.",
@@ -626,11 +626,11 @@
     ],
     "anrede": "Sehr geehrter Herr Albers,",
     "gruss": "Mit freundlichen Grüßen\nDongha Park",
-    "body": "ich wende mich heute mit einer Bitte an Sie. Seit zwei Wochen bearbeite ich neben der Kundendatenbank auch die Vorbereitung der Messe sowie die täglichen Bestellungen. Trotz Überstunden schaffe ich es leider nicht mehr, alle Aufgaben rechtzeitig zu erledigen.\n\nMir ist bewusst, dass die Firma wegen der Messe gerade unter großem Zeitdruck steht und jeder viel leisten muss. Dennoch möchte ich Sie um Verständnis bitten, dass ich als Praktikant an meine Grenzen komme.\n\nIch würde vorschlagen, dass ich mich in den kommenden Tagen zuerst auf die Messevorbereitung konzentriere und die Datenbank danach aktualisiere. Wären Sie damit einverstanden?\n\nVielen Dank im Voraus für Ihr Verständnis."
+    "body": "ich wende mich heute mit einer Bitte an Sie. Seit zwei Wochen kümmere ich mich neben der Kundendatenbank auch um die Vorbereitung der Messe sowie um die täglichen Bestellungen. Trotz Überstunden schaffe ich es leider nicht mehr, alle Aufgaben rechtzeitig zu erledigen.\n\nMir ist bewusst, dass die Firma wegen der Messe gerade unter großem Zeitdruck steht und jeder viel leisten muss. Dennoch möchte ich Sie um Verständnis dafür bitten, dass ich als Praktikant an meine Grenzen komme.\n\nIch würde vorschlagen, dass ich mich in den kommenden Tagen zuerst auf die Messevorbereitung konzentriere und die Datenbank danach aktualisiere. Wären Sie damit einverstanden?\n\nVielen Dank im Voraus für Ihr Verständnis."
    },
    {
     "title": "과제 마감 연기 (교육 맥락)",
-    "task": "Sie müssen bis Freitag eine Hausarbeit abgeben, aber Ihr Laptop wurde gestohlen — ohne Sicherungskopie. Schreiben Sie an Ihren Tutor, Herrn Brandt.",
+    "task": "Sie müssen bis Freitag eine Hausarbeit abgeben, aber Ihr Laptop wurde gestohlen, und Sie haben keine Sicherungskopie. Schreiben Sie an Ihren Tutor, Herrn Brandt.",
     "points": [
      "Schildern Sie kurz, wie es zum Verlust kam.",
      "Bitten Sie um Verständnis für Ihre Situation.",
@@ -704,11 +704,11 @@
     ],
     "anrede": "Sehr geehrte Frau Vogel,",
     "gruss": "Mit freundlichen Grüßen\nYuna Choi",
-    "body": "ich habe mich vor zwei Wochen für Ihren Abendkurs „Präsentieren im Beruf\" angemeldet und freue mich sehr auf den Unterricht. Leider muss ich Ihnen mitteilen, dass ich an den ersten beiden Terminen nicht teilnehmen kann, da mich meine Firma kurzfristig auf eine Dienstreise nach Hamburg schickt.\n\nIch möchte mich aufrichtig für die Umstände entschuldigen und Sie um Verständnis bitten — den Kurs absagen möchte ich auf keinen Fall.\n\nKönnten Sie mir die Materialien der ersten Sitzungen per E-Mail zusenden? Gern würde ich den Stoff selbstständig nacharbeiten und bei Fragen in Ihre Sprechstunde kommen.\n\nVielen Dank im Voraus für Ihre Mühe."
+    "body": "ich habe mich vor zwei Wochen für Ihren Abendkurs „Präsentieren im Beruf“ angemeldet und freue mich sehr auf den Unterricht. Leider muss ich Ihnen mitteilen, dass ich an den ersten beiden Terminen nicht teilnehmen kann, da mich meine Firma kurzfristig auf eine Dienstreise nach Hamburg schickt.\n\nIch möchte mich aufrichtig für die Umstände entschuldigen und Sie um Verständnis bitten — den Kurs absagen möchte ich auf keinen Fall.\n\nKönnten Sie mir die Materialien der ersten Sitzungen per E-Mail zusenden? Gern würde ich den Stoff selbstständig nacharbeiten und bei Fragen in Ihre Sprechstunde kommen.\n\nVielen Dank im Voraus für Ihre Mühe."
    },
    {
     "title": "출장 지연 보고",
-    "task": "Ihr Flug wurde gestrichen und Sie erreichen einen wichtigen Kundentermin nicht rechtzeitig. Schreiben Sie an Ihre Vorgesetzte, Frau Neumann.",
+    "task": "Ihr Flug wurde gestrichen und Sie schaffen es nicht rechtzeitig zu einem wichtigen Kundentermin. Schreiben Sie an Ihre Vorgesetzte, Frau Neumann.",
     "points": [
      "Informieren Sie über die Situation.",
      "Entschuldigen Sie sich für die kurzfristige Nachricht.",
@@ -730,7 +730,7 @@
     ],
     "anrede": "Sehr geehrter Herr Becker,",
     "gruss": "Mit freundlichen Grüßen\nSujin Park",
-    "body": "wie mit Ihnen besprochen, bin ich vom 3. bis zum 21. August im Urlaub. Damit in dieser Zeit alles reibungslos läuft, möchte ich Ihnen einen Vorschlag zur Übergabe meiner Aufgaben machen.\n\nDie laufenden Bestellungen würde Frau Schmidt übernehmen; ich habe bereits mit ihr gesprochen, und sie ist einverstanden. Für das Projekt „Nordwind\" bereite ich eine ausführliche Übersicht vor, die ich Ihnen vor meinem Urlaub zusende. In dringenden Fällen bin ich außerdem per E-Mail erreichbar.\n\nWären Sie mit dieser Regelung einverstanden? Über eine kurze Rückmeldung würde ich mich freuen. Falls Sie ein Übergabegespräch wünschen, hätte ich am Donnerstag Zeit.\n\nVielen Dank im Voraus."
+    "body": "wie mit Ihnen besprochen, bin ich vom 3. bis zum 21. August im Urlaub. Damit in dieser Zeit alles reibungslos läuft, möchte ich Ihnen einen Vorschlag zur Übergabe meiner Aufgaben machen.\n\nDie laufenden Bestellungen würde Frau Schmidt übernehmen; ich habe bereits mit ihr gesprochen, und sie ist einverstanden. Für das Projekt „Nordwind“ bereite ich eine ausführliche Übersicht vor, die ich Ihnen vor meinem Urlaub zusende. In dringenden Fällen bin ich außerdem per E-Mail erreichbar.\n\nWären Sie mit dieser Regelung einverstanden? Über eine kurze Rückmeldung würde ich mich freuen. Falls Sie ein Übergabegespräch wünschen, hätte ich am Donnerstag Zeit.\n\nVielen Dank im Voraus."
    }
   ]
  },
