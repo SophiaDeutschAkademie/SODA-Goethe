@@ -18,7 +18,7 @@ Run `python3 digital-src/validate.py digital-src/data/mtN.json` until it prints 
 
 ```json
 {
-  "id": 1, "roman": "I",
+  "id": 1,
   "lesen": { "t1": {}, "t2": {}, "t3": {}, "t4": {}, "t5": {} },
   "hoeren": { "t1": {}, "t2": {}, "t3": {}, "t4": {} },
   "schreiben": { "intro": "…", "tasks": [ {}, {} ] },
@@ -26,6 +26,8 @@ Run `python3 digital-src/validate.py digital-src/data/mtN.json` until it prints 
   "notes": "free text, not shown to students"
 }
 ```
+
+`id` is the number of the Modelltest. Every page shows it as an Arabic numeral (`Modelltest 4`); there is no separate field for the label.
 
 `build-digital.py` removes `index` and `notes` from `digital.html`; `build-index.py` reads `index`.
 

@@ -1,4 +1,4 @@
-# Goethe-Zertifikat B1 Modelltest II — 작문 연습 (A2 답안 → B1)
+# Goethe-Zertifikat B1 Modelltest 2 — 작문 연습 (A2 답안 → B1)
 # 형식: FORMAT.md. b1의 {…}는 주어진 표현이 들어간 자리(화면에서 강조), tip의 «…»는 독일어 조각입니다.
 
 AUFGABEN = [

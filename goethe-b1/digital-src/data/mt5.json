@@ -1,6 +1,5 @@
 {
  "id": 5,
- "roman": "V",
  "lesen": {
   "t1": {
    "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
@@ -1024,7 +1023,7 @@
   }
  },
  "kommentar": {
-  "intro": "Fallen und Distraktoren – Hinweise für Lehrende. Grundlage ist eine Analyse der offiziellen Modell- und Übungssätze (Modellsatz Erwachsene, Übungssatz 5, Modelltest 7, Probeprüfung): Fast jede Schwierigkeit lässt sich dort auf eines von acht Mustern zurückführen. Dieser Satz setzt alle acht bewusst ein, und zwar an denselben Stellen wie die Originale: Das erste Item in Teil 2 fragt nach dem Thema des Textes, in Teil 3 gibt es genau eine Situation ohne passende Anzeige, in Teil 4 kommen ein Meinungswechsel und ein Alternativvorschlag vor, und in Hören 4 bringt der Moderator eigene Informationen ein. Wie in Modelltest IV übernehmen die richtigen Lösungen fast nie ein Wort aus dem Text; Wörter aus dem Text stehen dagegen oft in den falschen Optionen. Die Lösungen bei Richtig/Falsch und Ja/Nein folgen keinem festen Muster.",
+  "intro": "Fallen und Distraktoren – Hinweise für Lehrende. Grundlage ist eine Analyse der offiziellen Modell- und Übungssätze (Modellsatz Erwachsene, Übungssatz 5, Modelltest 7, Probeprüfung): Fast jede Schwierigkeit lässt sich dort auf eines von acht Mustern zurückführen. Dieser Satz setzt alle acht bewusst ein, und zwar an denselben Stellen wie die Originale: Das erste Item in Teil 2 fragt nach dem Thema des Textes, in Teil 3 gibt es genau eine Situation ohne passende Anzeige, in Teil 4 kommen ein Meinungswechsel und ein Alternativvorschlag vor, und in Hören 4 bringt der Moderator eigene Informationen ein. Wie in Modelltest 4 übernehmen die richtigen Lösungen fast nie ein Wort aus dem Text; Wörter aus dem Text stehen dagegen oft in den falschen Optionen. Die Lösungen bei Richtig/Falsch und Ja/Nein folgen keinem festen Muster.",
   "schreibenSprechen": "Schreiben 1 verlangt drei verschiedene Sprechhandlungen (beschreiben, begründen, vorschlagen); oft wird das Geschenk nur genannt, aber nicht begründet. Schreiben 2: Petras Beitrag ist bewusst zweigeteilt (bessere Chancen mit Studium – aber Freude an der Arbeit), damit eine eigene Position nötig wird. Schreiben 3 prüft das Register: Nachbar = Sie-Form, Entschuldigung, Erklärung und ein konkreter Vorschlag. Sprechen 1: Der Punkt „Wer bezahlt das Geschenk?“ wird am häufigsten vergessen. Sprechen 2: An Folie 3 (Heimatland) und Folie 4 (Meinung mit Begründung) zeigt sich, ob jemand das Niveau B1 erreicht.",
   "lesen": {
    "1": {

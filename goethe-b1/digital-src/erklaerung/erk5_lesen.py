@@ -1,4 +1,4 @@
-# Goethe-Zertifikat B1 Modelltest V — 해설 데이터 (Lesen)
+# Goethe-Zertifikat B1 Modelltest 5 — 해설 데이터 (Lesen)
 # 근거 문장은 mt5.json 본문(블로그, 기사, 광고, 독자 의견, 규정)을 그대로 옮긴 것입니다.
 
 LESEN1 = {

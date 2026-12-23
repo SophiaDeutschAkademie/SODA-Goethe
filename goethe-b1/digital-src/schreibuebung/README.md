@@ -1,6 +1,6 @@
 # schreibuebung (Goethe-Zertifikat B1 작문 연습)
 
-Modelltest별 작문 연습 페이지(`Goethe B1 Modelltest N 작문 연습.html`)의 원본입니다. Schreiben Aufgabe 1–3마다 내용은 다 갖췄지만 문장이 단순한 A2 답안을 주고, 학생이 번호마다 주어진 B1 표현으로 고쳐 씁니다. 지금은 Modelltest I–V에 있습니다.
+Modelltest별 작문 연습 페이지(`Goethe B1 Modelltest N 작문 연습.html`)의 원본입니다. Schreiben Aufgabe 1–3마다 내용은 다 갖췄지만 문장이 단순한 A2 답안을 주고, 학생이 번호마다 주어진 B1 표현으로 고쳐 씁니다. 지금은 Modelltest 1–5에 있습니다.
 
 | 파일 | 내용 |
 |---|---|
