@@ -605,8 +605,8 @@
         ],
         "instruction": "Schreiben Sie 20–30 Wörter. Schreiben Sie zu allen drei Punkten.",
         "model": {
-          "label": "SMS, 35 Wörter",
-          "text": "Hallo Ben,\n\nam Sonntag soll es Gewitter geben. Das ist mir in den Bergen zu gefährlich.\nWollen wir stattdessen zusammen kochen? Ich lade dich ein.\nWann hast du Zeit – mittags oder abends?\n\nViele Grüße, Alex"
+          "label": "SMS, 28 Wörter",
+          "text": "Hallo Ben,\n\nam Sonntag soll es Gewitter geben. Das ist mir zu gefährlich.\nWollen wir stattdessen zusammen kochen?\nWann hast du Zeit – mittags oder abends?\n\nViele Grüße, Alex"
         },
         "typicalErrors": "*Sonntag Regen, nicht wandern.* – kein ganzer Satz, kein neuer Vorschlag, keine Frage nach der Zeit."
       },
@@ -627,8 +627,8 @@
         ],
         "instruction": "Schreiben Sie 30–40 Wörter. Schreiben Sie zu allen drei Punkten. Vergessen Sie Anrede und Gruß nicht.",
         "model": {
-          "label": "E-Mail an den Vorsitzenden, 50 Wörter",
-          "text": "Betreff: Jahresversammlung am Donnerstag\n\nSehr geehrter Herr Krause,\n\nleider kann ich am Donnerstag nicht zur Versammlung kommen, weil ich an diesem Abend Spätdienst habe.\nKönnen Sie mir bitte das Protokoll per E-Mail schicken?\nFür das Sommerfest habe ich eine Idee: Wir könnten ein kleines Turnier für alle Mitglieder organisieren.\n\nMit freundlichen Grüßen\nAlex Novak"
+          "label": "E-Mail an den Vorsitzenden, 38 Wörter",
+          "text": "Betreff: Jahresversammlung am Donnerstag\n\nSehr geehrter Herr Krause,\n\nleider kann ich am Donnerstag nicht kommen, weil ich Spätdienst habe.\nKönnen Sie mir bitte das Protokoll per E-Mail schicken?\nFür das Sommerfest könnten wir ein kleines Turnier organisieren.\n\nMit freundlichen Grüßen\nAlex Novak"
         },
         "typicalErrors": "*Hallo Herr Krause, ich komme nicht.* – falsche Anrede, kein Grund, keine Frage, kein Vorschlag."
       }
