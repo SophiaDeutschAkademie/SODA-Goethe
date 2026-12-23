@@ -49,6 +49,28 @@ def src(path):
     return f"data:{mime};base64," + base64.b64encode(open(os.path.join(APP, path), "rb").read()).decode()
 
 
+def groesse(path):
+    """PNG·WebP 파일 머리에서 가로, 세로 픽셀을 읽는다."""
+    b = open(os.path.join(APP, path), "rb").read(32)
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        if b[12:16] == b"VP8 ":
+            return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+        if b[12:16] == b"VP8L":
+            n = int.from_bytes(b[21:25], "little")
+            return (n & 0x3FFF) + 1, (n >> 14 & 0x3FFF) + 1
+        if b[12:16] == b"VP8X":
+            return int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+    sys.exit(f"그림 크기를 읽을 수 없습니다(PNG·WebP만): {path}")
+
+
+def bild(v):
+    """그림 태그. 크기를 적어 두면 그림이 뜨기 전에도 자리가 잡혀, 번호를 눌러 이동한 자리가 밀리지 않는다."""
+    w, h = groesse(v["img"])
+    return f'<img src="{src(v["img"])}" width="{w}" height="{h}" alt="{e(v["alt"])}" loading="lazy">'
+
+
 # ---------- 검사 ----------
 def key(items):
     return {i["no"]: i["answer"] for i in items}
@@ -154,7 +176,7 @@ for it, q in zip(LESEN3["items"], L["t3"]["items"]):
 SEC_L3 = "".join(p) + "</section>"
 
 t4 = L["t4"]
-adgrid = '<div class="ads">' + "".join(f'<figure><figcaption>{k}</figcaption><img src="{src(a["img"])}" alt="{e(a["alt"])}" loading="lazy"></figure>'
+adgrid = '<div class="ads">' + "".join(f'<figure><figcaption>{k}</figcaption>{bild(a)}</figure>'
                                        for k, a in t4["ads"].items()) + "</div>"
 p = [section("l4", "Lesen", "Teil 4 · 광고 고르기", LESEN4.get("intro"), LESEN4["tip"]),
      f'<details class="full" open><summary>광고 a–f</summary>{adgrid}</details>']
@@ -180,7 +202,7 @@ SEC_H1 = "".join(p) + "</section>"
 pics = H["t2"]["pictures"]
 answers = {pp["answer"] for pp in H["t2"]["persons"]}
 pgrid = '<div class="pics">' + "".join(
-    f'<figure class="{"" if k in answers else "un"}"><img src="{src(v["img"])}" alt="{e(v["alt"])}" loading="lazy"><figcaption><b>{k}</b><span lang="de">{e(v["alt"])}</span></figcaption></figure>'
+    f'<figure class="{"" if k in answers else "un"}">{bild(v)}<figcaption><b>{k}</b><span lang="de">{e(v["alt"])}</span></figcaption></figure>'
     for k, v in pics.items()) + "</div>"
 ex = next(pp for pp in H["t2"]["persons"] if pp["no"] == "0")
 p = [hsec("h2", 2, HOEREN2, "1회"),
@@ -188,13 +210,13 @@ p = [hsec("h2", 2, HOEREN2, "1회"),
 for it, q in zip(HOEREN2["items"], H2_ITEMS):
     a = pics[it["ans"]]
     head = (f'<p class="pick">{de(q["name"])}</p>'
-            f'<div class="pics one rv"><figure class="ok"><img src="{src(a["img"])}" alt="{e(a["alt"])}" loading="lazy"><figcaption><b>{it["ans"]}</b><span lang="de">{e(a["alt"])}</span></figcaption></figure></div>')
+            f'<div class="pics one rv"><figure class="ok">{bild(a)}<figcaption><b>{it["ans"]}</b><span lang="de">{e(a["alt"])}</span></figcaption></figure></div>')
     p.append(card(it["no"], f'<b>{it["ans"]}</b>', head, '<h6>들은 내용</h6>' + quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + trap(it.get("trap"))))
 SEC_H2 = "".join(p) + "</section>"
 
 p = [hsec("h3", 3, HOEREN3, "1회")]
 for it, q in zip(HOEREN3["items"], H["t3"]["items"]):
-    figs = "".join(f'<figure class="{"ok" if k == it["ans"] else ""}"><img src="{src(v["img"])}" alt="{e(v["alt"])}" loading="lazy">'
+    figs = "".join(f'<figure class="{"ok" if k == it["ans"] else ""}">{bild(v)}'
                    f'<figcaption><b>{k}</b><span lang="de">{e(v["alt"])}</span></figcaption></figure>' for k, v in q["options"].items())
     wrong = it.get("wrong", {})
     wl = "".join(f'<li><b>{k}</b> {e(t)}</li>' for k, t in wrong.items())

@@ -7,7 +7,7 @@ Modelltest별 해설 페이지(`Goethe A2 Modelltest N 해설.html`)의 원본�
 | `erkN_lesen.py` | Modelltest N의 Lesen 1–20 해설 |
 | `erkN_hoeren.py` | Modelltest N의 Hören 1–20 해설, Schreiben(Aufgabe 1·2), Sprechen(Teil 1–3) |
 | `FORMAT.md` | 해설 데이터 형식과 쓰는 규칙 |
-| `build.py` | 위 데이터와 `../data/mtN.json`, `../../img/`의 그림을 합쳐 HTML 한 파일을 만듭니다 |
+| `build.py` | 위 데이터와 `../data/mtN.json`, `../../img/`의 그림을 합쳐 HTML 한 파일을 만듭니다. 그림 태그에 크기를 함께 적어(`bild`) 그림이 늦게 떠도 번호로 이동한 자리가 밀리지 않습니다 |
 | `style.css` | 해설 페이지 스타일(telc 해설과 같은 틀 + 그림 배치). 핸드폰(560px 이하)에서는 Hören Teil 3의 그림 세 개를 한 줄에 하나씩, 낱말을 그림 옆에 둡니다 |
 
 ## 다시 만들기
