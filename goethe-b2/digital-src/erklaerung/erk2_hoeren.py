@@ -1,4 +1,4 @@
-# Goethe-Zertifikat B2 Modelltest II — 해설 데이터 (Hören, Schreiben, Sprechen)
+# Goethe-Zertifikat B2 Modelltest 2 — 해설 데이터 (Hören, Schreiben, Sprechen)
 # 근거 문장은 mt2.json의 hoertexte(시험지 22–24쪽)를 그대로 옮긴 것입니다.
 
 HOEREN1 = {

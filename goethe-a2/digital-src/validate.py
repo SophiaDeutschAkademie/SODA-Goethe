@@ -73,7 +73,6 @@ def validate(path):
     n = d.get("id")
     L, H, S, IX = d.get("lesen", {}), d.get("hoeren", {}), d.get("schreiben", {}), d.get("index", {})
     need(isinstance(n, int) and 1 <= n, "id fehlt")
-    need(nonempty(d.get("roman")), "roman fehlt")
     got = {}  # Aufgabe -> Antwort (für den PDF-Vergleich), getrennt nach Lesen/Hören
 
     # ---------- Lesen

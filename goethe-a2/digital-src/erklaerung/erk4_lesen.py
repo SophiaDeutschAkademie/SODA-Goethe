@@ -1,4 +1,4 @@
-# Goethe-Zertifikat A2 Modelltest IV — 해설 데이터 (Lesen)
+# Goethe-Zertifikat A2 Modelltest 4 — 해설 데이터 (Lesen)
 # 근거 문장은 문제지 본문(mt4.json)을 그대로 옮긴 것입니다.
 
 LESEN1 = {

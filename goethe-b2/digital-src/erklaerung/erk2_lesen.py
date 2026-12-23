@@ -1,4 +1,4 @@
-# Goethe-Zertifikat B2 Modelltest II — 해설 데이터 (Lesen)
+# Goethe-Zertifikat B2 Modelltest 2 — 해설 데이터 (Lesen)
 # 근거 문장은 mt2.json 본문(포럼 글, 기사, 독자 의견, 회원 약관)을 그대로 옮긴 것입니다.
 
 LESEN1 = {

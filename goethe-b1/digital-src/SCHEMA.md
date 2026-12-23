@@ -21,13 +21,14 @@ Run `python3 digital-src/validate.py digital-src/data/mtN.json` until it prints 
 ```json
 {
   "id": 4,
-  "roman": "IV",
   "lesen": { "t1": {...}, "t2": {...}, "t3": {...}, "t4": {...}, "t5": {...} },
   "hoeren": { "t1": {...}, "t2": {...}, "t3": {...}, "t4": {...} },
   "schreiben": { "intro": "...", "tasks": [ {...}, {...}, {...} ] },
   "notes": "free text: anything uncertain, OCR doubts, discrepancies you found and how you resolved them"
 }
 ```
+
+`id` is the number of the Modelltest. Every page shows it as an Arabic numeral (`Modelltest 4`); there is no separate field for the label.
 
 ## Lesen
 

@@ -101,7 +101,7 @@ def validate(path):
     except Exception as e:  # noqa: BLE001
         print(f"{path}: JSON-Fehler: {e}")
         return False
-    for k in ("id", "roman", "lesen", "hoeren", "schreiben"):
+    for k in ("id", "lesen", "hoeren", "schreiben"):
         if k not in d:
             v.err("top", f"fehlt: {k}")
     if v.errors:
@@ -367,7 +367,7 @@ def validate(path):
 
 
 def report(v, d, summary=None):
-    print(f"== {v.path}  (Modelltest {d.get('roman', '?')})")
+    print(f"== {v.path}  (Modelltest {d.get('id', '?')})")
     for e in v.errors:
         print("  ERROR  ", e)
     for w in v.warnings:

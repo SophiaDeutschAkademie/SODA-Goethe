@@ -1,4 +1,4 @@
-# Goethe-Zertifikat B1 Modelltest IX — 해설 데이터 (Hören, Schreiben, Sprechen)
+# Goethe-Zertifikat B1 Modelltest 9 — 해설 데이터 (Hören, Schreiben, Sprechen)
 # 근거 문장은 mt9.json의 hoertexte(시험지 22–24쪽 Hörtexte)를 그대로 옮긴 것입니다.
 
 HOEREN1 = {

@@ -1,6 +1,5 @@
 {
  "id": 8,
- "roman": "VIII",
  "lesen": {
   "t1": {
    "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
@@ -1049,7 +1048,7 @@
   }
  },
  "kommentar": {
-  "intro": "Fallen und Distraktoren – Hinweise für Lehrende. Grundlage ist eine Analyse der offiziellen Modell- und Übungssätze (Modellsatz Erwachsene, Übungssatz 5, Modelltest 7, Probeprüfung): Fast jede Schwierigkeit lässt sich dort auf eines von acht Mustern zurückführen. Dieser Satz setzt alle acht bewusst ein, und zwar an denselben Stellen wie die Originale: Das erste Item in Teil 2 fragt nach dem Thema des Textes, in Teil 3 gibt es genau eine Situation ohne passende Anzeige, in Teil 4 kommen ein Meinungswechsel und ein Alternativvorschlag vor, und in Hören 4 bringt die Moderatorin eigene Informationen ein. Wie in Modelltest IV bis VII übernehmen die richtigen Lösungen höchstens ein Kernwort aus dem Text und formulieren den Rest um; Wörter aus dem Text stehen dagegen oft in den falschen Optionen. Die Lösungen bei Richtig/Falsch und Ja/Nein folgen keinem festen Muster, und die richtige Option ist nicht systematisch die längste.",
+  "intro": "Fallen und Distraktoren – Hinweise für Lehrende. Grundlage ist eine Analyse der offiziellen Modell- und Übungssätze (Modellsatz Erwachsene, Übungssatz 5, Modelltest 7, Probeprüfung): Fast jede Schwierigkeit lässt sich dort auf eines von acht Mustern zurückführen. Dieser Satz setzt alle acht bewusst ein, und zwar an denselben Stellen wie die Originale: Das erste Item in Teil 2 fragt nach dem Thema des Textes, in Teil 3 gibt es genau eine Situation ohne passende Anzeige, in Teil 4 kommen ein Meinungswechsel und ein Alternativvorschlag vor, und in Hören 4 bringt die Moderatorin eigene Informationen ein. Wie in Modelltest 4 bis 7 übernehmen die richtigen Lösungen höchstens ein Kernwort aus dem Text und formulieren den Rest um; Wörter aus dem Text stehen dagegen oft in den falschen Optionen. Die Lösungen bei Richtig/Falsch und Ja/Nein folgen keinem festen Muster, und die richtige Option ist nicht systematisch die längste.",
   "schreibenSprechen": "Schreiben 1 verlangt drei verschiedene Sprechhandlungen (beschreiben, begründen, vorschlagen); oft fehlt die Begründung, warum man wieder hinfahren möchte. Schreiben 2: Gisela beschreibt ihr eigenes Problem; gefragt sind eine Meinung und konkrete Vorschläge. Schreiben 3 prüft das Register: Nachbarin = Sie-Form, Entschuldigung im Voraus, Information und Einladung. Sprechen 1: Der Punkt „Wie kommt Frau Hagen nach Hause?“ wird am häufigsten vergessen. Sprechen 2: An Folie 3 (Heimatland) und Folie 4 (Meinung mit Begründung) zeigt sich, ob jemand das Niveau B1 erreicht.",
   "lesen": {
    "1": {
