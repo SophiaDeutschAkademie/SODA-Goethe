@@ -5,6 +5,7 @@ python3 digital-src/build-index.py        # 저장소 루트의 index.html을 �
 
 필요한 것: 저장소 루트의 `Goethe B2 Modelltest N.pdf`, `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`, digital-src/data/mtN.json
 (`index` 블록: Hören 주제, Schreiben 제목, Sprechen 주제), ffprobe(음원 길이)
+음원을 기다리는 Modelltest는 digital-src/in-arbeit/mtN.json에 둡니다. 두 목록에 「작업 중」으로만 나오고 열리지 않습니다.
 """
 import argparse
 import base64
@@ -92,6 +93,19 @@ class Test:
         L = self.d["lesen"]
         w1 = split_topic(self.d["index"]["schreiben"][0])[1]
         return f'{L["t1"]["forum"]["title"]} · {L["t2"]["title"]} · {w1}'
+
+
+class Soon(Test):
+    """음원을 기다리는 Modelltest(digital-src/in-arbeit/mtN.json). 목록 줄만 만들고 시험 페이지는 만들지 않습니다."""
+
+    def __init__(self, n):
+        self.n = n
+        self.d = json.load(open(os.path.join(HERE, "in-arbeit", f"mt{n}.json"), encoding="utf-8"))
+        self.nr = str(self.d["id"])
+
+
+def numbers(folder):
+    return sorted(int(re.search(r"mt(\d+)\.json$", f).group(1)) for f in glob.glob(os.path.join(HERE, folder, "mt*.json")))
 
 
 def link(t, p, label=None):
@@ -206,12 +220,16 @@ def digital_page(t):
     return "\n".join(out)
 
 
-def toc(tests, prefix, label):
+def toc(tests, prefix, label, soon=()):
     lis = []
     for t in tests:
         lis.append(f'<li><a class="tocl" href="#{prefix}{t.n}"><span class="no">{list_no(t.n)}</span><span>'
                    f'<span class="nm" lang="de">Modelltest {e(t.nr)}</span><span class="ds" lang="de">{e(t.short())}</span></span>'
                    f'<span class="lk">{ARROW}</span></a></li>')
+    for t in soon:
+        lis.append(f'<li><div class="tocl soon" aria-disabled="true"><span class="no">{list_no(t.n)}</span><span>'
+                   f'<span class="nm" lang="de">Modelltest {e(t.nr)}</span><span class="ds" lang="de">{e(t.short())}</span></span>'
+                   f'<span class="wip">작업 중</span></div></li>')
     return f'<ol class="toc" aria-label="{label}">\n' + "\n".join(lis) + '\n    </ol>'
 
 
@@ -220,8 +238,9 @@ def main():
     ap.add_argument("--repo", default=os.path.dirname(HERE))
     ap.add_argument("--out", default="")
     a = ap.parse_args()
-    nums = sorted(int(re.search(r"mt(\d+)\.json$", f).group(1)) for f in glob.glob(os.path.join(HERE, "data", "mt*.json")))
+    nums = numbers("data")
     tests = [Test(n, a.repo) for n in nums]
+    soon = [Soon(n) for n in numbers("in-arbeit") if n not in nums]
     ids = ["cover", "mode", "list", "digital"] + [f"m{n}" for n in nums] + [f"d{n}" for n in nums]
     hide = ",".join(f'html:not([data-page="{i}"]) #{i}' for i in ids) + "{display:none}"
     anim = ",".join(f"#{i}" for i in ids) + "{animation:pgIn .35s ease both}"
@@ -232,11 +251,12 @@ def main():
     logo = "data:image/png;base64," + base64.b64encode(open(os.path.join(HERE, "logo-index.png"), "rb").read()).decode()
     lo, hi = nums[0], nums[-1]
     rng = f"{lo}–{hi}"
+    rx = f"[{lo}-{hi}]" if hi < 10 else f"([{lo}-9]|{'|'.join(str(x) for x in range(10, hi + 1))})"  # 주소에서 여는 번호
     pre = ('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
            '<meta name="color-scheme" content="light">\n<meta name="robots" content="noindex,nofollow">\n'
            "<script>(function(){var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;"
-           f"else if(/^[{lo}-{hi}]$/.test(h))p='m'+h;else if(/^d[{lo}-{hi}]$/.test(h))p=h;"
+           f"else if(/^{rx}$/.test(h))p='m'+h;else if(/^d{rx}$/.test(h))p=h;"
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"
            f'<title>Goethe {LEVEL} 모의고사 | SODA Modelltest</title>\n'
            '<style>/* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */'
@@ -249,6 +269,7 @@ def main():
     <p class="eyebrow">Prüfungsvorbereitung</p>
     <h1 lang="de">Goethe {LEVEL}</h1>
     <p class="lead">Modelltest {rng} · Papier und digital</p>
+    <p class="desc">Goethe-Zertifikat {LEVEL} 시험 형식 그대로 종이나 디지털 화면으로 풀어 보는 모의고사입니다.</p>
     <div class="rule" aria-hidden="true"></div>
     <a class="start" href="#mode" id="start" style="text-decoration:none">시작하기 {ARROW_R}</a>
   </div>
@@ -278,7 +299,7 @@ def main():
     <p class="eyebrow">Goethe {LEVEL} · Papier</p>
     <h2 id="list-h" lang="de">Modelltest</h2>
     <p class="lead">페이퍼 시험 · 모의고사를 선택하면 PDF 문제지와 듣기 음원을 열거나 내려받을 수 있습니다.</p>
-    {toc(tests, "", "Modelltest 목록")}
+    {toc(tests, "", "Modelltest 목록", soon)}
   </div>
   <div class="foot"><a href="#mode">← 응시 방식</a><span>Goethe {LEVEL} · Papier</span></div>
 </section>
@@ -289,7 +310,7 @@ def main():
     <p class="eyebrow">Goethe {LEVEL} · Digital</p>
     <h2 id="dg-h" lang="de">Modelltest digital</h2>
     <p class="lead">디지털 시험 · 모의고사를 고른 뒤 Lesen · Hören · Schreiben 모듈을 컴퓨터에서 풉니다.</p>
-    {toc(tests, "d", "디지털 Modelltest 목록")}
+    {toc(tests, "d", "디지털 Modelltest 목록", soon)}
   </div>
   <div class="foot"><a href="#mode">← 응시 방식</a><span>Goethe {LEVEL} · Digital</span></div>
 </section>
@@ -311,7 +332,7 @@ def main():
       els[i].textContent=t;
     }}
   }}
-  function route(){{var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;else if(/^[{lo}-{hi}]$/.test(h))p='m'+h;else if(/^d[{lo}-{hi}]$/.test(h))p=h;root.setAttribute('data-page',p);window.scrollTo(0,0);if(p.charAt(0)==='d'&&p!=='digital')status(p.slice(1));}}
+  function route(){{var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;else if(/^{rx}$/.test(h))p='m'+h;else if(/^d{rx}$/.test(h))p=h;root.setAttribute('data-page',p);window.scrollTo(0,0);if(p.charAt(0)==='d'&&p!=='digital')status(p.slice(1));}}
   window.addEventListener('hashchange',route);
   route();
 }})();
@@ -327,7 +348,8 @@ def main():
     theme = os.path.join(HERE, "..", "..", "tools", "soda-theme.py")
     if os.path.exists(theme):
         subprocess.run([sys.executable, theme, out, "--kind", "index"], check=True)
-    print(f"geschrieben: {out} ({len(doc.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(str(n) for n in nums)}")
+    print(f"geschrieben: {out} ({len(doc.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(str(n) for n in nums)}"
+          + (f" | in Arbeit: {', '.join(str(t.n) for t in soon)}" if soon else ""))
 
 
 if __name__ == "__main__":

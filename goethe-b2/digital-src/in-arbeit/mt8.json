@@ -1,0 +1,1504 @@
+{
+  "id": 8,
+  "lesen": {
+    "t1": {
+      "instruction": "Sie lesen in einem Forum, wie Menschen über das Duzen und Siezen denken. Auf welche der vier Personen treffen die einzelnen Aussagen zu? Die Personen können mehrmals gewählt werden.",
+      "forum": {
+        "title": "Du oder Sie – wie haltet ihr es?",
+        "posts": [
+          {
+            "letter": "a",
+            "name": "Heike",
+            "time": "09.09. · 07:41 Uhr",
+            "paragraphs": [
+              "Ich arbeite seit über dreißig Jahren bei einer Versicherung und habe das Sie immer als angenehm empfunden, weil es einen kleinen Abstand schafft, ohne unfreundlich zu wirken. Im Frühjahr teilte unser neuer Abteilungsleiter in einer Rundmail mit, ab sofort würden sich alle duzen, das sei zeitgemäß. Gefragt hatte er vorher niemanden, und genau das hat mich geärgert, denn ein Du bietet man an, man ordnet es nicht an. Ich habe ihm das in der nächsten Besprechung auch gesagt, und seitdem darf bei uns jeder selbst entscheiden, wie er angesprochen werden möchte. Mit der Kollegin am Nachbartisch bin ich bis heute per Sie, obwohl wir seit zwanzig Jahren zusammen zu Mittag essen und ich zu ihrer Hochzeit eingeladen war. Vertrautheit hängt für mich nicht von einem Pronomen ab. Den jungen Leuten im Team habe ich inzwischen selbst das Du angeboten, allerdings erst zu dem Zeitpunkt, den ich für richtig hielt."
+            ]
+          },
+          {
+            "letter": "b",
+            "name": "Deniz",
+            "time": "09.09. · 12:18 Uhr",
+            "paragraphs": [
+              "In unserer Softwarefirma duzen sich alle, vom Praktikanten bis zur Geschäftsführerin, und ich möchte es nicht mehr anders haben. Besprechungen werden kürzer, weil niemand lange nach der passenden Formulierung sucht, und neue Kolleginnen und Kollegen gehören vom ersten Tag an dazu. Trotzdem sollte man sich nichts vormachen: Wer über mein Gehalt entscheidet, steht über mir, ganz gleich, wie wir einander anreden. Manchmal macht es das Du sogar schwerer, eine zusätzliche Aufgabe abzulehnen, weil man einem vermeintlichen Freund ungern etwas abschlägt. Was mich dagegen wirklich stört, ist das Du in der Werbung und in Kundenbriefen. Wenn mir ein Möbelhaus oder meine Bank „Hol dir jetzt dein persönliches Angebot“ schreibt, fühle ich mich wie ein Schulkind behandelt. Im Büro habe ich mich bewusst für die vertraute Anrede entschieden. Ein Unternehmen, das mich überhaupt nicht kennt, sollte wenigstens vorher fragen, ob mir das recht ist."
+            ]
+          },
+          {
+            "letter": "c",
+            "name": "Vera",
+            "time": "10.09. · 20:05 Uhr",
+            "paragraphs": [
+              "Ich habe acht Jahre in Schweden gelebt, wo man seit Jahrzehnten praktisch jeden duzt, die Ärztin ebenso wie den Minister. Erst seit meiner Rückkehr merke ich, wie viel Aufmerksamkeit die deutsche Unterscheidung verlangt. Bei jeder neuen Begegnung muss ich blitzschnell abschätzen, wie alt jemand ist, welche Stellung er hat und wie er wohl angesprochen werden möchte, und das empfinde ich als ausgesprochen mühsam. Meinem Vermieter ist bei meinem ersten Du beinahe der Schlüssel aus der Hand gefallen, und eine ältere Nachbarin, die ich versehentlich geduzt habe, grüßt mich nur noch knapp. Inzwischen helfe ich mir mit einem Trick. In unsicheren Situationen formuliere ich so, dass ich überhaupt keine Anrede brauche, und frage zum Beispiel, ob man das Fenster öffnen könnte. Elegant ist das nicht, aber es funktioniert. Am liebsten wäre mir, die Sprache würde sich für eine einzige Form entscheiden – für welche, wäre mir fast gleich."
+            ]
+          },
+          {
+            "letter": "d",
+            "name": "Dirk",
+            "time": "11.09. · 06:52 Uhr",
+            "paragraphs": [
+              "Auf der Baustelle sagt jeder Du zu jedem, das war in unserem Schreinerbetrieb schon zu Zeiten meines Großvaters so. Wer bei mir eine Küche in Auftrag gibt, wird dagegen gesiezt, und meine Auszubildenden lernen das an ihrem ersten Arbeitstag. Bei Stammkunden, die regelmäßig wiederkommen, hat sich allerdings eine Mischform eingebürgert, nämlich der Vorname und trotzdem das Sie, also etwa „Ursula, Ihre Küche ist fertig“. Das klingt persönlich und bleibt doch geschäftlich, was beiden Seiten angenehm ist. Den größten Vorteil der förmlichen Anrede sehe ich im Streit. Wenn eine Rechnung nicht bezahlt wird oder sich ein Kunde über einen Kratzer beschwert, bleibt man mit dem Sie sachlicher, und ein unbedachtes Wort rutscht einem nicht so leicht heraus. Abschaffen würde ich es deshalb nie, auch wenn ich privat fast jeden duze, den Bürgermeister eingeschlossen."
+            ]
+          }
+        ]
+      },
+      "example": {
+        "no": "0",
+        "text": "Wer findet, dass das Du die Zusammenarbeit beschleunigt?",
+        "answer": "b"
+      },
+      "items": [
+        {
+          "no": "1",
+          "text": "Wer hat im Ausland nur eine Anredeform erlebt?",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "text": "Wer hat sich gegen ein angeordnetes Du gewehrt?",
+          "answer": "a"
+        },
+        {
+          "no": "3",
+          "text": "Wer redet manche halb vertraut, halb förmlich an?",
+          "answer": "d"
+        },
+        {
+          "no": "4",
+          "text": "Für wen ändert das Du nichts an der Hierarchie?",
+          "answer": "b"
+        },
+        {
+          "no": "5",
+          "text": "Wem hilft das Sie bei Auseinandersetzungen?",
+          "answer": "d"
+        },
+        {
+          "no": "6",
+          "text": "Wer steht jemandem nahe, den er trotzdem siezt?",
+          "answer": "a"
+        },
+        {
+          "no": "7",
+          "text": "Wer vermeidet die Anrede manchmal ganz?",
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "text": "Wen stört es, als Kunde geduzt zu werden?",
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "text": "Wer findet es anstrengend, andere einschätzen zu müssen?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie lesen in einer Zeitschrift einen Artikel über Lichtverschmutzung. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+      "title": "Wo die Nacht noch dunkel ist",
+      "lead": "In Europa wird der Nachthimmel jedes Jahr heller. Einige Gemeinden haben beschlossen, das Licht wieder herunterzudrehen – und gewinnen dabei mehr als nur die Sterne zurück.",
+      "paragraphs": [
+        "Wenn in dem kleinen Dorf am Rand der Rhön gegen elf die letzten Fenster dunkel werden, erkennt Lars Thiele mit bloßem Auge das helle Band der Milchstraße über dem Kirchturm. [0] Noch vor zehn Jahren brannten hier, wie fast überall, die ganze Nacht hindurch grellweiße Straßenlaternen, deren Schein bis auf die umliegenden Hügel reichte.",
+        "Was dem Dorf damals fehlte, fehlt heute den Bewohnern fast aller europäischen Städte. [10] Beobachtungen Zehntausender Freiwilliger haben ergeben, dass der Nachthimmel im weltweiten Durchschnitt um fast zehn Prozent pro Jahr heller wird, also wesentlich schneller, als Satellitenbilder lange vermuten ließen.",
+        "Unter dem künstlichen Licht leiden vor allem Tiere, die auf Dunkelheit angewiesen sind. Etwa die Hälfte aller Insektenarten ist nachts unterwegs und wird von Laternen angezogen wie von einem Magneten. [11] Zugvögel verlieren über hell erleuchteten Städten die Orientierung, während Fledermäuse beleuchtete Strecken meiden, auf denen sie früher regelmäßig gejagt haben.",
+        "Auch der Mensch reagiert empfindlicher, als er glaubt. [12] Wer bei heller Straßenbeleuchtung schläft, wacht häufiger auf und fühlt sich morgens weniger erholt, selbst wenn ihm das Licht gar nicht bewusst geworden ist.",
+        "Im Dorf begann die Veränderung mit einem ganz praktischen Problem, denn die veralteten Laternen mussten ohnehin ersetzt werden. Bürgermeisterin Edith Pohl ließ Leuchten installieren, die ausschließlich nach unten strahlen und ein warmes, gelbliches Licht abgeben. [13] Zwischen Mitternacht und fünf Uhr wird die Beleuchtung zusätzlich auf ein Drittel ihrer Leistung gedimmt.",
+        "Begeistert waren anfangs keineswegs alle, denn vor allem ältere Bewohner fürchteten, auf dunkleren Straßen zu stürzen oder Einbrecher anzulocken. [14] Die Stromrechnung der Gemeinde ist außerdem um mehr als die Hälfte gesunken, was schließlich auch die letzten Zweifler überzeugt hat.",
+        "Inzwischen ist die Dunkelheit sogar zu einer Einnahmequelle geworden. [15] An klaren Abenden führt Lars Thiele die Gäste auf eine Wiese oberhalb des Dorfes und erklärt ihnen die Sternbilder. „Viele Stadtkinder sehen bei uns zum ersten Mal, dass der Himmel nicht einfach schwarz ist“, sagt er."
+      ],
+      "source": "aus einer deutschen Zeitschrift",
+      "example": {
+        "no": "0",
+        "text": "Selbstverständlich ist dieser Anblick nicht."
+      },
+      "sentences": {
+        "a": "Die Polizei hat seitdem jedoch keinen einzigen zusätzlichen Fall gemeldet.",
+        "b": "Mehr als die Hälfte von ihnen kann die Milchstraße zu Hause nicht mehr sehen.",
+        "c": "Deshalb wollen die meisten Bewohner die alten Laternen zurückhaben.",
+        "d": "Sein Körper bildet das Schlafhormon Melatonin nur bei Dunkelheit.",
+        "e": "Diese Regelung gilt allerdings nur in den Wintermonaten.",
+        "f": "Die drei Pensionen im Ort sind für den Sommer längst ausgebucht.",
+        "g": "Viele von ihnen kreisen dort bis zur völligen Erschöpfung.",
+        "h": "Dadurch gelangt kaum noch Licht in den Nachthimmel."
+      },
+      "unused": [
+        "c",
+        "e"
+      ],
+      "items": [
+        {
+          "no": "10",
+          "answer": "b"
+        },
+        {
+          "no": "11",
+          "answer": "g"
+        },
+        {
+          "no": "12",
+          "answer": "d"
+        },
+        {
+          "no": "13",
+          "answer": "h"
+        },
+        {
+          "no": "14",
+          "answer": "a"
+        },
+        {
+          "no": "15",
+          "answer": "f"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie lesen in einer Zeitung einen Artikel über das Warten. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+      "tasksIntro": "Lesen Sie die Aufgaben 16 bis 21 zum Artikel „Die gefühlte Viertelstunde“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "title": "Die gefühlte Viertelstunde",
+      "lead": "Ob an der Supermarktkasse, am Flughafen oder in der Warteschleife: Kaum etwas ärgert Menschen so sehr wie verlorene Minuten. Ein Psychologe erklärt, warum es dabei selten auf die Uhr ankommt.",
+      "paragraphs": [
+        "Niemand wartet gern, und doch verbringt jeder von uns im Laufe seines Lebens viele Monate damit, in Warteschlangen, vor Schaltern und auf Bahnsteigen zu stehen. Fragt man Kundinnen und Kunden nach dem Einkauf, wie lange sie an der Kasse gewartet haben, nennen sie regelmäßig eine höhere Zahl, als die Stoppuhr gemessen hat.",
+        "Für den Wirtschaftspsychologen Volker Baumann, der Unternehmen und Behörden berät, liegt genau darin der Schlüssel. Entscheidend sei nicht die tatsächliche, sondern die empfundene Dauer, erklärt er. Wer nichts zu tun habe, achte ständig auf die Zeit, und wer auf die Zeit achte, dem komme jede Minute doppelt so lang vor.",
+        "Wie stark sich dieser Effekt auswirkt, zeigt ein oft zitiertes Beispiel vom Flughafen der amerikanischen Stadt Houston. Dort beschwerten sich Reisende über die Wartezeit am Gepäckband, obwohl zusätzliche Mitarbeiter sie bereits auf acht Minuten verkürzt hatten. Die Klagen hörten erst auf, als man die Maschinen an einem weit entfernten Flugsteig ankommen ließ, sodass die Passagiere den größten Teil der Zeit zu Fuß unterwegs waren und kaum noch am Band standen.",
+        "Ebenso wichtig sei Gewissheit, denn eine Anzeige mit dem Hinweis „Noch zwölf Minuten“ beruhige die Wartenden, während eine Verzögerung ohne Erklärung als Zumutung empfunden werde. Freizeitparks geben die Wartezeit vor ihren Attraktionen sogar absichtlich etwas zu hoch an; wer früher an die Reihe kommt als angekündigt, verlässt die Schlange mit dem Gefühl, Zeit gewonnen zu haben.",
+        "Am empfindlichsten reagieren Wartende, wenn es ungerecht zugeht. Baumann rät Supermärkten und Ämtern deshalb zu einer einzigen Schlange für sämtliche Schalter, wie man sie von Postfilialen kennt, auch wenn sie abschreckend lang aussehe. Bei mehreren Reihen beobachte man ständig die Nachbarschlange und ärgere sich über jeden, der später gekommen und früher fertig sei. „Niemand erinnert sich an die Schlange, in der er Glück hatte“, sagt er.",
+        "Erträglicher wird das Warten in Gesellschaft. In einer Untersuchung an Bushaltestellen schätzten Fahrgäste, die sich mit jemandem unterhielten, die Zeit bis zur Abfahrt kürzer ein als jene, die allein dastanden. Das Smartphone leiste Ähnliches, meint Baumann, habe allerdings den Nachteil, dass man es verlerne, ein paar Minuten lang nichts zu tun, wenn man jede Lücke im Tag sofort fülle.",
+        "Seinen Auftraggebern rät der Psychologe schließlich zu etwas, das wenig kostet, nämlich dazu, das Warten angenehm enden zu lassen. Ein Erlebnis werde vor allem nach seinem Ende beurteilt, sodass ein freundliches Wort am Schalter oder eine zügige letzte Minute eine lange Schlange teilweise aufwiege. Für alle, die selbst anstehen, hat er einen schlichteren Tipp: nicht auf die Uhr sehen."
+      ],
+      "source": "aus einer deutschen Tageszeitung",
+      "example": {
+        "no": "0",
+        "stem": "Kunden an der Supermarktkasse …",
+        "options": {
+          "a": "beschweren sich meist beim Personal.",
+          "b": "überschätzen die Dauer des Wartens.",
+          "c": "wechseln häufig in eine andere Schlange."
+        },
+        "answer": "b"
+      },
+      "items": [
+        {
+          "no": "16",
+          "stem": "Eine Wartezeit wirkt laut Baumann besonders lang, wenn …",
+          "options": {
+            "a": "man sich nicht beschäftigen kann.",
+            "b": "sie tatsächlich sehr lange dauert.",
+            "c": "viele gleichzeitig warten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "17",
+          "stem": "Am Flughafen Houston hörten die Beschwerden auf, als …",
+          "options": {
+            "a": "die Koffer schneller ankamen.",
+            "b": "zusätzliches Personal eingesetzt wurde.",
+            "c": "der Weg zum Gepäck länger wurde."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "18",
+          "stem": "Freizeitparks nennen zu lange Wartezeiten, damit …",
+          "options": {
+            "a": "sich deutlich weniger Besucher anstellen.",
+            "b": "die Gäste positiv überrascht werden.",
+            "c": "niemand nach dem genauen Grund fragt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "19",
+          "stem": "Eine gemeinsame Schlange ist besser, weil …",
+          "options": {
+            "a": "sie kürzer aussieht als mehrere Reihen.",
+            "b": "das Personal schneller arbeitet.",
+            "c": "sich niemand benachteiligt fühlt."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "20",
+          "stem": "Über das Smartphone sagt Baumann, dass …",
+          "options": {
+            "a": "man mit ihm das Nichtstun verlernt.",
+            "b": "es Wartezeiten länger erscheinen lässt.",
+            "c": "es an Haltestellen kaum benutzt wird."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "21",
+          "stem": "Baumann empfiehlt Unternehmen, …",
+          "options": {
+            "a": "die Uhren im Wartebereich abzuhängen.",
+            "b": "auf einen guten Abschluss zu achten.",
+            "c": "Schlangen ganz zu vermeiden."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie lesen in einer Zeitschrift Meinungsäußerungen zur Frage, ob für Radfahrer eine Helmpflicht eingeführt werden sollte. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Die Äußerung a ist das Beispiel und kann nicht noch einmal verwendet werden.",
+      "title": "Helm auf – per Gesetz?",
+      "example": {
+        "no": "0",
+        "text": "Die Folgen sieht, wer die Verletzten behandelt",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "22",
+          "text": "Wer spontan aufsteigt, hat selten einen dabei",
+          "answer": "h"
+        },
+        {
+          "no": "23",
+          "text": "Wirklicher Schutz beginnt beim Bau der Straßen",
+          "answer": "c"
+        },
+        {
+          "no": "24",
+          "text": "Eine Regel, die nur für die Schnellen gelten sollte",
+          "answer": "e"
+        },
+        {
+          "no": "25",
+          "text": "Über das eigene Risiko darf jeder selbst bestimmen",
+          "answer": "g"
+        },
+        {
+          "no": "26",
+          "text": "Eine gut gemeinte Vorschrift mit ungesunden Nebenwirkungen",
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "text": "Wer etwas verlangt, muss selbst ein Vorbild sein",
+          "answer": "d"
+        }
+      ],
+      "texts": [
+        {
+          "letter": "a",
+          "text": "Als Unfallchirurgin behandle ich jede Woche gestürzte Radfahrer, und der Unterschied ist erschreckend deutlich – mit Helm kommen die meisten mit einer Gehirnerschütterung davon, ohne Helm sehe ich Schädelbrüche und bleibende Schäden. Wer das einmal miterlebt hat, diskutiert nicht mehr über Frisuren.",
+          "byline": "Susanne, Schwerin"
+        },
+        {
+          "letter": "b",
+          "text": "In Ländern, die den Helm vorgeschrieben haben, sind anschließend deutlich weniger Menschen Rad gefahren, vor allem Jugendliche. Wer stattdessen wieder im Auto sitzt, bewegt sich kaum noch, und Bewegungsmangel verursacht auf Dauer weit mehr Krankheiten, als ein Helm Verletzungen verhindert.",
+          "byline": "Robert, Bonn"
+        },
+        {
+          "letter": "c",
+          "text": "Gegen einen abbiegenden Lastwagen hilft kein Helm der Welt. Die meisten schweren Unfälle passieren an Kreuzungen, an denen Radfahrer schlicht übersehen werden. Statt den Schwächeren eine Ausrüstung vorzuschreiben, sollte die Politik endlich getrennte Radwege und übersichtliche Kreuzungen finanzieren.",
+          "byline": "Leyla, Nürnberg"
+        },
+        {
+          "letter": "d",
+          "text": "Meine beiden Söhne dürfen ohne Helm nicht aufs Rad, und jeden Morgen fragen sie mich, warum der Nachbar ohne fährt. Eine Regel für sämtliche Altersgruppen würde diese Diskussion beenden. Glaubwürdig ist schließlich nur, wer sich selbst an das hält, was er von anderen erwartet.",
+          "byline": "Anja, Ulm"
+        },
+        {
+          "letter": "e",
+          "text": "Seit ich ein Elektrorad besitze, fahre ich mit fünfundsiebzig schneller als früher mit vierzig, und ein Sturz bei dieser Geschwindigkeit hat andere Folgen. Für motorisierte Räder halte ich eine Pflicht deshalb für vernünftig; wer gemütlich zum Bäcker rollt, braucht keinen Paragrafen.",
+          "byline": "Günter, Trier"
+        },
+        {
+          "letter": "f",
+          "text": "Die Ausreden von früher gelten nicht mehr, denn moderne Helme wiegen kaum mehr als eine Tafel Schokolade, lassen sich zusammenfalten und kosten weniger als ein Abendessen zu zweit. Meiner hängt am Lenker, sobald ich das Rad abschließe, und gestört hat er mich noch nie.",
+          "byline": "Pia, Darmstadt"
+        },
+        {
+          "letter": "g",
+          "text": "Wenn ich ohne Helm stürze, trage ausschließlich ich die Folgen. Ein Staat, der erwachsene Menschen vor sich selbst schützen will, müsste konsequenterweise auch das Skifahren, Reiten und Heimwerken regeln. Aufklärung halte ich für richtig, Zwang dagegen für Bevormundung.",
+          "byline": "Milan, Magdeburg"
+        },
+        {
+          "letter": "h",
+          "text": "In meiner Stadt stehen an jeder Ecke Leihräder, mit denen ich oft die letzten Kilometer vom Bahnhof zurücklege. Einen Helm habe ich dabei nie in der Aktentasche, und so geht es fast allen Nutzern. Mit einer gesetzlichen Pflicht wären diese Räder über Nacht nutzlos.",
+          "byline": "Jannik, Konstanz"
+        }
+      ],
+      "unused": [
+        "f"
+      ]
+    },
+    "t5": {
+      "instruction": "Sie möchten in einem Coworking-Space einen Arbeitsplatz mieten und lesen die Nutzungsordnung. Welche der Überschriften aus dem Inhaltsverzeichnis passen zu den Paragrafen? Vier Überschriften werden nicht gebraucht.",
+      "title": "Nutzungsordnung",
+      "subtitle": "Coworking-Space „Werkbank“ · Stand 1. Januar",
+      "headings": {
+        "a": "Mitgliedschaft und Tarife",
+        "b": "Zugang und Öffnungszeiten",
+        "c": "Arbeitsplätze",
+        "d": "Besprechungsräume",
+        "e": "Gäste",
+        "f": "Telefonieren und Lautstärke",
+        "g": "Küche und Verpflegung",
+        "h": "Haftung"
+      },
+      "unused": [
+        "a",
+        "c",
+        "e",
+        "g"
+      ],
+      "example": {
+        "no": "0",
+        "label": "§ 0",
+        "paragraphs": [
+          "Im offenen Arbeitsbereich sind Unterhaltungen auf das Notwendige zu beschränken. Anrufe und Videokonferenzen werden ausschließlich in den schallgedämmten Kabinen im Erdgeschoss geführt; Mobilgeräte sind stummzuschalten. Kopfhörer sind so einzustellen, dass an benachbarten Plätzen nichts zu hören ist."
+        ],
+        "answer": "f"
+      },
+      "items": [
+        {
+          "no": "28",
+          "label": "§ 28",
+          "paragraphs": [
+            "Mitglieder betreten das Gebäude ausschließlich mit ihrer persönlichen Chipkarte, deren Weitergabe an Dritte untersagt ist. Zwischen 22 und 6 Uhr sowie an gesetzlichen Feiertagen bleibt der Haupteingang verschlossen; Inhaber eines Dauertarifs erreichen ihre Plätze währenddessen über den Seiteneingang."
+          ],
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "label": "§ 29",
+          "paragraphs": [
+            "Für Laptops, Unterlagen und sonstige Gegenstände, die am Arbeitsplatz oder in der Gemeinschaftsküche zurückgelassen werden, übernimmt der Betreiber keinerlei Verantwortung. Beschädigt ein Mitglied Einrichtung oder Geräte, ersetzt es den entstandenen Schaden vollständig; abschließbare Fächer stehen gegen eine geringe Gebühr zur Verfügung."
+          ],
+          "answer": "h"
+        },
+        {
+          "no": "30",
+          "label": "§ 30",
+          "paragraphs": [
+            "Die drei Konferenzzimmer im Obergeschoss sind spätestens am Vortag über das Buchungssystem zu reservieren und dürfen höchstens vier Stunden ununterbrochen belegt werden. Externe Teilnehmer melden sich vorher am Empfang an; nach der Nutzung sind sämtliche Tische und Tafeln sauber zu hinterlassen."
+          ],
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": [
+        {
+          "no": "01",
+          "type": "rf",
+          "text": "Der Mann meldet einen Defekt in seiner Wohnung.",
+          "answer": "R"
+        },
+        {
+          "no": "02",
+          "type": "abc",
+          "stem": "Der Installateur …",
+          "options": {
+            "a": "kommt noch am selben Tag vorbei.",
+            "b": "holt sich den Schlüssel bei der Verwaltung.",
+            "c": "wird von der Nachbarin hereingelassen."
+          },
+          "answer": "c"
+        }
+      ],
+      "texts": [
+        {
+          "label": "Text 1",
+          "items": [
+            {
+              "no": "1",
+              "type": "rf",
+              "text": "Die beiden sagen ihren Ausflug wegen des schlechten Wetters ab.",
+              "answer": "F"
+            },
+            {
+              "no": "2",
+              "type": "abc",
+              "stem": "Die Frau …",
+              "options": {
+                "a": "findet die lange Strecke zu anstrengend.",
+                "b": "möchte lieber im Tal übernachten.",
+                "c": "hat die Hütte schon für Samstag reserviert."
+              },
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "label": "Text 2",
+          "items": [
+            {
+              "no": "3",
+              "type": "rf",
+              "text": "Der Sprecher informiert über das Wetter der kommenden Tage.",
+              "answer": "R"
+            },
+            {
+              "no": "4",
+              "type": "abc",
+              "stem": "Am Sonntag …",
+              "options": {
+                "a": "bleibt es im ganzen Sendegebiet trocken.",
+                "b": "regnet es zuerst im Westen.",
+                "c": "wird es wärmer als am Samstag."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 3",
+          "items": [
+            {
+              "no": "5",
+              "type": "rf",
+              "text": "Die beiden bereiten ein Bewerbungsgespräch vor.",
+              "answer": "F"
+            },
+            {
+              "no": "6",
+              "type": "abc",
+              "stem": "Die Videokonferenz …",
+              "options": {
+                "a": "findet im kleinen Kellerraum statt.",
+                "b": "wird von der Personalabteilung geleitet.",
+                "c": "wird auf später verschoben."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 4",
+          "items": [
+            {
+              "no": "7",
+              "type": "rf",
+              "text": "Die Frau spricht darüber, woraus ihre Arbeit heute besteht.",
+              "answer": "R"
+            },
+            {
+              "no": "8",
+              "type": "abc",
+              "stem": "Die Schornsteinfegerin …",
+              "options": {
+                "a": "arbeitet meistens in Kellern.",
+                "b": "klettert täglich aufs Dach.",
+                "c": "verkauft den Kunden neue Heizungen."
+              },
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "label": "Text 5",
+          "items": [
+            {
+              "no": "9",
+              "type": "rf",
+              "text": "Die Frau erzählt von einem Gespräch bei einem möglichen Arbeitgeber.",
+              "answer": "R"
+            },
+            {
+              "no": "10",
+              "type": "abc",
+              "stem": "Die Frau …",
+              "options": {
+                "a": "hat schon eine feste Zusage für die Stelle.",
+                "b": "war auf eine Frage nicht vorbereitet.",
+                "c": "fand das Team eher unfreundlich."
+              },
+              "answer": "b"
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "context": "In der Sendung „Hinter dem Vorhang“ spricht die Moderatorin mit dem Souffleur Norbert Engel über seine Arbeit am Theater.",
+      "items": [
+        {
+          "no": "11",
+          "stem": "Wie hilft Herr Engel den Schauspielern?",
+          "options": {
+            "a": "Er flüstert ihnen aus einem Kasten zu.",
+            "b": "Er spricht nicht laut, aber klar.",
+            "c": "Er gibt ihnen ein Handzeichen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "stem": "Warum besucht Herr Engel alle Proben?",
+          "options": {
+            "a": "Er lernt, welche Pausen gewollt sind.",
+            "b": "Er springt ein, wenn ein Darsteller krank ist.",
+            "c": "Der Regisseur verlangt es von ihm."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "13",
+          "stem": "Was sagt Herr Engel über eigene Fehler?",
+          "options": {
+            "a": "Das Publikum bemerkt sie normalerweise nicht.",
+            "b": "Sie passieren ihm bis heute regelmäßig.",
+            "c": "Er greift inzwischen eher spät ein."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "14",
+          "stem": "Warum steht Herr Engel nicht mehr auf der Bühne?",
+          "options": {
+            "a": "Er stand ungern im Mittelpunkt.",
+            "b": "Er bekam keine Rollen mehr.",
+            "c": "Er konnte sich Texte schlecht merken."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "15",
+          "stem": "Erfahrene Schauspieler …",
+          "options": {
+            "a": "halten ihn für überflüssig.",
+            "b": "fühlen sich durch ihn sicherer.",
+            "c": "schämen sich für jeden kleinen Fehler."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "16",
+          "stem": "Was gefährdet den Beruf nach Meinung von Herrn Engel?",
+          "options": {
+            "a": "Technik, die ihn ersetzt.",
+            "b": "Der fehlende Nachwuchs an den Theatern.",
+            "c": "Die Streichung fester Stellen."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Mieten oder kaufen“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "speakers": {
+        "a": "Moderator",
+        "b": "Frau Sommer, Finanzberaterin",
+        "c": "Herr Dietrich, Eigentümer"
+      },
+      "example": {
+        "no": "0",
+        "text": "Die gezahlte Miete wirkt im Rückblick wie ein Verlust.",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "17",
+          "text": "Als Mieter hat man angenehm wenig Verantwortung.",
+          "answer": "a"
+        },
+        {
+          "no": "18",
+          "text": "Eine eigene Wohnung gibt Sicherheit für das Alter.",
+          "answer": "c"
+        },
+        {
+          "no": "19",
+          "text": "Wer bald wieder umziehen könnte, sollte besser mieten.",
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "text": "Manche kaufen vor allem, um Erfolg zu zeigen.",
+          "answer": "a"
+        },
+        {
+          "no": "21",
+          "text": "Kaufen macht auf Dauer kaum glücklicher als Mieten.",
+          "answer": "b"
+        },
+        {
+          "no": "22",
+          "text": "Ohne Ersparnisse sollte man keine Wohnung kaufen.",
+          "answer": "c"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Orientierung im Alltag“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "23",
+          "stem": "Frau Richter will zeigen, dass der Orientierungssinn …",
+          "options": {
+            "a": "meist angeboren ist.",
+            "b": "sich trainieren lässt.",
+            "c": "im Alter stark nachlässt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "24",
+          "stem": "Mit einer inneren Karte kann man …",
+          "options": {
+            "a": "Hindernissen leichter ausweichen.",
+            "b": "sich Wege viel schneller einprägen.",
+            "c": "auf Straßennamen verzichten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "25",
+          "stem": "Besonders gut orientieren sich Menschen, die …",
+          "options": {
+            "a": "aus Großstädten kommen.",
+            "b": "früh viel gereist sind.",
+            "c": "vom Land stammen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "stem": "Wer ständig ein Navi benutzt, …",
+          "options": {
+            "a": "verlernt, sich zu orientieren.",
+            "b": "braucht für jede Strecke länger.",
+            "c": "verursacht häufiger Unfälle."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "stem": "Frau Richter empfiehlt, …",
+          "options": {
+            "a": "das Navi möglichst ganz auszuschalten.",
+            "b": "wieder Papierkarten zu benutzen.",
+            "c": "die Kartenansicht umzustellen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "stem": "Der Blick zurück hilft, weil …",
+          "options": {
+            "a": "man dabei kurz Pause macht.",
+            "b": "der Weg umgekehrt anders aussieht.",
+            "c": "man Entfernungen besser einschätzt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "stem": "Kinder sollten …",
+          "options": {
+            "a": "früh mit Karten umgehen lernen.",
+            "b": "nie allein unterwegs sein.",
+            "c": "selbst den Weg suchen dürfen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "stem": "Sich zu verlaufen ist …",
+          "options": {
+            "a": "ein Zeichen schlechter Planung.",
+            "b": "eine nützliche Erfahrung.",
+            "c": "für Kinder gefährlich."
+          },
+          "answer": "b"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Das Modul Schreiben hat zwei Teile. In Teil 1 schreiben Sie einen Forumsbeitrag. In Teil 2 schreiben Sie eine Nachricht. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf die Antwortbogen. Wörterbücher und Mobiltelefone sind nicht erlaubt.",
+    "tasks": [
+      {
+        "no": 1,
+        "minutes": 50,
+        "words": 150,
+        "situation": [
+          "Sie schreiben einen Forumsbeitrag zum Thema „Lernen mit Online-Kursen“."
+        ],
+        "points": [
+          "Äußern Sie Ihre Meinung zu Online-Kursen.",
+          "Nennen Sie Gründe, warum Online-Kurse so beliebt sind.",
+          "Nennen Sie andere Möglichkeiten, etwas Neues zu lernen.",
+          "Nennen Sie Vorteile dieser anderen Möglichkeiten."
+        ],
+        "instruction": "Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+        "model": {
+          "label": "Forumsbeitrag, ca. 175 Wörter",
+          "text": "Hallo zusammen,\n\nim letzten Winter habe ich abends einen Online-Kurs in Tabellenkalkulation belegt, deshalb möchte ich zu diesem Thema etwas beitragen.\n\nIch halte Online-Kurse für eine gute Ergänzung, aber sie ersetzen den Unterricht vor Ort nicht vollständig. Den Stoff habe ich schnell verstanden, doch ohne feste Termine habe ich manche Lektion wochenlang aufgeschoben und den Kurs erst nach fünf Monaten abgeschlossen.\n\nBeliebt sind solche Kurse vor allem, weil man zeitlich und räumlich unabhängig ist. Man spart den Weg, kann sich ein Video beliebig oft ansehen, und viele Angebote kosten wenig oder gar nichts.\n\nEs gibt jedoch andere Wege, etwas Neues zu lernen: einen Abendkurs an der Volkshochschule, eine Lerngruppe mit Kollegen oder ein Praktikum, bei dem man einer erfahrenen Person über die Schulter schaut.\n\nDer Vorteil dabei ist, dass man sofort Fragen stellen kann und eine persönliche Rückmeldung bekommt. Außerdem motiviert es, wenn andere auf einen warten, und man lernt nebenbei Leute kennen, die dasselbe Ziel haben.\n\nAm besten kombiniert man beides, das Video für die Theorie und den Kursraum für die Übung. Wie sind eure Erfahrungen?"
+        },
+        "typicalErrors": "Punkt 3 verfehlt (weitere Online-Angebote statt anderer Lernwege) · keine eigene Meinung · zu kurz."
+      },
+      {
+        "no": 2,
+        "minutes": 25,
+        "words": 100,
+        "situation": [
+          "Sie arbeiten in einer Buchhandlung und haben beim Verlag versehentlich 150 statt 15 Exemplare eines Kochbuchs bestellt. Die Lieferung ist heute angekommen. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Neumann."
+        ],
+        "points": [
+          "Erklären Sie, wie es zu dem Fehler gekommen ist.",
+          "Entschuldigen Sie sich für den Fehler.",
+          "Machen Sie einen Vorschlag, was mit den Büchern geschehen kann.",
+          "Zeigen Sie Verständnis für die Situation Ihres Vorgesetzten."
+        ],
+        "instruction": "Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+        "model": {
+          "label": "Nachricht an den Vorgesetzten, ca. 110 Wörter",
+          "text": "Betreff: Fehler bei der Bestellung des Kochbuchs\n\nSehr geehrter Herr Neumann,\n\nbei der Bestellung des Kochbuchs ist mir leider ein Fehler unterlaufen: Statt 15 habe ich 150 Exemplare bestellt. Ich habe mich im Formular vertippt und die Menge vor dem Absenden nicht noch einmal geprüft.\n\nDafür möchte ich mich ausdrücklich entschuldigen.\n\nIch verstehe gut, dass Sie verärgert sind, zumal im Lager ohnehin wenig Platz ist.\n\nIch habe bereits mit dem Verlag telefoniert: Wir können 100 Exemplare innerhalb von zwei Wochen kostenlos zurückschicken. Die übrigen würde ich gern auf einem eigenen Tisch am Eingang anbieten, denn das Buch verkauft sich gut.\n\nKünftig lasse ich jede Bestellung von einer Kollegin gegenlesen.\n\nMit freundlichen Grüßen\nLaura Winter"
+        },
+        "typicalErrors": "Entschuldigung ohne Erklärung · kein konkreter Vorschlag · Hallo Herr Neumann oder LG."
+      }
+    ]
+  },
+  "index": {
+    "hoeren": {
+      "t1": "Fünf kurze Texte",
+      "t2": "Interview mit einem Souffleur: Arbeit am Theater",
+      "t3": "Radiogespräch: Mieten oder kaufen",
+      "t4": "Vortrag: Orientierung im Alltag"
+    },
+    "schreiben": [
+      "Forumsbeitrag: Lernen mit Online-Kursen",
+      "Nachricht an den Vorgesetzten"
+    ],
+    "sprechen": {
+      "vortrag": [
+        "Zeitmanagement",
+        "Fotografieren im Alltag",
+        "Nebenjobs",
+        "Den Haushalt organisieren"
+      ],
+      "diskussion": "Sollten Bewertungen im Internet nur unter echtem Namen erlaubt sein?"
+    }
+  },
+  "notes": "Aus den Inhaltsdaten von Goethe B2 Modelltest 8 erzeugt und mit dem Text des PDFs abgeglichen; Antworten aus dem Lösungsschlüssel (S. 17), Musterlösungen von S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungsbestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch dichtere Sätze, freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (sehe ich im Streit → bei Auseinandersetzungen; mich im Scheinwerferlicht aber nie wohlgefühlt → stand ungern im Mittelpunkt).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (zusätzliche Mitarbeiter kommen im Text vor, haben die Beschwerden aber nicht beendet).",
+      "A": "Erwartung vs. Ergebnis – Besser als befürchtet; Viel seltener, als die Leute denken; empfindlicher, als er glaubt.",
+      "K": "Konzession – Bereut nicht, obwohl …; Ein bisschen stolz war ich schon, wichtiger war mir aber …; Den Jüngeren manchmal schon …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (Heute warte ich lieber eine Sekunde zu lang → greift inzwischen eher spät ein).",
+      "N": "Negation/Einschränkung – nicht … sondern, nur, kaum, keineswegs, ohnehin, erst … als.",
+      "S": "Sprecher/Quelle – wer sagt es? Der Moderator berichtet von seiner Miete und seinem Wasserhahn; seine Meinungen klingen wie Thesen der Sendung, stammen aber von ihm.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (ihnen, sein, dadurch, seitdem), Konnektoren (jedoch, deshalb, allerdings) und fehlende Bezugswörter entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "c",
+        "type": "P",
+        "note": "„wo man seit Jahrzehnten praktisch jeden duzt“ – acht Jahre Schweden."
+      },
+      "2": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Ich habe ihm das in der nächsten Besprechung auch gesagt“; b hat sich selbst für das Du entschieden."
+      },
+      "3": {
+        "answer": "d",
+        "type": "P",
+        "note": "„der Vorname und trotzdem das Sie“."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Wer über mein Gehalt entscheidet, steht über mir, ganz gleich, wie wir einander anreden“."
+      },
+      "5": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Den größten Vorteil der förmlichen Anrede sehe ich im Streit“."
+      },
+      "6": {
+        "answer": "a",
+        "type": "P",
+        "note": "„bis heute per Sie“, obwohl sie „zu ihrer Hochzeit eingeladen war“."
+      },
+      "7": {
+        "answer": "c",
+        "type": "P",
+        "note": "„dass ich überhaupt keine Anrede brauche“."
+      },
+      "8": {
+        "answer": "b",
+        "type": "W",
+        "note": "„das Du in der Werbung“; a ärgert sich über den Abteilungsleiter, nicht über Firmenpost."
+      },
+      "9": {
+        "answer": "c",
+        "type": "P",
+        "note": "„das empfinde ich als ausgesprochen mühsam“."
+      },
+      "10": {
+        "answer": "b",
+        "type": "T",
+        "note": "„von ihnen“ = die Bewohner der Städte; danach folgt die Messung zum helleren Himmel."
+      },
+      "11": {
+        "answer": "g",
+        "type": "T",
+        "note": "„ihnen“ = die Insekten, „dort“ = an den Laternen; b ergäbe hier keinen Sinn."
+      },
+      "12": {
+        "answer": "d",
+        "type": "T",
+        "note": "„Sein Körper“ = der Mensch; der Folgesatz beschreibt die Wirkung auf den Schlaf."
+      },
+      "13": {
+        "answer": "h",
+        "type": "T",
+        "note": "„Dadurch“ = durch Leuchten, die „ausschließlich nach unten strahlen“; e hat kein Bezugswort."
+      },
+      "14": {
+        "answer": "a",
+        "type": "T",
+        "note": "„jedoch“ widerlegt die Furcht vor Einbrechern; danach „außerdem“. c widerspricht dem Folgesatz."
+      },
+      "15": {
+        "answer": "f",
+        "type": "T",
+        "note": "Die Pensionen belegen die „Einnahmequelle“; „die Gäste“ im Folgesatz knüpft daran an."
+      },
+      "16": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Wer nichts zu tun habe, achte ständig auf die Zeit“; b: nicht die „tatsächliche“ Dauer."
+      },
+      "17": {
+        "answer": "c",
+        "type": "W",
+        "note": "„an einem weit entfernten Flugsteig ankommen ließ“; a, b: Mehr Personal verkürzte die Zeit, die Klagen blieben."
+      },
+      "18": {
+        "answer": "b",
+        "type": "P",
+        "note": "„mit dem Gefühl, Zeit gewonnen zu haben“."
+      },
+      "19": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ärgere sich über jeden, der später gekommen und früher fertig sei“; a: Sie sieht „abschreckend lang“ aus."
+      },
+      "20": {
+        "answer": "a",
+        "type": "P",
+        "note": "„dass man es verlerne, ein paar Minuten lang nichts zu tun“."
+      },
+      "21": {
+        "answer": "b",
+        "type": "P",
+        "note": "„das Warten angenehm enden zu lassen“; a: Der Tipp „nicht auf die Uhr sehen“ gilt den Wartenden."
+      },
+      "22": {
+        "answer": "h",
+        "type": "P",
+        "note": "„Einen Helm habe ich dabei nie in der Aktentasche“ – Leihräder."
+      },
+      "23": {
+        "answer": "c",
+        "type": "P",
+        "note": "„getrennte Radwege und übersichtliche Kreuzungen“ statt einer Ausrüstung für die Schwächeren."
+      },
+      "24": {
+        "answer": "e",
+        "type": "P",
+        "note": "„Für motorisierte Räder halte ich eine Pflicht deshalb für vernünftig“."
+      },
+      "25": {
+        "answer": "g",
+        "type": "P",
+        "note": "„trage ausschließlich ich die Folgen“; „Zwang dagegen für Bevormundung“."
+      },
+      "26": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Bewegungsmangel verursacht auf Dauer weit mehr Krankheiten“."
+      },
+      "27": {
+        "answer": "d",
+        "type": "P",
+        "note": "„wer sich selbst an das hält, was er von anderen erwartet“."
+      },
+      "28": {
+        "answer": "b",
+        "type": "W",
+        "note": "„betreten das Gebäude“, „bleibt der Haupteingang verschlossen“; „Dauertarifs“ verleitet zu a, „Dritte“ zu e."
+      },
+      "29": {
+        "answer": "h",
+        "type": "W",
+        "note": "„übernimmt der Betreiber keinerlei Verantwortung“, „ersetzt es den entstandenen Schaden“; „Gemeinschaftsküche“ verleitet zu g."
+      },
+      "30": {
+        "answer": "d",
+        "type": "W",
+        "note": "„Konferenzzimmer“, „Buchungssystem“; „Externe Teilnehmer“ verleitet zu e."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "F",
+        "type": "W",
+        "note": "Sie ändern nur die Route; Grund ist die ausgebuchte Hütte, nicht das Wetter."
+      },
+      "2": {
+        "answer": "a",
+        "type": "P",
+        "note": "„sind mir nach dem langen Winter ehrlich gesagt zu viel“."
+      },
+      "3": {
+        "answer": "R",
+        "type": "P",
+        "note": "„die Aussichten für das Wochenende“ bis Montag."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„zunächst das Rheinland und gegen Mittag auch den Osten“; a gilt für Samstag."
+      },
+      "5": {
+        "answer": "F",
+        "type": "W",
+        "note": "Die Bewerbungsgespräche führt die Personalabteilung; die beiden suchen einen Raum."
+      },
+      "6": {
+        "answer": "c",
+        "type": "P",
+        "note": "„den Termin auf den Nachmittag zu legen“; a: Der Kellerraum „hat keine Kamera“."
+      },
+      "7": {
+        "answer": "R",
+        "type": "P",
+        "note": "„den größten Teil meiner Arbeitszeit verbringe ich in Heizungskellern“."
+      },
+      "8": {
+        "answer": "a",
+        "type": "N",
+        "note": "„Viel seltener, als die Leute denken“ steigt sie aufs Dach; c: Sie berät nur."
+      },
+      "9": {
+        "answer": "R",
+        "type": "P",
+        "note": "„wie ist dein Vorstellungsgespräch gelaufen?“"
+      },
+      "10": {
+        "answer": "b",
+        "type": "P",
+        "note": "„weil ich mir darüber vorher keine Gedanken gemacht hatte“; a: erst „zu einem zweiten Termin eingeladen“."
+      },
+      "11": {
+        "answer": "b",
+        "type": "P",
+        "note": "„leise, aber deutlich und mit ganz normaler Stimme“; a: „Den Kasten gibt es bei uns seit Jahrzehnten nicht mehr“."
+      },
+      "12": {
+        "answer": "a",
+        "type": "P",
+        "note": "„notiere ich jede geplante Pause und jedes Zögern“."
+      },
+      "13": {
+        "answer": "c",
+        "type": "I",
+        "note": "„Heute warte ich lieber eine Sekunde zu lang“; b: nur „Am Anfang“."
+      },
+      "14": {
+        "answer": "a",
+        "type": "P",
+        "note": "„mich im Scheinwerferlicht aber nie wohlgefühlt“."
+      },
+      "15": {
+        "answer": "b",
+        "type": "P",
+        "note": "„dass sie freier spielen, wenn unten jemand sitzt, der sie auffängt“; c gilt für die Jüngeren."
+      },
+      "16": {
+        "answer": "c",
+        "type": "N",
+        "note": "„dass feste Stellen gestrichen werden“; a: Die Technik funktioniert im Theater „schlecht“."
+      },
+      "17": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „mir gefällt am Mieten gerade, wie wenig ich mich kümmern muss“."
+      },
+      "18": {
+        "answer": "c",
+        "type": "P",
+        "note": "Dietrich: „als Rentner kann mir dann niemand die Miete erhöhen oder kündigen“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "I",
+        "note": "Sommer: „Wer beruflich vielleicht bald die Stadt wechselt, verliert beim schnellen Wiederverkauf fast immer Geld“."
+      },
+      "20": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „ich glaube, viele unterschreiben vor allem deshalb“; Dietrich war nur „Ein bisschen stolz“."
+      },
+      "21": {
+        "answer": "b",
+        "type": "P",
+        "note": "Sommer: „Umfragen zeigen kaum einen Unterschied“; der Moderator fragt nur danach."
+      },
+      "22": {
+        "answer": "c",
+        "type": "P",
+        "note": "Dietrich: „weil der Kredit ohne eigenes Geld zu teuer wird“; Sommer meint Rücklagen nach dem Kauf."
+      },
+      "23": {
+        "answer": "b",
+        "type": "P",
+        "note": "„eine Fähigkeit, die man verlieren und zurückgewinnen kann“."
+      },
+      "24": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ohne Mühe einen Umweg findet“."
+      },
+      "25": {
+        "answer": "c",
+        "type": "P",
+        "note": "„die ihre Kindheit auf dem Land verbracht hatten“."
+      },
+      "26": {
+        "answer": "a",
+        "type": "P",
+        "note": "„sich auch dann schlechter zurechtfinden, wenn sie es ausschalten“."
+      },
+      "27": {
+        "answer": "c",
+        "type": "N",
+        "note": "„sondern Norden immer oben bleibt“; a: „Wegwerfen müssen Sie Ihr Handy deshalb nicht“."
+      },
+      "28": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Ein Weg sieht in der Gegenrichtung völlig anders aus“."
+      },
+      "29": {
+        "answer": "c",
+        "type": "P",
+        "note": "„lassen Sie sie gelegentlich vorangehen“."
+      },
+      "30": {
+        "answer": "b",
+        "type": "P",
+        "note": "„kein Unglück, sondern die beste Übung, die es gibt“."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 3 ×, d 2 ×",
+      "lesen2": "c und e bleiben übrig",
+      "lesen3": "",
+      "lesen4": "f bleibt ohne Überschrift",
+      "lesen5": "a, c, e, g nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 2 ×, b 3 ×, c 3 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz           andere",
+      "Lesen 1, je Beitrag             132–149    127–156           138–160",
+      "Lesen 2, ohne Lückensätze           309         310          330–360",
+      "Lesen 3, Artikel                    412         406          480–490",
+      "Lesen 4, je Äußerung              38–44      33–44             55–70",
+      "Lesen 5, § 0 und § 28–30            157         153          205–250",
+      "Hören 1, je Text                  81–92      74–97            82–117",
+      "Hören 2, Interview                  459         443              437",
+      "Hören 3, Gespräch                   530         517              544",
+      "Hören 4, Vortrag                    425         415              580",
+      "Lesen 3, Aufgaben                   126         118                –",
+      "Hören 4, Aufgaben                   131         121                –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderatorin 34 % (8) · Gast 66 % (8). Modellsatz",
+      "35 : 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle",
+      "Items beziehen sich auf den Gast.",
+      "Hören 3        Moderator 47 % (12) · Sommer 32 % (6) · Dietrich",
+      "21 % (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Ver-",
+      "gleichssatz 44 : 29 : 26 (10 : 6 : 5). Der Moderator er-",
+      "zählt von seiner eigenen Wohnsituation und ist zwei-",
+      "mal die Lösung; die Namen fallen regelmäßig, die",
+      "Aufgaben verteilen sich über das ganze Gespräch,",
+      "und die Finanzberaterin widerspricht seiner Ein-",
+      "gangsthese später ausdrücklich.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 18 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+      "ben a 8 × · b 9 × · c 8 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "Anruf bei der Hausverwaltung",
+        "turns": [
+          {
+            "who": "Mitarbeiterin",
+            "text": "Hausverwaltung Sonnenhof, guten Morgen, was kann ich für Sie tun?"
+          },
+          {
+            "who": "Mieter",
+            "text": "Guten Morgen, hier ist Albrecht aus dem dritten Stock – bei uns ist seit gestern Abend die Heizung kalt, und warmes Wasser gibt es auch nicht mehr."
+          },
+          {
+            "who": "Mitarbeiterin",
+            "text": "Das tut mir leid, Herr Albrecht. Der Installateur ist heute leider ausgebucht, ich kann ihn aber morgen früh zwischen sieben und neun zu Ihnen schicken."
+          },
+          {
+            "who": "Mieter",
+            "text": "Um diese Zeit bin ich schon bei der Arbeit, aber meine Nachbarin hat einen Schlüssel und könnte ihn hereinlassen."
+          },
+          {
+            "who": "Mitarbeiterin",
+            "text": "Sehr gut, dann sage ich ihm, dass er bei ihr klingeln soll."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Frau",
+              "text": "Hast du gesehen, dass die Hütte am Samstag ausgebucht ist? Damit fällt unsere Zweitagestour wohl aus."
+            },
+            {
+              "who": "Mann",
+              "text": "Nicht unbedingt, wir könnten früh losgehen und die gesamte Strecke an einem Tag schaffen."
+            },
+            {
+              "who": "Frau",
+              "text": "Vierundzwanzig Kilometer mit tausend Höhenmetern sind mir nach dem langen Winter ehrlich gesagt zu viel."
+            },
+            {
+              "who": "Mann",
+              "text": "Dann nehmen wir eben die kürzere Runde um den See und heben uns den Gipfel für den Sommer auf."
+            },
+            {
+              "who": "Frau",
+              "text": "Einverstanden, und die Hütte reserviere ich gleich für Juli, bevor wieder alles voll ist."
+            },
+            {
+              "who": "Mann",
+              "text": "Gute Idee, im Juli liegt oben auch kein Schnee mehr."
+            }
+          ]
+        },
+        {
+          "scene": "Wetterbericht im Radio",
+          "turns": [
+            {
+              "who": "Sprecher",
+              "text": "Und nun die Aussichten für das Wochenende. Am Samstag bleibt es im ganzen Sendegebiet freundlich und trocken, die Temperaturen steigen auf bis zu zweiundzwanzig Grad. In der Nacht zum Sonntag zieht von Westen ein Regengebiet heran, das am Vormittag zunächst das Rheinland und gegen Mittag auch den Osten erreicht; im Bergland sind dabei einzelne Gewitter möglich. Wer am Sonntag etwas im Freien vorhat, sollte es also auf die frühen Morgenstunden legen oder auf Montag verschieben, wenn sich die Sonne wieder durchsetzt."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollege",
+              "text": "Stell dir vor, der große Besprechungsraum ist morgen um zehn doppelt belegt, weil ihn die Personalabteilung auch reserviert hat."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Ausgerechnet morgen, wenn die Kunden aus Wien zugeschaltet werden – können die Kollegen nicht in einen anderen Raum ausweichen?"
+            },
+            {
+              "who": "Kollege",
+              "text": "Leider nicht, sie führen Bewerbungsgespräche und brauchen den Raum bis mittags."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Und der kleine Raum im Keller hat keine Kamera, der kommt für eine Videokonferenz nicht infrage."
+            },
+            {
+              "who": "Kollege",
+              "text": "Dann bleibt nur, den Termin auf den Nachmittag zu legen – ich schreibe den Wienern sofort."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Mach das, um vierzehn Uhr passt es mir ohnehin besser."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporter",
+              "text": "Frau Kaiser, Sie sind Schornsteinfegerin – steigen Sie eigentlich noch täglich aufs Dach?"
+            },
+            {
+              "who": "Schornsteinfegerin",
+              "text": "Viel seltener, als die Leute denken – den größten Teil meiner Arbeitszeit verbringe ich in Heizungskellern, wo ich messe, ob eine Anlage sauber und sparsam arbeitet. Immer häufiger berate ich außerdem Hausbesitzer, die ihre alte Heizung ersetzen möchten und wissen wollen, was sich bei ihrem Gebäude lohnt. Schön finde ich, dass man uns noch immer für Glücksbringer hält, denn manche Kunden fassen mir tatsächlich an den Jackenknopf, bevor ich gehe."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freundinnen",
+          "turns": [
+            {
+              "who": "Freundin",
+              "text": "Na, wie ist dein Vorstellungsgespräch gelaufen?"
+            },
+            {
+              "who": "Frau",
+              "text": "Besser als befürchtet, obwohl ich am Anfang furchtbar nervös war. Die Fragen zu meiner bisherigen Stelle konnte ich gut beantworten, nur bei der Frage nach meinen Gehaltsvorstellungen bin ich ins Stottern gekommen, weil ich mir darüber vorher keine Gedanken gemacht hatte. Trotzdem haben sie mich für nächste Woche zu einem zweiten Termin eingeladen, bei dem ich das Team kennenlerne. Bis dahin informiere ich mich, was in der Branche üblich ist, damit mir das nicht noch einmal passiert."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Herzlich willkommen bei „Hinter dem Vorhang“. Wenn im Theater alles gut läuft, bemerkt das Publikum meinen heutigen Gast überhaupt nicht, und doch sitzt Norbert Engel seit zweiundzwanzig Jahren bei jeder Vorstellung als Souffleur im Stadttheater. Herr Engel, viele stellen sich vor, dass Sie stundenlang aus einem Kasten vorn an der Bühne flüstern – stimmt dieses Bild?"
+        },
+        {
+          "who": "Engel",
+          "text": "Den Kasten gibt es bei uns seit Jahrzehnten nicht mehr, ich sitze entweder in der ersten Reihe des Zuschauerraums oder seitlich hinter der Bühne. Geflüstert wird auch nicht, weil ein Flüstern auf der Bühne niemand versteht; ich spreche das fehlende Wort leise, aber deutlich und mit ganz normaler Stimme."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Woran erkennen Sie, dass jemand tatsächlich nicht weiterweiß und nicht bloß eine Kunstpause einlegt?"
+        },
+        {
+          "who": "Engel",
+          "text": "Das ist das Schwierigste an meinem Beruf, und deshalb bin ich bei sämtlichen Proben anwesend. In meinem Textbuch notiere ich jede geplante Pause und jedes Zögern, sodass ich während der Aufführung merke, wenn eine Stille länger dauert als vorgesehen und mich der Schauspieler mit den Augen sucht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Kommt es vor, dass Sie zu früh eingreifen, obwohl die Stille beabsichtigt war?"
+        },
+        {
+          "who": "Engel",
+          "text": "Am Anfang ist mir das gelegentlich passiert, und es gibt kaum etwas Peinlicheres, weil dann der gesamte Saal hört, was niemand hören sollte. Heute warte ich lieber eine Sekunde zu lang, zumal sich die meisten Schauspieler ohnehin selbst retten, indem sie den Satz mit eigenen Worten beenden."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Sie kennen manche Stücke vermutlich besser als die Darsteller – hat es Sie nie gereizt, selbst auf der Bühne zu stehen?"
+        },
+        {
+          "who": "Engel",
+          "text": "Ich habe Schauspiel studiert und fünf Jahre lang gespielt, mich im Scheinwerferlicht aber nie wohlgefühlt. In meinem jetzigen Beruf erlebe ich jede Inszenierung aus nächster Nähe, ohne dass mich irgendjemand beobachtet, und genau diese Mischung habe ich gesucht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wie ist Ihr Verhältnis zu den Schauspielern – ist es ihnen unangenehm, auf Sie angewiesen zu sein?"
+        },
+        {
+          "who": "Engel",
+          "text": "Den Jüngeren manchmal schon, denn sie sehen in mir zunächst den Beweis, dass sie versagt haben. Die Erfahrenen wissen dagegen, dass sie freier spielen, wenn unten jemand sitzt, der sie auffängt; eine Kollegin hat mich einmal ihr Sicherheitsnetz genannt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Gab es eine Vorstellung, die Sie nie vergessen werden?"
+        },
+        {
+          "who": "Engel",
+          "text": "Ja, eine Premiere, bei der unser Hauptdarsteller nach zehn Minuten einen ganzen Monolog übersprungen hat, sodass ich nur blitzschnell vierzehn Seiten weiterblättern konnte, während die übrigen Schauspieler weiterspielten, als wäre nichts geschehen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Manche Bühnen sparen den Souffleur inzwischen ein oder geben den Darstellern einen Knopf ins Ohr – hat Ihr Beruf eine Zukunft?"
+        },
+        {
+          "who": "Engel",
+          "text": "Die Technik funktioniert bei Fernsehaufnahmen, im Theater dagegen schlecht, weil ein Gerät nicht erkennt, ob eine Pause gewollt ist. Sorgen bereitet mir etwas anderes, nämlich dass feste Stellen gestrichen werden und stattdessen Aushilfen kommen, die an den Proben nicht teilgenommen haben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Engel, herzlichen Dank für diesen Blick hinter die Kulissen."
+        },
+        {
+          "who": "Engel",
+          "text": "Sehr gern, und besuchen Sie doch einmal eine Probe."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Mieten oder kaufen“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Willkommen zu unserer Gesprächsrunde über eine Entscheidung, die viele jahrelang vor sich herschieben, nämlich mieten oder kaufen. Ich selbst wohne seit fünfzehn Jahren zur Miete, und als ich neulich zusammengerechnet habe, was ich in dieser Zeit überwiesen habe, kam es mir vor, als hätte ich das Geld aus dem Fenster geworfen. Bei mir sind Frau Sommer, die als Finanzberaterin Käufer begleitet, und Herr Dietrich, der vor sechs Jahren eine Wohnung gekauft hat. Herr Dietrich, haben Sie diesen Schritt jemals bereut?"
+        },
+        {
+          "who": "Dietrich",
+          "text": "Bereut nicht, obwohl der Anfang hart war – im ersten Winter ist die Heizung ausgefallen, und es gab keinen Vermieter mehr, den ich anrufen konnte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Davor hätte ich Respekt, denn mir gefällt am Mieten gerade, wie wenig ich mich kümmern muss – tropft der Wasserhahn, schicke ich eine Nachricht, und jemand kommt vorbei. Frau Sommer, rechnen Käufer häufig zu knapp?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Sehr häufig, weil die meisten lediglich die monatliche Rate mit ihrer bisherigen Miete vergleichen. Dass zum Kaufpreis noch Steuer, Notar und oft ein Makler hinzukommen und dass man jedes Jahr Geld für Reparaturen zurücklegen muss, steht in keiner Anzeige."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Dietrich, was hat Sie damals trotzdem überzeugt?"
+        },
+        {
+          "who": "Dietrich",
+          "text": "Der Gedanke an später – in neunzehn Jahren ist der Kredit abbezahlt, und als Rentner kann mir dann niemand die Miete erhöhen oder kündigen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Sommer, für wen ist ein Kauf überhaupt sinnvoll?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Für Menschen, die wissen, wo sie in zehn Jahren leben wollen. Wer beruflich vielleicht bald die Stadt wechselt, verliert beim schnellen Wiederverkauf fast immer Geld, weil sich ein Kauf wegen der hohen Nebenkosten erst nach vielen Jahren rechnet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Dietrich, gibt es etwas, das Sie am Mieten vermissen?"
+        },
+        {
+          "who": "Dietrich",
+          "text": "Eigentlich nur die alte Nachbarschaft – im Mietshaus kannte jeder jeden, während ich in der jetzigen Wohnanlage bis heute kaum jemanden mit Namen kenne."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Sommer, viele behaupten, Miete sei verschenktes Geld, und ich habe es eingangs ja selbst so empfunden – stimmt das?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Nein, denn für die Miete bekommt man eine Gegenleistung, nämlich ein Dach über dem Kopf. Wer die Differenz zu einer Kreditrate regelmäßig anlegt, steht am Ende ähnlich gut da, nur tun das die wenigsten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Mir fällt auf, dass die eigenen vier Wände bei uns oft als Beweis gelten, es im Leben zu etwas gebracht zu haben, und ich glaube, viele unterschreiben vor allem deshalb. Herr Dietrich, hat das bei Ihnen eine Rolle gespielt?"
+        },
+        {
+          "who": "Dietrich",
+          "text": "Ein bisschen stolz war ich schon, wichtiger war mir aber, dass ich endlich die Wand zur Küche herausnehmen durfte, ohne um Erlaubnis zu bitten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Sommer, sind Eigentümer nach Ihrer Erfahrung am Ende zufriedener?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Umfragen zeigen kaum einen Unterschied; zufrieden ist, wer sich seine Wohnform leisten kann, ohne auf alles andere zu verzichten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und worauf sollte man beim Kredit achten, falls die Zinsen wieder steigen?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Auf eine lange Zinsbindung und eine Rate, die man auch dann noch zahlen kann, wenn ein Gehalt wegfällt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Dietrich, würden Sie Ihren Kindern später zum Kauf raten?"
+        },
+        {
+          "who": "Dietrich",
+          "text": "Nur wenn sie vorher einige Jahre gespart haben, weil der Kredit ohne eigenes Geld zu teuer wird."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Sommer, was ist Ihr wichtigster Rat zum Schluss?"
+        },
+        {
+          "who": "Sommer",
+          "text": "Lassen Sie sich nicht drängen, denn eine Wohnung, für die es angeblich drei weitere Interessenten gibt, ist morgen meistens auch noch da."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Sommer, Herr Dietrich, herzlichen Dank für das Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Orientierung im Alltag“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren, mein Name ist Charlotte Richter. Ich erforsche seit fünfzehn Jahren, wie Menschen sich in ihrer Umgebung zurechtfinden, und möchte Ihnen heute zeigen, dass ein zuverlässiger Orientierungssinn kein Geschenk der Natur ist, sondern eine Fähigkeit, die man verlieren und zurückgewinnen kann.",
+        "Unser Gehirn kennt zwei grundverschiedene Arten, sich einen Weg einzuprägen. Die einfachere gleicht einer Liste von Anweisungen – an der Apotheke links, hinter der Brücke rechts –, während die anspruchsvollere auf einer inneren Landkarte beruht, die uns zeigt, wie die einzelnen Orte zueinander liegen. Wer lediglich die Liste besitzt, ist verloren, sobald eine Straße gesperrt ist, wohingegen jemand mit einer Karte im Kopf ohne Mühe einen Umweg findet.",
+        "Wie genau diese Karte wird, hängt erstaunlich stark davon ab, wo wir aufgewachsen sind. In einer Untersuchung mit fast vierhunderttausend Teilnehmern aus achtunddreißig Ländern schnitten diejenigen am besten ab, die ihre Kindheit auf dem Land verbracht hatten, und am schlechtesten jene aus Stadtvierteln mit schnurgeraden, rechtwinklig angelegten Straßen. Eine unübersichtliche Umgebung trainiert das Gehirn offenbar, eine gleichförmige dagegen kaum.",
+        "Damit komme ich zum Navigationsgerät, das eine großartige Erfindung ist, uns aber ausgerechnet jene Arbeit abnimmt, die das Gehirn in Übung hält. Wer nur noch der Stimme folgt, achtet nicht mehr auf seine Umgebung und kann die Strecke hinterher oft nicht einmal beschreiben; mehrere Studien deuten sogar darauf hin, dass Menschen, die jahrelang ausschließlich mit Navi unterwegs sind, sich auch dann schlechter zurechtfinden, wenn sie es ausschalten.",
+        "Wegwerfen müssen Sie Ihr Handy deshalb nicht, denn entscheidend ist nicht, ob Sie Technik benutzen, sondern wie. Stellen Sie die Karte auf dem Bildschirm so ein, dass sie sich nicht mit der Fahrtrichtung dreht, sondern Norden immer oben bleibt. Das ist anfangs unbequem, zwingt Sie aber zum Mitdenken, und nach wenigen Wochen kennen Sie Ihre Stadt besser als zuvor.",
+        "Mein zweiter Rat ist älter als jede Technik und stammt von Bergführern, die ihren Gästen empfehlen, sich regelmäßig umzudrehen. Ein Weg sieht in der Gegenrichtung völlig anders aus, und wer an jeder Abzweigung kurz zurückblickt, erkennt die Stelle später wieder. Merken Sie sich außerdem auffällige Punkte wie einen Kirchturm oder ein rotes Haus, und zwar nicht einzeln, sondern in ihrer Lage zueinander.",
+        "Am meisten liegt mir die nächste Generation am Herzen, denn Kinder, die überallhin gefahren werden, lernen ihre Umgebung ausschließlich durch die Autoscheibe kennen. Lassen Sie Ihre Kinder den Schulweg zu Fuß gehen, sobald das sicher ist, und lassen Sie sie gelegentlich vorangehen, auch wenn dabei ein Umweg herauskommt. Sich zu verlaufen ist kein Unglück, sondern die beste Übung, die es gibt. Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Zeitmanagement",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, die eigene Zeit zu planen (z. B. To-do-Listen).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Fotografieren im Alltag",
+        "points": [
+          "Beschreiben Sie mehrere Situationen, in denen Menschen fotografieren (z. B. auf Reisen).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Situation genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Nebenjobs",
+        "points": [
+          "Beschreiben Sie mehrere Arten von Nebenjobs (z. B. in der Gastronomie).",
+          "Beschreiben Sie eine Art genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Den Haushalt organisieren",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, die Hausarbeit zu verteilen (z. B. einen Putzplan).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollten Bewertungen im Internet nur unter echtem Namen erlaubt sein?",
+      "stichpunkte": [
+        "Wie ehrlich sind anonyme Bewertungen?",
+        "Was riskiert, wer Kritik schreibt?",
+        "Wie schützt man Firmen vor Lügen?",
+        "Wer soll die Namen prüfen?"
+      ]
+    }
+  }
+}
