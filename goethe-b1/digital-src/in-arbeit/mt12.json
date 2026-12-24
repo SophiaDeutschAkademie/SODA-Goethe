@@ -82,11 +82,11 @@
        "no": "7",
        "stem": "In diesem Text geht es um …",
        "options": {
-        "a": "ein Lokal mit besonderen Preisen.",
+        "a": "Tipps gegen Stress und Zeitdruck im Alltag.",
         "b": "günstige Cafés für Studierende.",
-        "c": "Tipps gegen Stress und Zeitdruck im Alltag."
+        "c": "ein Lokal mit besonderen Preisen."
        },
-       "answer": "a"
+       "answer": "c"
       },
       {
        "no": "8",
@@ -147,11 +147,11 @@
        "no": "12",
        "stem": "Mieter ohne Smartphone …",
        "options": {
-        "a": "dürfen ausnahmsweise am Sonntag waschen.",
+        "a": "reservieren direkt in der Waschküche.",
         "b": "rufen die Hausverwalterin an.",
-        "c": "reservieren direkt in der Waschküche."
+        "c": "dürfen ausnahmsweise am Sonntag waschen."
        },
-       "answer": "c"
+       "answer": "a"
       }
      ]
     }
@@ -468,21 +468,21 @@
      "no": "29",
      "stem": "Wer kein Kleingeld dabeihat, …",
      "options": {
-      "a": "bekommt vom Personal Wechselgeld.",
-      "b": "kann mit dem Handy bezahlen.",
+      "a": "kann mit dem Handy bezahlen.",
+      "b": "bekommt vom Personal Wechselgeld.",
       "c": "zahlt später in der Gärtnerei."
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "30",
      "stem": "Für große Feste …",
      "options": {
-      "a": "kann man die Blumen pflücken lassen.",
-      "b": "muss man drei Tage vorher bezahlen.",
+      "a": "muss man drei Tage vorher bezahlen.",
+      "b": "kann man die Blumen pflücken lassen.",
       "c": "sind die Blumen zwanzig Prozent teurer."
      },
-     "answer": "a"
+     "answer": "b"
     }
    ]
   }
@@ -526,10 +526,10 @@
        "stem": "Wer gewinnen möchte, soll …",
        "options": {
         "a": "beim Radio anrufen.",
-        "b": "sein Gerät ins Museum bringen.",
-        "c": "ein Foto senden."
+        "b": "ein Foto senden.",
+        "c": "sein Gerät ins Museum bringen."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     },
@@ -592,10 +592,10 @@
        "stem": "Marius soll …",
        "options": {
         "a": "bis neun Uhr auf Liv warten.",
-        "b": "etwas Ausgeliehenes zurückgeben.",
-        "c": "mit dem Hund der Nachbarin spazieren gehen."
+        "b": "mit dem Hund der Nachbarin spazieren gehen.",
+        "c": "etwas Ausgeliehenes zurückgeben."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -1049,7 +1049,7 @@
    },
    "7": {
     "type": "W",
-    "note": "Globalfrage; „Cafés“ und „Studierende“ (b) sind Wortfallen; a fasst zusammen: „Bezahlt wird hier nämlich ausschließlich für die Zeit“."
+    "note": "Globalfrage; „Cafés“ und „Studierende“ (b) sind Wortfallen; c fasst zusammen: „Bezahlt wird hier nämlich ausschließlich für die Zeit“."
    },
    "8": {
     "type": "P",
@@ -1069,7 +1069,7 @@
    },
    "12": {
     "type": "P",
-    "note": "„unmittelbar neben der Waschmaschine einen Bildschirm …, auf dem sie ihre Termine eintragen können“; am Sonntag ist für alle geschlossen (a)."
+    "note": "„unmittelbar neben der Waschmaschine einen Bildschirm …, auf dem sie ihre Termine eintragen können“; am Sonntag ist für alle geschlossen (c)."
    },
    "13": {
     "type": "Z",
@@ -1137,11 +1137,11 @@
    },
    "29": {
     "type": "P",
-    "note": "„benutzen Sie einfach Ihr Smartphone“; dort arbeitet „kein Verkaufspersonal“ (a)."
+    "note": "„benutzen Sie einfach Ihr Smartphone“; dort arbeitet „kein Verkaufspersonal“ (b)."
    },
    "30": {
     "type": "P",
-    "note": "„auf Wunsch übernehmen unsere Gärtnerinnen und Gärtner … auch das Pflücken“; drei Tage vorher muss man sich nur melden (b, Z); es gibt „zwanzig Prozent Ermäßigung“ (c)."
+    "note": "„auf Wunsch übernehmen unsere Gärtnerinnen und Gärtner … auch das Pflücken“; drei Tage vorher muss man sich nur melden (a, Z); es gibt „zwanzig Prozent Ermäßigung“ (c)."
    }
   },
   "hoeren": {
@@ -1151,7 +1151,7 @@
    },
    "2": {
     "type": "P",
-    "note": "„Fotografieren Sie …“, „schicken Sie uns das Bild“; „Telefonisch kann man leider nicht teilnehmen“ (a); ins Museum kommt nur das Gerät des Gewinners (b)."
+    "note": "„Fotografieren Sie …“, „schicken Sie uns das Bild“; „Telefonisch kann man leider nicht teilnehmen“ (a); ins Museum kommt nur das Gerät des Gewinners (c)."
    },
    "3": {
     "type": "P",
@@ -1175,7 +1175,7 @@
    },
    "8": {
     "type": "P",
-    "note": "„Bring bitte gleich meine Kuchenform mit, die seit Ostern bei dir steht“; den Hund führt die Nachbarin selbst aus (c, S)."
+    "note": "„Bring bitte gleich meine Kuchenform mit, die seit Ostern bei dir steht“; den Hund führt die Nachbarin selbst aus (b, S)."
    },
    "9": {
     "type": "P",

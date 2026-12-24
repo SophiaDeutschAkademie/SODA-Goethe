@@ -82,21 +82,21 @@
        "no": "7",
        "stem": "In diesem Text geht es um …",
        "options": {
-        "a": "neue Getränke an Bord.",
-        "b": "unseren Geschmack beim Fliegen.",
+        "a": "unseren Geschmack beim Fliegen.",
+        "b": "neue Getränke an Bord.",
         "c": "gesundes Essen auf langen Reisen."
        },
-       "answer": "b"
+       "answer": "a"
       },
       {
        "no": "8",
        "stem": "Für den Versuch …",
        "options": {
         "a": "flog eine Gruppe mehrmals nach München.",
-        "b": "mussten alle Schnupfen haben.",
-        "c": "blieb das Flugzeug auf dem Boden."
+        "b": "blieb das Flugzeug auf dem Boden.",
+        "c": "mussten alle Schnupfen haben."
        },
-       "answer": "c"
+       "answer": "b"
       },
       {
        "no": "9",
@@ -147,11 +147,11 @@
        "no": "12",
        "stem": "Die Familie …",
        "options": {
-        "a": "verrät nicht, was in der Kugel schneit.",
+        "a": "hat das Museum in diesem Jahr geschlossen.",
         "b": "benutzt noch heute echten Grieß.",
-        "c": "hat das Museum in diesem Jahr geschlossen."
+        "c": "verrät nicht, was in der Kugel schneit."
        },
-       "answer": "a"
+       "answer": "c"
       }
      ]
     }
@@ -659,11 +659,11 @@
      "no": "13",
      "stem": "Beim Transport der Flügel …",
      "options": {
-      "a": "wurde nachts die Kirche beschädigt.",
+      "a": "gab es in einer Kurve zu wenig Platz.",
       "b": "mussten die Bewohner in ihren Häusern bleiben.",
-      "c": "gab es in einer Kurve zu wenig Platz."
+      "c": "wurde nachts die Kirche beschädigt."
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "14",
@@ -679,11 +679,11 @@
      "no": "15",
      "stem": "Mit einem Teil der Einnahmen …",
      "options": {
-      "a": "konnte man das Freibad retten.",
+      "a": "soll im Dorf ein neues Café entstehen.",
       "b": "bezahlt die Gemeinde diese Führungen.",
-      "c": "soll im Dorf ein neues Café entstehen."
+      "c": "konnte man das Freibad retten."
      },
-     "answer": "a"
+     "answer": "c"
     }
    ]
   },
@@ -1048,11 +1048,11 @@
    },
    "7": {
     "type": "W",
-    "note": "Globalfrage; „Getränk“ (a) und „Speisen“ (c) sind Wortfallen; b: Im Flugzeug schmeckt der Saft „fruchtig und angenehm süß“, sonst „muffig“."
+    "note": "Globalfrage; „Getränk“ (b) und „Speisen“ (c) sind Wortfallen; a: Im Flugzeug schmeckt der Saft „fruchtig und angenehm süß“, sonst „muffig“."
    },
    "8": {
     "type": "P",
-    "note": "Der alte Airbus „in einer riesigen Röhre steht“; „München“ (a) und „Schnupfen“ (b) sind Wortfallen."
+    "note": "Der alte Airbus „in einer riesigen Röhre steht“; „München“ (a) und „Schnupfen“ (c) sind Wortfallen."
    },
    "9": {
     "type": "P",

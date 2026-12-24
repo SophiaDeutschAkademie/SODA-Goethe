@@ -202,21 +202,21 @@
           "no": "18",
           "stem": "Wer „du“ zu sich sagt, …",
           "options": {
-            "a": "sieht seine Lage gelassener.",
-            "b": "bereitet sich gründlicher vor.",
+            "a": "bereitet sich gründlicher vor.",
+            "b": "sieht seine Lage gelassener.",
             "c": "spricht auch mit Freunden offener."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "19",
           "stem": "Das Notizbuch soll den Betroffenen zeigen, …",
           "options": {
-            "a": "welche Fehler sie regelmäßig machen.",
-            "b": "wie hart sie mit sich umgehen.",
+            "a": "wie hart sie mit sich umgehen.",
+            "b": "welche Fehler sie regelmäßig machen.",
             "c": "was Kollegen über sie denken."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "20",
@@ -442,10 +442,10 @@
               "stem": "Während der Führung dürfen die Besucher …",
               "options": {
                 "a": "in den Hallen keine Fragen stellen.",
-                "b": "ihre Uhren und Ringe anbehalten.",
-                "c": "nicht jeden Raum fotografieren."
+                "b": "nicht jeden Raum fotografieren.",
+                "c": "ihre Uhren und Ringe anbehalten."
               },
-              "answer": "c"
+              "answer": "b"
             }
           ]
         },
@@ -486,10 +486,10 @@
               "stem": "Ein Rettungshund braucht vor allem …",
               "options": {
                 "a": "sehr ruhige Nerven.",
-                "b": "Freude am Spiel.",
-                "c": "besonderen Mut."
+                "b": "besonderen Mut.",
+                "c": "Freude am Spiel."
               },
-              "answer": "b"
+              "answer": "c"
             }
           ]
         },
@@ -535,21 +535,21 @@
           "no": "12",
           "stem": "Warum können sehr sichere Spielplätze gefährlich sein?",
           "options": {
-            "a": "Kinder benutzen Geräte anders als geplant.",
-            "b": "Eltern verlassen sich zu sehr auf die Technik.",
+            "a": "Eltern verlassen sich zu sehr auf die Technik.",
+            "b": "Kinder benutzen Geräte anders als geplant.",
             "c": "Weiche Böden verursachen viele Stürze."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "13",
           "stem": "Viele Unfälle passieren, weil …",
           "options": {
-            "a": "kleine Kinder sich überschätzen.",
+            "a": "Eltern ihre Kinder hochheben.",
             "b": "die Gerüste zu hoch gebaut sind.",
-            "c": "Eltern ihre Kinder hochheben."
+            "c": "kleine Kinder sich überschätzen."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "14",
@@ -576,10 +576,10 @@
           "stem": "Am meisten stören Frau Siebert Eltern, die …",
           "options": {
             "a": "lieber auf ihr Handy schauen.",
-            "b": "ständig zur Vorsicht mahnen.",
-            "c": "weit entfernt auf einer Bank sitzen."
+            "b": "weit entfernt auf einer Bank sitzen.",
+            "c": "ständig zur Vorsicht mahnen."
           },
-          "answer": "b"
+          "answer": "c"
         }
       ]
     },
@@ -645,11 +645,11 @@
           "no": "24",
           "stem": "Im Experiment stimmten …",
           "options": {
-            "a": "mehr Menschen zu als erwartet.",
-            "b": "vor allem andere Studierende zu.",
+            "a": "vor allem andere Studierende zu.",
+            "b": "mehr Menschen zu als erwartet.",
             "c": "nur wenige Fremde zu."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "25",
@@ -666,20 +666,20 @@
           "stem": "Bedenkzeit hilft, weil man …",
           "options": {
             "a": "eine bessere Begründung findet.",
-            "b": "unter weniger Druck steht.",
-            "c": "die Bitte vielleicht vergisst."
+            "b": "die Bitte vielleicht vergisst.",
+            "c": "unter weniger Druck steht."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "27",
           "stem": "Ausführliche Begründungen …",
           "options": {
-            "a": "wirken besonders höflich.",
+            "a": "führen zu neuen Vorschlägen.",
             "b": "werden meistens als Ausrede erkannt.",
-            "c": "führen zu neuen Vorschlägen."
+            "c": "wirken besonders höflich."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "28",
@@ -880,14 +880,14 @@
         "note": "„beschränkte sich jedoch auf vertraute Gegenstände“; b: Es schwieg nur die Vergleichsgruppe."
       },
       "18": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
         "note": "„ein gewisser Abstand zur eigenen Aufregung“."
       },
       "19": {
-        "answer": "b",
+        "answer": "a",
         "type": "I",
-        "note": "„mit Ausdrücken, die sie keinem Kollegen zumuten würden“; a: Es geht nicht um den Fehler, sondern um den Ton."
+        "note": "„mit Ausdrücken, die sie keinem Kollegen zumuten würden“; b: Es geht nicht um den Fehler, sondern um den Ton."
       },
       "20": {
         "answer": "a",
@@ -962,7 +962,7 @@
         "note": "„begleite ich Sie vom Mehllager bis zur Verpackung“."
       },
       "4": {
-        "answer": "c",
+        "answer": "b",
         "type": "P",
         "note": "„überall machen außer in der Teigküche“; a: „kommen Sie bei Fragen deshalb einfach näher zu mir“."
       },
@@ -982,9 +982,9 @@
         "note": "Er spricht über Eignung und Ausbildung der Hunde, nicht über einen Einsatz."
       },
       "8": {
-        "answer": "b",
+        "answer": "c",
         "type": "N",
-        "note": "„am wichtigsten ist, dass er gern spielt“; c: Das glauben nur „Die meisten“."
+        "note": "„am wichtigsten ist, dass er gern spielt“; b: Das glauben nur „Die meisten“."
       },
       "9": {
         "answer": "R",
@@ -1002,14 +1002,14 @@
         "note": "„verschwinden anschließend für eine ganze Stunde im Gebüsch dahinter“."
       },
       "12": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
         "note": "„auf eine Weise, mit der bei der Planung niemand gerechnet hat“."
       },
       "13": {
-        "answer": "c",
+        "answer": "a",
         "type": "P",
-        "note": "„sobald ihn sein Vater auf ein Gerüst setzt“; a: Kinder schätzen sich besser ein, „als die meisten Erwachsenen glauben“."
+        "note": "„sobald ihn sein Vater auf ein Gerüst setzt“; c: Kinder schätzen sich besser ein, „als die meisten Erwachsenen glauben“."
       },
       "14": {
         "answer": "a",
@@ -1022,7 +1022,7 @@
         "note": "„fast ein Drittel der Summe gespart“; a: „hat genau das umgesetzt“."
       },
       "16": {
-        "answer": "b",
+        "answer": "c",
         "type": "P",
         "note": "„das pausenlos gewarnt wird“; a: „stört mich weniger, als Sie vielleicht erwarten“."
       },
@@ -1062,9 +1062,9 @@
         "note": "„wollte ich eigentlich ablehnen“."
       },
       "24": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
-        "note": "„rechneten mit zwanzig, obwohl in Wirklichkeit zehn genügten“; b: Die Studierenden stellten die Fragen."
+        "note": "„rechneten mit zwanzig, obwohl in Wirklichkeit zehn genügten“; a: Die Studierenden stellten die Fragen."
       },
       "25": {
         "answer": "c",
@@ -1072,12 +1072,12 @@
         "note": "„kaum noch an die Angelegenheit erinnern“; b fürchtet nur, wer ablehnt."
       },
       "26": {
-        "answer": "b",
+        "answer": "c",
         "type": "I",
         "note": "„sind die Erwartungen des Gegenübers am stärksten zu spüren“."
       },
       "27": {
-        "answer": "c",
+        "answer": "a",
         "type": "P",
         "note": "„lädt andere dazu ein, nach einer Lösung zu suchen“."
       },

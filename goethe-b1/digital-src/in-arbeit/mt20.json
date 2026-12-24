@@ -463,21 +463,21 @@
      "no": "28",
      "stem": "Hunde …",
      "options": {
-      "a": "brauchen eine eigene Karte.",
+      "a": "könnten sich oben verletzen.",
       "b": "müssen immer an der Leine gehen.",
-      "c": "könnten sich oben verletzen."
+      "c": "brauchen eine eigene Karte."
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "29",
      "stem": "Seinen Müll soll man …",
      "options": {
-      "a": "wieder mitnehmen.",
+      "a": "an den Rastplätzen lassen.",
       "b": "in die Mülleimer werfen.",
-      "c": "an den Rastplätzen lassen."
+      "c": "wieder mitnehmen."
      },
-     "answer": "a"
+     "answer": "c"
     },
     {
      "no": "30",
@@ -530,11 +530,11 @@
        "type": "abc",
        "stem": "Kinder …",
        "options": {
-        "a": "dürfen den Raum nicht betreten.",
+        "a": "bekommen etwas gegen den Lärm.",
         "b": "sehen stattdessen einen Film.",
-        "c": "bekommen etwas gegen den Lärm."
+        "c": "dürfen den Raum nicht betreten."
        },
-       "answer": "c"
+       "answer": "a"
       }
      ]
     },
@@ -596,11 +596,11 @@
        "type": "abc",
        "stem": "Während der Fahrt soll man …",
        "options": {
-        "a": "nicht aufstehen.",
+        "a": "keine Kopfhörer benutzen.",
         "b": "nicht fotografieren.",
-        "c": "keine Kopfhörer benutzen."
+        "c": "nicht aufstehen."
        },
-       "answer": "a"
+       "answer": "c"
       }
      ]
     },
@@ -1172,7 +1172,7 @@
    },
    "8": {
     "type": "P",
-    "note": "„Bleiben Sie oben während der ganzen Rundfahrt sitzen“; „Setzen Sie außerdem Ihre Kopfhörer auf“ (c, N)."
+    "note": "„Bleiben Sie oben während der ganzen Rundfahrt sitzen“; „Setzen Sie außerdem Ihre Kopfhörer auf“ (a, N)."
    },
    "9": {
     "type": "P",

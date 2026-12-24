@@ -192,21 +192,21 @@
           "no": "17",
           "stem": "Die Frau mit der Porzellantasse …",
           "options": {
-            "a": "verkaufte sie schon am nächsten Tag.",
-            "b": "suchte sich sofort ein neues Ziel.",
+            "a": "suchte sich sofort ein neues Ziel.",
+            "b": "verkaufte sie schon am nächsten Tag.",
             "c": "freute sich jahrelang über ihren Fund."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "18",
           "stem": "Seine Münzen helfen dem Notarzt dabei, …",
           "options": {
             "a": "während der Arbeit wach zu bleiben.",
-            "b": "schnellere Entscheidungen zu treffen.",
-            "c": "innerlich zur Ruhe zu kommen."
+            "b": "innerlich zur Ruhe zu kommen.",
+            "c": "schnellere Entscheidungen zu treffen."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "19",
@@ -222,11 +222,11 @@
           "no": "20",
           "stem": "Seifert macht sich Sorgen um Sammler, die …",
           "options": {
-            "a": "sich von anderen zurückziehen.",
+            "a": "zu viel Geld ausgeben.",
             "b": "mehrere Tausend Stücke besitzen.",
-            "c": "zu viel Geld ausgeben."
+            "c": "sich von anderen zurückziehen."
           },
-          "answer": "a"
+          "answer": "c"
         },
         {
           "no": "21",
@@ -420,10 +420,10 @@
               "stem": "Die beiden entscheiden sich dafür, …",
               "options": {
                 "a": "durch ein Fenster einzusteigen.",
-                "b": "den Schlüsseldienst kommen zu lassen.",
-                "c": "eine Verwandte um Hilfe zu bitten."
+                "b": "eine Verwandte um Hilfe zu bitten.",
+                "c": "den Schlüsseldienst kommen zu lassen."
               },
-              "answer": "c"
+              "answer": "b"
             }
           ]
         },
@@ -464,10 +464,10 @@
               "stem": "Der Chef …",
               "options": {
                 "a": "erwartet eine Entschuldigung.",
-                "b": "möchte Besprechungen verkürzen.",
-                "c": "schreibt in Zukunft nur noch E-Mails."
+                "b": "schreibt in Zukunft nur noch E-Mails.",
+                "c": "möchte Besprechungen verkürzen."
               },
-              "answer": "b"
+              "answer": "c"
             }
           ]
         },
@@ -875,12 +875,12 @@
         "note": "„etwas Außergewöhnliches besitzen, was den anderen Sammlern noch fehle“; b gilt für die Vorfahren."
       },
       "17": {
-        "answer": "b",
+        "answer": "a",
         "type": "P",
         "note": "„schon am nächsten Morgen begann sie, sich für Teekannen zu interessieren“; c: Sie empfand „eine große Leere“."
       },
       "18": {
-        "answer": "c",
+        "answer": "b",
         "type": "I",
         "note": "„Andere Leute bräuchten danach Yoga“; a: Er sortiert die Münzen erst „nach jedem schwierigen Einsatz“."
       },
@@ -890,7 +890,7 @@
         "note": "„wie man den Wert eines Stückes einschätze und geschickt verhandle“."
       },
       "20": {
-        "answer": "a",
+        "answer": "c",
         "type": "P",
         "note": "„ob er schon lange keine Besucher mehr in die Wohnung lässt“; b: Die Zahl ist „nicht entscheidend“."
       },
@@ -952,9 +952,9 @@
         "note": "Der Schlüssel ist nicht weg, er steckt „noch von innen“."
       },
       "2": {
-        "answer": "c",
+        "answer": "b",
         "type": "P",
-        "note": "„meine Schwester hat noch einen Ersatzschlüssel“; a lehnt die Frau ab, b ist ihr zu teuer."
+        "note": "„meine Schwester hat noch einen Ersatzschlüssel“; a lehnt die Frau ab, c ist ihr zu teuer."
       },
       "3": {
         "answer": "R",
@@ -972,9 +972,9 @@
         "note": "„Dein Mikrofon war während der ganzen Videokonferenz eingeschaltet“."
       },
       "6": {
-        "answer": "b",
+        "answer": "c",
         "type": "P",
-        "note": "„nach zwanzig Minuten beenden“; a: „Das brauchst du nicht“; c war nur ein Scherz der Frau."
+        "note": "„nach zwanzig Minuten beenden“; a: „Das brauchst du nicht“; b war nur ein Scherz der Frau."
       },
       "7": {
         "answer": "F",

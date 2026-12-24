@@ -93,20 +93,20 @@
        "stem": "Nach Ansicht von Achim Dörr …",
        "options": {
         "a": "sind viele Menschen einfach zu bequem.",
-        "b": "hängen vor allem Ältere an ihrem Stammplatz.",
-        "c": "erleichtert ein fester Platz den Alltag."
+        "b": "erleichtert ein fester Platz den Alltag.",
+        "c": "hängen vor allem Ältere an ihrem Stammplatz."
        },
-       "answer": "c"
+       "answer": "b"
       },
       {
        "no": "9",
        "stem": "Die Teilnehmer des Spanischkurses …",
        "options": {
         "a": "waren bis zum Schluss unzufrieden.",
-        "b": "hatten am Ende mehr Kontakt untereinander.",
-        "c": "lernten mehr als die Teilnehmer des Parallelkurses."
+        "b": "lernten mehr als die Teilnehmer des Parallelkurses.",
+        "c": "hatten am Ende mehr Kontakt untereinander."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -525,10 +525,10 @@
        "stem": "Marlon soll Fiene …",
        "options": {
         "a": "den Kartoffelsalat zurückgeben.",
-        "b": "am Samstag zu Hause abholen.",
-        "c": "sagen, wann das Fest beginnt."
+        "b": "sagen, wann das Fest beginnt.",
+        "c": "am Samstag zu Hause abholen."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     },
@@ -569,10 +569,10 @@
        "stem": "Einige Mitarbeiter sollen …",
        "options": {
         "a": "einen anderen Eingang benutzen.",
-        "b": "ihr Auto woanders parken.",
-        "c": "erst am Nachmittag ins Büro kommen."
+        "b": "erst am Nachmittag ins Büro kommen.",
+        "c": "ihr Auto woanders parken."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -631,11 +631,11 @@
      "no": "11",
      "stem": "Herrn Bachmeiers Vater …",
      "options": {
-      "a": "hat die ersten Strauße gekauft.",
-      "b": "fand die Idee anfangs lächerlich.",
+      "a": "fand die Idee anfangs lächerlich.",
+      "b": "hat die ersten Strauße gekauft.",
       "c": "möchte wieder Kühe auf dem Hof haben."
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "12",
@@ -651,11 +651,11 @@
      "no": "13",
      "stem": "Strauße …",
      "options": {
-      "a": "legen sich hin, wenn sie Angst haben.",
-      "b": "stecken den Kopf in den Sand.",
-      "c": "laufen schneller als jedes andere Tier."
+      "a": "stecken den Kopf in den Sand.",
+      "b": "legen sich hin, wenn sie Angst haben.",
+      "c": "laufen weg, sobald sie ein Auto hören."
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "14",
@@ -1052,7 +1052,7 @@
    },
    "8": {
     "type": "P",
-    "note": "„muss nicht jedes Mal neu überlegen“ = erleichtert den Alltag; „Mit Faulheit hat dieses Verhalten … nichts zu tun“ (a, N); „nicht ältere Menschen“ (b, N)."
+    "note": "„muss nicht jedes Mal neu überlegen“ = erleichtert den Alltag; „Mit Faulheit hat dieses Verhalten … nichts zu tun“ (a, N); „nicht ältere Menschen“ (c, N)."
    },
    "9": {
     "type": "P",
@@ -1166,7 +1166,7 @@
    },
    "6": {
     "type": "P",
-    "note": "„stellt seinen Wagen bitte sofort hinter dem Gebäude ab“; den Eingang kann man „wie gewohnt benutzen“ (a, N); bis zum Nachmittag bleiben nur die Fenster zu (c, W)."
+    "note": "„stellt seinen Wagen bitte sofort hinter dem Gebäude ab“; den Eingang kann man „wie gewohnt benutzen“ (a, N); bis zum Nachmittag bleiben nur die Fenster zu (b, W)."
    },
    "7": {
     "type": "N",
@@ -1186,7 +1186,7 @@
    },
    "11": {
     "type": "P",
-    "note": "„Das gesamte Dorf hat damals über mich gelacht, sogar mein eigener Vater“; heute behauptet er nur, „dass die Idee eigentlich von ihm war“ (a, S)."
+    "note": "„Das gesamte Dorf hat damals über mich gelacht, sogar mein eigener Vater“; heute behauptet er nur, „dass die Idee eigentlich von ihm war“ (b, S)."
    },
    "12": {
     "type": "P",
@@ -1194,7 +1194,7 @@
    },
    "13": {
     "type": "P",
-    "note": "„bei Gefahr“ legen sie sich „ganz flach auf den Boden“; der Kopf im Sand ist „bloß ein Märchen“ (b, N)."
+    "note": "„bei Gefahr“ legen sie sich „ganz flach auf den Boden“; der Kopf im Sand ist „bloß ein Märchen“ (a, N)."
    },
    "14": {
     "type": "P",

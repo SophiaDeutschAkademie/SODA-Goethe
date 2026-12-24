@@ -557,10 +557,10 @@
        "stem": "Wer die Vögel sehen möchte, soll …",
        "options": {
         "a": "mit einem Fernglas zur Baustelle gehen.",
-        "b": "bis zum Sommer warten.",
-        "c": "ins Internet schauen."
+        "b": "ins Internet schauen.",
+        "c": "bis zum Sommer warten."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     },
@@ -601,10 +601,10 @@
        "stem": "Man darf …",
        "options": {
         "a": "etwas Essbares abgeben.",
-        "b": "nur kleine Dinge abgeben.",
-        "c": "seine Erinnerung mit der Post schicken."
+        "b": "seine Erinnerung mit der Post schicken.",
+        "c": "nur kleine Dinge abgeben."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -651,21 +651,21 @@
      "no": "12",
      "stem": "Bis eine Glocke fertig ist, …",
      "options": {
-      "a": "muss man monatelang arbeiten.",
-      "b": "reichen wenige Minuten.",
+      "a": "reichen wenige Minuten.",
+      "b": "muss man monatelang arbeiten.",
       "c": "helfen Kinder aus dem Reitverein mit."
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "13",
      "stem": "Während die Bronze fließt, soll man …",
      "options": {
-      "a": "näher an den Ofen treten.",
-      "b": "kein Geräusch machen.",
+      "a": "kein Geräusch machen.",
+      "b": "näher an den Ofen treten.",
       "c": "die Halle verlassen."
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "14",
@@ -1160,7 +1160,7 @@
    },
    "4": {
     "type": "P",
-    "note": "„schaut sich auf unserer Internetseite die Bilder einer kleinen Kamera an“; auf die Baustelle geht man „bitte nicht“ (a, N), und „Juli“ (b) gilt nur für die Arbeiten (Z)."
+    "note": "„schaut sich auf unserer Internetseite die Bilder einer kleinen Kamera an“; auf die Baustelle geht man „bitte nicht“ (a, N), und „Juli“ (c) gilt nur für die Arbeiten (Z)."
    },
    "5": {
     "type": "N",
@@ -1192,11 +1192,11 @@
    },
    "12": {
     "type": "P",
-    "note": "„Die Vorbereitung dauert dagegen mehrere Monate“; nur das Gießen geht schnell („nach wenigen Minuten“: b, Z)."
+    "note": "„Die Vorbereitung dauert dagegen mehrere Monate“; nur das Gießen geht schnell („nach wenigen Minuten“: a, Z)."
    },
    "13": {
     "type": "P",
-    "note": "„muss es in der Halle außerdem vollkommen still sein“; die gelbe Linie vor dem Ofen ist die Grenze (a, N)."
+    "note": "„muss es in der Halle außerdem vollkommen still sein“; die gelbe Linie vor dem Ofen ist die Grenze (b, N)."
    },
    "14": {
     "type": "P",

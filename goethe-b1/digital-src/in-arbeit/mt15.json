@@ -129,11 +129,11 @@
        "no": "10",
        "stem": "In diesem Text geht es um …",
        "options": {
-        "a": "einen Schwimmwettbewerb in Basel.",
-        "b": "einen besonderen Weg nach Hause.",
+        "a": "einen besonderen Weg nach Hause.",
+        "b": "einen Schwimmwettbewerb in Basel.",
         "c": "die Reinigung eines Schweizer Flusses."
        },
-       "answer": "b"
+       "answer": "a"
       },
       {
        "no": "11",
@@ -149,11 +149,11 @@
        "no": "12",
        "stem": "Früher schwammen kaum Menschen im Rhein, weil …",
        "options": {
-        "a": "das Wasser zu schmutzig war.",
-        "b": "zu viele Schiffe unterwegs waren.",
+        "a": "zu viele Schiffe unterwegs waren.",
+        "b": "das Wasser zu schmutzig war.",
         "c": "es in der Stadt verboten war."
        },
-       "answer": "a"
+       "answer": "b"
       }
      ]
     }
@@ -475,20 +475,20 @@
      "stem": "Nach 22 Uhr …",
      "options": {
       "a": "müssen alle Gäste nach Hause gehen.",
-      "b": "muss es leiser werden.",
-      "c": "darf keine Musik mehr laufen."
+      "b": "darf keine Musik mehr laufen.",
+      "c": "muss es leiser werden."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "30",
      "stem": "Wer nach der Feier nicht putzt, …",
      "options": {
       "a": "darf den Raum nicht mehr reservieren.",
-      "b": "bekommt eine Warnung.",
-      "c": "muss dafür Geld bezahlen."
+      "b": "muss dafür Geld bezahlen.",
+      "c": "bekommt eine Warnung."
      },
-     "answer": "c"
+     "answer": "b"
     }
    ]
   }
@@ -575,11 +575,11 @@
        "type": "abc",
        "stem": "Kinder, die mitmachen möchten, sollen …",
        "options": {
-        "a": "sich beim Lesen aufnehmen lassen.",
-        "b": "am Sonntag ins Studio kommen.",
+        "a": "am Sonntag ins Studio kommen.",
+        "b": "sich beim Lesen aufnehmen lassen.",
         "c": "sich selbst eine Geschichte ausdenken."
        },
-       "answer": "a"
+       "answer": "b"
       }
      ]
     },
@@ -597,11 +597,11 @@
        "type": "abc",
        "stem": "Merit soll …",
        "options": {
-        "a": "Smillas Schwester den Schlüssel geben.",
-        "b": "zuerst zu Frau Ullrich gehen.",
+        "a": "zuerst zu Frau Ullrich gehen.",
+        "b": "Smillas Schwester den Schlüssel geben.",
         "c": "sich um die Pflanzen kümmern."
        },
-       "answer": "b"
+       "answer": "a"
       }
      ]
     },
@@ -976,7 +976,7 @@
     },
     {
      "who": "Moderatorin",
-     "text": "In Berlin hat man sich anders entschieden: Dort schützt seit Februar 2026 ein eigenes Gesetz die meisten Kleingärten, und gebaut werden darf auf diesen Flächen nur noch in seltenen Ausnahmefällen. Wer dort einen freien Garten sucht, muss trotzdem häufig jahrelang warten. Wäre das nicht auch eine Lösung für Ihre Stadt?"
+     "text": "In Berlin hat man sich anders entschieden: Dort schützt seit März 2026 ein eigenes Gesetz die meisten Kleingärten, und gebaut werden darf auf diesen Flächen nur noch in seltenen Ausnahmefällen. Wer dort einen freien Garten sucht, muss trotzdem häufig jahrelang warten. Wäre das nicht auch eine Lösung für Ihre Stadt?"
     },
     {
      "who": "Teichmann",
@@ -1063,7 +1063,7 @@
    },
    "10": {
     "type": "W",
-    "note": "Globalfrage; „Schwimmsack“ (a) und „verschmutzt“ (c) sind Wortfallen; b: Sandrine Aebischer „legt … ihren Heimweg“ im Wasser zurück."
+    "note": "Globalfrage; „Schwimmsack“ (b) und „verschmutzt“ (c) sind Wortfallen; a: Sandrine Aebischer „legt … ihren Heimweg“ im Wasser zurück."
    },
    "11": {
     "type": "P",
@@ -1139,7 +1139,7 @@
    },
    "29": {
     "type": "N",
-    "note": "„muss die Musik so leise sein, dass man sie im Treppenhaus nicht mehr hört“ – ganz verboten ist sie nicht (c)."
+    "note": "„muss die Musik so leise sein, dass man sie im Treppenhaus nicht mehr hört“ – ganz verboten ist sie nicht (b)."
    },
    "30": {
     "type": "P",
@@ -1169,7 +1169,7 @@
    },
    "6": {
     "type": "P",
-    "note": "„Nehmen Sie einfach mit dem Handy auf, wie Ihr Kind eine Minute lang aus seinem Lieblingsbuch vorliest“; ins Studio kommen nur „Die zehn besten Kinder“ (b, B)."
+    "note": "„Nehmen Sie einfach mit dem Handy auf, wie Ihr Kind eine Minute lang aus seinem Lieblingsbuch vorliest“; ins Studio kommen nur „Die zehn besten Kinder“ (a, B)."
    },
    "7": {
     "type": "P",

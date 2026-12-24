@@ -11,7 +11,7 @@
      "Liebe Traktorfreunde, im Frühjahr habt ihr mich ausgelacht, als ich euch hier von meinem Plan erzählte. Nun steht mein blauer Traktor, Baujahr 1961, tatsächlich am Ostseestrand, und der Motor schnurrt wie am allerersten Tag. Genau zwei Wochen haben wir für die neunhundert Kilometer aus der Pfalz gebraucht, mit einem winzigen Wohnwagen hinter uns und höchstens zwanzig Stundenkilometern. Die Autobahn ist für solche Fahrzeuge natürlich verboten, deshalb kennen wir jetzt ungefähr jedes Dorf zwischen Landau und Prerow.",
      "Eigentlich wollte ich diese Reise mit meinem Bruder unternehmen. Kurz vor der Abfahrt bekam er jedoch furchtbare Rückenschmerzen, und ausgerechnet meine Frau Ilse, die sonst am liebsten in Hotels mit Schwimmbad übernachtet, ist für ihn eingesprungen. Schon am ersten Abend wollte sie wieder umkehren, weil man sich auf einem lauten Traktor weder unterhalten noch ausruhen kann. Am dritten Tag durfte sie zum ersten Mal selbst ans Steuer, und seitdem habe ich meinen Platz nur noch bekommen, wenn sie hungrig war.",
      "Unterwegs haben wir mehr Menschen kennengelernt als in zwanzig gewöhnlichen Urlauben zusammen. Hinter uns bildeten sich zwar regelmäßig lange Schlangen, gehupt wurde allerdings selten, und beim Überholen winkten uns die meisten Autofahrer sogar fröhlich zu. Übernachtet haben wir meistens auf Bauernhöfen, und Geld wollte dort niemand annehmen, höchstens eine Probefahrt für die Kinder. Richtiges Pech hatten wir nur in Thüringen, wo ein Reifen platzte, den heute keine einzige Firma mehr herstellt. Geholfen hat uns schließlich der Direktor eines kleinen Landwirtschaftsmuseums, der uns einen Reifen aus seiner Sammlung auslieh. Zum Dank schicken wir ihm jetzt jeden Abend eine Postkarte.",
-     "Morgen geht es trotzdem mit der Bahn nach Hause, denn Ilse muss in drei Tagen wieder arbeiten. Den Traktor holt ein befreundeter Landwirt mit seinem Lastwagen ab. Unser Auto steht zu Hause in der Garage, und vermisst haben wir es in diesen vierzehn Tagen übrigens keine Sekunde. Gestern Abend habe ich unter Ilses Kopfkissen sogar eine Straßenkarte der Alpen entdeckt, auf der bereits mehrere Strecken mit rotem Stift eingezeichnet sind. Ich fürchte, sie meint es ernst."
+     "Morgen geht es aber mit der Bahn nach Hause, denn Ilse muss in drei Tagen wieder arbeiten. Den Traktor holt ein befreundeter Landwirt mit seinem Lastwagen ab. Unser Auto steht zu Hause in der Garage, und vermisst haben wir es in diesen vierzehn Tagen übrigens keine Sekunde. Gestern Abend habe ich unter Ilses Kopfkissen sogar eine Straßenkarte der Alpen entdeckt, auf der bereits mehrere Strecken mit rotem Stift eingezeichnet sind. Ich fürchte, sie meint es ernst."
     ],
     "closing": "Euer Ansgar"
    },
@@ -101,11 +101,11 @@
        "no": "9",
        "stem": "Larissa Trapp …",
        "options": {
-        "a": "hat sich mit einer Zwillingsschwester unterhalten.",
-        "b": "war von ihrem Gesprächspartner überrascht.",
+        "a": "war von ihrem Gesprächspartner überrascht.",
+        "b": "hat sich mit einer Zwillingsschwester unterhalten.",
         "c": "durfte nur zehn Fragen stellen."
        },
-       "answer": "b"
+       "answer": "a"
       }
      ]
     },
@@ -136,11 +136,11 @@
        "no": "11",
        "stem": "Das Angebot …",
        "options": {
-        "a": "soll Kranke dazu bringen, aktiver zu werden.",
-        "b": "kostet die Patienten nur wenig Geld.",
+        "a": "kostet die Patienten nur wenig Geld.",
+        "b": "soll Kranke dazu bringen, aktiver zu werden.",
         "c": "ersetzt in den meisten Fällen die Medikamente."
        },
-       "answer": "a"
+       "answer": "b"
       },
       {
        "no": "12",
@@ -535,10 +535,10 @@
        "stem": "Die Fahrgäste aus Wagen fünf …",
        "options": {
         "a": "bekommen Geld zurück.",
-        "b": "dürfen besser sitzen als vorher.",
-        "c": "sollen im Speisewagen Platz nehmen."
+        "b": "sollen im Speisewagen Platz nehmen.",
+        "c": "dürfen besser sitzen als vorher."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -623,10 +623,10 @@
        "stem": "Frau Gebhardt soll …",
        "options": {
         "a": "die Muster in der Werkstatt abholen.",
-        "b": "mehr für das Sofa bezahlen.",
-        "c": "einen anderen Stoff auswählen."
+        "b": "einen anderen Stoff auswählen.",
+        "c": "mehr für das Sofa bezahlen."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     }
@@ -652,20 +652,20 @@
      "stem": "In den Sommermonaten …",
      "options": {
       "a": "bleibt die Schanze meistens geschlossen.",
-      "b": "dürfen auch Besucher springen.",
-      "c": "wird hier am meisten trainiert."
+      "b": "wird hier am meisten trainiert.",
+      "c": "dürfen auch Besucher springen."
      },
-     "answer": "c"
+     "answer": "b"
     },
     {
      "no": "13",
      "stem": "Oben auf der Plattform soll man …",
      "options": {
       "a": "in Gruppen zusammenbleiben.",
-      "b": "auf seine Kleidung aufpassen.",
-      "c": "die Informationstafeln genau lesen."
+      "b": "die Informationstafeln genau lesen.",
+      "c": "auf seine Kleidung aufpassen."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "14",
@@ -1046,7 +1046,7 @@
    },
    "6": {
     "type": "P",
-    "note": "„Morgen geht es trotzdem mit der Bahn nach Hause“."
+    "note": "„Morgen geht es aber mit der Bahn nach Hause“."
    },
    "7": {
     "type": "W",
@@ -1058,7 +1058,7 @@
    },
    "9": {
     "type": "K",
-    "note": "Statt „eines ernsten Herrn im schwarzen Anzug“ saß dort „ein fröhlicher Mann im Blumenhemd“; „Zwilling“ (a) ist eine Wortfalle."
+    "note": "Statt „eines ernsten Herrn im schwarzen Anzug“ saß dort „ein fröhlicher Mann im Blumenhemd“; „Zwilling“ (b) ist eine Wortfalle."
    },
    "10": {
     "type": "W",
@@ -1066,7 +1066,7 @@
    },
    "11": {
     "type": "P",
-    "note": "Es hilft Menschen, die „kaum noch das Haus verlassen“, und auf dem Rundgang „bewegt man sich ganz nebenbei“; „keinen Franken“ (b, N), „keineswegs ersetzen“ (c, N)."
+    "note": "Es hilft Menschen, die „kaum noch das Haus verlassen“, und auf dem Rundgang „bewegt man sich ganz nebenbei“; „keinen Franken“ (a, N), „keineswegs ersetzen“ (c, N)."
    },
    "12": {
     "type": "P",
@@ -1152,7 +1152,7 @@
    },
    "2": {
     "type": "P",
-    "note": "„setzen Sie sich in die erste Klasse“, und zwar ohne „Aufpreis“; im „Speisewagen“ gibt es nur ein Getränk (c, W)."
+    "note": "„setzen Sie sich in die erste Klasse“, und zwar ohne „Aufpreis“; im „Speisewagen“ gibt es nur ein Getränk (b, W)."
    },
    "3": {
     "type": "P",
@@ -1184,7 +1184,7 @@
    },
    "10": {
     "type": "P",
-    "note": "„fünf ähnliche Muster“, danach „entscheiden Sie anschließend in Ruhe“; die Muster kommen „per Post“ (a), und „Teurer wird es dadurch nicht“ (b, N)."
+    "note": "„fünf ähnliche Muster“, danach „entscheiden Sie anschließend in Ruhe“; die Muster kommen „per Post“ (a), und „Teurer wird es dadurch nicht“ (c, N)."
    },
    "11": {
     "type": "P",
@@ -1196,7 +1196,7 @@
    },
    "13": {
     "type": "P",
-    "note": "„halten Sie Hüte, Mützen und Schals gut fest“; die „Informationstafeln“ (c, W) stehen an der Treppe."
+    "note": "„halten Sie Hüte, Mützen und Schals gut fest“; die „Informationstafeln“ (b, W) stehen an der Treppe."
    },
    "14": {
     "type": "P",

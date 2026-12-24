@@ -61,7 +61,7 @@
      "lead": "In Norddeutschland bekommt eine alte Eiche regelmäßig Briefe.",
      "paragraphs": [
       "Im Dodauer Forst, ganz in der Nähe der norddeutschen Kleinstadt Eutin, steht eine mehr als fünfhundert Jahre alte Eiche mit eigener Postanschrift. Regelmäßig klettert dort ein Briefträger eine Leiter hinauf und steckt verschlossene Umschläge in ein Loch im Baumstamm. Durchschnittlich fünfzig bis sechzig Sendungen kommen monatlich an, manche sogar von anderen Kontinenten, und beinahe alle Absender wünschen sich dasselbe, nämlich die große Liebe.",
-      "Begonnen hat diese Geschichte mit einem heimlichen Paar. Weil der Förster gegen die Beziehung seiner Tochter mit einem Leipziger Schokoladenfabrikanten war, versteckten die beiden ihre Nachrichten in dem Baum. Irgendwann gab der strenge Vater nach, und 1892 wurde unter den Ästen geheiratet. Weil daraufhin immer mehr Unbekannte an die Eiche schrieben, liefert die Post seit 1927 offiziell dorthin.",
+      "Begonnen hat diese Geschichte mit einem heimlichen Paar. Weil der Förster gegen die Beziehung seiner Tochter mit einem Leipziger Schokoladenfabrikanten war, versteckten die beiden ihre Nachrichten in dem Baum. Irgendwann gab der strenge Vater nach, und 1891 wurde unter den Ästen geheiratet. Weil daraufhin immer mehr Unbekannte an die Eiche schrieben, liefert die Post seit 1927 offiziell dorthin.",
       "Vertraulich sind diese Briefe allerdings nicht, denn jeder Spaziergänger darf sie herausholen, öffnen und beantworten, und tatsächlich sind auf diese Weise bereits einige Ehen entstanden. „Eigentlich wollte ich im Wald bloß Pilze sammeln“, erzählt Femke Andresen aus Rendsburg. Aus reiner Neugier las sie trotzdem einen Brief nach dem anderen, und einem humorvollen Tischler aus Meppen antwortete sie noch am selben Abend. Inzwischen schreiben sich die beiden jede Woche, getroffen haben sie sich bisher noch nicht."
      ],
      "footnote": "",
@@ -101,11 +101,11 @@
        "no": "9",
        "stem": "Femke Andresen …",
        "options": {
-        "a": "hat auf einen Brief reagiert.",
-        "b": "hat einen Tischler geheiratet.",
+        "a": "hat einen Tischler geheiratet.",
+        "b": "hat auf einen Brief reagiert.",
         "c": "ist wegen der Eiche in den Wald gegangen."
        },
-       "answer": "a"
+       "answer": "b"
       }
      ]
     },
@@ -136,11 +136,11 @@
        "no": "11",
        "stem": "Die Architekten …",
        "options": {
-        "a": "haben alles selbst gebaut.",
-        "b": "haben kein Geld bekommen.",
+        "a": "haben kein Geld bekommen.",
+        "b": "haben alles selbst gebaut.",
         "c": "kommen aus der Umgebung."
        },
-       "answer": "b"
+       "answer": "a"
       },
       {
        "no": "12",
@@ -464,20 +464,20 @@
      "stem": "Den Sicherheitsfilm sehen …",
      "options": {
       "a": "nur neue Gäste.",
-      "b": "alle Teilnehmer.",
-      "c": "nur die Minderjährigen."
+      "b": "nur die Minderjährigen.",
+      "c": "alle Teilnehmer."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "29",
      "stem": "Wenn das Kart stehen bleibt, soll man …",
      "options": {
       "a": "zum Rand der Bahn laufen.",
-      "b": "laut um Hilfe rufen.",
-      "c": "im Fahrzeug bleiben."
+      "b": "im Fahrzeug bleiben.",
+      "c": "laut um Hilfe rufen."
      },
-     "answer": "c"
+     "answer": "b"
     },
     {
      "no": "30",
@@ -1054,11 +1054,11 @@
    },
    "8": {
     "type": "P",
-    "note": "„versteckten die beiden ihre Nachrichten in dem Baum“; „1892 wurde unter den Ästen geheiratet“ (a, N)."
+    "note": "„versteckten die beiden ihre Nachrichten in dem Baum“; „1891 wurde unter den Ästen geheiratet“ (a, N)."
    },
    "9": {
     "type": "A",
-    "note": "Einem Tischler „antwortete sie noch am selben Abend“; in den Wald ging sie nur, um „Pilze“ zu sammeln (c), und „getroffen haben sie sich bisher noch nicht“ (b, N)."
+    "note": "Einem Tischler „antwortete sie noch am selben Abend“; in den Wald ging sie nur, um „Pilze“ zu sammeln (c), und „getroffen haben sie sich bisher noch nicht“ (a, N)."
    },
    "10": {
     "type": "W",
@@ -1066,7 +1066,7 @@
    },
    "11": {
     "type": "P",
-    "note": "Sie sagten zu, „obwohl kein Honorar vorgesehen war“; gebaut wurde von „Handwerkern aus der Umgebung“ (a, c, W)."
+    "note": "Sie sagten zu, „obwohl kein Honorar vorgesehen war“; gebaut wurde von „Handwerkern aus der Umgebung“ (b, c, W)."
    },
    "12": {
     "type": "K",

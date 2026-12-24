@@ -84,10 +84,10 @@
        "stem": "In diesem Text geht es darum, …",
        "options": {
         "a": "wie man auf Feiern neue Leute kennenlernt.",
-        "b": "welche Nachnamen besonders häufig vorkommen.",
-        "c": "warum Namen schwer zu behalten sind."
+        "b": "warum Namen schwer zu behalten sind.",
+        "c": "welche Nachnamen besonders häufig vorkommen."
        },
-       "answer": "c"
+       "answer": "b"
       },
       {
        "no": "8",
@@ -149,10 +149,10 @@
        "stem": "Die restlichen Tage hat Herr Petrescu …",
        "options": {
         "a": "für eine Reise genutzt.",
-        "b": "jemand anderem geschenkt.",
-        "c": "der Geschäftsführung zurückgegeben."
+        "b": "der Geschäftsführung zurückgegeben.",
+        "c": "jemand anderem geschenkt."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     }
@@ -440,11 +440,11 @@
      "no": "27",
      "stem": "Am Sonntag …",
      "options": {
-      "a": "kommt man nur mit Ausweis hinein.",
+      "a": "bleibt das Parkhaus geschlossen.",
       "b": "öffnet das Personal auf Anfrage die Tür.",
-      "c": "bleibt das Parkhaus geschlossen."
+      "c": "kommt man nur mit Ausweis hinein."
      },
-     "answer": "a"
+     "answer": "c"
     },
     {
      "no": "28",
@@ -460,11 +460,11 @@
      "no": "29",
      "stem": "Elektrofahrräder …",
      "options": {
-      "a": "dürfen ausschließlich im Erdgeschoss stehen.",
+      "a": "sollen nach dem Laden Platz machen.",
       "b": "kann man gegen Gebühr aufladen.",
-      "c": "sollen nach dem Laden Platz machen."
+      "c": "dürfen ausschließlich im Erdgeschoss stehen."
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "30",
@@ -562,10 +562,10 @@
        "stem": "Wer den Ausgang nicht findet, soll …",
        "options": {
         "a": "zum Holzturm zurückgehen.",
-        "b": "ein Zeichen geben.",
-        "c": "seine Taschenlampe benutzen."
+        "b": "seine Taschenlampe benutzen.",
+        "c": "ein Zeichen geben."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -606,10 +606,10 @@
        "stem": "Wer einen Namen vorschlagen möchte, muss …",
        "options": {
         "a": "mindestens achtzehn Jahre alt sein.",
-        "b": "eine E-Mail senden.",
-        "c": "eine Karte schreiben."
+        "b": "eine Karte schreiben.",
+        "c": "eine E-Mail senden."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     }
@@ -645,10 +645,10 @@
      "stem": "Eine Rettungsweste brauchen …",
      "options": {
       "a": "alle Personen an Deck.",
-      "b": "die jüngeren Kinder.",
-      "c": "nur die Nichtschwimmer."
+      "b": "nur die Nichtschwimmer.",
+      "c": "die jüngeren Kinder."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "14",
@@ -665,10 +665,10 @@
      "stem": "Das Mittagessen …",
      "options": {
       "a": "müssen die Gäste selbst mitbringen.",
-      "b": "findet auf einer Insel statt.",
-      "c": "gibt es auf dem Schiff."
+      "b": "gibt es auf dem Schiff.",
+      "c": "findet auf einer Insel statt."
      },
-     "answer": "c"
+     "answer": "b"
     }
    ]
   },
@@ -1041,7 +1041,7 @@
    },
    "7": {
     "type": "W",
-    "note": "Globalfrage; „Feier“ (a) und „Nachnamen“ (b) sind Wortfallen; c gibt die Frage der Forschungsgruppe wieder."
+    "note": "Globalfrage; „Feier“ (a) und „Nachnamen“ (c) sind Wortfallen; b gibt die Frage der Forschungsgruppe wieder."
    },
    "8": {
     "type": "P",
@@ -1129,7 +1129,7 @@
    },
    "29": {
     "type": "P",
-    "note": "„Entfernen Sie Ihr Fahrrad jedoch, sobald der Akku voll ist“; Steckdosen gibt es „in der ersten Etage“ (a); das Laden „nichts kostet“ (b, N)."
+    "note": "„Entfernen Sie Ihr Fahrrad jedoch, sobald der Akku voll ist“; Steckdosen gibt es „in der ersten Etage“ (c); das Laden „nichts kostet“ (b, N)."
    },
    "30": {
     "type": "Z",
@@ -1159,7 +1159,7 @@
    },
    "6": {
     "type": "P",
-    "note": "„halten Sie einfach die rote Fahne hoch“ = ein Zeichen geben; „Holzturm“ (a) und „Taschenlampen“ (c) sind Wortfallen."
+    "note": "„halten Sie einfach die rote Fahne hoch“ = ein Zeichen geben; „Holzturm“ (a) und „Taschenlampen“ (b) sind Wortfallen."
    },
    "7": {
     "type": "P",
@@ -1187,7 +1187,7 @@
    },
    "13": {
     "type": "Z",
-    "note": "„Kinder unter zwölf Jahren dagegen schon“, und zwar „auch dann, wenn sie ausgezeichnet schwimmen können“ (c)."
+    "note": "„Kinder unter zwölf Jahren dagegen schon“, und zwar „auch dann, wenn sie ausgezeichnet schwimmen können“ (b)."
    },
    "14": {
     "type": "P",
@@ -1195,7 +1195,7 @@
    },
    "15": {
     "type": "A",
-    "note": "„Ursprünglich wollten wir zum Mittagessen auf einer kleinen Insel anlegen“ (b) – jetzt „unter Deck“."
+    "note": "„Ursprünglich wollten wir zum Mittagessen auf einer kleinen Insel anlegen“ (c) – jetzt „unter Deck“."
    },
    "16": {
     "type": "P",

@@ -455,11 +455,11 @@
      "no": "28",
      "stem": "Wer zu spät kommt, …",
      "options": {
-      "a": "kann weniger lange springen.",
-      "b": "darf erst nach einer halben Stunde hinein.",
+      "a": "darf erst nach einer halben Stunde hinein.",
+      "b": "kann weniger lange springen.",
       "c": "muss 5 Euro mehr bezahlen."
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "29",
@@ -475,11 +475,11 @@
      "no": "30",
      "stem": "Zu einer Geburtstagsfeier darf man …",
      "options": {
-      "a": "ohne Anmeldung kommen.",
-      "b": "etwas Süßes mitbringen.",
+      "a": "etwas Süßes mitbringen.",
+      "b": "ohne Anmeldung kommen.",
       "c": "eigene Getränke mitnehmen."
      },
-     "answer": "b"
+     "answer": "a"
     }
    ]
   }
@@ -523,10 +523,10 @@
        "stem": "Im Erdgeschoss kann man heute …",
        "options": {
         "a": "Kochbücher aus sechs Ländern kaufen.",
-        "b": "an einem Kochkurs teilnehmen.",
-        "c": "umsonst verschiedene Speisen essen."
+        "b": "umsonst verschiedene Speisen essen.",
+        "c": "an einem Kochkurs teilnehmen."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     },
@@ -544,11 +544,11 @@
        "type": "abc",
        "stem": "Valerie soll heute noch …",
        "options": {
-        "a": "der Vorgesetzten Bescheid geben.",
+        "a": "Saschas Schwester zum Flughafen bringen.",
         "b": "Sascha auf dem Handy zurückrufen.",
-        "c": "Saschas Schwester zum Flughafen bringen."
+        "c": "der Vorgesetzten Bescheid geben."
        },
-       "answer": "a"
+       "answer": "c"
       }
      ]
     },
@@ -588,11 +588,11 @@
        "type": "abc",
        "stem": "Bei diesem Alarm soll man …",
        "options": {
-        "a": "mit dem Aufzug nach unten fahren.",
-        "b": "das Haus ohne Gepäck verlassen.",
+        "a": "das Haus ohne Gepäck verlassen.",
+        "b": "mit dem Aufzug nach unten fahren.",
         "c": "zum Parkplatz gehen und warten."
        },
-       "answer": "b"
+       "answer": "a"
       }
      ]
     },
@@ -630,10 +630,10 @@
      "stem": "Herr Dreyer …",
      "options": {
       "a": "hat vor seiner Arbeit beim Radio studiert.",
-      "b": "ist als Praktikant zum Radio gekommen.",
-      "c": "macht zurzeit ein Praktikum beim Radio."
+      "b": "macht zurzeit ein Praktikum beim Radio.",
+      "c": "ist als Praktikant zum Radio gekommen."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "12",
@@ -660,10 +660,10 @@
      "stem": "Im Studio …",
      "options": {
       "a": "darf man nur leise miteinander sprechen.",
-      "b": "ist Fotografieren erlaubt.",
-      "c": "sind Handys nicht gestattet."
+      "b": "sind Handys nicht gestattet.",
+      "c": "ist Fotografieren erlaubt."
      },
-     "answer": "c"
+     "answer": "b"
     },
     {
      "no": "15",
@@ -1156,7 +1156,7 @@
    },
    "2": {
     "type": "P",
-    "note": "„kleine Vorspeisen zu, die Sie kostenlos probieren dürfen“; „sechs Ländern“ (a) und „Köche“ (b) sind Wortfallen."
+    "note": "„kleine Vorspeisen zu, die Sie kostenlos probieren dürfen“; „sechs Ländern“ (a) und „Köche“ (c) sind Wortfallen."
    },
    "3": {
     "type": "Z",
@@ -1180,7 +1180,7 @@
    },
    "8": {
     "type": "P",
-    "note": "„Taschen und Laptops lassen Sie einfach im Büro liegen“; Aufzüge „werden automatisch abgeschaltet“ (a); Treffpunkt „nicht der Parkplatz“ (c, N)."
+    "note": "„Taschen und Laptops lassen Sie einfach im Büro liegen“; Aufzüge „werden automatisch abgeschaltet“ (b); Treffpunkt „nicht der Parkplatz“ (c, N)."
    },
    "9": {
     "type": "B",
@@ -1204,7 +1204,7 @@
    },
    "14": {
     "type": "N",
-    "note": "„Ihre Handys lassen Sie bitte in den Schließfächern“; auch für „Erinnerungsfotos“ sind sie verboten (b); „nicht einmal leise“ (a)."
+    "note": "„Ihre Handys lassen Sie bitte in den Schließfächern“; auch für „Erinnerungsfotos“ sind sie verboten (c); „nicht einmal leise“ (a)."
    },
    "15": {
     "type": "P",

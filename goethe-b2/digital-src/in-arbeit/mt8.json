@@ -182,11 +182,11 @@
           "no": "16",
           "stem": "Eine Wartezeit wirkt laut Baumann besonders lang, wenn …",
           "options": {
-            "a": "man sich nicht beschäftigen kann.",
-            "b": "sie tatsächlich sehr lange dauert.",
+            "a": "sie tatsächlich sehr lange dauert.",
+            "b": "man sich nicht beschäftigen kann.",
             "c": "viele gleichzeitig warten."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "17",
@@ -232,11 +232,11 @@
           "no": "21",
           "stem": "Baumann empfiehlt Unternehmen, …",
           "options": {
-            "a": "die Uhren im Wartebereich abzuhängen.",
-            "b": "auf einen guten Abschluss zu achten.",
+            "a": "auf einen guten Abschluss zu achten.",
+            "b": "die Uhren im Wartebereich abzuhängen.",
             "c": "Schlangen ganz zu vermeiden."
           },
-          "answer": "b"
+          "answer": "a"
         }
       ]
     },
@@ -419,11 +419,11 @@
               "type": "abc",
               "stem": "Die Frau …",
               "options": {
-                "a": "findet die lange Strecke zu anstrengend.",
-                "b": "möchte lieber im Tal übernachten.",
+                "a": "möchte lieber im Tal übernachten.",
+                "b": "findet die lange Strecke zu anstrengend.",
                 "c": "hat die Hütte schon für Samstag reserviert."
               },
-              "answer": "a"
+              "answer": "b"
             }
           ]
         },
@@ -507,11 +507,11 @@
               "type": "abc",
               "stem": "Die Frau …",
               "options": {
-                "a": "hat schon eine feste Zusage für die Stelle.",
-                "b": "war auf eine Frage nicht vorbereitet.",
+                "a": "war auf eine Frage nicht vorbereitet.",
+                "b": "hat schon eine feste Zusage für die Stelle.",
                 "c": "fand das Team eher unfreundlich."
               },
-              "answer": "b"
+              "answer": "a"
             }
           ]
         }
@@ -535,11 +535,11 @@
           "no": "12",
           "stem": "Warum besucht Herr Engel alle Proben?",
           "options": {
-            "a": "Er lernt, welche Pausen gewollt sind.",
-            "b": "Er springt ein, wenn ein Darsteller krank ist.",
+            "a": "Er springt ein, wenn ein Darsteller krank ist.",
+            "b": "Er lernt, welche Pausen gewollt sind.",
             "c": "Der Regisseur verlangt es von ihm."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "13",
@@ -565,11 +565,11 @@
           "no": "15",
           "stem": "Erfahrene Schauspieler …",
           "options": {
-            "a": "halten ihn für überflüssig.",
-            "b": "fühlen sich durch ihn sicherer.",
+            "a": "fühlen sich durch ihn sicherer.",
+            "b": "halten ihn für überflüssig.",
             "c": "schämen sich für jeden kleinen Fehler."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "16",
@@ -645,11 +645,11 @@
           "no": "24",
           "stem": "Mit einer inneren Karte kann man …",
           "options": {
-            "a": "Hindernissen leichter ausweichen.",
-            "b": "sich Wege viel schneller einprägen.",
+            "a": "sich Wege viel schneller einprägen.",
+            "b": "Hindernissen leichter ausweichen.",
             "c": "auf Straßennamen verzichten."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "25",
@@ -675,21 +675,21 @@
           "no": "27",
           "stem": "Frau Richter empfiehlt, …",
           "options": {
-            "a": "das Navi möglichst ganz auszuschalten.",
+            "a": "die Kartenansicht umzustellen.",
             "b": "wieder Papierkarten zu benutzen.",
-            "c": "die Kartenansicht umzustellen."
+            "c": "das Navi möglichst ganz auszuschalten."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "28",
           "stem": "Der Blick zurück hilft, weil …",
           "options": {
             "a": "man dabei kurz Pause macht.",
-            "b": "der Weg umgekehrt anders aussieht.",
-            "c": "man Entfernungen besser einschätzt."
+            "b": "man Entfernungen besser einschätzt.",
+            "c": "der Weg umgekehrt anders aussieht."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "29",
@@ -870,9 +870,9 @@
         "note": "Die Pensionen belegen die „Einnahmequelle“; „die Gäste“ im Folgesatz knüpft daran an."
       },
       "16": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
-        "note": "„Wer nichts zu tun habe, achte ständig auf die Zeit“; b: nicht die „tatsächliche“ Dauer."
+        "note": "„Wer nichts zu tun habe, achte ständig auf die Zeit“; a: nicht die „tatsächliche“ Dauer."
       },
       "17": {
         "answer": "c",
@@ -895,9 +895,9 @@
         "note": "„dass man es verlerne, ein paar Minuten lang nichts zu tun“."
       },
       "21": {
-        "answer": "b",
+        "answer": "a",
         "type": "P",
-        "note": "„das Warten angenehm enden zu lassen“; a: Der Tipp „nicht auf die Uhr sehen“ gilt den Wartenden."
+        "note": "„das Warten angenehm enden zu lassen“; b: Der Tipp „nicht auf die Uhr sehen“ gilt den Wartenden."
       },
       "22": {
         "answer": "h",
@@ -952,7 +952,7 @@
         "note": "Sie ändern nur die Route; Grund ist die ausgebuchte Hütte, nicht das Wetter."
       },
       "2": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
         "note": "„sind mir nach dem langen Winter ehrlich gesagt zu viel“."
       },
@@ -992,9 +992,9 @@
         "note": "„wie ist dein Vorstellungsgespräch gelaufen?“"
       },
       "10": {
-        "answer": "b",
+        "answer": "a",
         "type": "P",
-        "note": "„weil ich mir darüber vorher keine Gedanken gemacht hatte“; a: erst „zu einem zweiten Termin eingeladen“."
+        "note": "„weil ich mir darüber vorher keine Gedanken gemacht hatte“; b: erst „zu einem zweiten Termin eingeladen“."
       },
       "11": {
         "answer": "b",
@@ -1002,7 +1002,7 @@
         "note": "„leise, aber deutlich und mit ganz normaler Stimme“; a: „Den Kasten gibt es bei uns seit Jahrzehnten nicht mehr“."
       },
       "12": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
         "note": "„notiere ich jede geplante Pause und jedes Zögern“."
       },
@@ -1017,7 +1017,7 @@
         "note": "„mich im Scheinwerferlicht aber nie wohlgefühlt“."
       },
       "15": {
-        "answer": "b",
+        "answer": "a",
         "type": "P",
         "note": "„dass sie freier spielen, wenn unten jemand sitzt, der sie auffängt“; c gilt für die Jüngeren."
       },
@@ -1062,7 +1062,7 @@
         "note": "„eine Fähigkeit, die man verlieren und zurückgewinnen kann“."
       },
       "24": {
-        "answer": "a",
+        "answer": "b",
         "type": "P",
         "note": "„ohne Mühe einen Umweg findet“."
       },
@@ -1077,12 +1077,12 @@
         "note": "„sich auch dann schlechter zurechtfinden, wenn sie es ausschalten“."
       },
       "27": {
-        "answer": "c",
+        "answer": "a",
         "type": "N",
-        "note": "„sondern Norden immer oben bleibt“; a: „Wegwerfen müssen Sie Ihr Handy deshalb nicht“."
+        "note": "„sondern Norden immer oben bleibt“; c: „Wegwerfen müssen Sie Ihr Handy deshalb nicht“."
       },
       "28": {
-        "answer": "b",
+        "answer": "c",
         "type": "P",
         "note": "„Ein Weg sieht in der Gegenrichtung völlig anders aus“."
       },

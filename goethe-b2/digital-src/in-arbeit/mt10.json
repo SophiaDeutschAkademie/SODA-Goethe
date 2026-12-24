@@ -182,11 +182,11 @@
           "no": "16",
           "stem": "Aberglaube entsteht laut Nolte, weil Menschen …",
           "options": {
-            "a": "Gefahren meistens zu spät erkennen.",
+            "a": "Zufälliges miteinander verbinden.",
             "b": "sich nur an Erfolge erinnern.",
-            "c": "Zufälliges miteinander verbinden."
+            "c": "Gefahren meistens zu spät erkennen."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "17",
@@ -222,21 +222,21 @@
           "no": "20",
           "stem": "Nolte lässt Betroffene …",
           "options": {
-            "a": "Erwartung und Wirklichkeit vergleichen.",
-            "b": "wichtige Termine auf später verschieben.",
+            "a": "wichtige Termine auf später verschieben.",
+            "b": "Erwartung und Wirklichkeit vergleichen.",
             "c": "schwarzen Katzen aus dem Weg gehen."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "21",
           "stem": "Nolte selbst …",
           "options": {
             "a": "glaubt inzwischen an Glücksbringer.",
-            "b": "folgt ebenfalls einem Ritual.",
-            "c": "hat zu Hause ein Hufeisen."
+            "b": "hat zu Hause ein Hufeisen.",
+            "c": "folgt ebenfalls einem Ritual."
           },
-          "answer": "b"
+          "answer": "c"
         }
       ]
     },
@@ -545,11 +545,11 @@
           "no": "13",
           "stem": "Wie findet Frau Gerlach heraus, was Kunden stört?",
           "options": {
-            "a": "Sie beobachtet sie beim Spielen.",
-            "b": "Sie lässt sich alles genau erklären.",
+            "a": "Sie lässt sich alles genau erklären.",
+            "b": "Sie beobachtet sie beim Spielen.",
             "c": "Sie probiert die Geige selbst aus."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "14",
@@ -575,11 +575,11 @@
           "no": "16",
           "stem": "Billige Geigen kritisiert Frau Gerlach, weil sie …",
           "options": {
-            "a": "nach kurzer Zeit kaputtgehen.",
-            "b": "Anfängern den Mut nehmen.",
+            "a": "Anfängern den Mut nehmen.",
+            "b": "nach kurzer Zeit kaputtgehen.",
             "c": "ihr Kunden wegnehmen."
           },
-          "answer": "b"
+          "answer": "a"
         }
       ]
     },
@@ -675,21 +675,21 @@
           "no": "27",
           "stem": "Eine Höchstmenge pro Person soll …",
           "options": {
-            "a": "den Vorrat schützen.",
+            "a": "zum Kaufen verführen.",
             "b": "Streit unter Kunden vermeiden.",
-            "c": "zum Kaufen verführen."
+            "c": "den Vorrat schützen."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "28",
           "stem": "Ein Korb ist besser, weil man …",
           "options": {
-            "a": "das Gewicht bemerkt.",
+            "a": "keine Liste braucht.",
             "b": "schneller vorankommt.",
-            "c": "keine Liste braucht."
+            "c": "das Gewicht bemerkt."
           },
-          "answer": "a"
+          "answer": "c"
         },
         {
           "no": "29",
@@ -870,9 +870,9 @@
         "note": "„Mancher Absender“ begründet „Nicht jeder freut sich“; es folgt das Beispiel des verheirateten Mannes."
       },
       "16": {
-        "answer": "c",
+        "answer": "a",
         "type": "P",
-        "note": "„Zusammenhänge, die gar nicht existieren“; a: Für die Vorfahren war das sogar „überlebenswichtig“."
+        "note": "„Zusammenhänge, die gar nicht existieren“; c: Für die Vorfahren war das sogar „überlebenswichtig“."
       },
       "17": {
         "answer": "a",
@@ -890,14 +890,14 @@
         "note": "„Je weniger Einfluss Menschen auf ein Ergebnis hätten“; a passt nicht zu den Seeleuten."
       },
       "20": {
-        "answer": "a",
-        "type": "P",
-        "note": "„welches Unglück sie erwarten und was anschließend wirklich passiert“; b, c gehören zum Problem der Klientin."
-      },
-      "21": {
         "answer": "b",
         "type": "P",
-        "note": "„Vor jedem Vortrag klopft er dreimal auf Holz“; c: Das Hufeisen gehörte dem Physiker."
+        "note": "„welches Unglück sie erwarten und was anschließend wirklich passiert“; a, c gehören zum Problem der Klientin."
+      },
+      "21": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Vor jedem Vortrag klopft er dreimal auf Holz“; b: Das Hufeisen gehörte dem Physiker."
       },
       "22": {
         "answer": "f",
@@ -1007,9 +1007,9 @@
         "note": "„Beschäftigt bin ich vor allem mit Reparaturen“; „Davon lebt meine Werkstatt“; a: „höchstens vier neue Instrumente“."
       },
       "13": {
-        "answer": "a",
+        "answer": "b",
         "type": "I",
-        "note": "„an welcher Stelle jemand das Gesicht verzieht“; b: Das verrät mehr „als eine halbstündige Erklärung“."
+        "note": "„an welcher Stelle jemand das Gesicht verzieht“; a: Das verrät mehr „als eine halbstündige Erklärung“."
       },
       "14": {
         "answer": "b",
@@ -1022,7 +1022,7 @@
         "note": "„meine Geige die Treppe hinuntergefallen“; a: Die Eltern haben „auf ein Medizinstudium gehofft“."
       },
       "16": {
-        "answer": "b",
+        "answer": "a",
         "type": "P",
         "note": "„nach einem halben Jahr enttäuscht aufgibt“; c: „Um mein Einkommen fürchte ich weniger“."
       },
@@ -1077,12 +1077,12 @@
         "note": "„günstigere Produkte in der untersten Reihe versteckt“; a: Dort oben „die teuren Marken stehen“."
       },
       "27": {
-        "answer": "c",
+        "answer": "a",
         "type": "N",
         "note": "„soll das selten verhindern, dass ein Produkt ausgeht“; „deutlich mehr Packungen gekauft“."
       },
       "28": {
-        "answer": "a",
+        "answer": "c",
         "type": "P",
         "note": "„jede zusätzliche Packung am eigenen Arm spürt“."
       },
