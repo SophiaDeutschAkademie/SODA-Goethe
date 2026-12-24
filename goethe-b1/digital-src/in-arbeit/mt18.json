@@ -1,0 +1,1271 @@
+{
+ "id": 18,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Hauszeitung „Unter Kollegen“ · Auszubildende berichten",
+    "date": "Ausgabe Oktober",
+    "title": "Sechs Tage lang Chefin",
+    "paragraphs": [
+     "Normalerweise topfe ich Blumen um, sitze an der Kasse und frage bei Schwierigkeiten unseren Chef, Herrn Gottschalk. In der letzten Septemberwoche war er plötzlich verschwunden, denn unser Gartencenter gehörte sechs Tage lang uns sieben Auszubildenden. Wir entschieden ganz allein über Arbeitszeiten, Sonderangebote und sogar über die Musik zwischen den Regalen. Herr Gottschalk verbrachte diese Woche mit dem Fahrrad an der Mosel und musste vorher schriftlich versprechen, kein einziges Mal anzurufen. Weil sich niemand sonst getraut hat, wurde ich zur Chefin gewählt.",
+     "Den ersten Tag hatte ich mir ungefähr hundertmal vorgestellt, trotzdem kam alles ganz anders. Auf dem Schild vor den Orchideen stand fünfzig Cent statt fünf Euro, und bevor das jemandem auffiel, waren sämtliche Pflanzen verkauft. Eine Kundin hatte allein vierzehn Stück im Einkaufswagen und erzählte fröhlich, damit seien ihre Weihnachtsgeschenke erledigt. Ich war den Tränen nahe und hatte Herrn Gottschalks Nummer bereits gewählt. Zum Glück nahm mir Bela, mit sechzehn unser Jüngster, im letzten Moment das Telefon aus der Hand.",
+     "Danach lief es deutlich besser. Wir richteten eine Kasse für Kunden ein, die sich beim Bezahlen gern ein wenig unterhalten, und zwischen den Palmen eröffneten wir eine Sprechstunde für kranke Zimmerpflanzen. Mit höchstens zwanzig Patienten hatten wir gerechnet, am Freitag standen jedoch mehr als hundert Leute mit ihren Blumentöpfen vor der Tür. Einige ältere Kunden erkundigten sich anfangs zwar misstrauisch nach dem „richtigen“ Chef, aber am Samstag brachte uns einer von ihnen selbst gebackenen Apfelkuchen vorbei und bestand darauf, dass jeder ein Stück probierte.",
+     "Seit dieser Woche sehe ich meinen Beruf mit anderen Augen. Früher dachte ich, eine Chefin verteilt Aufgaben und geht pünktlich nach Hause. Tatsächlich war ich jeden Abend die Letzte im Laden, und nachts träumte ich von sprechenden Kakteen. Ob ich später einmal ein eigenes Geschäft leiten möchte, weiß ich deshalb noch nicht. Herr Gottschalk kam braun gebrannt zurück, prüfte schweigend unsere Zahlen und lachte laut, als wir ihm von den Orchideen erzählten. Die Sprechstunde findet seitdem jeden Freitag statt, unsere Musik hat er dagegen sofort wieder abgeschafft."
+    ],
+    "closing": "Jonna Ehlers, Auszubildende im dritten Jahr"
+   },
+   "example": {
+    "no": "0",
+    "text": "Jonna arbeitet in einem Geschäft für Pflanzen.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Der Chef durfte sich während dieser Woche nicht melden.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Mehrere Auszubildende wollten gern die Leitung übernehmen.",
+     "answer": "F"
+    },
+    {
+     "no": "3",
+     "text": "Die Orchideen wurden für viel zu wenig Geld verkauft.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "Am ersten Tag hat Jonna ihren Chef um Rat gefragt.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Die Hilfe für kranke Pflanzen war beliebter als erwartet.",
+     "answer": "R"
+    },
+    {
+     "no": "6",
+     "text": "Eine Idee der Auszubildenden gibt es noch immer.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Post für einen Baum",
+     "lead": "In Norddeutschland bekommt eine alte Eiche regelmäßig Briefe.",
+     "paragraphs": [
+      "Im Dodauer Forst, ganz in der Nähe der norddeutschen Kleinstadt Eutin, steht eine mehr als fünfhundert Jahre alte Eiche mit eigener Postanschrift. Regelmäßig klettert dort ein Briefträger eine Leiter hinauf und steckt verschlossene Umschläge in ein Loch im Baumstamm. Durchschnittlich fünfzig bis sechzig Sendungen kommen monatlich an, manche sogar von anderen Kontinenten, und beinahe alle Absender wünschen sich dasselbe, nämlich die große Liebe.",
+      "Begonnen hat diese Geschichte mit einem heimlichen Paar. Weil der Förster gegen die Beziehung seiner Tochter mit einem Leipziger Schokoladenfabrikanten war, versteckten die beiden ihre Nachrichten in dem Baum. Irgendwann gab der strenge Vater nach, und 1892 wurde unter den Ästen geheiratet. Weil daraufhin immer mehr Unbekannte an die Eiche schrieben, liefert die Post seit 1927 offiziell dorthin.",
+      "Vertraulich sind diese Briefe allerdings nicht, denn jeder Spaziergänger darf sie herausholen, öffnen und beantworten, und tatsächlich sind auf diese Weise bereits einige Ehen entstanden. „Eigentlich wollte ich im Wald bloß Pilze sammeln“, erzählt Femke Andresen aus Rendsburg. Aus reiner Neugier las sie trotzdem einen Brief nach dem anderen, und einem humorvollen Tischler aus Meppen antwortete sie noch am selben Abend. Inzwischen schreiben sich die beiden jede Woche, getroffen haben sie sich bisher noch nicht."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitung",
+     "example": {
+      "no": "0",
+      "stem": "Die Eiche …",
+      "options": {
+       "a": "hat eine eigene Adresse.",
+       "b": "ist hundert Jahre alt.",
+       "c": "steht mitten in Eutin."
+      },
+      "answer": "a"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "einen Förster, der Liebesbriefe verschickt.",
+        "b": "eine besondere Art der Partnersuche.",
+        "c": "die Pflege sehr alter Bäume."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "8",
+       "stem": "Das Paar aus dem 19. Jahrhundert …",
+       "options": {
+        "a": "durfte am Ende nicht heiraten.",
+        "b": "hat sich bei der Post kennengelernt.",
+        "c": "hat sich heimlich geschrieben."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "9",
+       "stem": "Femke Andresen …",
+       "options": {
+        "a": "hat auf einen Brief reagiert.",
+        "b": "hat einen Tischler geheiratet.",
+        "c": "ist wegen der Eiche in den Wald gegangen."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Warten mit Aussicht",
+     "lead": "In einem österreichischen Dorf haben berühmte Architekten die Bushaltestellen entworfen.",
+     "paragraphs": [
+      "Krumbach in Vorarlberg hat ungefähr tausend Einwohner, viele Kühe und sieben weltberühmte Bushaltestellen. Als die alten Wartehüsle* erneuert werden mussten, bestellte die Gemeinde keine einfachen Modelle aus dem Katalog. Stattdessen bat ein Kulturverein bekannte Architekturbüros aus sieben verschiedenen Ländern um Entwürfe. Zu seiner Überraschung sagten alle zu, obwohl kein Honorar vorgesehen war. Als Dankeschön bekamen sie eine Woche Urlaub in der Region.",
+      "Gebaut wurden die Häuschen anschließend von Handwerkern aus der Umgebung. Seit 2014 wartet man nun in einem hölzernen Turm, in einem Glaskasten mit Vogelhaus auf dem Dach oder zwischen dünnen weißen Stangen, die an einen winterlichen Birkenwald erinnern. Mittendrin führt dort eine Treppe nach oben, vor Regen schützt diese Konstruktion aber überhaupt nicht.",
+      "Anfangs schüttelten viele Einheimische darüber den Kopf. „Für mich war das eine verrückte Idee von Stadtmenschen“, gibt die Bäuerin Rosmarie Amann zu, die direkt neben einer der Haltestellen wohnt. Inzwischen steigen dort Reisegruppen aus aller Welt aus, und manche Gäste klingeln anschließend bei ihr, um Käse zu kaufen. Einen einzigen Nachteil hat sie bisher beobachtet. Vor lauter Fotografieren verpassen die Besucher regelmäßig ihren Bus."
+     ],
+     "footnote": "*Wartehüsle = in Vorarlberg üblich für „Wartehäuschen“",
+     "source": "aus einer österreichischen Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "einen Urlaub für gestresste Architekten.",
+        "b": "neue Buslinien in Vorarlberg.",
+        "c": "auffällige Bauwerke in einem Dorf."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "11",
+       "stem": "Die Architekten …",
+       "options": {
+        "a": "haben alles selbst gebaut.",
+        "b": "haben kein Geld bekommen.",
+        "c": "kommen aus der Umgebung."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "12",
+       "stem": "Rosmarie Amann …",
+       "options": {
+        "a": "verdient an den Besuchern.",
+        "b": "war von Anfang an begeistert.",
+        "c": "wartet häufig auf den Bus."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten beschäftigen sich mit der Vergangenheit und suchen passende Angebote.",
+   "example": {
+    "no": "0",
+    "text": "Herr Abel hat alte Ferienfilme, aber kein Gerät mehr, um sie anzusehen.",
+    "answer": "d"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Frau Neubert möchte die wertvollen Uhren ihres verstorbenen Onkels zu Geld machen.",
+     "answer": "h"
+    },
+    {
+     "no": "14",
+     "text": "Frau Demirel möchte wissen, aus welchen Ländern die Familie ihres Mannes stammt.",
+     "answer": "g"
+    },
+    {
+     "no": "15",
+     "text": "Kuno kann das alte Tagebuch seines Urgroßvaters nicht lesen.",
+     "answer": "a"
+    },
+    {
+     "no": "16",
+     "text": "Herr Klemm möchte sein altes Spielzeug von 1975 gern zeigen, aber nicht hergeben.",
+     "answer": "e"
+    },
+    {
+     "no": "17",
+     "text": "Carmen sucht jemanden, der den Kleiderschrank ihrer Großeltern kauft.",
+     "answer": "0"
+    },
+    {
+     "no": "18",
+     "text": "Die Enkel von Frau Münch möchten die Geschichten ihrer Großmutter aufschreiben lassen.",
+     "answer": "i"
+    },
+    {
+     "no": "19",
+     "text": "Herr Popp möchte alle wiedertreffen, mit denen er 1998 Abitur gemacht hat.",
+     "answer": "b"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "mono",
+     "header": "",
+     "tag": "",
+     "title": "SCHRIFTRÄTSEL",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Die altmodische Handschrift Ihrer Vorfahren sieht aus wie ein Haufen Regenwürmer? Unser pensionierter Archivar überträgt Briefe, Kochrezepte und Tagebücher in gewöhnliche Druckbuchstaben. Auch verblasste Tinte ist für ihn kein Hindernis. Schicken Sie uns bitte ausschließlich Kopien."
+     ],
+     "footer": "pro Seite 6 €"
+    },
+    {
+     "letter": "b",
+     "design": "speech",
+     "header": "",
+     "tag": "",
+     "title": "Wiedersehen!",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wo steckt eigentlich die ganze Klasse? Wir suchen Ihre ehemaligen Mitschüler, verschicken die Einladungen und reservieren ein gemütliches Lokal, auf Wunsch sogar mit Tanzmusik. Erscheinen müssen Sie allerdings selbst."
+     ],
+     "footer": "ab 190 €"
+    },
+    {
+     "letter": "c",
+     "design": "badge",
+     "header": "",
+     "tag": "seit 1961",
+     "title": "Radioklinik Rauschen",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Radios, Plattenspieler und Kassettenrekorder bringen wir garantiert wieder zum Klingen. Ersatzteile, die niemand mehr herstellt, bauen unsere geduldigen Techniker einfach selbst. Den Kostenvoranschlag bekommen Sie gratis."
+     ],
+     "footer": "mittwochs 14–19 Uhr"
+    },
+    {
+     "letter": "d",
+     "design": "ticket",
+     "deco": {
+      "stub": "FILM"
+     },
+     "header": "",
+     "tag": "",
+     "title": "KINO VON FRÜHER",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Familienfilme, Videokassetten und Dias übertragen wir auf einen gewöhnlichen USB-Stick, auf Wunsch mit passender Hintergrundmusik. Verstaubte oder beschädigte Aufnahmen werden vorher sorgfältig gereinigt."
+     ],
+     "footer": "Lieferzeit: zwei Wochen"
+    },
+    {
+     "letter": "e",
+     "design": "logo",
+     "header": "",
+     "tag": "",
+     "title": "Museum am Stadtgraben",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Für unsere Ausstellung über die wilden Siebziger leihen wir uns Spielzeug, Kleidung und Küchengeräte aus Privatbesitz. Besonders interessieren uns Telefone mit Wählscheibe. Nach sechs Monaten bekommen die Eigentümer alles unbeschädigt zurück."
+     ],
+     "footer": "Eröffnung im März"
+    },
+    {
+     "letter": "f",
+     "design": "chalk",
+     "header": "",
+     "tag": "",
+     "title": "Kochen wie Urgroßmutter",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In einem historischen Bauernhaus bereiten wir gemeinsam ein komplettes Sonntagsessen nach Rezepten von 1900 zu, natürlich ohne Strom und fließendes Wasser. Anschließend wird an einer langen Tafel gegessen und gesungen."
+     ],
+     "footer": "Samstag, 10–15 Uhr · 45 €"
+    },
+    {
+     "letter": "g",
+     "design": "serif",
+     "header": "",
+     "tag": "",
+     "title": "Woher kommen wir?",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unsere erfahrene Familienforscherin durchsucht Kirchenbücher, Passagierlisten und Archive im In- und Ausland. Selbst bei gewöhnlichen Nachnamen findet sie überraschend viel heraus. Das Ergebnis erhalten Sie als übersichtlichen Stammbaum."
+     ],
+     "footer": "erste Beratung kostenlos"
+    },
+    {
+     "letter": "h",
+     "design": "stamp",
+     "header": "",
+     "tag": "",
+     "title": "NOSTALGIE-ANKAUF",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Münzen, Postkarten und Armbanduhren kaufen wir einzeln oder als vollständige Sammlung und bezahlen sofort bar, garantiert ohne lange Diskussionen. Möbelstücke nehmen wir leider nicht."
+     ],
+     "footer": "Hausbesuche nach Vereinbarung"
+    },
+    {
+     "letter": "i",
+     "design": "notebook",
+     "header": "",
+     "tag": "",
+     "title": "Mein Leben als Buch",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Großeltern erzählen, wir schreiben mit. Nach vier ausführlichen Gesprächen entsteht ein gebundenes Buch mit Fotografien, über das die gesamte Verwandtschaft staunen wird."
+     ],
+     "footer": "ab 980 €"
+    },
+    {
+     "letter": "j",
+     "design": "sign",
+     "header": "",
+     "tag": "",
+     "title": "Damals und heute",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Mit historischen Fotografien in der Hand entdecken wir bei einem Altstadtspaziergang, welche Geschäfte, Kinos und Fabriken inzwischen verschwunden sind. Unterwegs erzählen ältere Bewohner Geschichten, die in keinem Reiseführer stehen."
+     ],
+     "footer": "jeden ersten Sonntag, 14 Uhr"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für legale Graffitiflächen, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass Städte Wände zur Verfügung stellen, auf denen jeder legal Graffiti sprühen darf.",
+   "header": "MEINUNGEN",
+   "site": "Leserforum · Leben in der Stadt",
+   "example": {
+    "no": "0",
+    "name": "Manfred",
+    "byline": "Manfred, 66, Witten",
+    "text": "Innerhalb von drei Jahren musste ich meine Hauswand viermal neu streichen lassen, und die Versicherung hat keinen einzigen Cent davon übernommen. Erwischt hat die Polizei bis heute niemanden. Dass die Stadt solche Schmierereien jetzt auch noch belohnen möchte, ist für mich und viele andere Hausbesitzer völlig unverständlich.",
+    "answer": "N"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Inga",
+     "byline": "Inga, 52, Rastatt",
+     "text": "Bei uns existiert eine solche Fläche bereits seit fünf Jahren, und anfangs war ich durchaus neugierig darauf. Inzwischen sind rundherum auch Stromkästen, Parkbänke und sogar Schaufenster bemalt. Geübt wird offenbar an der erlaubten Wand, weitergemacht wird danach in der Nachbarschaft. Anderen Städten kann ich von diesem Experiment deshalb nur dringend abraten.",
+     "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Darius",
+     "byline": "Darius, 29, Ludwigsburg",
+     "text": "Seit meinem vierzehnten Lebensjahr sprühe ich selbst, und Graffiti gehört für mich genauso zur Großstadt wie Straßenbahnen und Imbissbuden. Kunst, für die man beim Kulturamt einen Antrag ausfüllt, langweilt mich jedoch. Spannend wird sie gerade dadurch, dass vorher niemand um Erlaubnis gefragt hat. Eine behördlich genehmigte Fläche braucht wirklich kein Mensch.",
+     "answer": "N"
+    },
+    {
+     "no": "22",
+     "name": "Berit",
+     "byline": "Berit, 41, Schwerte",
+     "text": "Als Sozialarbeiterin betreue ich mehrere Jugendliche, die wegen beschmierter Züge vor Gericht standen. Seit sie unter der Autobahnbrücke offiziell malen dürfen, ist keiner von ihnen der Polizei wieder aufgefallen. Zwei von ihnen haben inzwischen eine Ausbildung zum Mediengestalter begonnen. Wer jungen Menschen etwas erlaubt, muss ihnen hinterher deutlich weniger verbieten.",
+     "answer": "J"
+    },
+    {
+     "no": "23",
+     "name": "Mahir",
+     "byline": "Mahir, 45, Salzgitter",
+     "text": "Mein Reinigungsbetrieb lebt davon, bemalte Hauswände wieder zu säubern. Eigentlich müsste ich also hoffen, dass alles so bleibt. In zwei Nachbarstädten mit erlaubten Flächen sind die Aufträge allerdings um ein Drittel zurückgegangen, und die Hausbesitzer dort sind erleichtert. Für dieses Ergebnis verzichte ich gern auf einen Teil meiner Einnahmen.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Michaela",
+     "byline": "Michaela, 38, Klagenfurt",
+     "text": "Talentierte Jugendliche zu fördern, halte ich selbstverständlich für richtig. Eine graue Mauer am Stadtrand, an der jedes Bild nach drei Tagen schon wieder übermalt ist, hilft ihnen dabei aber kaum weiter. Statt Wände zu verteilen, sollte die Gemeinde lieber Kurse bei ausgebildeten Künstlern bezahlen. Davon hätten die Jugendlichen und die Anwohner wesentlich mehr.",
+     "answer": "N"
+    },
+    {
+     "no": "25",
+     "name": "Siegfried",
+     "byline": "Siegfried, 71, Rudolstadt",
+     "text": "Ein Freund bunter Mauern werde ich in meinem Alter bestimmt nicht mehr. Solange die Stadt beleidigende Sprüche sofort entfernt und die Anwohner bei der Auswahl der Flächen mitreden dürfen, habe ich gegen den Vorschlag jedoch nichts einzuwenden. Schlimmer als unser heutiger Bahnhof kann eine besprühte Wand ohnehin nicht aussehen.",
+     "answer": "J"
+    },
+    {
+     "no": "26",
+     "name": "Lorena",
+     "byline": "Lorena, 24, Speyer",
+     "text": "Durch unsere dunkle Unterführung bin ich abends früher nur mit schnellen Schritten gelaufen. Vor einem Jahr durften dort achtzehn junge Leute die Wände gestalten, und seitdem begrüßen mich vom Boden bis zur Decke bunte Urwaldtiere. Inzwischen bleiben dort ganze Familien stehen und fotografieren. Etwas Ähnliches wünsche ich mir für jedes Stadtviertel.",
+     "answer": "J"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten mit Freunden zum ersten Mal Kart fahren. Sie lesen vorher die Sicherheitsregeln der Kartbahn.",
+   "doc": {
+    "title": "SICHERHEITSREGELN · KARTBAHN LINKSKURVE",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Anmeldung",
+      "text": "Erscheinen Sie spätestens dreißig Minuten vor dem ersten Rennen am Empfang. Jeder Teilnehmer unterschreibt dort eine Einverständniserklärung, für Minderjährige übernehmen das die Eltern. Verspätete Gäste verlieren ihren reservierten Startplatz."
+     },
+     {
+      "heading": "Körpergröße",
+      "text": "Entscheidend ist bei uns nicht das Alter, sondern die Körpergröße. Kinder ab 1,30 Meter fahren langsamere Fahrzeuge, ab 1,50 Meter dürfen sie die gewöhnlichen Rennkarts benutzen."
+     },
+     {
+      "heading": "Kleidung",
+      "text": "Geschlossene Schuhe sind Pflicht. Schals, Halsketten und lockere Kleidungsstücke gehören unbedingt in die Garderobe, lange Haare verschwinden vollständig unter dem Helm. Helme verleihen wir kostenlos, Handschuhe kosten zwei Euro."
+     },
+     {
+      "heading": "Einführung",
+      "text": "Vor dem Start zeigen wir einen fünfminütigen Sicherheitsfilm. Den sehen sich sämtliche Fahrer aufmerksam an, auch wenn sie unsere Rennstrecke bereits auswendig kennen."
+     },
+     {
+      "heading": "Flaggen",
+      "text": "Bei Gelb fahren Sie langsam und überholen niemanden, bei Rot halten Sie sofort an. Blau bedeutet, dass ein schnelleres Fahrzeug an Ihnen vorbeifahren möchte."
+     },
+     {
+      "heading": "Pannen",
+      "text": "Bleibt Ihr Kart plötzlich stehen, steigen Sie niemals aus. Heben Sie deutlich sichtbar den Arm und warten Sie geduldig auf unsere Mitarbeiter."
+     },
+     {
+      "heading": "Zusammenstöße",
+      "text": "Absichtliches Rempeln gefährdet andere Teilnehmer und ist deshalb verboten. Nach einer einmaligen Verwarnung endet das Rennen für den Verantwortlichen, eine Rückzahlung erfolgt nicht."
+     },
+     {
+      "heading": "Alkohol",
+      "text": "Wer vorher Alkohol getrunken hat, bleibt Zuschauer. Im Zweifelsfall entscheidet darüber ausschließlich die Rennleitung."
+     },
+     {
+      "heading": "Fotografieren",
+      "text": "Während der Fahrt sind Smartphones und Kameras untersagt, auch am Helm befestigte. Von der Zuschauergalerie aus darf jederzeit fotografiert werden. Eine Liste Ihrer Rundenzeiten erhalten Sie nach dem Rennen kostenlos am Empfang."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Kinder dürfen fahren, wenn sie …",
+     "options": {
+      "a": "schon einmal gefahren sind.",
+      "b": "ein bestimmtes Alter haben.",
+      "c": "groß genug sind."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "stem": "Den Sicherheitsfilm sehen …",
+     "options": {
+      "a": "nur neue Gäste.",
+      "b": "alle Teilnehmer.",
+      "c": "nur die Minderjährigen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "stem": "Wenn das Kart stehen bleibt, soll man …",
+     "options": {
+      "a": "zum Rand der Bahn laufen.",
+      "b": "laut um Hilfe rufen.",
+      "c": "im Fahrzeug bleiben."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "30",
+     "stem": "Fotos …",
+     "options": {
+      "a": "darf nur das Publikum machen.",
+      "b": "verkauft die Kartbahn am Empfang.",
+      "c": "sind überall verboten."
+     },
+     "answer": "a"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Der Pokal ist schon fertig.",
+     "answer": "F"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Frau Huth soll …",
+     "options": {
+      "a": "den Pokal früher abholen.",
+      "b": "einen Namen nennen.",
+      "c": "die Bestellung bezahlen."
+     },
+     "answer": "b"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Jemand hat ein Kunstwerk für Müll gehalten.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Die Künstlerin …",
+       "options": {
+        "a": "verlangt Geld von der Reinigungskraft.",
+        "b": "hat sich furchtbar aufgeregt.",
+        "c": "macht die Arbeit noch einmal."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Eugen und Waltraud sehen den Film auf Deutsch.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Waltraud möchte …",
+       "options": {
+        "a": "die Karten zurückgeben.",
+        "b": "den Abend wie geplant verbringen.",
+        "c": "statt des Films nur Glühwein trinken."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Die Sportlerin ist noch nicht da.",
+       "answer": "R"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Wer eine Unterschrift möchte, …",
+       "options": {
+        "a": "geht zuerst ins Erdgeschoss.",
+        "b": "muss vorher etwas im Kaufhaus kaufen.",
+        "c": "darf auch ein Foto machen."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Für die Kastanien bekommt man Geld.",
+       "answer": "F"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Die Kastanien soll man …",
+       "options": {
+        "a": "zusammen mit Eicheln abgeben.",
+        "b": "sonntags in den Park bringen.",
+        "c": "nicht in Plastik verpacken."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Der Ofen kommt früher als geplant.",
+       "answer": "R"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Herr Timm soll …",
+       "options": {
+        "a": "beim Tragen mithelfen.",
+        "b": "vorher Platz machen.",
+        "c": "den Ofen sofort ausprobieren."
+       },
+       "answer": "b"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besuchen mit einer Gruppe eine alte Mühle, in der Papier hergestellt wird. Zu Beginn begrüßt Sie Frau Rothe.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Frau Rothe kam zum ersten Mal in die Mühle, weil …",
+     "options": {
+      "a": "sie eine neue Arbeit suchte.",
+      "b": "dort jemand krank war.",
+      "c": "das Wetter schlecht war."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "12",
+     "stem": "Das Papier wird hier …",
+     "options": {
+      "a": "aus gebrauchtem Stoff gemacht.",
+      "b": "aus dem Holz der Umgebung hergestellt.",
+      "c": "mithilfe von Strom produziert."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "stem": "Bevor die Gäste Papier herstellen, sollen sie …",
+     "options": {
+      "a": "draußen Blüten sammeln.",
+      "b": "ihren Schmuck ablegen.",
+      "c": "eine Schürze kaufen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Die selbst gemachten Blätter …",
+     "options": {
+      "a": "kommen später mit der Post.",
+      "b": "kann man gleich mitnehmen.",
+      "c": "kosten eine zusätzliche Gebühr."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "stem": "Frau Rothe wünscht sich, dass die Gäste …",
+     "options": {
+      "a": "viel im Laden kaufen.",
+      "b": "sich gemeinsam einen Film ansehen.",
+      "c": "etwas ins Gästebuch schreiben."
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie arbeiten in Ihrem Garten und hören, wie sich zwei Nachbarn, Frau Tessmer und Herr Pape, am Zaun unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Frau Tessmer sollte auf einem Fest etwas vortragen.",
+     "answer": "R"
+    },
+    {
+     "no": "17",
+     "text": "Sie ist zu spät zum Bahnhof gekommen.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Sie hat ihren Irrtum erst am Ende der Fahrt bemerkt.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Der Zugbegleiter war verständnisvoll.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Frau Tessmer hat in einem Hotel geschlafen.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Die Gäste in Köln haben die Rede trotzdem gehört.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "In Zukunft möchte sie lieber mit dem Auto reisen.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Jugendtrainerin Mirja Scheffler und dem Vater Enis Kilic über die Frage: „Sollen Eltern bei den Fußballspielen ihrer Kinder zuschauen?“",
+   "speakers": {
+    "a": "Moderator",
+    "b": "Mirja Scheffler",
+    "c": "Enis Kilic"
+   },
+   "example": {
+    "no": "0",
+    "text": "Am Wochenende finden viele Spiele von Kindermannschaften statt.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Wenn mehrere Erwachsene gleichzeitig rufen, sind die Kinder verwirrt.",
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "text": "Unter der Woche hat man nur wenig Zeit für die Familie.",
+     "answer": "c"
+    },
+    {
+     "no": "25",
+     "text": "Manche Eltern können samstags nicht kommen, weil sie arbeiten.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Einige Kinder hätten beinahe ihr Hobby aufgegeben.",
+     "answer": "b"
+    },
+    {
+     "no": "27",
+     "text": "Der Verein ist auf die Hilfe der Familien angewiesen.",
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "text": "In einem Nachbarland dürfen Zuschauer nicht direkt am Spielfeld stehen.",
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "text": "Wer weiter weg steht, kann das Spiel besser verfolgen.",
+     "answer": "c"
+    },
+    {
+     "no": "30",
+     "text": "Auch die Kinder sollten mitentscheiden.",
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Ihre Eltern haben Sie letzte Woche zum ersten Mal in Deutschland besucht. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
+    ],
+    "points": [
+     "Beschreiben Sie: Was haben Sie zusammen unternommen?",
+     "Begründen Sie: Was hat Ihre Eltern am meisten überrascht und warum?",
+     "Machen Sie einen Vorschlag für ein Treffen."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an einen Freund, ca. 95 Wörter",
+     "text": "Betreff: Meine Eltern waren hier!\n\nLieber Yannis,\n\nendlich haben mich meine Eltern besucht, leider nur für fünf Tage. Am ersten Abend habe ich für sie gekocht, und am Samstag sind wir an den Bodensee gefahren. Mein Vater hat dort ungefähr zweihundert Fotos gemacht.\n\nAm meisten hat sie überrascht, dass sonntags alle Geschäfte geschlossen sind. Meine Mutter wollte nämlich unbedingt Geschenke kaufen. Also sind wir spazieren gegangen, wie alle anderen auch.\n\nSie haben mir drei Kilo Gebäck mitgebracht, das schaffe ich niemals allein! Kommst du am Freitag gegen sechs auf einen Tee vorbei?\n\nViele Grüße\nJelena"
+    },
+    "typicalErrors": "Nur Sehenswürdigkeiten aufzählen, ohne zu erzählen · „überrascht“ ohne Grund · Vorschlag ohne Tag und Uhrzeit."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Fernsehen beim Essen“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "author": "Juliane · 08.03. 20:12 Uhr",
+     "label": "Gästebuch",
+     "site": "Zuschauerforum · Familie und Alltag",
+     "text": "Bei uns läuft abends beim Essen immer der Fernseher. Mein Mann und ich sind nach der Arbeit müde, und die Kinder sind dann wenigstens ruhig. Meine Schwiegermutter findet das schrecklich. Sie meint, dass eine Familie am Tisch miteinander reden muss. Ist es wirklich so schlimm, wenn man beim Essen fernsieht?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich kann Juliane gut verstehen. Nach einem langen Arbeitstag möchte man abends einfach seine Ruhe haben.\n\nTrotzdem finde ich, dass der Fernseher beim Essen aus sein sollte. Als ich ein Kind war, haben wir uns nur am Abendbrottisch alle zusammen gesehen. Dort habe ich von der Schule erzählt, und mein Vater hat Witze gemacht. Daran erinnere ich mich bis heute, an keine einzige Fernsehsendung.\n\nMeiner Meinung nach reicht aber ein Kompromiss. Juliane könnte zum Beispiel nur am Freitag beim Essen einen Film anschauen. Dann bleibt es etwas Besonderes, und auch die Schwiegermutter ist zufrieden."
+    },
+    "typicalErrors": "Julianes Alltag nacherzählen · nur „ja“ oder „nein“ ohne Begründung · die Schwiegermutter kritisieren statt eine Meinung sagen."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Heute Morgen haben Sie Ihr Auto aus Versehen auf dem Parkplatz Ihrer Chefin, Frau Dr. Preuß, abgestellt. Sie hat Ihnen deshalb eine E-Mail geschrieben."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Dr. Preuß. Entschuldigen Sie sich höflich, erklären Sie, warum Sie dort geparkt haben, und schreiben Sie, wann der Platz wieder frei ist. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Chefin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Dr. Preuß,\n\nes tut mir sehr leid, dass ich Ihren Parkplatz benutzt habe. Ich hatte es heute Morgen eilig, und wegen des Schnees konnte ich das Schild mit Ihrem Namen nicht sehen. In fünf Minuten fahre ich mein Auto weg, dann ist der Platz wieder frei. Das passiert mir bestimmt nicht noch einmal.\n\nMit freundlichen Grüßen\nEmin Karaca"
+    },
+    "typicalErrors": "Anrede ohne „Dr.“ · kein Zeitpunkt für das Wegfahren · Schuld bei anderen suchen („Alles war voll!“)."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+    "text": "Guten Tag, Frau Huth, hier ist die Gravierwerkstatt Pfaff. Es geht um den Pokal, den Sie für Ihr Vereinsfest am Samstag bestellt haben. Meine Kollegin hat den Namen leider so undeutlich notiert, dass niemand weiß, ob darauf Marian oder Marion stehen soll. Das klären wir lieber vorher, sonst freut sich am Ende die falsche Person. Rufen Sie uns bitte spätestens morgen Mittag zurück, danach beginnen wir nämlich mit der Arbeit. Abholen können Sie den Pokal wie besprochen am Freitag ab zehn Uhr."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Meldung im Radio.",
+     "text": "Und nun eine Meldung aus der Welt der Kunst. In der Städtischen Galerie Rosental hat eine Reinigungskraft am Wochenende versehentlich ein Kunstwerk beseitigt. Es bestand aus leeren Pappkartons, zerknülltem Papier und einem kaputten Regenschirm und sollte an unsere Wegwerfgesellschaft erinnern. Die Künstlerin nahm es zum Glück mit Humor. Sie möchte alles bis Freitag neu aufbauen und hat die Dame gebeten, ihr dabei zu helfen. Am Samstag kann man das Ergebnis kostenlos besichtigen."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Hallo Eugen, hier spricht Waltraud. Es geht um unseren Kinoabend. Beim Reservieren habe ich leider nicht richtig aufgepasst, denn um acht Uhr läuft der Film auf Finnisch, und zwar mit schwedischen Untertiteln! Zurückgeben kann ich die Eintrittskarten nicht mehr. Mein Enkel behauptet allerdings, dass man die Geschichte auch ohne ein einziges Wort versteht. Wollen wir es trotzdem versuchen? Ich fände das eigentlich ziemlich lustig, und hinterher lade ich dich auf einen Glühwein ein. Sag mir bitte bis sechs Uhr Bescheid."
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Kaufhaus.",
+     "text": "Liebe Kundinnen und Kunden, sicher warten viele von Ihnen bereits auf Carlotta Brühl, unsere Weltmeisterin im Rudern. Leider hatte ihr Flugzeug Verspätung, deshalb beginnt die Autogrammstunde heute erst um halb fünf. Damit niemand stundenlang in der Schlange steht, verteilen wir ab sofort an der Information im Erdgeschoss Nummern. Ohne eine solche Nummer bekommt später niemand eine Unterschrift. Gemeinsame Fotos sind aus Zeitgründen diesmal nicht möglich. Bis dahin genießen Sie doch im vierten Stock unser Kuchenbuffet."
+    },
+    {
+     "scene": "Sie hören einen Tipp im Radio.",
+     "text": "Und noch ein Tipp für Familien. Der Wildpark Buchenfels bittet wieder um Mithilfe, denn seine Hirsche und Wildschweine fressen im Winter mehr als zwei Tonnen Kastanien. An den kommenden drei Samstagen können Kinder ihre gesammelten Kastanien am Haupteingang abgeben, Eicheln werden diesmal nicht gebraucht. Geld gibt es dafür zwar nicht, aber wer mindestens fünf Kilo mitbringt, darf an diesem Tag kostenlos in den Park. Benutzen Sie bitte Stoffbeutel oder Körbe, denn in Plastiktüten werden Kastanien schnell schlecht."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Herr Timm, hier ist die Ofenwerkstatt Borchert. Ihr neuer Kachelofen sollte eigentlich erst nach Ostern geliefert werden. Weil ein anderer Kunde abgesagt hat, könnten wir allerdings bereits übermorgen um acht anfangen. Der Ofen besteht aus zweihundert Teilen, und zusammen wiegen sie beinahe eine Tonne. Tragen helfen müssen Sie nicht, wir kommen zu viert. Räumen Sie bitte vorher das Wohnzimmer und den Flur vollständig leer. Heizen können Sie frühestens nach drei Wochen, denn so lange muss alles trocknen."
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besuchen mit einer Gruppe eine alte Mühle, in der Papier hergestellt wird. Zu Beginn begrüßt Sie Frau Rothe.",
+   "text": "Guten Morgen und herzlich willkommen in der Papiermühle Wiesental! Mein Name ist Evelyn Rothe, und ich bin hier weder die Müllerin noch die Chefin, sondern eigentlich gelernte Krankenschwester. Vor elf Jahren überraschte mich bei einer Radtour ein kräftiges Gewitter, sodass ich mich unter dieses Dach retten musste. Aus reiner Höflichkeit hat mir der alte Meister damals den gesamten Betrieb erklärt, und drei Monate später stand ich bereits selbst mit nassen Ärmeln in der Werkstatt. Die Nachtdienste vermisse ich seitdem überhaupt nicht, meine freundlichen Kolleginnen dagegen manchmal schon.\n\nViele Besucher suchen draußen vergeblich nach Baumstämmen. Früher hat man Papier nämlich nicht aus Holz, sondern aus alter Kleidung gewonnen, und bei dieser Methode sind wir geblieben. Baumwolle und Leinen haben einen entscheidenden Vorteil, denn solches Papier wird selbst nach dreihundert Jahren kaum gelb. Unsere Bettlaken schenkt uns ein Hotel aus der Nachbarschaft, das sie früher einfach weggeworfen hat, und davon verarbeiten wir jede Woche ungefähr vierzig Kilo. Zerkleinert wird der Stoff übrigens vollkommen ohne Strom, denn das übernimmt noch immer das riesige Wasserrad, das Sie draußen hören.\n\nUnten in der Werkstatt darf anschließend jeder von Ihnen sein eigenes Blatt herstellen. Wasserfeste Schürzen hängen neben der Tür, denn trocken bleibt dabei erfahrungsgemäß niemand. Ringe, Armbänder und Uhren nehmen Sie am besten vorher ab. Im vergangenen Jahr haben wir drei Wochen lang nach einem winzigen Ohrring gesucht, und entdeckt hat ihn schließlich eine Kundin mitten in ihrer eigenen Hochzeitseinladung! Wer möchte, verziert sein Papier zum Schluss noch mit getrockneten Blüten oder Gräsern.\n\nMitnehmen können Sie Ihr Kunstwerk heute allerdings noch nicht, weil es mindestens drei Tage trocknen muss. Schreiben Sie einfach Ihre Adresse auf einen unserer Umschläge, dann schicken wir es Ihnen kostenlos zu. Kinder bekommen zum Trost ein kleines Notizbuch, das sie sofort mitnehmen dürfen. Oben unter dem Dach hängen gerade zwölfhundert Einladungskarten, die ein Theater aus Weimar bestellt hat. Fassen Sie dort bitte nichts an, denn auf feuchtem Papier bleibt jeder Fingerabdruck für immer sichtbar.\n\nNun noch etwas Praktisches. Die Treppe zum Dachboden ist außergewöhnlich steil, wer lieber unten bleibt, sieht sich währenddessen unseren zehnminütigen Film an. Danach treffen wir uns alle im Laden wieder, wo Sie natürlich etwas kaufen können, aber keineswegs müssen. Viel wichtiger ist mir, dass Sie uns eine persönliche Zeile in unser Gästebuch schreiben. So, jetzt folgen Sie mir bitte, und Vorsicht mit dem Kopf! Vor vierhundert Jahren waren die Menschen offenbar deutlich kleiner als wir."
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie arbeiten in Ihrem Garten und hören, wie sich zwei Nachbarn, Frau Tessmer und Herr Pape, am Zaun unterhalten.",
+   "turns": [
+    {
+     "who": "Herr Pape",
+     "text": "Guten Morgen, Frau Tessmer! Sie sind schon wieder hier? Ich dachte, Sie feiern das ganze Wochenende mit Ihrer Schwester in Köln."
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Das hatte ich eigentlich vor, Herr Pape! Meine Schwester ist am Samstag siebzig geworden, und beim Abendessen sollte ich die große Geburtstagsrede halten. Stattdessen saß ich ausgerechnet an diesem Abend ganz allein an der Nordsee."
+    },
+    {
+     "who": "Herr Pape",
+     "text": "An der Nordsee? Die liegt doch genau in der anderen Richtung! Bestimmt haben Sie sich verspätet und sind einfach in irgendeinen Zug gesprungen."
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Von wegen, ich stand zwanzig Minuten zu früh auf dem Bahnsteig! Kurz vor der Abfahrt wurden allerdings die beiden Gleise getauscht, und diese Durchsage habe ich nicht mitbekommen, weil ich Kopfhörer auf den Ohren hatte. Also bin ich fröhlich eingestiegen, habe mein Butterbrot ausgepackt und angefangen, meine Rede auswendig zu lernen. Der junge Mann neben mir hat mehrmals freundlich applaudiert."
+    },
+    {
+     "who": "Herr Pape",
+     "text": "Und unterwegs ist Ihnen überhaupt nichts aufgefallen?"
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Gewundert habe ich mich höchstens über die vielen Kühe. Erst nach mehr als zwei Stunden, als draußen Möwen auf dem Bahnhofsdach saßen und eine Lautsprecherstimme allen einen erholsamen Urlaub auf den Inseln wünschte, wurde mir plötzlich heiß. Ich war in Norddeich angekommen, und weiter geht es dort nur noch mit dem Schiff!"
+    },
+    {
+     "who": "Herr Pape",
+     "text": "Du meine Güte! Und für die falsche Fahrt mussten Sie hinterher wahrscheinlich auch noch bezahlen?"
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Zum Glück nicht. Der Zugbegleiter hat bloß gelacht, mir einen Kaffee gebracht und erzählt, dass ihm als Student genau dasselbe passiert ist. Anschließend hat er mir noch eine spätere Verbindung herausgesucht, aber nach Köln wäre ich an diesem Abend nicht mehr rechtzeitig gekommen."
+    },
+    {
+     "who": "Herr Pape",
+     "text": "Dann haben Sie dort sicher in einem Hotel übernachtet."
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Das wollte ich, doch wegen eines Segelwettbewerbs war alles ausgebucht, sogar der Campingplatz! Geholfen hat mir schließlich die Verkäuferin aus dem Fischgeschäft, bei der ich mir zum Trost ein Brötchen gekauft hatte. Ihr Sohn studiert gerade in Australien, deshalb hat sie mir spontan sein Zimmer angeboten. Zwischen dreißig glänzenden Fußballpokalen habe ich wunderbar geschlafen."
+    },
+    {
+     "who": "Herr Pape",
+     "text": "Und Ihre Schwester musste ohne die Rede feiern?"
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Natürlich nicht! Um acht Uhr habe ich mich auf den Deich gesetzt und in Köln angerufen. Dort haben sie das Telefon mitten auf den Tisch gelegt, und ich habe meine zwei Seiten vorgetragen, mit echten Möwen im Hintergrund. Festhalten musste ich den Zettel allerdings mit beiden Händen, so windig war es. Angeblich haben die Gäste hinterher minutenlang geklatscht."
+    },
+    {
+     "who": "Herr Pape",
+     "text": "Trotzdem, das nächste Mal nehmen Sie wahrscheinlich lieber das Auto, oder?"
+    },
+    {
+     "who": "Frau Tessmer",
+     "text": "Im Gegenteil, die nächste Fahrkarte habe ich bereits gekauft! Meine Schwester war so neidisch auf den Strand, dass wir im Juni gemeinsam nach Norddeich fahren, diesmal mit voller Absicht. Die Verkäuferin hat uns schon zum Fischessen eingeladen, und danach zeige ich meiner Schwester meinen Platz auf dem Deich. Nur die Kopfhörer bleiben zu Hause, das musste ich ihr versprechen."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Jugendtrainerin Mirja Scheffler und dem Vater Enis Kilic über die Frage: „Sollen Eltern bei den Fußballspielen ihrer Kinder zuschauen?“",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend, liebe Hörerinnen und Hörer, und willkommen bei „Standpunkte“. Jeden Samstag laufen in Deutschland Tausende Kinder einem Ball hinterher, und neben dem Spielfeld stehen ihre Eltern. Die meisten klatschen oder filmen, manche schreien jedoch so laut, dass sogar der Schiedsrichter erschrickt. Einige Vereine laden die Familien inzwischen wieder aus, und darüber wird heftig gestritten. Meine Gäste sind heute Mirja Scheffler, die in Peine zwanzig Jungen und Mädchen unter elf Jahren trainiert, und Enis Kilic, dessen Söhne beide im Verein spielen. Frau Scheffler, was erleben Sie samstags auf dem Platz?"
+    },
+    {
+     "who": "Scheffler",
+     "text": "Im schlimmsten Fall bekommt ein neunjähriges Kind sechs verschiedene Anweisungen auf einmal. Der Vater ruft, dass es endlich schießen soll, die Großmutter verlangt genau das Gegenteil, und ich habe vorher eigentlich etwas ganz anderes erklärt. Am Ende weiß niemand mehr, was er tun soll. Seit dem Frühjahr bleiben die Erwachsenen bei uns deshalb während des Spiels im Vereinsheim, und auf dem Platz wird endlich wieder gelacht."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Kilic, könnten Sie nebenan gemütlich Kaffee trinken, während Ihre Söhne spielen?"
+    },
+    {
+     "who": "Kilic",
+     "text": "Nur sehr schwer, denn von Montag bis Freitag sehe ich meine Jungs morgens zehn Minuten und abends höchstens eine Stunde. Der Samstag ist unser gemeinsamer Tag, auf den wir uns alle drei die ganze Woche freuen. Außerdem fahre ich regelmäßig die halbe Mannschaft zu den Auswärtsspielen und wasche jeden Monat fünfzehn schmutzige Trikots. Dafür möchte ich wenigstens die Tore sehen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das kann ich gut verstehen. Mein eigener Vater war Bäcker und stand samstags immer im Laden, deshalb hat er kein einziges Spiel von mir gesehen. Frau Scheffler, nehmen Sie den Familien nicht auch etwas Schönes weg?"
+    },
+    {
+     "who": "Scheffler",
+     "text": "Diese Sorge hatte ich anfangs ebenfalls, also haben wir die Kinder anonym befragt, und siebzehn von zwanzig wollten lieber ohne Publikum spielen. Zwei Jungen hatten bereits überlegt, ganz mit dem Fußball aufzuhören, weil auf der Rückfahrt im Auto jedes Mal ihre Fehler besprochen wurden. Zu Hause hatte sich keiner von beiden getraut, offen darüber zu reden."
+    },
+    {
+     "who": "Kilic",
+     "text": "Das glaube ich Ihnen sofort, und solche Väter kenne ich leider auch. Meistens benehmen sich aber nur zwei oder drei Leute schlecht, während die übrigen dreißig friedlich ihr Brötchen essen. In der Schule schickt man ja auch nicht gleich die ganze Klasse nach Hause, wenn ein einziges Kind den Unterricht stört. Sprechen Sie doch mit diesen Schreihälsen persönlich, und wenn das nichts nützt, bekommen sie eben Platzverbot."
+    },
+    {
+     "who": "Moderator",
+     "text": "Andere Vereine versuchen es mit Humor. In einem Dorf im Münsterland erhält jeder Zuschauer am Eingang einen Lutscher, denn mit vollem Mund kann man bekanntlich nicht schreien. Wäre das eine Lösung, Frau Scheffler?"
+    },
+    {
+     "who": "Scheffler",
+     "text": "Die Idee gefällt mir, aber wir haben schon alles Mögliche ausprobiert, von Hinweisschildern über Elternabende bis zu persönlichen Gesprächen, und nach zwei Wochen war es immer genauso laut wie vorher. Einmal musste ein Spiel vorzeitig beendet werden, weil jemand den Schiedsrichter beleidigt hatte, und der war erst fünfzehn. Danach wollte bei uns monatelang kein Jugendlicher mehr pfeifen."
+    },
+    {
+     "who": "Kilic",
+     "text": "So etwas geht natürlich überhaupt nicht, darüber müssen wir nicht streiten. Trotzdem sollten wir nicht vergessen, wer so einen Verein überhaupt am Leben hält. Ohne uns Eltern gäbe es weder Fahrgemeinschaften noch einen Kuchenverkauf noch neue Netze für die Tore. Wer die Leute am Samstag wegschickt, darf sich nicht wundern, wenn beim nächsten Sommerfest niemand mehr am Grill steht."
+    },
+    {
+     "who": "Moderator",
+     "text": "Haben Sie das ebenfalls beobachtet, Frau Scheffler?"
+    },
+    {
+     "who": "Scheffler",
+     "text": "Bei uns ist überraschenderweise das Gegenteil passiert. Im Vereinsheim lernen sich die Familien richtig kennen, weil niemand mehr ununterbrochen auf das Spielfeld schaut. Daraus ist mittlerweile eine eigene Mannschaft für Mütter und Väter entstanden, die jeden Donnerstag trainiert. Manche merken dabei zum ersten Mal, wie schwierig es ist, einen Ball genau zu treffen, und seitdem kritisieren sie ihre Kinder deutlich seltener."
+    },
+    {
+     "who": "Moderator",
+     "text": "Meine Schwester lebt in den Niederlanden und hat mir von einem anderen Modell erzählt. Dort dürfen die Familien zwar zuschauen, müssen aber fünfzehn Meter Abstand zum Spielfeld halten, und laut angefeuert wird nur in der zweiten Halbzeit. Könnten Sie damit leben, Herr Kilic?"
+    },
+    {
+     "who": "Kilic",
+     "text": "Sofort, denn aus einiger Entfernung sieht man ehrlich gesagt sogar mehr, weil man das ganze Feld im Blick hat. Meinetwegen unterschreibe ich auch gern ein paar Regeln, nur ganz verschwinden möchte ich nicht, denn mein jüngerer Sohn winkt mir vor jedem Anpfiff zu. Dieses Winken ist für ihn wichtiger als das Ergebnis, und für mich übrigens auch."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Scheffler, wäre das vielleicht auch etwas für Ihren Verein?"
+    },
+    {
+     "who": "Scheffler",
+     "text": "Darüber können wir beim nächsten Elternabend gern reden, denn einmal im Monat könnte ich mir ein Spiel mit Publikum durchaus vorstellen. Wichtig ist mir nur, dass vorher die Kinder gefragt werden und nicht allein die Erwachsenen entscheiden. Schließlich ist es ihr Spiel und nicht unseres."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das ist ein schönes Schlusswort. Vielen Dank, Frau Scheffler, vielen Dank, Herr Kilic! Und Sie zu Hause, stehen Sie samstags ebenfalls am Spielfeld? Schreiben Sie uns Ihre Meinung, die interessantesten Nachrichten lesen wir in der nächsten Sendung vor."
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Der zweite Punkt verlangt eine Begründung; am leichtesten gelingt sie mit einer kleinen Szene („Meine Mutter wollte nämlich …“). Schreiben 2: Juliane fragt, ob es „wirklich so schlimm“ ist; eine gute Antwort zeigt Verständnis und nennt trotzdem eine klare Position, zum Beispiel mit einem Kompromiss. Schreiben 3 verlangt drei Dinge in rund vierzig Wörtern: Entschuldigung, Grund und einen genauen Zeitpunkt; die Anrede enthält den Titel „Dr.“. Sprechen 1: Viele Prüflinge nennen nur eigene Wünsche; Punkte bringt, wer Aufgaben verteilt und auf Einwände reagiert („solange es nicht regnet“, „Das müssen wir vorher klären“). Sprechen 2: Beim Thema Geld muss niemand Persönliches verraten; Beispiele aus dem Bekanntenkreis oder aus einem Film sind genauso gut.",
+  "lesen": {
+   "1": {
+    "type": "P",
+    "note": "Er „musste vorher schriftlich versprechen, kein einziges Mal anzurufen“."
+   },
+   "2": {
+    "type": "N",
+    "note": "„Weil sich niemand sonst getraut hat, wurde ich zur Chefin gewählt“."
+   },
+   "3": {
+    "type": "Z",
+    "note": "Auf dem Schild „stand fünfzig Cent statt fünf Euro“, und danach „waren sämtliche Pflanzen verkauft“."
+   },
+   "4": {
+    "type": "A",
+    "note": "Sie „hatte Herrn Gottschalks Nummer bereits gewählt“, aber Bela nahm ihr „im letzten Moment das Telefon aus der Hand“."
+   },
+   "5": {
+    "type": "P",
+    "note": "„Mit höchstens zwanzig Patienten hatten wir gerechnet“, gekommen sind „mehr als hundert Leute“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Die Sprechstunde findet seitdem jeden Freitag statt“; abgeschafft wurde nur die Musik."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Förster“ (a) und „Eiche“ (c) sind Wortfallen; b: „beinahe alle Absender wünschen sich dasselbe, nämlich die große Liebe“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„versteckten die beiden ihre Nachrichten in dem Baum“; „1892 wurde unter den Ästen geheiratet“ (a, N)."
+   },
+   "9": {
+    "type": "A",
+    "note": "Einem Tischler „antwortete sie noch am selben Abend“; in den Wald ging sie nur, um „Pilze“ zu sammeln (c), und „getroffen haben sie sich bisher noch nicht“ (b, N)."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Urlaub“ (a) und „Bus“ (b) sind Wortfallen; c: „sieben weltberühmte Bushaltestellen“."
+   },
+   "11": {
+    "type": "P",
+    "note": "Sie sagten zu, „obwohl kein Honorar vorgesehen war“; gebaut wurde von „Handwerkern aus der Umgebung“ (a, c, W)."
+   },
+   "12": {
+    "type": "K",
+    "note": "Früher hielt sie es für „eine verrückte Idee“ (b), heute klingeln Gäste bei ihr, „um Käse zu kaufen“; den Bus „verpassen die Besucher“ (c, W)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„Münzen, Postkarten und Armbanduhren kaufen wir“ und „bezahlen sofort bar“."
+   },
+   "14": {
+    "type": "P",
+    "note": "Die Familienforscherin sucht „im In- und Ausland“ und erstellt einen „Stammbaum“."
+   },
+   "15": {
+    "type": "P",
+    "note": "Der Archivar überträgt „Tagebücher in gewöhnliche Druckbuchstaben“."
+   },
+   "16": {
+    "type": "B",
+    "note": "Das Museum leiht nur aus; später bekommen die Eigentümer „alles unbeschädigt zurück“."
+   },
+   "17": {
+    "type": "N",
+    "note": "Der Ankauf (h) sagt: „Möbelstücke nehmen wir leider nicht“; das Museum (e) leiht nur aus."
+   },
+   "18": {
+    "type": "P",
+    "note": "„Großeltern erzählen, wir schreiben mit“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Wir suchen Ihre ehemaligen Mitschüler, verschicken die Einladungen“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„Anderen Städten kann ich von diesem Experiment deshalb nur dringend abraten“."
+   },
+   "21": {
+    "type": "K",
+    "note": "Er sprüht selbst, aber: „Eine behördlich genehmigte Fläche braucht wirklich kein Mensch“."
+   },
+   "22": {
+    "type": "P",
+    "note": "„Seit sie unter der Autobahnbrücke offiziell malen dürfen, ist keiner von ihnen der Polizei wieder aufgefallen“."
+   },
+   "23": {
+    "type": "K",
+    "note": "„Eigentlich müsste ich also hoffen, dass alles so bleibt“ – trotzdem: „Für dieses Ergebnis verzichte ich gern auf einen Teil meiner Einnahmen“."
+   },
+   "24": {
+    "type": "K",
+    "note": "„Statt Wände zu verteilen, sollte die Gemeinde lieber Kurse bei ausgebildeten Künstlern bezahlen“ = anderer Vorschlag."
+   },
+   "25": {
+    "type": "B",
+    "note": "„Solange die Stadt beleidigende Sprüche sofort entfernt … habe ich gegen den Vorschlag jedoch nichts einzuwenden“."
+   },
+   "26": {
+    "type": "P",
+    "note": "„Etwas Ähnliches wünsche ich mir für jedes Stadtviertel“."
+   },
+   "27": {
+    "type": "B",
+    "note": "„Entscheidend ist bei uns nicht das Alter, sondern die Körpergröße“; Erfahrung (a) wird nirgends verlangt."
+   },
+   "28": {
+    "type": "N",
+    "note": "„sämtliche Fahrer“, „auch wenn sie unsere Rennstrecke bereits auswendig kennen“ (a)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„steigen Sie niemals aus“, sondern „warten Sie geduldig auf unsere Mitarbeiter“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Verboten sind sie „Während der Fahrt“, „Von der Zuschauergalerie aus darf jederzeit fotografiert werden“; am „Empfang“ bekommt man nur die Rundenzeiten (b, W)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "Eine Reinigungskraft hat es „versehentlich“ beseitigt; es bestand aus „leeren Pappkartons, zerknülltem Papier und einem kaputten Regenschirm“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„Sie möchte alles bis Freitag neu aufbauen“; „nahm es zum Glück mit Humor“ (b, N)."
+   },
+   "3": {
+    "type": "N",
+    "note": "„um acht Uhr läuft der Film auf Finnisch, und zwar mit schwedischen Untertiteln!“"
+   },
+   "4": {
+    "type": "P",
+    "note": "„Wollen wir es trotzdem versuchen? Ich fände das eigentlich ziemlich lustig“; „Zurückgeben kann ich die Eintrittskarten nicht mehr“ (a, N), den Glühwein gibt es erst „hinterher“ (c, W)."
+   },
+   "5": {
+    "type": "P",
+    "note": "„Leider hatte ihr Flugzeug Verspätung, deshalb beginnt die Autogrammstunde heute erst um halb fünf“."
+   },
+   "6": {
+    "type": "B",
+    "note": "„Ohne eine solche Nummer bekommt später niemand eine Unterschrift“, und verteilt werden die Nummern „an der Information im Erdgeschoss“; „Gemeinsame Fotos sind aus Zeitgründen diesmal nicht möglich“ (c, N)."
+   },
+   "7": {
+    "type": "N",
+    "note": "„Geld gibt es dafür zwar nicht“, nur freien Eintritt ab fünf Kilo."
+   },
+   "8": {
+    "type": "P",
+    "note": "„Benutzen Sie bitte Stoffbeutel oder Körbe“; „Eicheln werden diesmal nicht gebraucht“ (a, N)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„Weil ein anderer Kunde abgesagt hat, könnten wir allerdings bereits übermorgen um acht anfangen“, geplant war es „erst nach Ostern“."
+   },
+   "10": {
+    "type": "P",
+    "note": "„Räumen Sie bitte vorher das Wohnzimmer und den Flur vollständig leer“; „Tragen helfen müssen Sie nicht“ (a, N), und heizen darf er „frühestens nach drei Wochen“ (c, Z)."
+   },
+   "11": {
+    "type": "P",
+    "note": "„überraschte mich bei einer Radtour ein kräftiges Gewitter, sodass ich mich unter dieses Dach retten musste“; „Krankenschwester“ (b) ist eine Wortfalle."
+   },
+   "12": {
+    "type": "P",
+    "note": "Es entsteht „nicht aus Holz, sondern aus alter Kleidung“ (b, N), und zwar „ohne Strom“ (c, N)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„Ringe, Armbänder und Uhren nehmen Sie am besten vorher ab“; „Schürzen hängen neben der Tür“ (c)."
+   },
+   "14": {
+    "type": "P",
+    "note": "„dann schicken wir es Ihnen kostenlos zu“ (c, N); „heute allerdings noch nicht“ (b, N)."
+   },
+   "15": {
+    "type": "P",
+    "note": "„Viel wichtiger ist mir, dass Sie uns eine persönliche Zeile in unser Gästebuch schreiben“; kaufen: „aber keineswegs müssen“ (a, N)."
+   },
+   "16": {
+    "type": "A",
+    "note": "„beim Abendessen sollte ich die große Geburtstagsrede halten“."
+   },
+   "17": {
+    "type": "S",
+    "note": "Das vermutet nur Herr Pape; „Von wegen, ich stand zwanzig Minuten zu früh auf dem Bahnsteig!“"
+   },
+   "18": {
+    "type": "P",
+    "note": "„Erst nach mehr als zwei Stunden“, als der Zug „in Norddeich angekommen“ war."
+   },
+   "19": {
+    "type": "P",
+    "note": "Er „hat bloß gelacht, mir einen Kaffee gebracht und erzählt, dass ihm als Student genau dasselbe passiert ist“."
+   },
+   "20": {
+    "type": "S",
+    "note": "Das vermutet Herr Pape; „Das wollte ich, doch wegen eines Segelwettbewerbs war alles ausgebucht“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Dort haben sie das Telefon mitten auf den Tisch gelegt, und ich habe meine zwei Seiten vorgetragen“."
+   },
+   "22": {
+    "type": "S",
+    "note": "Auch das sagt nur Herr Pape; „Im Gegenteil, die nächste Fahrkarte habe ich bereits gekauft!“"
+   },
+   "23": {
+    "type": "P",
+    "note": "Scheffler: „Am Ende weiß niemand mehr, was er tun soll“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Kilic: „von Montag bis Freitag sehe ich meine Jungs morgens zehn Minuten und abends höchstens eine Stunde“."
+   },
+   "25": {
+    "type": "S",
+    "note": "Der Moderator über seinen Vater: „stand samstags immer im Laden“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Scheffler: „Zwei Jungen hatten bereits überlegt, ganz mit dem Fußball aufzuhören“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Kilic: „Ohne uns Eltern gäbe es weder Fahrgemeinschaften noch einen Kuchenverkauf“."
+   },
+   "28": {
+    "type": "S",
+    "note": "Der Moderator: „müssen aber fünfzehn Meter Abstand zum Spielfeld halten“."
+   },
+   "29": {
+    "type": "P",
+    "note": "Kilic: „aus einiger Entfernung sieht man ehrlich gesagt sogar mehr“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Scheffler: „dass vorher die Kinder gefragt werden und nicht allein die Erwachsenen entscheiden“."
+   }
+  }
+ }
+}

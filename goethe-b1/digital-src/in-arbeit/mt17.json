@@ -1,0 +1,1271 @@
+{
+ "id": 17,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Blog · Neues aus Oberwinterbach",
+    "date": "Sonntag, 31. Januar",
+    "title": "Sechzig Minuten, zweitausend Schneemänner",
+    "paragraphs": [
+     "Vier Monate lang hat unser kleines Dorf auf diesen Samstag gewartet, und heute tun mir alle zehn Finger weh. Angefangen hat alles im Herbst, als meine Tochter Emilia beim Frühstück aus einem Buch über Weltrekorde vorlas. Demnach haben im Februar 2015 in Japan mehr als vierzehnhundert Menschen innerhalb einer einzigen Stunde 2036 Schneemänner gebaut. „Das schaffen wir auch“, verkündete sie, und weil ich nicht schnell genug widersprochen habe, war ich plötzlich Organisator.",
+     "Von da an gab es im Dorf kein anderes Thema mehr. Der Supermarkt schenkte uns zweitausendfünfhundert Karotten, die Grundschule sammelte Äste und Steine, und im Gasthaus wurde wochenlang über die strengen Vorschriften gestritten. Jeder Schneemann muss nämlich mindestens neunzig Zentimeter hoch sein und Augen, Nase und zwei Arme haben, und gearbeitet wird ausschließlich mit den Händen. Nur der Schnee ließ auf sich warten. Noch am Donnerstag wurde auf unserem Sportplatz ganz normal Fußball gespielt. Erst in der Nacht zum Samstag, als kaum noch jemand daran glaubte, fielen endlich dreißig Zentimeter.",
+     "Gerechnet hatten wir mit achthundert Helfern, gekommen sind fast doppelt so viele, manche sogar mit dem Reisebus aus Thüringen. Pünktlich um vierzehn Uhr läuteten die Kirchenglocken, und danach habe ich eine Stunde lang nur noch rote Gesichter und fliegende Karotten gesehen. Zwei Nachbarn, die seit Jahren kein Wort mehr miteinander gesprochen hatten, bauten plötzlich gemeinsam an einem Schneemann. Am Ende zählte die Jury 2011 Stück. Siebenundvierzig weitere waren leider zu klein, und bei dreien hatte ein Dackel bereits die Nase gefressen.",
+     "Natürlich war die Enttäuschung im ersten Augenblick groß, und Emilia hat zuerst ein bisschen geweint. Dann stellte jedoch jemand seine Musikanlage ins Küchenfenster, der Wirt verteilte heiße Kartoffelsuppe, und wir tanzten bis Mitternacht zwischen zweitausend Schneemännern. Eine Urkunde hängt jetzt zwar nicht im Rathaus, aber einen schöneren Abend hat hier noch niemand erlebt. Seit heute Morgen fehlen übrigens alle Nasen, offenbar haben auch die Rehe aus dem Wald von unserem Fest erfahren. Im nächsten Winter, das ist längst beschlossen, basteln wir sie deshalb aus Holz."
+    ],
+    "closing": "Euer Laurin"
+   },
+   "example": {
+    "no": "0",
+    "text": "Das Dorf Oberwinterbach hat versucht, einen Rekord zu brechen.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Die Idee kam von jemandem aus Laurins Familie.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Schaufeln und andere Geräte waren nicht erlaubt.",
+     "answer": "R"
+    },
+    {
+     "no": "3",
+     "text": "Eine Woche vor dem Fest lag schon genug Schnee.",
+     "answer": "F"
+    },
+    {
+     "no": "4",
+     "text": "Es kamen weniger Teilnehmer als erwartet.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Für den Rekord haben nur wenige Schneemänner gefehlt.",
+     "answer": "R"
+    },
+    {
+     "no": "6",
+     "text": "Das Dorf möchte es im nächsten Jahr noch einmal versuchen.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Bitte schlafen Sie ein!",
+     "lead": "Bei diesem Konzert liegt das Publikum im Bett.",
+     "paragraphs": [
+      "Normalerweise gilt es als unhöflich, während eines Konzerts zu schnarchen. Beim Stück „Sleep“ des Komponisten Max Richter ist das dagegen erwünscht, denn es dauert ungefähr acht Stunden und füllt damit eine ganze Nacht. Statt auf Stühlen zu sitzen, liegen die Gäste in Betten oder auf Matratzen, und viele kommen im Schlafanzug.",
+      "Als das Werk 2016 in einem ehemaligen Berliner Kraftwerk aufgeführt wurde, waren die ungefähr vierhundert Plätze pro Nacht schnell vergeben. Seitdem haben auch Menschen in Sydney, Paris und Los Angeles dazu geschlafen. Klavier, Geigen und eine einzelne Frauenstimme wiederholen stundenlang dieselben ruhigen Melodien, und erst gegen Morgen klingt alles ein wenig heller. Beim Komponieren ließ sich Richter von einem Hirnforscher beraten.",
+      "Für die Musiker ist eine solche Nacht Schwerarbeit, für das Publikum dagegen ein seltenes Vergnügen. „Ich habe höchstens die Hälfte gehört und trotzdem jede Minute genossen“, erzählt Henriette Böttcher, die extra aus Quedlinburg angereist war. Neben so vielen fremden Leuten einzuschlafen, hatte sie sich vorher ziemlich unangenehm vorgestellt. Am nächsten Morgen, als sich alle ungekämmt beim Frühstück trafen, kam ihr die Runde allerdings fast wie eine große Familie vor."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitschrift",
+     "example": {
+      "no": "0",
+      "stem": "Das Stück „Sleep“ …",
+      "options": {
+       "a": "wird nachts gespielt.",
+       "b": "ist für Kinder gedacht.",
+       "c": "dauert bis Mitternacht."
+      },
+      "answer": "a"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "ein ungewöhnliches Musikerlebnis.",
+        "b": "Hilfe bei Schlafproblemen.",
+        "c": "ein Hotel in einem alten Kraftwerk."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "8",
+       "stem": "Die Musik …",
+       "options": {
+        "a": "wird mit jeder Stunde lauter.",
+        "b": "wurde von einem Arzt geschrieben.",
+        "c": "ändert sich lange Zeit kaum."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "9",
+       "stem": "Henriette Böttcher …",
+       "options": {
+        "a": "hat die ganze Nacht zugehört.",
+        "b": "fühlte sich unter den Fremden wohl.",
+        "c": "konnte neben Unbekannten nicht schlafen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Anderthalb Sekunden Pause",
+     "lead": "Warum auf Schweizer Bahnhöfen der rote Zeiger jede Minute stehen bleibt.",
+     "paragraphs": [
+      "Wer auf einem Schweizer Perron* wartet, kann jede Minute ein kleines Schauspiel beobachten. Nach gut achtundfünfzig Sekunden hat der rote Zeiger der Bahnhofsuhr seine Runde beendet, hält oben an und läuft erst weiter, wenn der Minutenzeiger einen Sprung gemacht hat. Kaputt ist die Uhr deswegen nicht, denn genau so hat es sich der Ingenieur Hans Hilfiker ausgedacht.",
+      "Früher hingen in den Schweizer Bahnhöfen ganz unterschiedliche Uhren, die häufig nicht einmal dieselbe Zeit anzeigten. 1944 entwarf Hilfiker deshalb für die Schweizerischen Bundesbahnen ein einheitliches Modell mit dicken schwarzen Strichen statt Ziffern, das auch aus grosser Entfernung lesbar ist. Einige Jahre später kam der rote Sekundenzeiger hinzu, und weil die kleinen Motoren nicht überall gleichmässig liefen, stellte man sie absichtlich etwas zu schnell ein und liess sie jede Minute auf ein gemeinsames Signal warten.",
+      "Technisch wäre diese Pause heute überflüssig, abschaffen möchte sie trotzdem niemand. Das Design gilt weltweit als vorbildlich und wurde 2012 sogar von einem amerikanischen Computerkonzern übernommen, der anschliessend dafür bezahlen musste. „Diese anderthalb Sekunden beruhigen mich jedes Mal, wenn ich zu spät dran bin“, sagt beispielsweise die Pendlerin Vreni Aebi aus Olten, die ihren Zug an diesem Morgen leider trotzdem verpasst hat."
+     ],
+     "footnote": "*Perron = in der Schweiz üblich für „Bahnsteig“",
+     "source": "aus einer Schweizer Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "verspätete Züge in der Schweiz.",
+        "b": "eine Uhr mit einer Besonderheit.",
+        "c": "die Reparatur alter Bahnhofsuhren."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "11",
+       "stem": "Die Uhr von 1944 sollte …",
+       "options": {
+        "a": "schon von Weitem gut zu lesen sein.",
+        "b": "an ihren Erfinder erinnern.",
+        "c": "über die Abfahrtszeiten der Züge informieren."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "12",
+       "stem": "Der rote Zeiger bleibt kurz stehen, damit …",
+       "options": {
+        "a": "die Fahrgäste mehr Zeit haben.",
+        "b": "der Motor nicht zu heiß wird.",
+        "c": "alle Uhren dasselbe anzeigen."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten suchen ein besonderes Geschenk.",
+   "example": {
+    "no": "0",
+    "text": "Frau Urban möchte ihren Vater zum Achtzigsten an das Jahr 1946 erinnern.",
+    "answer": "h"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Herr Döring hat ein Kinderfahrrad gekauft und möchte es seiner Nichte festlich überreichen.",
+     "answer": "j"
+    },
+    {
+     "no": "14",
+     "text": "Thea möchte ihrer Großmutter mehrmals im Jahr etwas Schönes schicken.",
+     "answer": "b"
+    },
+    {
+     "no": "15",
+     "text": "Nilüfers Freund liebt Tiere, darf in seiner Wohnung aber leider keine halten.",
+     "answer": "c"
+    },
+    {
+     "no": "16",
+     "text": "Mats möchte seinem Vater ermöglichen, selbst einen Oldtimer zu fahren.",
+     "answer": "0"
+    },
+    {
+     "no": "17",
+     "text": "Frau Sievers sucht für ein neugeborenes Baby etwas Handgemachtes zum Anziehen.",
+     "answer": "i"
+    },
+    {
+     "no": "18",
+     "text": "Goran möchte seiner Chefin zum Abschied ein lustiges Bild von ihr schenken.",
+     "answer": "f"
+    },
+    {
+     "no": "19",
+     "text": "Lennarts Vater freut sich am meisten über Geschenke, bei denen er selbst aktiv werden muss.",
+     "answer": "a"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "badge",
+     "header": "",
+     "tag": "ab 18",
+     "title": "Braumeister für einen Tag",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In unserer kleinen Brauerei stellen höchstens acht Personen unter fachkundiger Anleitung ihr eigenes Bier her. Vorkenntnisse sind nicht erforderlich. Nach sechs Wochen holen Sie zwanzig Flaschen mit persönlichem Etikett bei uns ab."
+     ],
+     "footer": "samstags · 95 €"
+    },
+    {
+     "letter": "b",
+     "design": "postcard",
+     "header": "",
+     "tag": "Post",
+     "title": "Blütenpost",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Ein ganzes Jahr lang liefern wir am ersten Freitag jedes Monats frische Schnittblumen direkt an die Haustür, natürlich mit Ihrer persönlichen Grußkarte. Die Versandkosten innerhalb Deutschlands übernehmen wir."
+     ],
+     "footer": "zwölf Lieferungen 240 €"
+    },
+    {
+     "letter": "c",
+     "design": "stripes",
+     "header": "",
+     "tag": "",
+     "title": "TIERPARK ELLWANGEN",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Verschenken Sie eine Patenschaft für einen Pinguin, ein Erdmännchen oder eine Riesenschildkröte! Der Beschenkte erhält eine Urkunde samt Fotografie und darf seinen Schützling sonntags kostenlos besuchen."
+     ],
+     "footer": "jährlich ab 60 €"
+    },
+    {
+     "letter": "d",
+     "design": "browser",
+     "deco": {
+      "url": "www.mein-name-mein-abenteuer.de",
+      "button": "Buch gestalten"
+     },
+     "header": "",
+     "tag": "",
+     "title": "Mein Name, mein Abenteuer",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In unseren Kinderbüchern besiegt nicht irgendjemand den Drachen, sondern Ihr Enkelkind! Name, Haarfarbe und Lieblingstier bestimmen Sie selbst, und auch der Hund der Familie darf gern mitspielen."
+     ],
+     "footer": "für Kinder ab drei Jahren · 29 €"
+    },
+    {
+     "letter": "e",
+     "design": "dashed",
+     "header": "",
+     "tag": "",
+     "title": "Feines vom Land",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Honig, Käse, Schinken und Apfelsaft von zwölf Bauernhöfen der Umgebung packen wir in einen geflochtenen Korb, auf Wunsch auch ohne Fleisch. Was hineinkommt, entscheiden selbstverständlich Sie."
+     ],
+     "footer": "ab 39 € · Abholung im Hofladen"
+    },
+    {
+     "letter": "f",
+     "design": "speech",
+     "header": "",
+     "tag": "",
+     "title": "Mit spitzer Feder",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Bringen Sie einfach eine Fotografie mit! Unser Zeichner verwandelt Freunde, Verwandte oder Vorgesetzte innerhalb einer Stunde in eine humorvolle Karikatur, garantiert ohne jemanden zu beleidigen."
+     ],
+     "footer": "ab 45 €"
+    },
+    {
+     "letter": "g",
+     "design": "ticket",
+     "deco": {
+      "stub": "1932"
+     },
+     "header": "",
+     "tag": "",
+     "title": "WIE ANNO DAZUMAL",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unser Chauffeur fährt Sie im historischen Wagen durch die Weinberge und serviert unterwegs ein Picknick. Selbst ans Steuer dürfen Sie allerdings nicht, dafür ist das Fahrzeug zu wertvoll."
+     ],
+     "footer": "zwei Stunden 190 €"
+    },
+    {
+     "letter": "h",
+     "design": "dropcap",
+     "header": "",
+     "tag": "",
+     "title": "Schlagzeilen von damals",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Aus unserem riesigen Archiv verschicken wir Originalzeitungen von 1900 bis heute, ordentlich verpackt in einer Geschenkmappe. Nennen Sie uns bei der Bestellung einfach das gewünschte Datum, den Rest erledigen wir."
+     ],
+     "footer": "ab 34 €"
+    },
+    {
+     "letter": "i",
+     "design": "notebook",
+     "header": "",
+     "tag": "",
+     "title": "Masche mit Herz",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zwanzig Großmütter aus unserem Stadtviertel stricken Socken, Mützen und winzige Pullover in Ihren Wunschfarben. Sämtliche Einnahmen spenden wir an die benachbarte Kinderklinik."
+     ],
+     "footer": "Lieferzeit: drei Wochen"
+    },
+    {
+     "letter": "j",
+     "design": "coupon",
+     "header": "",
+     "tag": "",
+     "title": "EINGEPACKT!",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Sie haben zwei linke Hände? Wir verpacken sämtliche Gegenstände, vom Ohrring bis zum Schaukelpferd, kunstvoll mit Papier, Stoff und Schleife. Sie trinken in dieser Zeit gemütlich einen Kaffee."
+     ],
+     "footer": "ab 4 €"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Motorradverbot an Sonntagen, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass auf beliebten Bergstraßen an Sonntagen keine Motorräder mehr fahren dürfen.",
+   "header": "LESERPOST",
+   "site": "Leserforum · Verkehr und Freizeit",
+   "example": {
+    "no": "0",
+    "name": "Volkmar",
+    "byline": "Volkmar, 58, Goslar",
+    "text": "Unter der Woche sitze ich täglich neun Stunden im Büro, und nur am Sonntag kann ich mit meinen Freunden eine Runde durch die Berge drehen. Wir halten uns an jede Geschwindigkeitsbegrenzung und machen unterwegs regelmäßig in zwei Gasthöfen Pause. Wegen einiger Verrückter sämtliche Motorradfahrer zu bestrafen, wäre vollkommen ungerecht.",
+    "answer": "N"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Irma",
+     "byline": "Irma, 69, Kaufbeuren",
+     "text": "Unser Haus steht direkt an einer kurvenreichen Passstraße. An schönen Sonntagen zählen wir dort bis zu neunhundert Maschinen, und beim Kaffeetrinken auf der Terrasse verstehen wir unser eigenes Wort nicht mehr. Von Montag bis Samstag ertrage ich den Lärm geduldig, aber wenigstens einmal pro Woche möchte auch ich die Vögel zwitschern hören.",
+     "answer": "J"
+    },
+    {
+     "no": "21",
+     "name": "Clemens",
+     "byline": "Clemens, 47, Bregenz",
+     "text": "Mein Gasthof liegt auf vierzehnhundert Metern Höhe, und ohne die Motorradfahrer könnte ich sonntags genauso gut geschlossen lassen. Meistens sind sie sehr höflich, bestellen ordentlich und kommen jedes Jahr wieder. Wer eine ganze Straße sperrt, gefährdet deshalb die Arbeitsplätze meiner sechs Angestellten. Darüber spricht in der Großstadt natürlich niemand.",
+     "answer": "N"
+    },
+    {
+     "no": "22",
+     "name": "Yannick",
+     "byline": "Yannick, 31, Reutlingen",
+     "text": "Seit zwölf Jahren fahre ich selbst begeistert Motorrad. Seit ich jedoch in einem Krankenhaus arbeite und jeden Sonntag die Opfer schwerer Verkehrsunfälle behandle, denke ich anders darüber. Für meine Touren reicht mir der Samstag vollkommen aus, und vielleicht rettet ein einziger freier Tag pro Woche einige Menschenleben.",
+     "answer": "J"
+    },
+    {
+     "no": "23",
+     "name": "Tatjana",
+     "byline": "Tatjana, 39, Freising",
+     "text": "Mit unseren Kindern unternehmen wir am Wochenende gern Fahrradtouren, doch viele der schönsten Strecken meiden wir inzwischen, weil uns ständig jemand viel zu schnell überholt. Straßen gehören schließlich allen. An sechs Tagen dürfen die einen ihr Vergnügen haben, am siebten dann eben die anderen, und gerechter geht es doch überhaupt nicht.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Raimund",
+     "byline": "Raimund, 62, Donauwörth",
+     "text": "Nicht der Sonntag ist das Problem, sondern die Technik. Moderne Maschinen könnten ziemlich leise sein, aber manche Besitzer bauen absichtlich lautere Teile ein. Die Polizei sollte deshalb wesentlich häufiger kontrollieren und solche Motorräder sofort aus dem Verkehr ziehen. Davon hätten alle Anwohner etwas, und zwar an jedem einzelnen Tag der Woche.",
+     "answer": "N"
+    },
+    {
+     "no": "25",
+     "name": "Paulina",
+     "byline": "Paulina, 24, Thun",
+     "text": "Natürlich nervt der Krach, das gebe ich als Anwohnerin sofort zu. Wenn man unser Tal sperrt, fahren aber alle durch das nächste, und dann leiden eben die dortigen Bewohner darunter. Genau das ist vor zwei Jahren während einer Baustelle passiert. Vorschriften, die ein Problem bloß an einen anderen Ort verschieben, halte ich für sinnlos.",
+     "answer": "N"
+    },
+    {
+     "no": "26",
+     "name": "Gabriele",
+     "byline": "Gabriele, 55, Dornbirn",
+     "text": "In Tirol dürfen besonders laute Motorräder auf manchen Strecken schon seit 2020 monatelang überhaupt nicht mehr fahren. Der Weltuntergang ist trotzdem ausgeblieben, und in der Pension meiner Schwester übernachten jetzt endlich wieder Wanderer. Verglichen damit ist ein einziger ruhiger Tag pro Woche wirklich nicht zu viel verlangt.",
+     "answer": "J"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Ihre Kinder möchten zum ersten Mal in den neuen Skatepark gehen. Sie lesen vorher die Nutzungsregeln.",
+   "doc": {
+    "title": "NUTZUNGSREGELN · SKATEPARK NORDSTADT",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Allgemeines",
+      "text": "Die Anlage ist ausschließlich für Skateboards, Inlineskates und Roller gebaut. Fahrräder und sämtliche Fahrzeuge mit Motor sind verboten, auch elektrische. Die Benutzung ist kostenlos und erfolgt auf eigene Gefahr."
+     },
+     {
+      "heading": "Öffnungszeiten",
+      "text": "Geöffnet ist täglich von 9 bis 21 Uhr, im Winter jedoch nur bis zum Einbruch der Dunkelheit. Dienstags und donnerstags gehört der hintere Bereich zwischen 15 und 17 Uhr allein den Anfängern."
+     },
+     {
+      "heading": "Altersgrenze",
+      "text": "Kinder unter acht Jahren betreten die Anlage ausschließlich gemeinsam mit einem Erwachsenen, der während der gesamten Zeit anwesend bleibt."
+     },
+     {
+      "heading": "Schutzkleidung",
+      "text": "Für Jugendliche unter sechzehn Jahren besteht Helmpflicht, Knieschützer und Handschuhe empfehlen wir allen. Passende Helme verleiht das benachbarte Jugendzentrum kostenlos gegen Pfand."
+     },
+     {
+      "heading": "Rücksicht",
+      "text": "Warten Sie grundsätzlich, bis die Rampe vollständig frei ist. Wer gestürzt ist, verlässt die Fahrfläche möglichst schnell. Filmen dürfen Sie nur Personen, die damit einverstanden sind. Kopfhörer sind nicht gestattet, denn Warnrufe überhört man sonst leicht."
+     },
+     {
+      "heading": "Wetter",
+      "text": "Bei Regen, Schnee oder Frost wird der Boden gefährlich glatt, die Benutzung ist dann ohne Ausnahme untersagt, auch wenn nur einzelne Stellen nass sind."
+     },
+     {
+      "heading": "Essen und Getränke",
+      "text": "Getränke dürfen Sie mitbringen, jedoch niemals in Glasflaschen. Alkohol und Zigaretten sind auf dem gesamten Gelände verboten, und Abfälle gehören selbstverständlich in die Mülleimer."
+     },
+     {
+      "heading": "Musik",
+      "text": "Lautsprecher sind bis 19 Uhr erlaubt, solange sich weder andere Besucher noch die Anwohner beschweren."
+     },
+     {
+      "heading": "Schäden",
+      "text": "Beschädigte Rampen melden Sie bitte sofort telefonisch beim Sportamt, reparieren Sie niemals etwas selbst. Die Nummer finden Sie neben dem Eingang."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Anfänger …",
+     "options": {
+      "a": "haben manchmal Platz für sich.",
+      "b": "müssen vorher einen Kurs besuchen.",
+      "c": "dürfen nur vormittags kommen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "stem": "Ein siebenjähriges Kind …",
+     "options": {
+      "a": "darf überhaupt nicht hinein.",
+      "b": "braucht nur Knieschützer.",
+      "c": "muss begleitet werden."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "stem": "Kopfhörer sind verboten, weil …",
+     "options": {
+      "a": "man damit die Anwohner stört.",
+      "b": "man andere schlechter hört.",
+      "c": "sie bei einem Sturz kaputtgehen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "stem": "Wenn eine Rampe kaputt ist, soll man …",
+     "options": {
+      "a": "sie vorsichtig selbst reparieren.",
+      "b": "bei der Stadt anrufen.",
+      "c": "im Jugendzentrum Bescheid sagen."
+     },
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Heute ist die Rodelbahn kürzer geöffnet als sonst.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Die Schlitten soll man …",
+     "options": {
+      "a": "unten abgeben.",
+      "b": "im Gasthaus abstellen.",
+      "c": "am Lift stehen lassen."
+     },
+     "answer": "a"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Kornelia war mit Tonis Auto unterwegs.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Toni soll …",
+       "options": {
+        "a": "sofort zum Parkhaus kommen.",
+        "b": "eine Autonummer mitteilen.",
+        "c": "bei der Polizei anrufen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Das alte Kaufhaus gibt es inzwischen nicht mehr.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Wer die Vögel sehen möchte, soll …",
+       "options": {
+        "a": "mit einem Fernglas zur Baustelle gehen.",
+        "b": "bis zum Sommer warten.",
+        "c": "ins Internet schauen."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Der Fahrer kennt diese Strecke gut.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Wer zum Rathaus möchte, …",
+       "options": {
+        "a": "muss später umsteigen.",
+        "b": "soll sofort aussteigen.",
+        "c": "bekommt sein Geld zurück."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Die Kiste bleibt mehrere Jahrzehnte unter der Erde.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Man darf …",
+       "options": {
+        "a": "etwas Essbares abgeben.",
+        "b": "nur kleine Dinge abgeben.",
+        "c": "seine Erinnerung mit der Post schicken."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Ein Teil der Arbeit von Frau Habermann ist kaputtgegangen.",
+       "answer": "R"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Für eine neue Teekanne soll Frau Habermann …",
+       "options": {
+        "a": "einen Teil des Materials bezahlen.",
+        "b": "ihre drei Becher zurückgeben.",
+        "c": "online einen Termin wählen."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besuchen mit einer Gruppe eine Werkstatt, in der Glocken hergestellt werden. Zu Beginn begrüßt Sie der Besitzer, Herr Naumann.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "In diesem Beruf braucht man vor allem …",
+     "options": {
+      "a": "saubere Hände.",
+      "b": "gute Ohren.",
+      "c": "starke Arme."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "stem": "Bis eine Glocke fertig ist, …",
+     "options": {
+      "a": "muss man monatelang arbeiten.",
+      "b": "reichen wenige Minuten.",
+      "c": "helfen Kinder aus dem Reitverein mit."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "stem": "Während die Bronze fließt, soll man …",
+     "options": {
+      "a": "näher an den Ofen treten.",
+      "b": "kein Geräusch machen.",
+      "c": "die Halle verlassen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Eine Glocke hat Herr Naumann zerstört, weil …",
+     "options": {
+      "a": "die Gemeinde sie nicht bezahlt hat.",
+      "b": "sie beim Ausgraben beschädigt wurde.",
+      "c": "ihm der Klang nicht gefiel."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "stem": "Wer eine Glocke mit Namen möchte, …",
+     "options": {
+      "a": "muss etwas Geduld haben.",
+      "b": "bezahlt vierzig Euro mehr.",
+      "c": "kann sie sofort mitnehmen."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie sitzen in einem Biergarten und hören, wie sich zwei Kollegen, Amelie und Hanno, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Hanno ist zu spät zu der Feier gekommen.",
+     "answer": "R"
+    },
+    {
+     "no": "17",
+     "text": "An seinem Tisch hat Hanno Verwandte getroffen.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Hanno hat seinen Irrtum bemerkt, als er den Bräutigam sah.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Hanno hat das Fest heimlich verlassen.",
+     "answer": "F"
+    },
+    {
+     "no": "20",
+     "text": "Das fremde Brautpaar hat sich über Hanno geärgert.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Hannos Cousine hat am selben Ort gefeiert.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "Hanno trifft seine Tischnachbarin bald wieder.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Hausverwalterin Margit Schlegel und dem Mieter Oleg Trautmann über die Frage: „Soll man das Grillen auf dem Balkon verbieten?“",
+   "speakers": {
+    "a": "Moderatorin",
+    "b": "Margit Schlegel",
+    "c": "Oleg Trautmann"
+   },
+   "example": {
+    "no": "0",
+    "text": "In der warmen Jahreszeit gibt es zwischen Nachbarn häufig Ärger.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Manche Familien haben außer dem Balkon keinen Platz im Freien.",
+     "answer": "c"
+    },
+    {
+     "no": "24",
+     "text": "Ein Unfall beim Grillen hat viel Geld gekostet.",
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "text": "Mancherorts muss man vorher ankündigen, dass man grillen möchte.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Man kann nicht kontrollieren, wie oft jemand grillt.",
+     "answer": "b"
+    },
+    {
+     "no": "27",
+     "text": "Ein Verbot benachteiligt Menschen, die zur Miete wohnen.",
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "text": "Jemand hat nach einem Zwischenfall mit dem Grillen aufgehört.",
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "text": "Ein gemeinsamer Grill bringt Bewohner miteinander in Kontakt.",
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "text": "Ein Grillplatz im Hof darf die Wohnung nicht teurer machen.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Seit vier Wochen gehen Sie jeden Morgen zu Fuß zur Arbeit. Ein Freund/Eine Freundin von Ihnen wundert sich darüber."
+    ],
+    "points": [
+     "Beschreiben Sie: Was erleben Sie unterwegs?",
+     "Begründen Sie: Warum fahren Sie nicht mehr mit dem Bus?",
+     "Machen Sie einen Vorschlag für einen gemeinsamen Spaziergang."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an eine Freundin, ca. 95 Wörter",
+     "text": "Betreff: Jeden Tag sechstausend Schritte\n\nLiebe Lilli,\n\nstimmt, ich gehe seit vier Wochen zu Fuß ins Büro! Der Weg führt am Fluss entlang und dauert vierzig Minuten. Jeden Morgen begegne ich demselben alten Mann mit seinen zwei Hunden, und inzwischen grüßen wir uns wie Freunde.\n\nDer Bus war immer so voll, dass ich schon müde bei der Arbeit angekommen bin. Außerdem sitze ich den ganzen Tag am Computer, deshalb tut mir die Bewegung gut.\n\nMöchtest du nicht einmal mitkommen? Am Sonntag könnten wir um elf bei mir starten und danach am Hafen etwas essen.\n\nLiebe Grüße\nVivien"
+    },
+    "typicalErrors": "Nur der Weg wird beschrieben, der Grund fehlt · „weil“ mit falscher Wortstellung · Vorschlag ohne Treffpunkt und Uhrzeit."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Immer die Wahrheit sagen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Zuschauerforum · Unter Freunden",
+     "label": "Gästebuch",
+     "author": "Senta · 17.02. 21:26 Uhr",
+     "text": "Meine beste Freundin wollte wissen, wie mir ihr neues Kleid gefällt. Es steht ihr überhaupt nicht, aber ich habe „Wunderschön!“ gesagt. Am Samstag hat sie es auf einer Feier getragen, und einige Gäste haben heimlich gelacht. Jetzt habe ich ein schlechtes Gewissen. Muss man wirklich immer ehrlich sein, auch wenn es wehtut?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich verstehe, warum Senta nicht ehrlich war. Niemand möchte seine beste Freundin verletzen.\n\nTrotzdem finde ich, dass gute Freunde die Wahrheit sagen sollten. Vor meinem ersten Vorstellungsgespräch in Deutschland hat mir ein Freund erklärt, dass meine Bewerbung viele Fehler hat. Zuerst war ich beleidigt. Dann haben wir alles zusammen verbessert, und ich habe die Stelle bekommen.\n\nMeiner Meinung nach kommt es auf die richtigen Worte an. Senta hätte zum Beispiel sagen können, dass ihr das blaue Kleid besser gefällt. Das ist ehrlich und trotzdem freundlich. Nur bei Menschen, die ich kaum kenne, halte ich eine kleine Notlüge für erlaubt."
+    },
+    "typicalErrors": "Sentas Erlebnis nacherzählen · keine klare Antwort auf ihre Frage · Ratschläge an Senta statt der eigenen Meinung."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Ihre Vermieterin, Frau Köhler, hat Ihnen geschrieben, dass die Miete für diesen Monat noch nicht angekommen ist. Sie haben die Überweisung einfach vergessen."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Köhler. Entschuldigen Sie sich höflich, erklären Sie, wie es dazu gekommen ist, und schreiben Sie, wann sie das Geld bekommt. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Vermieterin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Köhler,\n\nvielen Dank für Ihre Nachricht. Leider habe ich vergessen, die Miete zu überweisen. Letzte Woche musste ich plötzlich zu meinen Eltern fahren und habe an nichts anderes gedacht. Das tut mir wirklich leid. Das Geld habe ich heute Morgen überwiesen, spätestens am Mittwoch ist es bei Ihnen. Es wird nicht wieder vorkommen.\n\nMit freundlichen Grüßen\nIlir Krasniqi"
+    },
+    "typicalErrors": "Kein Datum für die Zahlung · die Vermieterin oder die Bank wird beschuldigt · „Sorry“ und andere Wörter aus Chats."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Durchsage an einer Rodelbahn.",
+    "text": "Achtung, eine Durchsage für alle Gäste der Rodelbahn! Wegen des dichten Nebels schließen wir heute bereits um halb vier, also eine Stunde früher als gewöhnlich. Wer noch einmal fahren möchte, stellt sich bitte jetzt am Lift an. Ausgeliehene Schlitten geben Sie anschließend unten im Tal zurück, und dort bekommen Sie auch Ihren Ausweis wieder. Unser Gasthaus bleibt selbstverständlich geöffnet, und heiße Schokolade kostet bis sechzehn Uhr nur die Hälfte."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Hallo Toni, hier ist Kornelia. Erschrick bitte nicht, deinem Auto geht es bestimmt gut, ich finde es bloß nicht mehr! Seit vierzig Minuten laufe ich mit zwei schweren Einkaufstüten durch dieses riesige Parkhaus, und jede Etage sieht vollkommen gleich aus. Ein freundlicher Mitarbeiter möchte es auf den Bildern der Kameras suchen, dafür braucht er aber unbedingt dein Kennzeichen. Schickst du mir das bitte sofort? Herkommen musst du deswegen nicht, und ab morgen fahre ich versprochen wieder mit dem Bus."
+    },
+    {
+     "scene": "Sie hören eine Meldung im Radio.",
+     "text": "Und nun eine ungewöhnliche Meldung aus Biberach. Eigentlich sollte dort diese Woche das alte Kaufhaus am Bahnhof abgerissen werden, doch daraus wird vorläufig nichts. Auf dem höchsten Baukran brütet nämlich seit Montag ein Falkenpaar, das unter Naturschutz steht. Gearbeitet wird deshalb frühestens wieder im Juli, sobald die Jungen fliegen können. Wer die Vögel beobachten möchte, geht bitte nicht auf die Baustelle, sondern schaut sich auf unserer Internetseite die Bilder einer kleinen Kamera an."
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Bus.",
+     "text": "Liebe Fahrgäste, wahrscheinlich haben Sie es längst bemerkt, ich bin heute zum ersten Mal auf dieser Strecke unterwegs und leider falsch abgebogen. Am Rathaus halten wir deshalb ausnahmsweise nicht. Wer dort aussteigen wollte, bleibt bitte sitzen. In zehn Minuten erreichen wir nämlich den Hauptbahnhof, und dort wartet schon ein Kollege, der Sie kostenlos zurückbringt. Sollten Sie dadurch einen wichtigen Termin verpassen, bestätige ich Ihnen die Verspätung gern schriftlich. Für diesen Umweg entschuldige ich mich herzlich!"
+    },
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Was sollen unsere Enkelkinder über uns wissen? Am achten Mai vergräbt die Stadt Tuttlingen unter dem neuen Marktplatz eine Kiste, die erst in fünfzig Jahren wieder geöffnet wird. Beteiligen können sich sämtliche Bürgerinnen und Bürger. Bringen Sie bis Freitag einen Brief, ein Foto oder eine andere Erinnerung ins Rathaus, größer als eine Postkarte darf sie allerdings nicht sein, und Lebensmittel können wir leider nicht annehmen. Schreiben Sie bitte unbedingt Ihren vollständigen Namen dazu, damit Ihre Familie später alles zurückbekommt!"
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Guten Tag, Frau Habermann, hier spricht Silas Löffler vom Keramikcafé in der Altstadt. Leider habe ich eine schlechte Nachricht, denn Ihre wunderschön bemalte Teekanne ist gestern Nacht im heißen Ofen zerbrochen. Ihre drei Becher haben zum Glück überlebt und stehen zur Abholung bereit. Selbstverständlich dürfen Sie kostenlos eine neue Kanne gestalten, suchen Sie sich dafür bitte auf unserer Internetseite einen passenden Termin aus. Den Kuchen übernehmen wir diesmal auch, schließlich haben Sie beim ersten Mal vier Stunden gearbeitet!"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besuchen mit einer Gruppe eine Werkstatt, in der Glocken hergestellt werden. Zu Beginn begrüßt Sie der Besitzer, Herr Naumann.",
+   "text": "Guten Tag und herzlich willkommen in der Glockengießerei Naumann! Mein Name ist Cornelius Naumann, und meine Familie stellt seit 1763 Glocken her. Eigentlich sollte mein älterer Bruder die Werkstatt übernehmen, aber er ist lieber Zahnarzt geworden, weil es ihm hier zu schmutzig war. Ich selbst habe zuerst Musik studiert und bin mit achtundzwanzig zurückgekommen. Bereut habe ich das nie, denn ein feines Gehör ist in unserem Beruf wesentlich wichtiger als kräftige Arme.\n\nViele Besucher glauben, eine Glocke sei schnell gegossen. Das stimmt sogar, denn schon nach wenigen Minuten ist die Form gefüllt. Die Vorbereitung dauert dagegen mehrere Monate, weil wir jede Form noch genauso bauen wie unsere Vorfahren, nämlich aus Lehm, Tierhaaren und Pferdemist. Den Mist bekommen wir jede Woche kostenlos vom Reitverein nebenan, und zum Dank laden wir die Reitkinder jeden Sommer zum Eisessen ein. Riechen sollten Sie davon eigentlich nichts mehr, und falls doch, sagen Sie mir bitte vorsichtig Bescheid!\n\nGegossen wird bei uns traditionell freitags um fünfzehn Uhr, und genau das dürfen Sie heute miterleben. Die flüssige Bronze im Ofen ist dann ungefähr elfhundert Grad heiß, treten Sie deshalb bitte nicht über die gelbe Linie, auch nicht für ein besonders schönes Foto. Sobald die Bronze fließt, muss es in der Halle außerdem vollkommen still sein, denn wir erkennen am Geräusch, ob sich die Form richtig füllt. Husten Sie also lieber vorher!\n\nAnschließend muss die Glocke mehrere Tage lang in der Erde abkühlen. Ob sie gelungen ist, erfahren wir erst, wenn wir sie ausgraben und zum ersten Mal anschlagen. Vor zwei Jahren klang eine beinahe richtig, und die Gemeinde hätte sie wahrscheinlich sogar genommen. Ich habe trotzdem drei Nächte schlecht geschlafen und sie danach wieder eingeschmolzen, obwohl mich meine Mitarbeiter für verrückt erklärt haben. Eine Glocke hört man schließlich mehrere hundert Jahre lang, und so lange möchte ich mich nicht schämen.\n\nWeil viele Kirchen inzwischen kein Geld für neue Glocken haben, produzieren wir seit einiger Zeit auch kleinere Modelle für Gärten, Segelboote und Berghütten. Eines davon hängt übrigens in der Küche meiner Mutter, damit ruft sie meinen Vater zum Essen, der nach vierzig Jahren Arbeit in dieser Halle ziemlich schlecht hört. In unserem Laden am Ausgang bekommen Sie solche Glöckchen ab vierzig Euro. Möchten Sie einen Namen darauf haben, schicken wir sie Ihnen ungefähr zwei Wochen später nach Hause. Kommen Sie nun bitte alle mit in die Halle, der Ofen ist nämlich schon heiß!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie sitzen in einem Biergarten und hören, wie sich zwei Kollegen, Amelie und Hanno, unterhalten.",
+   "turns": [
+    {
+     "who": "Amelie",
+     "text": "Erzähl doch mal, Hanno, wie war denn am Samstag die Hochzeit deiner Cousine?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Welche meinst du, die erste oder die zweite? Mein Zug hatte vierzig Minuten Verspätung, deshalb bin ich völlig verschwitzt in das Schloss gerannt, und im großen Saal servierten die Kellner bereits die Vorspeise. Schnell habe ich mich auf den einzigen freien Stuhl gesetzt und war einfach nur erleichtert, dass niemand geschimpft hat."
+    },
+    {
+     "who": "Amelie",
+     "text": "Und das war überhaupt nicht der richtige Saal?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Das wusste ich in diesem Moment natürlich noch nicht! Verwandte habe ich zwar keine entdeckt, aber bei hundertzwanzig Gästen ist das nicht ungewöhnlich. An meinem Tisch saßen ausschließlich freundliche Leute, die mich sofort mit Brot und Wein versorgt haben. Nur als sich ein älterer Herr erkundigte, ob ich ebenfalls Mitglied im Ruderverein bin, habe ich mich kurz gewundert."
+    },
+    {
+     "who": "Amelie",
+     "text": "Wann hast du es denn endlich gemerkt?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Erst nach dem Hauptgericht, als der Bräutigam aufgestanden ist, um eine Rede zu halten. Den Mann meiner Cousine kenne ich nämlich schon seit der Schulzeit, er ist fast zwei Meter groß und hat auffällig rote Locken. Vor mir stand aber plötzlich ein kleiner Herr mit Glatze! Am liebsten wäre ich unter dem Tisch verschwunden."
+    },
+    {
+     "who": "Amelie",
+     "text": "Du Armer! Bist du dann heimlich hinausgeschlichen?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Das ging leider nicht, denn am Geschenketisch hatte ich bereits meinen Umschlag mit zweihundert Euro abgegeben, und den musste ich natürlich unbedingt zurückbekommen. Also habe ich meiner Tischnachbarin alles gebeichtet, und die hat mich einfach an der Hand genommen und direkt zum Brautpaar geführt."
+    },
+    {
+     "who": "Amelie",
+     "text": "Die beiden waren bestimmt furchtbar sauer!"
+    },
+    {
+     "who": "Hanno",
+     "text": "Im Gegenteil, der Bräutigam hat Tränen gelacht, und seine Frau hat mir zusätzlich zu dem Umschlag noch ein riesiges Stück Torte eingepackt. Meine Cousine feierte übrigens im selben Schloss, bloß hinten im Garten. Auf der Einladung stand das eigentlich ganz deutlich, aber die lag selbstverständlich zu Hause auf meinem Schreibtisch."
+    },
+    {
+     "who": "Amelie",
+     "text": "Hat sie dir denn verziehen, dass du ihr ganzes Essen verpasst hast?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Sofort, sie hatte sich nur Sorgen gemacht, weil ich die ganze Zeit nicht ans Telefon gegangen bin. Kurz darauf fing es an zu regnen, und unter den Sonnenschirmen war nicht genügend Platz für alle. Da kam ausgerechnet der kleine Herr mit der Glatze und hat unsere gesamte Gesellschaft zu sich in den Saal eingeladen. Am Ende haben zwei Brautpaare zusammen bis drei Uhr morgens getanzt!"
+    },
+    {
+     "who": "Amelie",
+     "text": "Das klingt ja wie im Film! Und was ist aus deiner Tischnachbarin geworden?"
+    },
+    {
+     "who": "Hanno",
+     "text": "Sie heißt Undine, arbeitet als Tierärztin und wohnt nur zwei Straßen von mir entfernt, stell dir das vor! Über die ganze Geschichte lacht sie immer noch. Am Freitag gehen wir zusammen essen. Die Adresse des Restaurants habe ich mir diesmal allerdings dreimal aufgeschrieben, und zur Sicherheit schickt sie mir vorher noch ein Foto vom Eingang."
+    },
+    {
+     "who": "Amelie",
+     "text": "Sehr vernünftig! Da kommt gerade unser Essen, und es ist sogar das richtige."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Hausverwalterin Margit Schlegel und dem Mieter Oleg Trautmann über die Frage: „Soll man das Grillen auf dem Balkon verbieten?“",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend, liebe Hörerinnen und Hörer, und herzlich willkommen bei „Standpunkte“. Sobald die Abende wärmer werden, riecht es in vielen Wohnvierteln nach Würstchen, und damit beginnt regelmäßig auch der Streit zwischen den Nachbarn. Ein allgemeines Gesetz gegen das Grillen auf dem Balkon gibt es in Deutschland nicht, einzelne Vermieter verbieten es jedoch in ihren Verträgen. Sollte das überall gelten? Darüber diskutiere ich mit Margit Schlegel, die in Bayreuth dreihundert Mietwohnungen verwaltet, und mit Oleg Trautmann, der im vierten Stock wohnt und leidenschaftlich gern grillt. Herr Trautmann, wie oft steht der Grill bei Ihnen auf dem Balkon?"
+    },
+    {
+     "who": "Trautmann",
+     "text": "Zwischen Mai und September beinahe jeden Samstag, und ohne diese Abende wäre der Sommer für mich nur halb so schön. Meine Kinder freuen sich schon am Montag darauf. Einen Garten können wir uns leider nicht leisten, unser Balkon ist also Wohnzimmer, Spielplatz und Urlaubsort gleichzeitig. Holzkohle kommt mir aber nicht ins Haus, ich benutze ausschließlich einen Elektrogrill, und der raucht kaum mehr als eine gewöhnliche Bratpfanne."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Schlegel, gegen einen solchen Elektrogrill kann doch eigentlich niemand etwas haben, oder?"
+    },
+    {
+     "who": "Schlegel",
+     "text": "Das dachte ich früher auch! Im vergangenen Sommer habe ich allerdings einundvierzig schriftliche Beschwerden bekommen, und meistens ging es um den Geruch und nicht um den Rauch. Eine ältere Dame konnte wochenlang ihr Schlafzimmerfenster nicht öffnen, weil unter ihr jeden Abend Fisch gegrillt wurde. Außerdem hat ein umgekippter Kohlegrill vor drei Jahren einen kompletten Balkon zerstört, die Reparatur kostete achtzehntausend Euro."
+    },
+    {
+     "who": "Trautmann",
+     "text": "Solche Unfälle sind schrecklich, aber deswegen verbieten wir ja auch keine Kerzen oder Weihnachtsbäume. Meinen Nachbarn bringe ich übrigens jedes Mal einen Teller hinauf, und der Herr über mir fragt inzwischen schon am Donnerstag, was es am Wochenende gibt. Wer vernünftig miteinander redet, findet fast immer eine Lösung."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Nicht überall geht es so freundlich zu, manchmal muss sogar ein Gericht entscheiden. Nach einem Urteil aus Bonn dürfen die Bewohner eines Mehrfamilienhauses zwischen April und September einmal im Monat grillen, wenn sie ihre Nachbarn zwei Tage vorher darüber informieren. Halten Sie eine solche Regelung für sinnvoll, Frau Schlegel?"
+    },
+    {
+     "who": "Schlegel",
+     "text": "In der Praxis funktioniert das leider überhaupt nicht. Soll ich etwa abends von Tür zu Tür gehen und in einen Kalender eintragen, wer in diesem Monat schon eine Bratwurst gegessen hat? In einem Gebäude mit dreißig Wohnungen riecht es dann trotzdem beinahe jeden Abend, selbst wenn sich alle daran halten. Ein klares Verbot versteht dagegen jeder, und es gilt für alle gleich."
+    },
+    {
+     "who": "Trautmann",
+     "text": "Gleich vielleicht, aber gerecht ist es nicht! Wer ein eigenes Haus besitzt, darf grillen, sooft er möchte, und ausgerechnet die Familien in den kleinen Wohnungen sollen darauf verzichten. Die öffentlichen Grillplätze im Stadtpark sind an schönen Tagen nämlich schon mittags alle besetzt. Zweimal bin ich von dort mit drei hungrigen Kindern und einer Kühltasche voller Fleisch wieder nach Hause gefahren."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das klingt nach einem unvergesslichen Nachmittag! Bei uns zu Hause hat sich das Problem übrigens auf ziemlich merkwürdige Weise gelöst. Mein Mann hat vor zwei Jahren ein Stück Schafskäse so lange auf dem Grill vergessen, bis die Feuerwehr vor der Tür stand. Seitdem bleibt das Gerät im Keller, und im Sommer gibt es bei uns Salat. Frau Schlegel, wäre denn gar kein Kompromiss möglich?"
+    },
+    {
+     "who": "Schlegel",
+     "text": "Doch, und mit einem haben wir bereits gute Erfahrungen gesammelt. Im Innenhof von zwei unserer Häuser steht seit dem Frühjahr ein großer gemeinsamer Grill, mit Tischen, Bänken und einem Wasseranschluss. Auf den Balkonen ist es dort seitdem verboten, und trotzdem hat sich noch niemand beschwert. Manche Bewohner haben sich auf diese Weise überhaupt erst kennengelernt, obwohl sie seit Jahren im selben Treppenhaus wohnen."
+    },
+    {
+     "who": "Trautmann",
+     "text": "So etwas würde mir tatsächlich gefallen, sogar noch besser als mein Balkon, auf dem höchstens vier Personen Platz haben. In unserem Hof stehen allerdings nur Mülltonnen und ein kaputter Fahrradständer. Und wer soll das alles bezahlen? Wenn hinterher die Miete steigt, esse ich meine Würstchen lieber kalt!"
+    },
+    {
+     "who": "Schlegel",
+     "text": "Ein solcher Platz kostet ungefähr dreitausend Euro, und die übernehmen selbstverständlich wir, weil wir dadurch wesentlich weniger Ärger haben. Wo wohnen Sie denn eigentlich, Herr Trautmann? Vielleicht gehört Ihr Haus ja zu unseren."
+    },
+    {
+     "who": "Trautmann",
+     "text": "In der Lindenstraße, Hausnummer zwölf, direkt über der Bäckerei."
+    },
+    {
+     "who": "Schlegel",
+     "text": "Dann haben Sie mir im Juni einen achtseitigen Brief geschrieben, und zwar mit Fettflecken! Kommen Sie nächste Woche in mein Büro, dann schauen wir uns den Plan für Ihren Hof gemeinsam an."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Da hat unsere Sendung ja gleich zwei Menschen zusammengebracht! Herzlichen Dank, Frau Schlegel und Herr Trautmann, für das lebhafte Gespräch. Und wie ist das bei Ihnen, liebe Hörerinnen und Hörer, grillen Sie auf dem Balkon, im Park oder überhaupt nicht? Schreiben Sie uns gern! Ich wünsche Ihnen einen angenehmen Abend, und vergessen Sie bitte Ihren Schafskäse nicht!"
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Beim ersten Punkt sind Einzelheiten vom Weg gefragt (Menschen, Tiere, Geräusche), keine Beschreibung der Arbeit. Schreiben 2: Senta stellt am Ende eine Frage; ein guter Beitrag beantwortet sie klar und zeigt eine Grenze auf (Freunde, Fremde, wichtige und unwichtige Dinge). Schreiben 3 verlangt neben Entschuldigung und Erklärung eine verbindliche Angabe mit Datum; ausführliche Ausreden schaden dem Eindruck. Sprechen 1: Punkt 2 lässt sich nur sinnvoll besprechen, wenn das Thema feststeht; wer rechnet oder nachfragt („Bei achtzehn Personen sind das …“), zeigt echte Interaktion. Sprechen 2: Bei beiden Themen hilft auf Folie 3 ein Vergleich mit früher oder mit den eigenen Großeltern, falls es im Heimatland kaum Unterschiede gibt.",
+  "lesen": {
+   "1": {
+    "type": "P",
+    "note": "„als meine Tochter Emilia beim Frühstück aus einem Buch über Weltrekorde vorlas“ und verkündete: „Das schaffen wir auch“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„gearbeitet wird ausschließlich mit den Händen“."
+   },
+   "3": {
+    "type": "Z",
+    "note": "„Noch am Donnerstag wurde auf unserem Sportplatz ganz normal Fußball gespielt“; Schnee fiel erst „in der Nacht zum Samstag“."
+   },
+   "4": {
+    "type": "A",
+    "note": "„Gerechnet hatten wir mit achthundert Helfern, gekommen sind fast doppelt so viele“."
+   },
+   "5": {
+    "type": "Z",
+    "note": "Die Jury zählte „2011 Stück“, der japanische Rekord liegt bei „2036“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Im nächsten Winter, das ist längst beschlossen, basteln wir sie deshalb aus Holz“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Schlafanzug“ und „Hirnforscher“ (b) sowie „Kraftwerk“ (c) sind Wortfallen; a: „liegt das Publikum im Bett“."
+   },
+   "8": {
+    "type": "P",
+    "note": "Klavier, Geigen und Stimme „wiederholen stundenlang dieselben ruhigen Melodien“; der „Hirnforscher“ hat Richter nur beraten (b, W)."
+   },
+   "9": {
+    "type": "K",
+    "note": "Vorher hatte sie es sich „ziemlich unangenehm vorgestellt“, am Morgen war die Runde „fast wie eine große Familie“; gehört hat sie „höchstens die Hälfte“ (a, N), den Rest hat sie also geschlafen (c, N)."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „zu spät“ (a) und „Kaputt“ (c) sind Wortfallen; b: Ihr roter Zeiger „hält oben an“."
+   },
+   "11": {
+    "type": "P",
+    "note": "Hilfikers Modell, „das auch aus grosser Entfernung lesbar ist“."
+   },
+   "12": {
+    "type": "P",
+    "note": "Die Motoren liefen „nicht überall gleichmässig“ und sollten „jede Minute auf ein gemeinsames Signal warten“."
+   },
+   "13": {
+    "type": "P",
+    "note": "„Wir verpacken sämtliche Gegenstände, vom Ohrring bis zum Schaukelpferd“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„liefern wir am ersten Freitag jedes Monats frische Schnittblumen“."
+   },
+   "15": {
+    "type": "P",
+    "note": "„Patenschaft für einen Pinguin“: Er „darf seinen Schützling sonntags kostenlos besuchen“."
+   },
+   "16": {
+    "type": "N",
+    "note": "Im historischen Wagen (g) fährt „Unser Chauffeur“; „Selbst ans Steuer dürfen Sie allerdings nicht“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„stricken Socken, Mützen und winzige Pullover“."
+   },
+   "18": {
+    "type": "P",
+    "note": "Der Zeichner verwandelt auch „Vorgesetzte“ „in eine humorvolle Karikatur“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„stellen höchstens acht Personen unter fachkundiger Anleitung ihr eigenes Bier her“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„wenigstens einmal pro Woche möchte auch ich die Vögel zwitschern hören“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Wer eine ganze Straße sperrt, gefährdet deshalb die Arbeitsplätze meiner sechs Angestellten“."
+   },
+   "22": {
+    "type": "K",
+    "note": "Er fährt gern selbst, aber: „Seit ich jedoch in einem Krankenhaus arbeite … denke ich anders darüber“."
+   },
+   "23": {
+    "type": "P",
+    "note": "„An sechs Tagen dürfen die einen ihr Vergnügen haben, am siebten dann eben die anderen“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Alternativvorschlag: „Die Polizei sollte deshalb wesentlich häufiger kontrollieren“; „Nicht der Sonntag ist das Problem“."
+   },
+   "25": {
+    "type": "K",
+    "note": "„Natürlich nervt der Krach“, aber: „Vorschriften, die ein Problem bloß an einen anderen Ort verschieben, halte ich für sinnlos“."
+   },
+   "26": {
+    "type": "P",
+    "note": "„Verglichen damit ist ein einziger ruhiger Tag pro Woche wirklich nicht zu viel verlangt“."
+   },
+   "27": {
+    "type": "P",
+    "note": "„gehört der hintere Bereich zwischen 15 und 17 Uhr allein den Anfängern“ – zweimal pro Woche."
+   },
+   "28": {
+    "type": "B",
+    "note": "„ausschließlich gemeinsam mit einem Erwachsenen“; Pflicht ist der Helm, „Knieschützer“ sind eine Empfehlung (b, N)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„denn Warnrufe überhört man sonst leicht“; „Anwohner“ (a) und „gestürzt“ (c) sind Wortfallen."
+   },
+   "30": {
+    "type": "P",
+    "note": "„melden Sie bitte sofort telefonisch beim Sportamt, reparieren Sie niemals etwas selbst“ (a, N)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "„deinem Auto geht es bestimmt gut, ich finde es bloß nicht mehr!“; „ab morgen fahre ich versprochen wieder mit dem Bus“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„dafür braucht er aber unbedingt dein Kennzeichen“ = Autonummer; „Herkommen musst du deswegen nicht“ (a, N)."
+   },
+   "3": {
+    "type": "A",
+    "note": "„Eigentlich sollte dort diese Woche das alte Kaufhaus am Bahnhof abgerissen werden, doch daraus wird vorläufig nichts“."
+   },
+   "4": {
+    "type": "P",
+    "note": "„schaut sich auf unserer Internetseite die Bilder einer kleinen Kamera an“; auf die Baustelle geht man „bitte nicht“ (a, N), und „Juli“ (b) gilt nur für die Arbeiten (Z)."
+   },
+   "5": {
+    "type": "N",
+    "note": "Er ist „heute zum ersten Mal auf dieser Strecke unterwegs“."
+   },
+   "6": {
+    "type": "P",
+    "note": "Am Hauptbahnhof „wartet schon ein Kollege, der Sie kostenlos zurückbringt“; „Wer dort aussteigen wollte, bleibt bitte sitzen“ (b, N), „zurück“ (c) ist eine Wortfalle."
+   },
+   "7": {
+    "type": "P",
+    "note": "Sie wird „erst in fünfzig Jahren wieder geöffnet“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„größer als eine Postkarte darf sie allerdings nicht sein“; „Lebensmittel können wir leider nicht annehmen“ (a, N)."
+   },
+   "9": {
+    "type": "P",
+    "note": "Die Teekanne „ist gestern Nacht im heißen Ofen zerbrochen“, die Becher „haben zum Glück überlebt“."
+   },
+   "10": {
+    "type": "P",
+    "note": "„suchen Sie sich dafür bitte auf unserer Internetseite einen passenden Termin aus“; alles ist „kostenlos“ (a, N), die „Becher“ (b) sind eine Wortfalle."
+   },
+   "11": {
+    "type": "P",
+    "note": "„ein feines Gehör ist in unserem Beruf wesentlich wichtiger als kräftige Arme“ (c, W)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„Die Vorbereitung dauert dagegen mehrere Monate“; nur das Gießen geht schnell („nach wenigen Minuten“: b, Z)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„muss es in der Halle außerdem vollkommen still sein“; die gelbe Linie vor dem Ofen ist die Grenze (a, N)."
+   },
+   "14": {
+    "type": "P",
+    "note": "„klang eine beinahe richtig“ – „so lange möchte ich mich nicht schämen“; die Gemeinde „hätte sie wahrscheinlich sogar genommen“ (a, N)."
+   },
+   "15": {
+    "type": "P",
+    "note": "„schicken wir sie Ihnen ungefähr zwei Wochen später nach Hause“; „vierzig Euro“ (b) kostet jede kleine Glocke."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Mein Zug hatte vierzig Minuten Verspätung“, im Saal „servierten die Kellner bereits die Vorspeise“."
+   },
+   "17": {
+    "type": "N",
+    "note": "„Verwandte habe ich zwar keine entdeckt“."
+   },
+   "18": {
+    "type": "P",
+    "note": "„Vor mir stand aber plötzlich ein kleiner Herr mit Glatze!“ – der Mann der Cousine ist „fast zwei Meter groß“."
+   },
+   "19": {
+    "type": "S",
+    "note": "Das vermutet nur Amelie; „Das ging leider nicht“, denn er brauchte seinen Umschlag."
+   },
+   "20": {
+    "type": "S",
+    "note": "Auch das glaubt nur Amelie; „Im Gegenteil, der Bräutigam hat Tränen gelacht“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„im selben Schloss, bloß hinten im Garten“."
+   },
+   "22": {
+    "type": "P",
+    "note": "„Am Freitag gehen wir zusammen essen“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Trautmann: „Einen Garten können wir uns leider nicht leisten“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Schlegel: „einen kompletten Balkon zerstört, die Reparatur kostete achtzehntausend Euro“; Trautmann nennt „Unfälle“ nur allgemein."
+   },
+   "25": {
+    "type": "S",
+    "note": "Die Moderatorin berichtet von Bonn: „wenn sie ihre Nachbarn zwei Tage vorher darüber informieren“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Schlegel: „Soll ich etwa abends von Tür zu Tür gehen und in einen Kalender eintragen“ (rhetorische Frage)."
+   },
+   "27": {
+    "type": "P",
+    "note": "Trautmann: „Wer ein eigenes Haus besitzt, darf grillen, sooft er möchte“; Schlegel findet, ein Verbot „gilt für alle gleich“."
+   },
+   "28": {
+    "type": "S",
+    "note": "Die Moderatorin über ihren Mann: „Seitdem bleibt das Gerät im Keller“."
+   },
+   "29": {
+    "type": "P",
+    "note": "Schlegel: „Manche Bewohner haben sich auf diese Weise überhaupt erst kennengelernt“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Trautmann: „Wenn hinterher die Miete steigt, esse ich meine Würstchen lieber kalt!“"
+   }
+  }
+ }
+}

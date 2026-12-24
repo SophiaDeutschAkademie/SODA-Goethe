@@ -1,0 +1,1269 @@
+{
+ "id": 14,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Blog · Jugendtreff Kesselhaus",
+    "date": "Freitag, 3. Juli",
+    "title": "Vom Kugelschreiber zum Klavier",
+    "paragraphs": [
+     "Jahrelang wünschten wir uns für unseren Jugendtreff ein Klavier, doch selbst ein gebrauchtes Instrument hätte mehr gekostet, als wir innerhalb von zwölf Monaten insgesamt ausgeben dürfen. Im Februar erzählte uns dann der vierzehnjährige Janek von einem Kanadier, der durch geschicktes Tauschen aus einer roten Büroklammer ein komplettes Haus gemacht hatte. Zuerst haben alle darüber gelacht, aber schon eine Woche später standen wir mit einem ganz einfachen Kugelschreiber in der Fußgängerzone.",
+     "Unsere Regeln waren streng: Wir legen keinen einzigen Cent dazu, und getauscht wird nur, wenn beide Seiten zufrieden sind. Den Anfang machte eine Buchhändlerin, die gerade verzweifelt nach etwas zum Schreiben suchte und uns dafür einen Regenschirm anbot, den ein Kunde vor Monaten bei ihr vergessen hatte. Zehn Minuten später begann es heftig zu regnen, und ein völlig durchnässter Tourist gab uns für den Schirm seinen beinahe neuen Rucksack.",
+     "So ging es wochenlang weiter. Aus dem Rucksack wurde eine Kaffeemaschine und aus der Kaffeemaschine ein altes Rennrad, das allerdings erst wieder fuhr, nachdem die Jugendlichen zwei Nachmittage daran gearbeitet hatten. Ein Reisebüro gab uns für das glänzende Rad schließlich einen Gutschein über zwei Übernachtungen in einem Wellnesshotel, und damit schien unser Glück zu Ende zu sein. Nirgendwo fand sich jemand, der sein Klavier gegen Sauna und Massagen eintauschen wollte.",
+     "Im Juni meldete sich dann Frau Mergenthal, eine pensionierte Musiklehrerin, die in der Lokalzeitung von unserer Aktion gelesen hatte. Sie zog gerade in eine kleinere Wohnung, in der für ihr Instrument kein Platz mehr war. Den Gutschein nahm sie zwar dankend an, schenkte ihn aber noch am selben Tag ihrer Enkelin, weil sie selbst Hotels nicht leiden kann. Viel wichtiger war ihr eine andere Bedingung: Sie wollte auf ihrem Klavier weiterhin regelmäßig spielen dürfen.",
+     "Seitdem sitzt sie jeden Donnerstag bei uns am Klavier, und inzwischen unterrichtet sie sieben Jugendliche, ohne dafür Geld zu verlangen. Am fleißigsten übt übrigens Janek, der anfangs noch behauptet hatte, Klaviermusik sei ausschließlich etwas für alte Leute. Nur der Kugelschreiber fehlt mir manchmal, denn ehrlich gesagt war das mein Lieblingsstift."
+    ],
+    "closing": "Viele Grüße aus dem Kesselhaus, Runa"
+   },
+   "example": {
+    "no": "0",
+    "text": "Die Tauschaktion hat mit einem Kugelschreiber begonnen.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Auf die Idee mit dem Tauschen ist Runa selbst gekommen.",
+     "answer": "F"
+    },
+    {
+     "no": "2",
+     "text": "Beim Tauschen durfte die Gruppe nichts bezahlen.",
+     "answer": "R"
+    },
+    {
+     "no": "3",
+     "text": "Der Regenschirm hatte eigentlich einer anderen Person gehört.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "Das Rennrad war von Anfang an in gutem Zustand.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Frau Mergenthal hatte selbst kein Interesse an dem Aufenthalt im Hotel.",
+     "answer": "R"
+    },
+    {
+     "no": "6",
+     "text": "Im Jugendtreff kann man jetzt kostenlos Klavier spielen lernen.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Das ist mein Stuhl!",
+     "lead": "Warum wir im Kurs, im Bus und in der Kantine so selten den Platz wechseln.",
+     "paragraphs": [
+      "In den meisten Abendkursen herrscht freie Platzwahl, trotzdem sitzt jeder spätestens ab dem dritten Treffen immer auf demselben Stuhl. Ist dieser ausnahmsweise besetzt, reagieren viele überraschend verärgert. Der Würzburger Psychologe Achim Dörr wollte wissen, woran das liegt, und hat dafür ein halbes Jahr lang Kursräume, Kantinen und Linienbusse beobachtet.",
+      "Dabei stellte er fest, dass vier von fünf Personen regelmäßig zu ihrem gewohnten Platz zurückkehren, selbst wenn bequemere Möglichkeiten vorhanden sind. Mit Faulheit hat dieses Verhalten nach Dörrs Überzeugung nichts zu tun. „Wer seinen Platz kennt, muss nicht jedes Mal neu überlegen, neben wem er sitzt und ob es dort zieht. So bleibt mehr Zeit für das Wesentliche“, erklärt er. Besonders stark hängen übrigens nicht ältere Menschen an ihrem Stammplatz, sondern Personen, die sich in einer neuen Umgebung noch unsicher fühlen.",
+      "Trotzdem empfiehlt der Psychologe gelegentliche Veränderungen. In einem weiteren Versuch mussten die Teilnehmer eines Spanischkurses jede Woche die Plätze tauschen. Anfangs beschwerten sich fast alle, doch am Kursende kannten sie deutlich mehr Namen und verabredeten sich auch privat häufiger als die Teilnehmer des Parallelkurses."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitschrift",
+     "example": {
+      "no": "0",
+      "stem": "In den meisten Abendkursen …",
+      "options": {
+       "a": "bestimmt die Kursleitung die Plätze.",
+       "b": "kann man sich den Platz aussuchen.",
+       "c": "gibt es zu wenige Stühle."
+      },
+      "answer": "b"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es darum, …",
+       "options": {
+        "a": "warum feste Plätze so beliebt sind.",
+        "b": "wie man sich in Kursen besser konzentriert.",
+        "c": "welche Plätze im Bus am sichersten sind."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "8",
+       "stem": "Nach Ansicht von Achim Dörr …",
+       "options": {
+        "a": "sind viele Menschen einfach zu bequem.",
+        "b": "hängen vor allem Ältere an ihrem Stammplatz.",
+        "c": "erleichtert ein fester Platz den Alltag."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "9",
+       "stem": "Die Teilnehmer des Spanischkurses …",
+       "options": {
+        "a": "waren bis zum Schluss unzufrieden.",
+        "b": "hatten am Ende mehr Kontakt untereinander.",
+        "c": "lernten mehr als die Teilnehmer des Parallelkurses."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Grün ohne Knopfdruck",
+     "lead": "In Wien erkennen Ampeln selbst, wer die Straße überqueren möchte.",
+     "paragraphs": [
+      "Wer in Wien an einer Ampel mit Druckknopf steht, braucht häufig Geduld. Manche Fußgänger überqueren die Straße deshalb irgendwann bei Rot, andere drücken nur zum Spaß und spazieren anschließend weiter, sodass die Autos völlig umsonst anhalten müssen. Eine neue Technik, die an der Technischen Universität Graz entwickelt wurde, soll beide Probleme lösen.",
+      "Seit Jänner* steht eine solche Ampel auch vor der Volksschule von Direktorin Luzia Hajek. Eine Kamera beobachtet den Gehsteig und erkennt an den Bewegungen, ob jemand tatsächlich auf die andere Straßenseite möchte oder bloß vorbeigeht, und auf einen Knopf braucht niemand mehr zu drücken. Entdeckt das System einen Kinderwagen oder einen Rollstuhl, bleibt die Ampel automatisch länger grün. „Unsere jüngsten Schülerinnen und Schüler sind fest davon überzeugt, dass in dem Kasten ein Zauberer sitzt“, erzählt Hajek lachend.",
+      "Einige Eltern befürchteten anfangs, dass ihre Kinder auf dem Schulweg heimlich gefilmt werden, doch die Stadtverwaltung versichert, dass keinerlei Bilder gespeichert werden. Rund dreißig Ampeln sind mittlerweile umgerüstet, und in den kommenden Jahren sollen die übrigen Druckknopfampeln der Stadt folgen. Davon profitieren nach Angaben der Verkehrsplaner auch die Autofahrer, weil sie wesentlich seltener ohne Grund warten müssen."
+     ],
+     "footnote": "*Jänner = österreichischer Standard für „Januar“",
+     "source": "aus einer österreichischen Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "die gefährlichste Kreuzung von Wien.",
+        "b": "neue Verkehrsregeln für Schulkinder.",
+        "c": "eine Ampel, die mitdenkt."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "11",
+       "stem": "Die neue Ampel …",
+       "options": {
+        "a": "wird nur grün, wenn man den Knopf drückt.",
+        "b": "gibt manchen Personen mehr Zeit.",
+        "c": "erkennt die Gesichter der Fußgänger."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "12",
+       "stem": "Manche Eltern hatten zuerst Angst, dass …",
+       "options": {
+        "a": "die Autofahrer zu lange warten müssen.",
+        "b": "es Aufnahmen von ihren Kindern gibt.",
+        "c": "die Kinder trotzdem bei Rot über die Straße gehen."
+       },
+       "answer": "b"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten suchen Angebote rund um Kleidung und Aussehen.",
+   "example": {
+    "no": "0",
+    "text": "Adele möchte wissen, welche Farben am besten zu ihr passen.",
+    "answer": "f"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Ruben braucht einen neuen Haarschnitt, will dafür aber möglichst wenig ausgeben.",
+     "answer": "c"
+    },
+    {
+     "no": "14",
+     "text": "Die Stiefel von Frau Schellenberg sind noch gut, sehen aber schmutzig und alt aus.",
+     "answer": "g"
+    },
+    {
+     "no": "15",
+     "text": "Ludmila arbeitet werktags bis 22 Uhr und möchte lernen, sich besser zu schminken.",
+     "answer": "0"
+    },
+    {
+     "no": "16",
+     "text": "Herr Horváth hat sehr große Füße und findet nirgends passende Schuhe.",
+     "answer": "a"
+    },
+    {
+     "no": "17",
+     "text": "Frau Wehner sucht für ein Pferderennen einen Hut, den sonst niemand trägt.",
+     "answer": "j"
+    },
+    {
+     "no": "18",
+     "text": "Janne hat sich von ihren langen Haaren getrennt und möchte damit jemandem helfen.",
+     "answer": "b"
+    },
+    {
+     "no": "19",
+     "text": "Familie Demirci möchte beim Familienfest gleiche T-Shirts mit einem Foto der Großeltern tragen.",
+     "answer": "e"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "inverse",
+     "header": "",
+     "tag": "",
+     "title": "AUF GROSSEM FUSS",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Elegante Halbschuhe, bequeme Sandalen, robuste Wanderstiefel: Wir führen Größen, die andere Geschäfte gar nicht erst bestellen (Damen ab 43, Herren ab 47). Kostenlose Parkplätze finden Sie direkt hinter dem Gebäude."
+     ],
+     "footer": "Mo–Sa 10–19 Uhr"
+    },
+    {
+     "letter": "b",
+     "design": "rules",
+     "header": "",
+     "tag": "",
+     "title": "HAARIGE HILFE",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Endlich eine neue Frisur? Dann verschenken Sie doch Ihren abgeschnittenen Zopf! Ab einer Länge von dreißig Zentimetern entstehen daraus in unserer Werkstatt Perücken für kranke Kinder. Verschicken können Sie ihn einfach in einem gewöhnlichen Briefumschlag."
+     ],
+     "footer": "Adressaufkleber kostenlos"
+    },
+    {
+     "letter": "c",
+     "design": "classified",
+     "header": "",
+     "tag": "",
+     "title": "Friseurschule sucht Modelle",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unsere Auszubildenden bereiten sich auf ihre Abschlussprüfung vor und suchen geduldige Übungspartner. Unter Aufsicht einer erfahrenen Friseurmeisterin waschen, schneiden und föhnen sie Ihre Haare; bezahlen müssen Sie lediglich das Shampoo."
+     ],
+     "footer": "montags ab 14 Uhr · 4 €"
+    },
+    {
+     "letter": "d",
+     "design": "serif",
+     "header": "",
+     "tag": "",
+     "title": "Schminkschule Morgenrot",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Natürlich schön in wenigen Minuten: In kleinen Gruppen zeigt Ihnen eine erfahrene Maskenbildnerin, welche Pinsel und Cremes Sie dafür tatsächlich benötigen. Unsere Kurse finden ausschließlich dienstags und donnerstags statt."
+     ],
+     "footer": "sechs Abende · 120 €"
+    },
+    {
+     "letter": "e",
+     "design": "stripes",
+     "header": "",
+     "tag": "",
+     "title": "DRUCKFRISCH",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Vereinslogo, Urlaubsfoto oder lustiger Spruch: Wir bedrucken Mützen, Taschen und Kleidung mit Ihrem persönlichen Motiv. Ab fünfzehn Stück erhalten Sie zwanzig Prozent Preisnachlass, geliefert wird innerhalb einer Woche."
+     ],
+     "footer": "T-Shirt ab 14 €"
+    },
+    {
+     "letter": "f",
+     "design": "rounded",
+     "header": "",
+     "tag": "",
+     "title": "Farbe bekennen",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Dunkelblau oder Beige, Gold oder Silber? Unsere ausgebildete Farbberaterin zeigt Ihnen, welche Töne Ihrem Gesicht schmeicheln, und begleitet Sie auf Wunsch anschließend beim Einkaufen. Bitte erscheinen Sie ungeschminkt!"
+     ],
+     "footer": "90 Minuten · 75 €"
+    },
+    {
+     "letter": "g",
+     "design": "speech",
+     "header": "",
+     "tag": "",
+     "title": "GLANZSTÜCK",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Während Sie gemütlich Ihre Zeitung lesen, verwandeln wir müde Schuhe wieder in echte Schmuckstücke! Bürste, Spezialwachs und jahrzehntelange Erfahrung genügen uns dafür. Sie finden uns täglich in der Bahnhofshalle."
+     ],
+     "footer": "zehn Minuten · 8 €"
+    },
+    {
+     "letter": "h",
+     "design": "barhead",
+     "header": "",
+     "tag": "",
+     "title": "Bart & Co",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Rasieren wie früher: Unser Barbier verwöhnt Sie mit warmen Tüchern, duftendem Schaum und einer entspannenden Kopfmassage. Auf Wunsch schneiden wir Ihnen anschließend auch die Haare, selbstverständlich ohne Voranmeldung."
+     ],
+     "footer": "Rasur 29 € · Haarschnitt 45 €"
+    },
+    {
+     "letter": "i",
+     "design": "notebook",
+     "header": "",
+     "tag": "",
+     "title": "Malcafé Seidenglanz",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Bei Kräutertee und selbst gebackenem Kuchen bemalen wir gemeinsam Tücher, Schals und Krawatten aus Seide. Erfahrene Teilnehmerinnen unterstützen Anfänger, Pinsel und Farben verkaufen wir direkt vor Ort."
+     ],
+     "footer": "samstags 15–18 Uhr · Eintritt frei"
+    },
+    {
+     "letter": "j",
+     "design": "sign",
+     "header": "",
+     "tag": "",
+     "title": "KOPFSACHE",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Bei uns finden Sie garantiert keine Massenware! Unsere Meisterin fertigt in reiner Handarbeit elegante Kopfbedeckungen nach Ihren persönlichen Wünschen, passend zu Kleid, Gesicht und Anlass."
+     ],
+     "footer": "Einzelstücke ab 110 €"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für Weihnachtsgebäck im September, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über Supermärkte, die schon im September Lebkuchen und andere Weihnachtssüßigkeiten verkaufen.",
+   "header": "LESERPOST",
+   "site": "Leserforum · Rund ums Einkaufen",
+   "example": {
+    "no": "0",
+    "name": "Ottilie",
+    "byline": "Ottilie, 74, Wismar",
+    "text": "In meiner Kindheit gab es Lebkuchen ausschließlich im Dezember, und schon Wochen vorher konnten wir vor Aufregung kaum schlafen. Heute liegen sie neben der Sonnencreme, und meine Enkel gehen völlig gleichgültig daran vorbei. Die Vorfreude war für uns immer das Schönste am ganzen Fest, und ausgerechnet die nimmt man den Kindern jetzt weg.",
+    "answer": "N"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Nadim",
+     "byline": "Nadim, 29, Erlangen",
+     "text": "Seit vier Jahren räume ich im Supermarkt die Regale ein, und jedes Mal ist die erste Lieferung innerhalb weniger Tage ausverkauft. Manche Kunden fragen mich bereits im August, wann endlich die Dominosteine kommen. Offenbar schmecken sie den Leuten auch bei fünfundzwanzig Grad, warum sollten wir sie ihnen dann nicht verkaufen?",
+     "answer": "J"
+    },
+    {
+     "no": "21",
+     "name": "Natalja",
+     "byline": "Natalja, 35, Graz",
+     "text": "Sobald meine beiden Kleinen im Supermarkt die ersten Schokoladensterne entdecken, beginnt das tägliche Betteln, und zwar ungefähr hundert Tage lang. Im Dezember haben sie dann längst genug davon, und der Teller mit den selbst gebackenen Plätzchen bleibt unberührt stehen. Auf diesen frühen Verkaufsstart könnte unsere Familie problemlos verzichten.",
+     "answer": "N"
+    },
+    {
+     "no": "22",
+     "name": "Arndt",
+     "byline": "Arndt, 47, Augsburg",
+     "text": "Als Bäckermeister müsste ich mich eigentlich über jeden verkauften Lebkuchen freuen. In meiner Backstube duftet es trotzdem erst ab der letzten Novemberwoche nach Zimt und Honig, und daran wird sich auch nichts ändern. Zu jeder Jahreszeit gehört ein besonderer Geschmack, und im September ist das für mich immer noch der Zwetschgenkuchen.",
+     "answer": "N"
+    },
+    {
+     "no": "23",
+     "name": "Hella",
+     "byline": "Hella, 52, Flensburg",
+     "text": "Früher bin ich jeden Herbst kopfschüttelnd an diesen Regalen vorbeigegangen. Vor zwei Jahren ist mein Sohn dann nach Neuseeland ausgewandert, und ein Paket dorthin ist mit dem Schiff fast drei Monate unterwegs. Inzwischen stehe ich Anfang September als Erste im Laden, damit er an Heiligabend rechtzeitig seinen geliebten Christstollen auspacken kann.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Gerold",
+     "byline": "Gerold, 66, Zwickau",
+     "text": "Niemand will den Geschäften verbieten, Süßigkeiten zu verkaufen. Könnten sie sich aber nicht wenigstens auf einen gemeinsamen Termin einigen, beispielsweise auf den ersten November? Dann hätte kein Händler einen Nachteil gegenüber der Konkurrenz, und wir könnten den Herbst mit Kürbissen und Weintrauben genießen, ohne dass uns überall Weihnachtsmänner anlächeln.",
+     "answer": "N"
+    },
+    {
+     "no": "25",
+     "name": "Friedemann",
+     "byline": "Friedemann, 58, Bern",
+     "text": "Im Januar essen wir Erdbeeren, bei Minusgraden kaufen wir Speiseeis, und niemand regt sich darüber auf. Nur bei Lebkuchen soll plötzlich ein strenger Kalender gelten? Wenn ich im September Appetit auf Zimtsterne habe, dann nehme ich welche mit und mache mir damit einen gemütlichen Abend. Wer lieber bis zum Advent wartet, darf das selbstverständlich gern tun.",
+     "answer": "J"
+    },
+    {
+     "no": "26",
+     "name": "Leandra",
+     "byline": "Leandra, 23, Göttingen",
+     "text": "Natürlich sieht es merkwürdig aus, wenn Spekulatius neben Badeschuhen und Grillkohle liegt. Aber wem schadet das eigentlich? In meiner Wohngemeinschaft schreiben wir im September unsere schwierigsten Prüfungen, und eine Packung Marzipankartoffeln hat uns schon über manche Nacht am Schreibtisch hinweggeholfen. Auf solche kleinen Freuden möchte ich nicht bis Dezember warten.",
+     "answer": "J"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten sich auf der Internetseite Ihres Stadtteils anmelden, auf der sich Nachbarn gegenseitig helfen, und lesen die Nutzungsregeln.",
+   "doc": {
+    "title": "NUTZUNGSREGELN · NACHBARSCHAFTSPORTAL „UNSER MÜHLENVIERTEL“",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Anmeldung",
+      "text": "Mitmachen dürfen ausschließlich Bewohnerinnen und Bewohner des Mühlenviertels ab 16 Jahren. Nach der Registrierung schicken wir Ihnen per Post einen persönlichen Zugangscode. Erst wenn Sie diesen eingegeben haben, können Sie eigene Beiträge veröffentlichen; lesen dürfen Sie bereits vorher alles."
+     },
+     {
+      "heading": "Name und Adresse",
+      "text": "Verwenden Sie bitte Ihren richtigen Vor- und Nachnamen. Ein Profilbild ist freiwillig, und Ihre vollständige Adresse bleibt für andere Mitglieder unsichtbar."
+     },
+     {
+      "heading": "Verkaufen und Verschenken",
+      "text": "Privatpersonen dürfen gebrauchte Gegenstände bis zu einem Preis von 100 Euro anbieten. Ausgenommen davon sind Lebensmittel, Medikamente und lebende Tiere."
+     },
+     {
+      "heading": "Werbung",
+      "text": "Anzeigen von Firmen löschen wir grundsätzlich; Geschäfte aus dem Mühlenviertel dürfen jedoch einmal monatlich kostenlos auf Sonderangebote hinweisen, wenn die Redaktion vorher zugestimmt hat."
+     },
+     {
+      "heading": "Nachbarschaftshilfe",
+      "text": "Wer für andere einkauft oder den Hund ausführt, darf sich entstandene Kosten ersetzen lassen, jedoch keine Bezahlung verlangen."
+     },
+     {
+      "heading": "Veranstaltungen",
+      "text": "Straßenfeste, Flohmärkte und Sportgruppen können Sie im gemeinsamen Veranstaltungskalender ankündigen. Bitte tragen Sie jeden Termin mindestens eine Woche vorher ein und nennen Sie immer den Treffpunkt."
+     },
+     {
+      "heading": "Umgang miteinander",
+      "text": "Beleidigungen und politische Werbung sind verboten. Entdecken Sie einen solchen Beitrag, melden Sie ihn bitte über das rote Fähnchen daneben. Nach dem ersten Verstoß erhält das Mitglied eine Warnung, nach dem zweiten sperren wir den Zugang für vier Wochen."
+     },
+     {
+      "heading": "Abmeldung",
+      "text": "Ihr Benutzerkonto können Sie jederzeit ohne Angabe von Gründen löschen. Falls Sie aus dem Stadtteil wegziehen, melden Sie sich bitte innerhalb von drei Monaten ab. Nach der Abmeldung verschwinden Ihre Beiträge automatisch innerhalb von 30 Tagen."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Ohne Zugangscode kann man …",
+     "options": {
+      "a": "die Beiträge nur lesen.",
+      "b": "sich nicht registrieren.",
+      "c": "noch keine Beiträge sehen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "stem": "Ein Geschäft aus dem Mühlenviertel …",
+     "options": {
+      "a": "darf nur gebrauchte Sachen verkaufen.",
+      "b": "kann nach Absprache Werbung machen.",
+      "c": "muss für Anzeigen bezahlen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "stem": "Wer einer Nachbarin hilft, …",
+     "options": {
+      "a": "bekommt dafür Geld vom Portal.",
+      "b": "muss alle Ausgaben selbst tragen.",
+      "c": "darf daran nichts verdienen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "30",
+     "stem": "Wer jemanden beleidigt, …",
+     "options": {
+      "a": "muss das Portal sofort verlassen.",
+      "b": "darf beim ersten Mal noch bleiben.",
+      "c": "verliert für vier Wochen seinen Zugang."
+     },
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Die Besucher müssen die Eisfläche kurz verlassen.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "In der Pause …",
+     "options": {
+      "a": "müssen alle ihre Schlittschuhe zurückgeben.",
+      "b": "kostet ein Getränk weniger.",
+      "c": "spielt eine Band für die Gäste."
+     },
+     "answer": "b"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Fiene ist eine Woche zu früh gekommen.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Marlon soll Fiene …",
+       "options": {
+        "a": "den Kartoffelsalat zurückgeben.",
+        "b": "am Samstag zu Hause abholen.",
+        "c": "sagen, wann das Fest beginnt."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Das Archiv interessiert sich vor allem für Bilder von bekannten Bauwerken.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Wer passende Fotos hat, soll …",
+       "options": {
+        "a": "sie selbst ins Archiv bringen.",
+        "b": "sie vorher zu Hause digital kopieren.",
+        "c": "sie mit der Post schicken."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Die Angestellten sollen heute ihre Fenster selbst putzen.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Einige Mitarbeiter sollen …",
+       "options": {
+        "a": "einen anderen Eingang benutzen.",
+        "b": "ihr Auto woanders parken.",
+        "c": "erst am Nachmittag ins Büro kommen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Der Teddybär lässt sich nicht mehr reparieren.",
+       "answer": "F"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Frau Papadakis soll …",
+       "options": {
+        "a": "den Bären am Freitag abholen.",
+        "b": "ein neues Ohr für den Bären schicken.",
+        "c": "eine Entscheidung treffen."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Für den Wettbewerb bleibt nur noch wenig Zeit.",
+       "answer": "R"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Eimer und Schaufeln …",
+       "options": {
+        "a": "darf jeder als Andenken behalten.",
+        "b": "muss man wieder abgeben.",
+        "c": "bekommt man am Kiosk."
+       },
+       "answer": "b"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besuchen mit einer Gruppe einen Straußenhof. Vor dem Rundgang begrüßt Sie der Besitzer, Herr Bachmeier.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Herrn Bachmeiers Vater …",
+     "options": {
+      "a": "hat die ersten Strauße gekauft.",
+      "b": "fand die Idee anfangs lächerlich.",
+      "c": "möchte wieder Kühe auf dem Hof haben."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "stem": "Vor dem Rundgang sollen die Gäste …",
+     "options": {
+      "a": "ihre Taschen am Eingang abgeben.",
+      "b": "ihre Handys ausschalten.",
+      "c": "ihren Schmuck abnehmen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "13",
+     "stem": "Strauße …",
+     "options": {
+      "a": "legen sich hin, wenn sie Angst haben.",
+      "b": "stecken den Kopf in den Sand.",
+      "c": "laufen schneller als jedes andere Tier."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "14",
+     "stem": "Im Hofladen können die Besucher …",
+     "options": {
+      "a": "ein großes Rührei essen.",
+      "b": "sich auf ein Ei stellen.",
+      "c": "jungen Straußen beim Schlüpfen zusehen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "15",
+     "stem": "Die jüngsten Tiere …",
+     "options": {
+      "a": "sind schon sechs Wochen alt.",
+      "b": "warten in der Scheune auf die Gäste.",
+      "c": "sieht man heute nur in einem Film."
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie sind im Fitnessstudio und hören, wie sich zwei Bekannte, Inken und Farid, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Inken hat sich mit ihrer Wohnung bei der Filmfirma beworben.",
+     "answer": "F"
+    },
+    {
+     "no": "17",
+     "text": "Dem Filmteam gefiel vor allem die altmodische Küche.",
+     "answer": "R"
+    },
+    {
+     "no": "18",
+     "text": "Inkens Familie hat während der Dreharbeiten im Hotel gewohnt.",
+     "answer": "F"
+    },
+    {
+     "no": "19",
+     "text": "Inken hat einen bekannten Schauspieler zuerst nicht erkannt.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Seit den Dreharbeiten ist ein Nachbar freundlicher zu Inken.",
+     "answer": "R"
+    },
+    {
+     "no": "21",
+     "text": "Den Schaden in der Küche musste Inken selbst bezahlen.",
+     "answer": "F"
+    },
+    {
+     "no": "22",
+     "text": "Inkens Mann möchte die alte Küche jetzt behalten.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Mutter Philippa Oberndorfer und dem Hausmeister Burkhard Hillebrand über die Frage: „Sollen Schulhöfe nachmittags für alle Kinder geöffnet sein?“",
+   "speakers": {
+    "a": "Moderator",
+    "b": "Philippa Oberndorfer",
+    "c": "Burkhard Hillebrand"
+   },
+   "example": {
+    "no": "0",
+    "text": "Nach dem Unterricht sind viele Schulhöfe geschlossen.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Fremde Personen haben auf dem Schulhof ihren Müll liegen lassen.",
+     "answer": "c"
+    },
+    {
+     "no": "24",
+     "text": "Viele Kinder müssen sich einen einzigen Spielplatz teilen.",
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "text": "In einer anderen Stadt sind viele Schulhöfe nachmittags geöffnet.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Wegen einer teuren Reparatur fehlte Geld für andere Dinge.",
+     "answer": "c"
+    },
+    {
+     "no": "27",
+     "text": "Manche Kinder spielen dort, wo es gefährlich ist.",
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "text": "Eltern könnten sich bei der Aufsicht abwechseln.",
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "text": "Jemand war als Kind ohne Erlaubnis auf einem Schulhof.",
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "text": "Größere Kinder sollten nachmittags woanders hingehen.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben am Freitagabend den letzten Zug nach Hause verpasst und mussten in einer fremden Stadt übernachten. Ein Freund/Eine Freundin von Ihnen möchte wissen, was passiert ist."
+    ],
+    "points": [
+     "Beschreiben Sie: Wie haben Sie die Nacht verbracht?",
+     "Begründen Sie: Warum haben Sie den Zug verpasst?",
+     "Machen Sie einen Vorschlag für eine gemeinsame Reise."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an einen Freund, ca. 95 Wörter",
+     "text": "Betreff: Meine Nacht in Bamberg\n\nLieber Zeno,\n\nstell dir vor, am Freitag musste ich in Bamberg übernachten! Zuerst saß ich zwei Stunden im kalten Bahnhof. Dann hat mir eine nette Frau ein kleines Hotel empfohlen. Dort war nur noch ein Zimmer unter dem Dach frei, aber das Frühstück war super.\n\nDen letzten Zug habe ich verpasst, weil ich nach dem Konzert meine Jacke nicht gefunden habe. Als ich am Bahnhof ankam, war er gerade abgefahren.\n\nAm nächsten Morgen hat mir die Stadt sehr gut gefallen. Wollen wir im Mai zusammen für ein Wochenende hinfahren? Dann reservieren wir aber ein Zimmer!\n\nViele Grüße\nKacper"
+    },
+    "typicalErrors": "Der Abend wird ausführlich erzählt, aber der Grund für die Verspätung fehlt · Vorschlag ohne Ziel oder Zeitpunkt · Sie statt du."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Radio eine Diskussionssendung zum Thema „Wie lange dürfen Jugendliche abends ausgehen?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Hörerforum · Familie heute",
+     "label": "Gästebuch",
+     "author": "Rüdiger · 14.11. 19:48 Uhr",
+     "text": "Meine Tochter ist sechzehn und muss am Wochenende spätestens um 22 Uhr zu Hause sein. Sie findet das ungerecht, weil ihre Freundinnen bis Mitternacht bleiben dürfen. Aber ich kann nicht schlafen, solange sie unterwegs ist. Feste Regeln geben Jugendlichen Sicherheit, auch wenn sie sich darüber ärgern. Oder bin ich zu streng?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich kann Rüdigers Sorgen gut verstehen. Nachts kann in der Stadt immer etwas passieren, und Eltern möchten wissen, wo ihre Kinder sind. Klare Regeln finde ich deshalb wichtig.\n\nTrotzdem ist 22 Uhr für eine Sechzehnjährige am Samstag ziemlich früh. Um diese Zeit fangen die meisten Partys erst richtig an. Als ich so alt war, durfte ich bis Mitternacht bleiben, aber mein Vater hat mich immer abgeholt. So waren alle zufrieden.\n\nMeiner Meinung nach sollte Rüdiger mit seiner Tochter sprechen und mit ihr zusammen eine Lösung suchen. Wer Vertrauen bekommt, hält sich auch eher an die Regeln."
+    },
+    "typicalErrors": "Rüdigers Meinung nur wiederholen, statt eine eigene zu schreiben · keine Begründung · keine Antwort auf seine Frage am Ende."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Der Postbote hat Ihnen ein Paket für Ihre Nachbarin, Frau Lindgren, gegeben. Sie haben nicht auf den Namen geachtet und das Paket aus Versehen geöffnet."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Lindgren. Entschuldigen Sie sich höflich, erklären Sie, wie das passiert ist, und machen Sie einen Vorschlag. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Nachbarin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Lindgren,\n\ngestern hat der Postbote ein Paket für Sie bei mir abgegeben. Leider habe ich es aus Versehen geöffnet, weil ich selbst auf eine Lieferung gewartet habe. Das tut mir sehr leid. Zum Glück ist nichts beschädigt. Darf ich Ihnen das Paket heute Abend gegen 19 Uhr bringen?\n\nMit freundlichen Grüßen\nTomke Wurzer"
+    },
+    "typicalErrors": "Kein Vorschlag (Zeitpunkt der Übergabe) · Hallo Frau Lindgren oder Liebe Grüße · nur entschuldigen, nichts erklären."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Durchsage in einer Eishalle.",
+    "text": "Liebe Gäste, in fünf Minuten müssen wir Sie leider für kurze Zeit vom Eis bitten, denn unsere große Maschine macht die Fläche wieder glatt. Das dauert ungefähr zwanzig Minuten. Ausgeliehene Schlittschuhe dürfen Sie in der Pause anbehalten, gehen Sie damit aber bitte ausschließlich auf den schwarzen Gummimatten. Am Kiosk bekommen Sie in dieser Zeit gegen Vorlage Ihrer Eintrittskarte heißen Kakao zum halben Preis. Um sechzehn Uhr geht es weiter, dann sogar mit Livemusik."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Marlon, hier ist Fiene. Seit zehn Minuten stehe ich mit einer riesigen Schüssel Kartoffelsalat vor eurer Wohnungstür, aber niemand macht auf. Deine Nachbarin behauptet, dass ihr das Wochenende bei deinen Eltern verbringt. Kann es sein, dass dein Geburtstagsfest erst nächsten Samstag stattfindet? Wie peinlich! Den Kartoffelsalat schenke ich jetzt einfach deiner Nachbarin. Verrate mir aber bitte noch, ab wie viel Uhr ihr nächste Woche feiert, weil ich eure Einladung leider nicht mehr finde."
+    },
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Für eine große Ausstellung über den Alltag in den Siebzigerjahren braucht das Stadtarchiv Ihre Unterstützung. Gesucht werden private Fotos, und zwar keine Aufnahmen von berühmten Gebäuden, sondern von Wohnzimmern, Geburtstagsfeiern oder Familienausflügen. Schicken Sie Ihre Bilder bitte nicht mit der Post, sondern kommen Sie dienstags oder donnerstags persönlich vorbei. Die Mitarbeiter machen davon in wenigen Minuten digitale Kopien, und Sie können die Originale gleich wieder mitnehmen. Das schönste Foto kommt übrigens auf das Ausstellungsplakat."
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Bürohochhaus.",
+     "text": "Liebe Kolleginnen und Kollegen, erschrecken Sie bitte nicht, falls heute plötzlich jemand vor Ihrem Fenster hängt! Ab neun Uhr putzen vier professionelle Kletterer die gesamte Glasfassade unseres Hochhauses. Lassen Sie deshalb bis zum Nachmittag sämtliche Fenster geschlossen. Wer direkt vor dem Haupteingang geparkt hat, stellt seinen Wagen bitte sofort hinter dem Gebäude ab, denn vorn tropft bald schmutziges Wasser herunter. Den Eingang selbst können Sie wie gewohnt benutzen. Vielen Dank für Ihr Verständnis!"
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Frau Papadakis, hier spricht Kranefeld von der Puppen- und Teddyklinik. Den alten Bären Ihres Großvaters habe ich inzwischen gründlich untersucht. Reparieren kann ich ihn, allerdings müsste ich sein Fell vollständig erneuern, und danach sieht er leider ganz anders aus als früher. Falls Ihnen das nicht gefällt, genügt vielleicht eine vorsichtige Reinigung, und das abgerissene Ohr nähe ich natürlich wieder an. Überlegen Sie sich das bitte und sagen Sie mir bis Freitag, was ich tun soll."
+    },
+    {
+     "scene": "Sie hören eine Durchsage am Strand.",
+     "text": "Liebe Strandgäste, unser Wettbewerb um die schönste Sandburg endet in genau zehn Minuten! Setzen Sie also jetzt die letzten Muscheln auf Ihre Türme und treten Sie danach einen Schritt zurück, damit die Jury alles in Ruhe betrachten kann. Eimer und Schaufeln, die Sie von uns ausgeliehen haben, bringen Sie bitte sofort zum blauen Zelt. Die Siegerinnen und Sieger ehren wir um sechzehn Uhr am Kiosk. Fotografieren Sie Ihre Burg möglichst bald, denn gegen siebzehn Uhr kommt die Flut!"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besuchen mit einer Gruppe einen Straußenhof. Vor dem Rundgang begrüßt Sie der Besitzer, Herr Bachmeier.",
+   "text": "Guten Morgen und herzlich willkommen auf unserem Straußenhof! Mein Name ist Alois Bachmeier, und ursprünglich haben meine Eltern hier vierzig Jahre lang Kühe gehalten. Kurz bevor ich den Betrieb übernehmen sollte, habe ich im Fernsehen zufällig einen Bericht über Strauße gesehen und mich sofort in diese merkwürdigen Vögel verliebt. Das gesamte Dorf hat damals über mich gelacht, sogar mein eigener Vater. Inzwischen leben auf unseren Wiesen einhundertzwanzig Tiere, und heute erzählt mein Vater jedem Besucher, dass die Idee eigentlich von ihm war!\n\nBevor wir losgehen, nehmen Sie bitte Ihre Ohrringe, Ketten und Armbanduhren ab und stecken Sie alles tief in die Tasche. Strauße interessieren sich nämlich für jeden glänzenden Gegenstand und schlucken ihn blitzschnell hinunter. Eine Urlauberin aus Wien hat auf diese Weise vergangenen Sommer ihren goldenen Ohrring verloren. Drei Tage später haben wir ihn tatsächlich wiedergefunden, fragen Sie aber lieber nicht, wo! Halten Sie außerdem mindestens einen Meter Abstand vom Zaun, denn die Vögel haben einen ziemlich langen Hals und schnappen auch gern nach Mützen, Sonnenbrillen oder Handys.\n\nAusgewachsene Strauße werden bis zu zweieinhalb Meter groß, wiegen ungefähr hundertdreißig Kilo und laufen schneller, als Autos in der Stadt fahren dürfen. Fliegen können sie dagegen überhaupt nicht. Vielleicht haben Sie schon einmal gehört, dass sie bei Gefahr den Kopf in den Sand stecken. Das ist allerdings bloß ein Märchen: In Wirklichkeit legen sich die Tiere ganz flach auf den Boden, und aus der Entfernung sieht es dann so aus, als wäre der Kopf verschwunden.\n\nEin einziges Straußenei wiegt ungefähr anderthalb Kilo und ersetzt vierundzwanzig Hühnereier. Die Schale ist so hart, dass ein Erwachsener darauf stehen kann, ohne sie zu zerbrechen. Das dürfen Sie nachher in unserem Hofladen gern selbst ausprobieren! Gebrütet wird übrigens gemeinsam: Tagsüber sitzt meistens das Weibchen auf den Eiern, nachts übernimmt das Männchen. Erst nach sechs Wochen schlüpfen dann die Jungtiere, und sie sind sofort so groß wie ein ausgewachsenes Huhn.\n\nEigentlich wollte ich Ihnen heute auch unsere Jüngsten vorstellen, sie sind jedoch erst gestern geschlüpft und brauchen absolute Ruhe. Meine Tochter hat sie dafür heute Morgen gefilmt, und diese Aufnahmen sehen wir uns zum Schluss gemeinsam in der Scheune an. Dort wartet außerdem ein riesiges Rührei auf Sie, von dem bestimmt jeder Besucher etwas abbekommt. Wer anschließend noch ein Andenken sucht, findet im Hofladen Lampen aus leeren Eierschalen und Hüte mit echten Federn. So, sind alle Ohrringe in der Tasche? Dann gehen wir jetzt zu den Tieren!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie sind im Fitnessstudio und hören, wie sich zwei Bekannte, Inken und Farid, unterhalten.",
+   "turns": [
+    {
+     "who": "Farid",
+     "text": "Inken, stimmt es eigentlich, dass neulich ein Filmteam in eurer Wohnung gearbeitet hat?"
+    },
+    {
+     "who": "Inken",
+     "text": "Ja, drei Tage lang! Im Juli hat plötzlich eine junge Frau bei uns geklingelt, die für einen Fernsehkrimi eine passende Wohnung suchte. Ich habe zuerst gedacht, dass sie mir eine Versicherung verkaufen will, und hätte ihr beinahe die Tür vor der Nase zugemacht."
+    },
+    {
+     "who": "Farid",
+     "text": "Und dann war sie bestimmt von eurem großen Wohnzimmer begeistert?"
+    },
+    {
+     "who": "Inken",
+     "text": "Überhaupt nicht, das hat sie sich nicht einmal richtig angesehen! Begeistert war sie von unserer Küche mit den braunen Fliesen aus den Siebzigerjahren. Mein Mann schimpft seit unserem Einzug über diese hässlichen Dinger, und jetzt bekommen wir sogar zweitausend Euro dafür, dass wir sie nie herausgerissen haben."
+    },
+    {
+     "who": "Farid",
+     "text": "Und wo habt ihr in dieser Zeit geschlafen?"
+    },
+    {
+     "who": "Inken",
+     "text": "Eigentlich sollten wir ins Hotel ziehen, aber die Kinder wollten auf keinen Fall etwas verpassen. Also haben wir bei unseren Nachbarn im ersten Stock übernachtet und tagsüber neugierig auf der Treppe gesessen. Von dort konnten wir wunderbar beobachten, wie dieselbe Szene zwanzigmal hintereinander gespielt wurde."
+    },
+    {
+     "who": "Farid",
+     "text": "Zwanzigmal? Das klingt ehrlich gesagt ziemlich langweilig."
+    },
+    {
+     "who": "Inken",
+     "text": "Nur am Anfang. Am zweiten Tag stand nämlich ein Mann in einem alten Pullover in meinem Flur. Ich habe ihn für den Elektriker gehalten und gebeten, endlich unsere kaputte Lampe zu reparieren, und das hat er tatsächlich gemacht. Erst danach hat mir jemand verraten, dass das der berühmte Kommissar war, den wir jeden Sonntag im Fernsehen sehen!"
+    },
+    {
+     "who": "Farid",
+     "text": "Haben sich eure Nachbarn denn gar nicht beschwert?"
+    },
+    {
+     "who": "Inken",
+     "text": "Damit hatte ich fest gerechnet, weil die ganze Straße voller Lastwagen stand und niemand mehr einen Parkplatz gefunden hat. Das Filmteam hat aber jeden Mittag auch für die Nachbarn gekocht, und am letzten Abend saßen wir gemeinsam mit den Schauspielern im Hof. Seitdem grüßt mich sogar Herr Sasse aus dem Erdgeschoss, der vorher acht Jahre lang kein einziges Wort mit mir gesprochen hat."
+    },
+    {
+     "who": "Farid",
+     "text": "Und in der Wohnung ist tatsächlich alles heil geblieben?"
+    },
+    {
+     "who": "Inken",
+     "text": "Fast alles. Eine Kamera ist gegen unseren Küchenschrank gefallen, und dabei ist eine Glasscheibe zerbrochen. Die Firma hat uns den Schaden aber sofort ersetzt, und das Schlafzimmer, das die Filmleute dunkelgrau gestrichen hatten, ist inzwischen auch wieder weiß."
+    },
+    {
+     "who": "Farid",
+     "text": "Dann könnt ihr euch von dem Geld ja endlich eine moderne Küche kaufen!"
+    },
+    {
+     "who": "Inken",
+     "text": "Das dachte ich auch, aber mein Mann will davon plötzlich nichts mehr hören! Er führt seitdem jeden Besucher zuerst zu den braunen Fliesen und erzählt stolz, dass genau dort der Mörder gesessen hat. Das Geld haben wir stattdessen für eine gemeinsame Reise nach Island ausgegeben."
+    },
+    {
+     "who": "Farid",
+     "text": "Und wann kann man eure Küche im Fernsehen bewundern?"
+    },
+    {
+     "who": "Inken",
+     "text": "Am zweiten Sonntag im November. Allerdings hat mich die junge Frau gleich gewarnt: Von drei Tagen Arbeit bleiben am Ende höchstens vier Minuten übrig. Kommt an dem Abend doch einfach zu uns, dann sehen wir uns den Krimi gemeinsam in der Originalküche an!"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Mutter Philippa Oberndorfer und dem Hausmeister Burkhard Hillebrand über die Frage: „Sollen Schulhöfe nachmittags für alle Kinder geöffnet sein?“",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend und herzlich willkommen bei „Standpunkte“. Nach der letzten Schulstunde wird an vielen deutschen Schulen das Tor abgeschlossen, und Klettergerüste, Basketballkörbe und Tischtennisplatten bleiben bis zum nächsten Morgen ungenutzt. Sollten Schulhöfe auch nachmittags und am Wochenende für alle Kinder geöffnet sein? Darüber diskutiere ich mit Philippa Oberndorfer, Mutter von drei Kindern, und mit Burkhard Hillebrand, der seit achtzehn Jahren als Hausmeister an einer Gesamtschule arbeitet. Herr Hillebrand, Sie haben den Schlüssel in der Tasche. Warum lassen Sie die Kinder nachmittags nicht einfach hinein?"
+    },
+    {
+     "who": "Hillebrand",
+     "text": "Weil ich weiß, wie es danach aussieht. Vor zwei Jahren haben wir das Tor während der Sommerferien offen gelassen, und jeden Morgen musste ich Glasscherben, Zigaretten und leere Pizzakartons einsammeln. Das waren natürlich keine Grundschulkinder, sondern Jugendliche und Erwachsene, die sich nachts dort getroffen haben. Aber irgendjemand muss schon um sechs Uhr aufstehen, damit sich in der großen Pause niemand verletzt, und dieser Jemand bin nun einmal ich."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Oberndorfer, diesen Ärger können Sie doch bestimmt verstehen, oder?"
+    },
+    {
+     "who": "Oberndorfer",
+     "text": "Selbstverständlich, ich räume zu Hause schließlich auch ständig hinter anderen her. Aber in unserem Viertel wohnen ungefähr achthundert Kinder, und für alle zusammen gibt es genau einen Spielplatz mit zwei Schaukeln und einer Rutsche. Direkt gegenüber liegt ein riesiger Schulhof mit Fußballtoren, und der ist ab sechzehn Uhr menschenleer. Das versteht kein Kind, und ich verstehe es genauso wenig."
+    },
+    {
+     "who": "Moderator",
+     "text": "In Köln ist man inzwischen weiter: Dort kann man seit Herbst 2026 fast hundert Schulhöfe auch außerhalb des Unterrichts benutzen, und zwar täglich bis neunzehn Uhr. Vorher hatte die Stadt das zwei Jahre lang an neun Schulen ausprobiert. Wäre das nicht auch ein Vorbild für Ihre Schule, Herr Hillebrand?"
+    },
+    {
+     "who": "Hillebrand",
+     "text": "Köln hat dafür eine Menge Geld ausgegeben, und genau da liegt das Problem. Unser Klettergerüst war nach jenem Sommer so stark beschädigt, dass wir es für neuntausend Euro ersetzen mussten. Deshalb konnten wir für den Musikunterricht keine neuen Instrumente anschaffen. Solange die Stadt solche Reparaturen nicht übernimmt, bleibt das Tor bei mir geschlossen."
+    },
+    {
+     "who": "Oberndorfer",
+     "text": "Damit bestrafen wir aber die Falschen, nämlich die Kleinen. Mein achtjähriger Sohn spielt jeden Nachmittag zwischen parkenden Autos Fußball, und erst letzte Woche musste seinetwegen ein Lieferwagen scharf bremsen. Ich habe am Küchenfenster gestanden und vor Schreck meine Kaffeetasse fallen lassen. Da sind mir ein paar leere Flaschen auf dem Schulhof wesentlich lieber."
+    },
+    {
+     "who": "Hillebrand",
+     "text": "Das ist wirklich schlimm, und für Ihren Sohn tut es mir leid. Aber wer soll denn nachmittags aufpassen? Ich habe um fünfzehn Uhr Feierabend, und unsere Lehrerinnen und Lehrer korrigieren dann Klassenarbeiten, manchmal bis in den Abend hinein."
+    },
+    {
+     "who": "Oberndorfer",
+     "text": "Dann müssen wir Eltern eben selbst etwas tun, statt nur zu schimpfen. Elf Familien aus unserer Straße wären sofort dazu bereit: Jeden Nachmittag könnte eine andere aufpassen und anschließend das Tor wieder abschließen. Eine Großmutter würde freitags sogar selbst gebackenen Kuchen mitbringen. Wo Erwachsene in der Nähe sind, wird erfahrungsgemäß viel weniger zerstört."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ich muss Ihnen etwas gestehen, Herr Hillebrand: Mit zehn Jahren bin ich einmal über den Zaun unserer Grundschule geklettert, um dort heimlich Rollschuh zu laufen. Dabei ist meine Hose hängen geblieben, und ausgerechnet der Hausmeister musste mich befreien! Er hat mir ein Pflaster gegeben und meinen Eltern nichts verraten. Wären Sie auch so freundlich gewesen?"
+    },
+    {
+     "who": "Hillebrand",
+     "text": "Das Pflaster hätten Sie bekommen, aber geschimpft hätte ich trotzdem, denn wenn sich ein Kind bei uns verletzt, fragt jeder sofort, wer schuld ist. Ich bin übrigens gar nicht grundsätzlich dagegen. Kinder bis zwölf Jahre dürfen meinetwegen nachmittags gern kommen, solange um achtzehn Uhr Schluss ist. Die Älteren sollen sich lieber im Stadtpark treffen, dort stören sie niemanden."
+    },
+    {
+     "who": "Oberndorfer",
+     "text": "Damit könnte ich leben, obwohl mir die Jugendlichen ein bisschen leidtun. Wer überall weggeschickt wird, macht irgendwann aus Langeweile Unsinn. Man könnte sie doch einfach mitmachen lassen, zum Beispiel beim Bemalen der grauen Schulhofmauer. Was man selbst gestaltet hat, macht man anschließend nicht kaputt."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das klingt beinahe nach einer Einigung! Herr Hillebrand, würden Sie es noch einmal versuchen, wenn die Eltern Sie unterstützen?"
+    },
+    {
+     "who": "Hillebrand",
+     "text": "Vier Wochen zur Probe, einverstanden! Aber nur, wenn ich montags nicht wieder allein mit dem Besen dastehe. Und falls eine Fensterscheibe zerbricht, schicke ich die Rechnung direkt an Ihre elf Familien."
+    },
+    {
+     "who": "Oberndorfer",
+     "text": "Abgemacht, und den Besen bringe ich persönlich mit! Morgen Abend rufe ich die anderen Eltern an, und dann schreiben wir einen genauen Plan für die ersten vier Wochen."
+    },
+    {
+     "who": "Moderator",
+     "text": "So schnell habe ich in dieser Sendung selten eine Lösung erlebt! Vielen Dank, Frau Oberndorfer und Herr Hillebrand, für das angenehme Gespräch. In einem Monat laden wir Sie gern noch einmal ein, dann erfahren wir, ob das Tor offen geblieben ist. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen schönen Abend."
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Die Nacht wird oft lebendig erzählt, der Grund für den verpassten Zug aber nur mit einem halben Satz erwähnt; alle drei Punkte brauchen mindestens zwei Sätze. Schreiben 2: Rüdiger endet mit einer Frage; gute Beiträge beantworten sie, wägen Sorge und Freiheit ab und nennen eine eigene Erfahrung. Schreiben 3 prüft das Register: Nachbarin mit Nachnamen = Sie-Form, Entschuldigung, Erklärung und ein konkreter Zeitpunkt für die Übergabe. Sprechen 1: „Was ziehen wir an?“ wird leicht vergessen; Pluspunkte gibt es für echte Reaktionen (ablehnen, begründen, Kompromiss suchen). Sprechen 2: Beide Themen leben vom Vergleich mit dem Heimatland (Folie 3); wer nur Deutschland beschreibt, verliert Punkte.",
+  "lesen": {
+   "1": {
+    "type": "S",
+    "note": "„erzählte uns dann der vierzehnjährige Janek von einem Kanadier“ – die Idee kam also von Janek."
+   },
+   "2": {
+    "type": "P",
+    "note": "„Wir legen keinen einzigen Cent dazu“."
+   },
+   "3": {
+    "type": "P",
+    "note": "„den ein Kunde vor Monaten bei ihr vergessen hatte“."
+   },
+   "4": {
+    "type": "P",
+    "note": "Es fuhr „erst wieder“, „nachdem die Jugendlichen zwei Nachmittage daran gearbeitet hatten“."
+   },
+   "5": {
+    "type": "P",
+    "note": "Sie gab den Gutschein weiter, „weil sie selbst Hotels nicht leiden kann“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„unterrichtet sie sieben Jugendliche, ohne dafür Geld zu verlangen“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Kurs“ (b) und „Bus“ (c) sind Wortfallen; a gibt Dörrs Frage wieder, „woran das liegt“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„muss nicht jedes Mal neu überlegen“ = erleichtert den Alltag; „Mit Faulheit hat dieses Verhalten … nichts zu tun“ (a, N); „nicht ältere Menschen“ (b, N)."
+   },
+   "9": {
+    "type": "P",
+    "note": "Sie „verabredeten sich auch privat häufiger“; beschwert haben sie sich nur „Anfangs“ (a, Z)."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Schulweg“ (b) und „Straße“ (a) sind Wortfallen; c: Das System „erkennt an den Bewegungen“, wer hinüberwill."
+   },
+   "11": {
+    "type": "P",
+    "note": "Bei Kinderwagen oder Rollstuhl „bleibt die Ampel automatisch länger grün“; „auf einen Knopf braucht niemand mehr zu drücken“ (a, N)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„dass ihre Kinder auf dem Schulweg heimlich gefilmt werden“ = dass es Aufnahmen von ihnen gibt."
+   },
+   "13": {
+    "type": "P",
+    "note": "„bezahlen müssen Sie lediglich das Shampoo“; beim Barbier (h) kostet der Haarschnitt „45 €“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„verwandeln wir müde Schuhe wieder in echte Schmuckstücke“."
+   },
+   "15": {
+    "type": "Z",
+    "note": "Die Schminkkurse (d) finden „ausschließlich dienstags und donnerstags“ statt."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Wir führen Größen, die andere Geschäfte gar nicht erst bestellen“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„keine Massenware“, „fertigt … elegante Kopfbedeckungen nach Ihren persönlichen Wünschen“; e bedruckt nur, i bemalt nur Tücher."
+   },
+   "18": {
+    "type": "P",
+    "note": "Aus dem „abgeschnittenen Zopf“ werden „Perücken für kranke Kinder“; c und h schneiden nur Haare."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Wir bedrucken Mützen, Taschen und Kleidung mit Ihrem persönlichen Motiv“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„warum sollten wir sie ihnen dann nicht verkaufen?“ – die Kunden wollen das Gebäck so früh."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Auf diesen frühen Verkaufsstart könnte unsere Familie problemlos verzichten“."
+   },
+   "22": {
+    "type": "K",
+    "note": "„müsste ich mich eigentlich … freuen“, aber: „Zu jeder Jahreszeit gehört ein besonderer Geschmack“ – im September Zwetschgenkuchen."
+   },
+   "23": {
+    "type": "K",
+    "note": "Meinungswechsel: „Früher … kopfschüttelnd“, inzwischen steht sie „Anfang September als Erste im Laden“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Alternativvorschlag: „auf einen gemeinsamen Termin einigen, beispielsweise auf den ersten November“ – also später."
+   },
+   "25": {
+    "type": "P",
+    "note": "Vergleich mit Erdbeeren und Eis; „Wenn ich im September Appetit auf Zimtsterne habe, dann nehme ich welche mit“."
+   },
+   "26": {
+    "type": "K",
+    "note": "„Natürlich sieht es merkwürdig aus“, aber: „Auf solche kleinen Freuden möchte ich nicht bis Dezember warten“."
+   },
+   "27": {
+    "type": "B",
+    "note": "„Erst wenn Sie diesen eingegeben haben, können Sie eigene Beiträge veröffentlichen; lesen dürfen Sie bereits vorher alles“."
+   },
+   "28": {
+    "type": "B",
+    "note": "„wenn die Redaktion vorher zugestimmt hat“ = nach Absprache; die Hinweise sind „kostenlos“ (c)."
+   },
+   "29": {
+    "type": "N",
+    "note": "„jedoch keine Bezahlung verlangen“; „entstandene Kosten“ darf man sich ersetzen lassen (b)."
+   },
+   "30": {
+    "type": "Z",
+    "note": "„Nach dem ersten Verstoß erhält das Mitglied eine Warnung“; gesperrt wird erst „nach dem zweiten“ (c)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "„Kann es sein, dass dein Geburtstagsfest erst nächsten Samstag stattfindet?“"
+   },
+   "2": {
+    "type": "P",
+    "note": "„ab wie viel Uhr ihr nächste Woche feiert“ = wann das Fest beginnt; den Salat bekommt die Nachbarin (a, S)."
+   },
+   "3": {
+    "type": "N",
+    "note": "„keine Aufnahmen von berühmten Gebäuden, sondern von Wohnzimmern, Geburtstagsfeiern oder Familienausflügen“."
+   },
+   "4": {
+    "type": "P",
+    "note": "„kommen Sie dienstags oder donnerstags persönlich vorbei“; „nicht mit der Post“ (c, N); kopiert wird im Archiv (b, S)."
+   },
+   "5": {
+    "type": "S",
+    "note": "Das übernehmen „vier professionelle Kletterer“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„stellt seinen Wagen bitte sofort hinter dem Gebäude ab“; den Eingang kann man „wie gewohnt benutzen“ (a, N); bis zum Nachmittag bleiben nur die Fenster zu (c, W)."
+   },
+   "7": {
+    "type": "N",
+    "note": "„Reparieren kann ich ihn“ – nur sieht er danach anders aus."
+   },
+   "8": {
+    "type": "P",
+    "note": "„sagen Sie mir bis Freitag, was ich tun soll“; das Ohr näht Herr Kranefeld selbst an (b, S)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„endet in genau zehn Minuten“."
+   },
+   "10": {
+    "type": "P",
+    "note": "„die Sie von uns ausgeliehen haben, bringen Sie bitte sofort zum blauen Zelt“ (a, N); am Kiosk werden die Sieger geehrt (c, W)."
+   },
+   "11": {
+    "type": "P",
+    "note": "„Das gesamte Dorf hat damals über mich gelacht, sogar mein eigener Vater“; heute behauptet er nur, „dass die Idee eigentlich von ihm war“ (a, S)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„Ohrringe, Ketten und Armbanduhren“ = Schmuck; alles kommt „tief in die Tasche“ (a, W)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„bei Gefahr“ legen sie sich „ganz flach auf den Boden“; der Kopf im Sand ist „bloß ein Märchen“ (b, N)."
+   },
+   "14": {
+    "type": "P",
+    "note": "„dass ein Erwachsener darauf stehen kann“; „Das dürfen Sie nachher in unserem Hofladen gern selbst ausprobieren“; das Rührei gibt es „in der Scheune“ (a, S)."
+   },
+   "15": {
+    "type": "A",
+    "note": "„Eigentlich wollte ich Ihnen heute auch unsere Jüngsten vorstellen“ – gezeigt werden nur „Aufnahmen“; geschlüpft sind sie „erst gestern“ (a, Z)."
+   },
+   "16": {
+    "type": "S",
+    "note": "Die Firma kam zu ihr: „Im Juli hat plötzlich eine junge Frau bei uns geklingelt“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„Begeistert war sie von unserer Küche mit den braunen Fliesen aus den Siebzigerjahren“."
+   },
+   "18": {
+    "type": "A",
+    "note": "„Eigentlich sollten wir ins Hotel ziehen“ – übernachtet haben sie „bei unseren Nachbarn im ersten Stock“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Ich habe ihn für den Elektriker gehalten“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„Seitdem grüßt mich sogar Herr Sasse“, der vorher „kein einziges Wort“ mit ihr gesprochen hat."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Die Firma hat uns den Schaden aber sofort ersetzt“."
+   },
+   "22": {
+    "type": "A",
+    "note": "Farid denkt an eine moderne Küche, aber: „mein Mann will davon plötzlich nichts mehr hören“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Hillebrand: „musste ich Glasscherben, Zigaretten und leere Pizzakartons einsammeln“; Oberndorfer zeigt nur Verständnis."
+   },
+   "24": {
+    "type": "P",
+    "note": "Oberndorfer: „für alle zusammen gibt es genau einen Spielplatz“."
+   },
+   "25": {
+    "type": "S",
+    "note": "Der Moderator berichtet von Köln: „fast hundert Schulhöfe auch außerhalb des Unterrichts“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Hillebrand: „Deshalb konnten wir für den Musikunterricht keine neuen Instrumente anschaffen“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Oberndorfer: „Mein achtjähriger Sohn spielt jeden Nachmittag zwischen parkenden Autos Fußball“."
+   },
+   "28": {
+    "type": "P",
+    "note": "Oberndorfer: „Jeden Nachmittag könnte eine andere aufpassen“ – „eine andere“ = eine andere Familie."
+   },
+   "29": {
+    "type": "S",
+    "note": "Der Moderator erzählt von sich selbst: „über den Zaun unserer Grundschule geklettert“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Hillebrand: „Die Älteren sollen sich lieber im Stadtpark treffen“; Oberndorfer möchte sie „mitmachen lassen“."
+   }
+  }
+ }
+}

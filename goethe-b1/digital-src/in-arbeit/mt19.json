@@ -1,0 +1,1271 @@
+{
+ "id": 19,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Forum der Traktorfreunde · Reiseberichte",
+    "date": "eingestellt am 4. September, 20:47 Uhr",
+    "title": "Mit zwanzig Stundenkilometern ans Meer",
+    "paragraphs": [
+     "Liebe Traktorfreunde, im Frühjahr habt ihr mich ausgelacht, als ich euch hier von meinem Plan erzählte. Nun steht mein blauer Traktor, Baujahr 1961, tatsächlich am Ostseestrand, und der Motor schnurrt wie am allerersten Tag. Genau zwei Wochen haben wir für die neunhundert Kilometer aus der Pfalz gebraucht, mit einem winzigen Wohnwagen hinter uns und höchstens zwanzig Stundenkilometern. Die Autobahn ist für solche Fahrzeuge natürlich verboten, deshalb kennen wir jetzt ungefähr jedes Dorf zwischen Landau und Prerow.",
+     "Eigentlich wollte ich diese Reise mit meinem Bruder unternehmen. Kurz vor der Abfahrt bekam er jedoch furchtbare Rückenschmerzen, und ausgerechnet meine Frau Ilse, die sonst am liebsten in Hotels mit Schwimmbad übernachtet, ist für ihn eingesprungen. Schon am ersten Abend wollte sie wieder umkehren, weil man sich auf einem lauten Traktor weder unterhalten noch ausruhen kann. Am dritten Tag durfte sie zum ersten Mal selbst ans Steuer, und seitdem habe ich meinen Platz nur noch bekommen, wenn sie hungrig war.",
+     "Unterwegs haben wir mehr Menschen kennengelernt als in zwanzig gewöhnlichen Urlauben zusammen. Hinter uns bildeten sich zwar regelmäßig lange Schlangen, gehupt wurde allerdings selten, und beim Überholen winkten uns die meisten Autofahrer sogar fröhlich zu. Übernachtet haben wir meistens auf Bauernhöfen, und Geld wollte dort niemand annehmen, höchstens eine Probefahrt für die Kinder. Richtiges Pech hatten wir nur in Thüringen, wo ein Reifen platzte, den heute keine einzige Firma mehr herstellt. Geholfen hat uns schließlich der Direktor eines kleinen Landwirtschaftsmuseums, der uns einen Reifen aus seiner Sammlung auslieh. Zum Dank schicken wir ihm jetzt jeden Abend eine Postkarte.",
+     "Morgen geht es trotzdem mit der Bahn nach Hause, denn Ilse muss in drei Tagen wieder arbeiten. Den Traktor holt ein befreundeter Landwirt mit seinem Lastwagen ab. Unser Auto steht zu Hause in der Garage, und vermisst haben wir es in diesen vierzehn Tagen übrigens keine Sekunde. Gestern Abend habe ich unter Ilses Kopfkissen sogar eine Straßenkarte der Alpen entdeckt, auf der bereits mehrere Strecken mit rotem Stift eingezeichnet sind. Ich fürchte, sie meint es ernst."
+    ],
+    "closing": "Euer Ansgar"
+   },
+   "example": {
+    "no": "0",
+    "text": "Ansgar ist mit einem alten Fahrzeug verreist.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Auf der Autobahn kamen die beiden nur langsam voran.",
+     "answer": "F"
+    },
+    {
+     "no": "2",
+     "text": "Ilse sollte von Anfang an mitfahren.",
+     "answer": "F"
+    },
+    {
+     "no": "3",
+     "text": "Ilse ist unterwegs auch selbst gefahren.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "Viele Autofahrer haben sich unfreundlich verhalten.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Bei einer Panne bekamen sie Hilfe von einem Museum.",
+     "answer": "R"
+    },
+    {
+     "no": "6",
+     "text": "Für die Rückreise benutzen sie ein anderes Verkehrsmittel.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Bitte wieder zurückbringen!",
+     "lead": "In dieser Bibliothek leiht man sich keine Romane aus, sondern Menschen.",
+     "paragraphs": [
+      "Äußerlich erinnert alles an eine gewöhnliche Bibliothek, sogar Leseausweise und einen gedruckten Katalog gibt es. Hinter den Titeln verstecken sich jedoch keine Romane, sondern echte Menschen. In einer sogenannten „Lebendigen Bibliothek“ verabredet man sich für eine halbe Stunde mit jemandem, dem man im Alltag vermutlich niemals begegnen würde. Entstanden ist diese Idee im Jahr 2000 in Kopenhagen, und inzwischen finden solche Veranstaltungen auch in zahlreichen deutschen Städten statt.",
+      "Am vergangenen Samstag standen in Lippstadt vierzehn „Bücher“ zur Auswahl, darunter ein Bestatter, eine blinde Programmiererin und ein ehemaliger Obdachloser. Fragen darf man grundsätzlich alles, solange man höflich bleibt. Wird ein Thema zu persönlich, dürfen die „Bücher“ allerdings jederzeit schweigen. Geld bekommen sie für ihre Teilnahme nicht, und auch für die Besucher ist das Angebot kostenlos.",
+      "„Den Bestatter habe ich mir vollkommen anders vorgestellt“, gibt die neunzehnjährige Larissa Trapp zu. Statt eines ernsten Herrn im schwarzen Anzug saß ihr ein fröhlicher Mann im Blumenhemd gegenüber, der in seiner Freizeit Witze sammelt. Nach dreißig Minuten musste sie ihr „Buch“ zurückgeben, obwohl sie noch mindestens zehn Fragen hatte. Beim nächsten Termin möchte sie selbst mitmachen, und zwar als Buch mit dem Titel „Das Leben als Zwilling“."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitschrift",
+     "example": {
+      "no": "0",
+      "stem": "In einer „Lebendigen Bibliothek“ …",
+      "options": {
+       "a": "kann man Menschen ausleihen.",
+       "b": "werden Romane vorgelesen.",
+       "c": "arbeiten nur junge Leute."
+      },
+      "answer": "a"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "eine Ausstellung über Berufe.",
+        "b": "neue Romane aus Kopenhagen.",
+        "c": "Gespräche mit Fremden."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "8",
+       "stem": "Die „Bücher“ …",
+       "options": {
+        "a": "machen ohne Bezahlung mit.",
+        "b": "müssen jede Frage beantworten.",
+        "c": "arbeiten sonst in einer Bibliothek."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "9",
+       "stem": "Larissa Trapp …",
+       "options": {
+        "a": "hat sich mit einer Zwillingsschwester unterhalten.",
+        "b": "war von ihrem Gesprächspartner überrascht.",
+        "c": "durfte nur zehn Fragen stellen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Museum auf Rezept",
+     "lead": "In Neuenburg verschreiben Ärztinnen und Ärzte einen Besuch im Museum.",
+     "paragraphs": [
+      "Wer in Neuenburg aus der Arztpraxis kommt, muss nicht unbedingt in die Apotheke gehen. Seit Januar 2025 können Hausärztinnen, Hausärzte und das örtliche Spital* dort nämlich auch einen Museumsbesuch verschreiben. Das Rezept gilt in vier städtischen Einrichtungen als Eintrittskarte, bezahlen müssen die Patienten dafür keinen Franken. Die Idee hatte die Stadt, die den Versuch zunächst auf zwei Jahre begrenzt hat.",
+      "Das Angebot richtet sich vor allem an Menschen, die wegen Stress, Traurigkeit oder einer langen Krankheit kaum noch das Haus verlassen. Manche Ärzte empfehlen es ausserdem vor einer geplanten Operation, denn auf dem Rundgang durch mehrere Stockwerke bewegt man sich ganz nebenbei. Medikamente soll die Kunst jedoch keineswegs ersetzen, darauf legen alle Beteiligten grossen Wert.",
+      "Jean-Marc Perrin, ein pensionierter Uhrmacher mit kranken Knien, hielt sein erstes Museumsrezept für einen Scherz. Hingegangen ist er trotzdem, hauptsächlich aus Langeweile. „Eine Stunde lang habe ich vor einem einzigen Landschaftsbild gesessen und dabei meine Schmerzen völlig vergessen“, erzählt er. Verschwunden sind sie dadurch natürlich nicht. Trotzdem besucht er inzwischen jeden Donnerstag eine Ausstellung, und den Eintritt bezahlt er längst wieder selbst."
+     ],
+     "footnote": "*Spital = in der Schweiz üblich für „Krankenhaus“",
+     "source": "aus einer Schweizer Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "den Alltag in einer Arztpraxis.",
+        "b": "eine ungewöhnliche Hilfe für Kranke.",
+        "c": "eine Kunstausstellung in einem Krankenhaus."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "11",
+       "stem": "Das Angebot …",
+       "options": {
+        "a": "soll Kranke dazu bringen, aktiver zu werden.",
+        "b": "kostet die Patienten nur wenig Geld.",
+        "c": "ersetzt in den meisten Fällen die Medikamente."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "12",
+       "stem": "Jean-Marc Perrin …",
+       "options": {
+        "a": "hat früher selbst in einem Museum gearbeitet.",
+        "b": "ist seine Schmerzen losgeworden.",
+        "c": "geht weiterhin regelmäßig ins Museum."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten möchten etwas am oder auf dem Wasser unternehmen und suchen passende Angebote.",
+   "example": {
+    "no": "0",
+    "text": "Eda wird neun und möchte mit ihren Freundinnen im Schwimmbad etwas Besonderes erleben.",
+    "answer": "c"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Herr Bartels ist handwerklich begabt und möchte samstags etwas Altes erhalten.",
+     "answer": "i"
+    },
+    {
+     "no": "14",
+     "text": "Frau Glaser, 68, sucht eine sanfte Wassersportart für Menschen in ihrem Alter.",
+     "answer": "g"
+    },
+    {
+     "no": "15",
+     "text": "Maurice möchte endlich wissen, wie man unter Wasser atmet.",
+     "answer": "d"
+    },
+    {
+     "no": "16",
+     "text": "Familie Babić möchte im Juli mit dem Hund zwei Stunden auf den See.",
+     "answer": "b"
+    },
+    {
+     "no": "17",
+     "text": "Kasimir möchte sein altes Schlauchboot loswerden und dafür ein Kajak kaufen.",
+     "answer": "j"
+    },
+    {
+     "no": "18",
+     "text": "Patrizia möchte an einem Sonntag mit ihrem Mann auf dem Schiff zu Abend essen.",
+     "answer": "0"
+    },
+    {
+     "no": "19",
+     "text": "Erdem, 15, möchte in den Ferien angeln, hat aber noch keine Erlaubnis.",
+     "answer": "a"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "inst",
+     "header": "",
+     "tag": "",
+     "title": "Petri Heil!",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "An zwei Wochenenden bereiten wir Sie auf die staatliche Fischereiprüfung vor, denn ohne diese darf man bei uns nicht angeln. Angelruten und sonstige Ausrüstung stellen wir zur Verfügung, Geduld müssen Sie allerdings selbst mitbringen."
+     ],
+     "footer": "ab 14 Jahren · 130 €"
+    },
+    {
+     "letter": "b",
+     "design": "rounded",
+     "header": "",
+     "tag": "",
+     "title": "Bootsverleih Schwanensee",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Ruderboote und Tretboote, auf Wunsch sogar in Schwanenform, vermieten wir stundenweise von Mai bis September. Schwimmwesten für Kinder kosten nichts, und auch Vierbeiner sind an Bord willkommen."
+     ],
+     "footer": "täglich 10–19 Uhr"
+    },
+    {
+     "letter": "c",
+     "design": "postcard",
+     "header": "",
+     "tag": "Nixe",
+     "title": "Einmal Nixe sein",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Mit einer glitzernden Schwanzflosse gleiten Mädchen und Jungen ab acht Jahren durchs Hallenbad. Voraussetzung ist, dass sie sicher schwimmen. Besonders beliebt sind wir bei Geburtstagskindern."
+     ],
+     "footer": "samstags · 22 € pro Kind"
+    },
+    {
+     "letter": "d",
+     "design": "dashed",
+     "header": "",
+     "tag": "",
+     "title": "Drei Meter tiefer",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unter Aufsicht erfahrener Vereinsmitglieder probieren Erwachsene im Schwimmbecken ihren ersten Tauchgang aus. Die komplette Ausrüstung liegt am Rand bereit. Bringen Sie nur Badekleidung und ein Handtuch mit."
+     ],
+     "footer": "jeden ersten Donnerstag, 20 Uhr"
+    },
+    {
+     "letter": "e",
+     "design": "ticket",
+     "deco": {
+      "stub": "MENÜ"
+     },
+     "header": "",
+     "tag": "",
+     "title": "MS ABENDROT",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Auf unserem Restaurantschiff genießen Sie ein dreigängiges Abendessen, während draußen die Flusslandschaft vorbeizieht. Vegetarische Gerichte bestellen Sie bitte vorher. Bei Hochwasser bleiben wir im Hafen."
+     ],
+     "footer": "ausschließlich freitags, 18.30 Uhr"
+    },
+    {
+     "letter": "f",
+     "design": "chalk",
+     "header": "",
+     "tag": "",
+     "title": "Kleine Kapitäne",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Sonntags lassen wir am Stadtteich selbst gebaute Segelboote und Dampfer fahren, das längste Modell misst knapp zwei Meter. Zuschauer sind jederzeit willkommen, Anfänger beraten wir kostenlos bei der Auswahl des Materials."
+     ],
+     "footer": "Modellbauverein, 14–17 Uhr"
+    },
+    {
+     "letter": "g",
+     "design": "greyband",
+     "header": "",
+     "tag": "",
+     "title": "Aufrecht übers Wasser",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Stehpaddeln für Menschen über sechzig, mit breiten Brettern, ruhigem Wasser und einer geduldigen Trainerin. Wer trotzdem hineinfällt, bekommt anschließend heißen Tee und trockene Kleidung geschenkt."
+     ],
+     "footer": "vier Vormittage 88 €"
+    },
+    {
+     "letter": "h",
+     "design": "barhead",
+     "header": "",
+     "tag": "",
+     "title": "LEINEN LOS!",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In vier Wochen zum Motorbootführerschein! Die Theorie lernen Sie bequem am Computer, die praktischen Fahrstunden finden abends auf dem Rhein statt. Sämtliche Prüfungsgebühren sind im Preis enthalten."
+     ],
+     "footer": "ab 16 Jahren · 449 €"
+    },
+    {
+     "letter": "i",
+     "design": "pinned",
+     "header": "",
+     "tag": "",
+     "title": "Rettet die „Luise“!",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unser hundertjähriger Ausflugsdampfer braucht dringend Hilfe. Jeden zweiten Samstag schleifen, streichen und schrauben Freiwillige gemeinsam auf dem Oberdeck. Vorkenntnisse sind nicht nötig. Das Mittagessen spendiert der Verein."
+     ],
+     "footer": "ohne Voranmeldung"
+    },
+    {
+     "letter": "j",
+     "design": "browser",
+     "deco": {
+      "url": "www.bootsboerse-seeblick.example",
+      "button": "Boote ansehen"
+     },
+     "header": "",
+     "tag": "",
+     "title": "Bootsbörse Seeblick",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Kajaks, Schlauchboote und Segelyachten aus zweiter Hand, technisch überprüft und sofort fahrbereit. Ihr altes Boot nehmen wir gern in Zahlung, selbst wenn es kleinere Schäden aufweist."
+     ],
+     "footer": "Lieferung deutschlandweit"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für Kochen als Schulfach, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass an allen Schulen zwei Stunden pro Woche Kochen unterrichtet wird.",
+   "header": "LESERBRIEFE",
+   "site": "Leserforum · Schule und Familie",
+   "example": {
+    "no": "0",
+    "name": "Hermine",
+    "byline": "Hermine, 74, Quakenbrück",
+    "text": "Meine siebzehnjährige Enkelin kennt die Namen sämtlicher Planeten, doch für ein Spiegelei braucht sie eine Anleitung aus dem Internet. Zu Hause sind beide Eltern berufstätig, da bleibt für gemeinsame Kochstunden wenig Zeit. Wenn die Schule wirklich auf das Leben vorbereiten möchte, sollte sie unbedingt am Herd beginnen.",
+    "answer": "J"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Hendrik",
+     "byline": "Hendrik, 44, Suhl",
+     "text": "Als Schulleiter muss ich leider auch rechnen. Eine moderne Lehrküche kostet ungefähr achtzigtausend Euro, und gleichzeitig regnet es seit drei Jahren durch das Dach unserer Turnhalle. Außerdem fehlen mir jetzt schon vier Lehrkräfte. Solange das so ist, gehören Kochlöffel für mich in die Familie und nicht auf den Stundenplan.",
+     "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Defne",
+     "byline": "Defne, 17, Herford",
+     "text": "Im Matheunterricht berechne ich die Fläche von Dreiecken, aber was ein Wocheneinkauf für drei Personen kostet, hat uns noch nie jemand gefragt. Im nächsten Sommer ziehe ich zu Hause aus. Ohne ein paar praktische Unterrichtsstunden ernähre ich mich dann vermutlich hauptsächlich von Tiefkühlpizza, und meinen Freundinnen geht es genauso.",
+     "answer": "J"
+    },
+    {
+     "no": "22",
+     "name": "Diana",
+     "byline": "Diana, 36, Vechta",
+     "text": "Früher hielt ich das für eine Aufgabe der Eltern und habe mich über solche Vorschläge geärgert. Dann hat die Klasse meiner Söhne probeweise ein halbes Jahr lang einmal wöchentlich gemeinsam gekocht. Seitdem übernehmen die beiden jeden Donnerstag freiwillig unser Abendessen und streiten nur noch darüber, wer die Zwiebeln schneidet. Besser könnte Schulunterricht meiner Meinung nach kaum funktionieren.",
+     "answer": "J"
+    },
+    {
+     "no": "23",
+     "name": "Flora",
+     "byline": "Flora, 33, Eisenstadt",
+     "text": "Gesunde Ernährung ist zweifellos wichtig, darüber muss niemand diskutieren. Ein weiteres Pflichtfach bedeutet jedoch, dass meine Tochter zweimal wöchentlich noch später nach Hause kommt. Viel sinnvoller wären freiwillige Kochkurse in den Ferien, an denen selbstverständlich auch Eltern teilnehmen dürfen. Dafür würde ich mich sofort anmelden.",
+     "answer": "N"
+    },
+    {
+     "no": "24",
+     "name": "Josip",
+     "byline": "Josip, 51, Neuburg",
+     "text": "In meiner Restaurantküche erlebe ich regelmäßig Auszubildende, die in ihrem ganzen Leben noch nie eine Karotte geschält haben. Der Vorschlag kommt also gerade rechtzeitig. Allerdings müssten die Jugendlichen dann wirklich selbst am Herd stehen und dürften nicht bloß Rezepte ins Heft schreiben. Unter dieser Voraussetzung würde ich sogar gelegentlich als Gastlehrer aushelfen.",
+     "answer": "J"
+    },
+    {
+     "no": "25",
+     "name": "Bodo",
+     "byline": "Bodo, 62, Wernigerode",
+     "text": "Seit vierzig Jahren verbringe ich meine schönsten Stunden in der Küche, und beigebracht hat mir das meine Großmutter, ganz ohne Noten und Klassenarbeiten. Sobald aus einer Leidenschaft ein Schulfach wird, verlieren viele Kinder die Freude daran. Genau das habe ich früher im Musikunterricht erlebt und möchte es beim Essen auf keinen Fall wiederholen.",
+     "answer": "N"
+    },
+    {
+     "no": "26",
+     "name": "Nuray",
+     "byline": "Nuray, 47, Osterode",
+     "text": "In meine Kinderarztpraxis kommen immer häufiger Achtjährige, die unter ihrem Gewicht leiden. Broschüren über Vitamine verteile ich seit zwanzig Jahren, und meistens landen sie ungelesen im nächsten Papierkorb. Wer dagegen einmal selbst eine Gemüsesuppe gekocht hat, isst sie auch. Deshalb wünsche ich mir diese zwei Stunden lieber heute als morgen.",
+     "answer": "J"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Ihre Tochter ist zehn Jahre alt und möchte in den Sommerferien einen Ferienpass haben. Sie lesen die Hinweise der Stadt.",
+   "doc": {
+    "title": "HINWEISE ZUM FERIENPASS",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Berechtigte",
+      "text": "Einen Ferienpass erhalten Kinder und Jugendliche zwischen sechs und sechzehn Jahren, die in unserer Stadt wohnen oder hier eine Schule besuchen."
+     },
+     {
+      "heading": "Verkauf",
+      "text": "Erhältlich ist der Pass ab Juni im Rathaus, in der Stadtbibliothek und in sämtlichen Schwimmbädern. Er kostet fünfzehn Euro, Geschwister bezahlen die Hälfte. Online-Bestellungen sind leider nicht möglich."
+     },
+     {
+      "heading": "Gültigkeit",
+      "text": "Gültig wird der Ausweis erst mit Foto und Unterschrift der Eltern. Verleihen oder Verschenken ist verboten, kontrolliert wird grundsätzlich an jedem Eingang."
+     },
+     {
+      "heading": "Leistungen",
+      "text": "Mit dem Ferienpass fährt Ihr Kind täglich ab neun Uhr kostenlos Bus und Straßenbahn. Freibäder, Museen und Abenteuerspielplätze besucht es beliebig oft, lediglich Sonderausstellungen kosten extra."
+     },
+     {
+      "heading": "Ausflüge",
+      "text": "Bei unseren Tagesausflügen und Kreativwerkstätten ist die Teilnehmerzahl begrenzt. Jedes Kind darf höchstens drei Veranstaltungen reservieren, entweder telefonisch oder persönlich im Rathaus. Reservierungen nehmen wir ab dem fünfzehnten Juni entgegen."
+     },
+     {
+      "heading": "Absagen",
+      "text": "Verhinderte Kinder melden Sie bitte mindestens zwei Tage vorher ab, damit andere nachrücken können. Wer zweimal unentschuldigt fehlt, verliert seine übrigen Reservierungen."
+     },
+     {
+      "heading": "Begleitung",
+      "text": "Kinder unter acht Jahren dürfen nur gemeinsam mit einem Erwachsenen ins Schwimmbad. Dieser bezahlt den gewöhnlichen Eintrittspreis, Ermäßigungen gelten hier nicht."
+     },
+     {
+      "heading": "Verlust",
+      "text": "Verlorene Ausweise ersetzen wir einmalig gegen eine Bearbeitungsgebühr von fünf Euro. Bringen Sie dafür bitte ein aktuelles Foto und Ihren Personalausweis mit."
+     },
+     {
+      "heading": "Wetter",
+      "text": "Unsere Ausflüge finden auch bei Regen statt, nur bei Unwetter sagen wir sie ab. Telefonische Auskunft erhalten Sie morgens ab sieben Uhr, kurzfristige Änderungen veröffentlichen wir außerdem im Internet."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Den Ferienpass …",
+     "options": {
+      "a": "verkauft die Stadt an mehreren Orten.",
+      "b": "kann man ausschließlich im Internet bestellen.",
+      "c": "bekommen Geschwister kostenlos."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "stem": "Mit dem Ferienpass darf ein Kind …",
+     "options": {
+      "a": "unbegrenzt an Ausflügen teilnehmen.",
+      "b": "an wenigen Ausflügen teilnehmen.",
+      "c": "jederzeit Freunde mitnehmen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "stem": "Wenn ein Kind am Ausflug nicht teilnehmen kann, …",
+     "options": {
+      "a": "sollen die Eltern rechtzeitig absagen.",
+      "b": "bezahlt die Familie fünf Euro.",
+      "c": "darf ein Geschwisterkind kostenlos mitfahren."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "stem": "Bei Regen …",
+     "options": {
+      "a": "bekommt man sein Geld zurück.",
+      "b": "fallen alle Ausflüge aus.",
+      "c": "gibt es trotzdem Ausflüge."
+     },
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Auf einem Berg ist etwas gestohlen worden.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Das Buch soll man …",
+     "options": {
+      "a": "wieder auf den Gipfel bringen.",
+      "b": "mit der Post schicken.",
+      "c": "unten im Tal einwerfen."
+     },
+     "answer": "c"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Wegen der Panne kommt der Zug später an.",
+       "answer": "F"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Die Fahrgäste aus Wagen fünf …",
+       "options": {
+        "a": "bekommen Geld zurück.",
+        "b": "dürfen besser sitzen als vorher.",
+        "c": "sollen im Speisewagen Platz nehmen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Raphael hat aus Versehen etwas verraten.",
+       "answer": "R"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Teresa soll …",
+       "options": {
+        "a": "ihren Vater sofort anrufen.",
+        "b": "am Samstag nicht kommen.",
+        "c": "den Eltern nichts sagen."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Ein älterer Mann hat das Geld gewonnen.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Wer gewonnen hat, …",
+       "options": {
+        "a": "muss sich beeilen.",
+        "b": "soll schnell anrufen.",
+        "c": "bekommt nur die Hälfte."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Dieses Konzert kann man später im Radio hören.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Das Publikum soll …",
+       "options": {
+        "a": "die Telefone auf lautlos stellen.",
+        "b": "mit dem Klatschen warten.",
+        "c": "im Saal nichts essen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Frau Gebhardts Sofa ist jetzt fertig.",
+       "answer": "F"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Frau Gebhardt soll …",
+       "options": {
+        "a": "die Muster in der Werkstatt abholen.",
+        "b": "mehr für das Sofa bezahlen.",
+        "c": "einen anderen Stoff auswählen."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besichtigen mit einer Gruppe eine Skisprungschanze. Zu Beginn begrüßt Sie Herr Volz, der Leiter der Anlage.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Herr Volz arbeitet hier, weil er …",
+     "options": {
+      "a": "nicht mehr springen konnte.",
+      "b": "früher ein berühmter Sportler war.",
+      "c": "die Jugendgruppe trainieren wollte."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "12",
+     "stem": "In den Sommermonaten …",
+     "options": {
+      "a": "bleibt die Schanze meistens geschlossen.",
+      "b": "dürfen auch Besucher springen.",
+      "c": "wird hier am meisten trainiert."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "13",
+     "stem": "Oben auf der Plattform soll man …",
+     "options": {
+      "a": "in Gruppen zusammenbleiben.",
+      "b": "auf seine Kleidung aufpassen.",
+      "c": "die Informationstafeln genau lesen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Herr Volz ist der Meinung, dass Angst …",
+     "options": {
+      "a": "nur bei Anfängern vorkommt.",
+      "b": "der Grund für viele Unfälle ist.",
+      "c": "die Springer schützen kann."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "stem": "Im Eintrittspreis enthalten ist …",
+     "options": {
+      "a": "ein warmes Getränk.",
+      "b": "ein Teller Suppe.",
+      "c": "ein Sprung mit der Spezialbrille."
+     },
+     "answer": "b"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie warten an einer Haltestelle und hören, wie sich zwei frühere Arbeitskollegen, Margot und Elmar, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Elmar hat sich selbst bei einer Agentur beworben.",
+     "answer": "F"
+    },
+    {
+     "no": "17",
+     "text": "Er war von dem Angebot sofort begeistert.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Seine Enkelin hat ihn überredet.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Bei der Arbeit hat er stark geschwitzt.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Einen Teil des Geldes hat er weitergegeben.",
+     "answer": "R"
+    },
+    {
+     "no": "21",
+     "text": "Er ärgert sich über die gemalte Brille.",
+     "answer": "F"
+    },
+    {
+     "no": "22",
+     "text": "Beim nächsten Auftrag arbeitet er nicht allein.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Tierschützerin Kathrin Westphal und dem Cafébesitzer Wolfram Buschmann über die Frage: „Soll man Tauben in der Stadt füttern dürfen?“",
+   "speakers": {
+    "a": "Moderatorin",
+    "b": "Kathrin Westphal",
+    "c": "Wolfram Buschmann"
+   },
+   "example": {
+    "no": "0",
+    "text": "In manchen Städten kann das Füttern von Tauben teuer werden.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Das tägliche Saubermachen dauert lange.",
+     "answer": "c"
+    },
+    {
+     "no": "24",
+     "text": "Falsches Futter schadet den Tieren.",
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "text": "Wegen der Vögel konnte jemand seinen Balkon nicht benutzen.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Bisher ist wahrscheinlich niemand für das Füttern bestraft worden.",
+     "answer": "c"
+    },
+    {
+     "no": "27",
+     "text": "Eine andere Stadt sorgt dafür, dass es nicht immer mehr Tauben gibt.",
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "text": "Die Tochter eines Bekannten kümmert sich in ihrer Freizeit um Tauben.",
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "text": "Die Reinigung eines öffentlichen Gebäudes kostet viel Geld.",
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "text": "Manche Gäste möchten nicht mehr im Freien sitzen.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben zum ersten Mal ein Möbelstück selbst gebaut. Ein Freund/Eine Freundin von Ihnen möchte mehr darüber wissen."
+    ],
+    "points": [
+     "Beschreiben Sie: Was haben Sie gebaut, und wie sieht es aus?",
+     "Begründen Sie: Warum haben Sie das Möbelstück nicht gekauft?",
+     "Machen Sie einen Vorschlag für ein gemeinsames Projekt."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an eine Freundin, ca. 95 Wörter",
+     "text": "Betreff: Mein erstes eigenes Regal\n\nLiebe Anouk,\n\nstell dir vor, ich habe ein Bücherregal gebaut! Es ist fast zwei Meter hoch und hat fünf Fächer. Das Holz habe ich dunkelblau gestrichen. Ein bisschen schief ist es leider auch, aber das sieht man nur, wenn man genau hinschaut.\n\nIch wollte keins kaufen, weil meine Wand schräg ist und kein fertiges Regal gepasst hat. Außerdem hat mir mein Nachbar sein Werkzeug geliehen, deshalb war es sehr günstig.\n\nDu brauchst doch einen Tisch für deinen Balkon. Wollen wir den zusammen bauen? Am 14. Juni hätte ich Zeit.\n\nLiebe Grüße\nMariam"
+    },
+    "typicalErrors": "Nur die Arbeit erzählen, das Möbelstück nicht beschreiben · Perfekt mit falschem Hilfsverb · Vorschlag vergessen."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Spontaner Besuch oder vorher anrufen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "author": "Susanna · 21.10. 19:35 Uhr",
+     "label": "Gästebuch",
+     "site": "Zuschauerforum · Freunde und Bekannte",
+     "text": "Als Kind bin ich einfach zu meinen Freunden gelaufen und habe geklingelt. Heute muss ich für ein Treffen drei Wochen vorher einen Termin machen. Neulich stand ich spontan mit Kuchen vor der Tür einer Freundin, und sie war überhaupt nicht begeistert. Warum ist spontaner Besuch heute so ein Problem?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Susanna tut mir ein bisschen leid, denn über Kuchen hätte ich mich gefreut.\n\nIn meiner Heimat ist es ganz normal, dass Freunde ohne Anruf vorbeikommen. Meine Mutter hat immer etwas mehr gekocht, falls jemand klingelt. In Deutschland musste ich lernen, dass viele Leute ihre Ruhe brauchen. Am Anfang fand ich das unfreundlich, inzwischen kann ich es verstehen.\n\nMeiner Meinung nach hilft eine kurze Nachricht: „Ich bin in einer halben Stunde bei dir, passt das?“ So bleibt der Besuch spontan, aber die Freundin kann noch schnell aufräumen oder ehrlich Nein sagen. Einen Termin drei Wochen vorher finde ich übertrieben."
+    },
+    "typicalErrors": "Kulturvergleich ohne eigene Meinung · das Wort „spontan“ in jedem Satz wiederholen · keinen Bezug zu Susannas Frage herstellen."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Sie haben auf der Abschiedsfeier Ihrer Kollegin, Frau Hoffmeister, fotografiert. Frau Hoffmeister hat Sie um die Bilder gebeten, aber Sie haben sie aus Versehen gelöscht."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Hoffmeister. Entschuldigen Sie sich höflich, erklären Sie, was mit den Bildern passiert ist, und machen Sie einen Vorschlag. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an eine ehemalige Kollegin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Hoffmeister,\n\nleider habe ich eine schlechte Nachricht für Sie. Mein Telefon war voll, und beim Aufräumen habe ich aus Versehen auch die Bilder von Ihrer Feier gelöscht. Das tut mir furchtbar leid. Herr Cordes hat an diesem Abend aber ebenfalls fotografiert. Ich frage ihn morgen und schicke Ihnen seine Bilder.\n\nMit freundlichen Grüßen\nJoris Nazari"
+    },
+    "typicalErrors": "Kein Vorschlag · zu viele technische Einzelheiten · Anrede und Gruß wie bei einem Freund."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Meldung im Radio.",
+    "text": "Und hier noch eine Bitte des Wandervereins. Auf dem Gipfel des Hohenbergs ist zum dritten Mal in diesem Jahr das Buch verschwunden, in das sich alle Besucher eintragen. Besonders wertvoll ist es eigentlich nicht, die ältesten Einträge stammen jedoch von 1951. Wer es mitgenommen hat, wirft es bitte in den Briefkasten der Talstation, eine Strafe droht dann nicht. Bis dahin liegt oben ein gewöhnliches Schulheft."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Durchsage im Zug.",
+     "text": "Meine Damen und Herren, leider ist in Wagen fünf die komplette Heizung ausgefallen, und bei minus acht Grad draußen möchten wir Ihnen das nicht zumuten. Nehmen Sie bitte Ihr Gepäck, und setzen Sie sich in die erste Klasse, also in Wagen eins. Einen Aufpreis bezahlen Sie dafür selbstverständlich nicht. Außerdem bekommen betroffene Fahrgäste im Speisewagen kostenlos ein warmes Getränk, zeigen Sie dort einfach Ihre Platzreservierung. Erfurt erreichen wir trotz dieser unangenehmen Panne pünktlich um 16.12 Uhr."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Hallo Teresa, hier spricht Raphael. Setz dich lieber hin, ich habe gerade etwas furchtbar Dummes gemacht. Unser Vater wollte wissen, warum du am Samstag aus Hamburg kommst, und ich habe viel zu schnell geantwortet, dass schließlich alle zu seiner Feier kommen. Jetzt vermutet er natürlich, dass wir zu seinem sechzigsten Geburtstag eine Überraschung vorbereiten. Von dem gemieteten Schiff ahnt er glücklicherweise noch nichts. Falls er dich anruft, wechselst du bitte sofort das Thema, und unserer Mutter erzählst du am besten ebenfalls nichts."
+    },
+    {
+     "scene": "Sie hören eine Meldung im Radio.",
+     "text": "Und jetzt durchsuchen Sie bitte sämtliche Jackentaschen! Seit elf Wochen sucht die Lottogesellschaft nämlich jemanden, der am Bahnhof von Plauen einen Lottoschein gekauft und damit 480 000 Euro gewonnen hat. Gemeldet hat sich bisher lediglich ein älterer Herr, dessen Zahlen allerdings nicht stimmten. Abholen kann man das Geld nur noch bis zum Monatsende, danach bekommen es soziale Projekte. Zeigen Sie Ihren Schein persönlich in einem beliebigen Lottogeschäft, telefonische Auskünfte gibt es aus Sicherheitsgründen nicht."
+    },
+    {
+     "scene": "Sie hören eine Ansage in einem Konzertsaal.",
+     "text": "Guten Abend, meine Damen und Herren! Unser Konzert wird heute für das Radio aufgenommen, und die empfindlichen Mikrofone hören leider jedes Geräusch. Schalten Sie Ihre Telefone deshalb bitte vollständig aus, lautlos genügt diesmal nicht. Klatschen Sie außerdem erst, wenn sich der Dirigent zu Ihnen umdreht, damit zwischen den einzelnen Stücken einige Sekunden Stille bleiben. Gegen Husten stehen am Eingang kostenlose Bonbons bereit. Gesendet wird die Aufnahme am zweiten Mai, vielleicht erkennen Sie dann sogar Ihren eigenen Applaus."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Frau Gebhardt, hier spricht Polstermeister Runge. Leider gibt es wegen Ihres Sofas keine guten Nachrichten. Der dunkelgrüne Stoff, den Sie ausgesucht haben, wird nicht mehr hergestellt, und unser Lieferant besitzt nur noch zwei Meter, obwohl wir mindestens elf benötigen. Deshalb habe ich Ihnen heute Morgen fünf ähnliche Muster per Post geschickt. Vergleichen Sie die zu Hause bei Tageslicht, und entscheiden Sie anschließend in Ruhe. Teurer wird es dadurch nicht, zwei dieser Stoffe kosten sogar deutlich weniger."
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besichtigen mit einer Gruppe eine Skisprungschanze. Zu Beginn begrüßt Sie Herr Volz, der Leiter der Anlage.",
+   "text": "Guten Tag und herzlich willkommen an der Rabenkopfschanze! Mein Name ist Leif Volz, und in meiner Jugend bin ich hier genau einundvierzigmal hinuntergesprungen. Beim zweiundvierzigsten Versuch habe ich mir allerdings das Knie verletzt, und damit war meine Karriere beendet, bevor mich irgendjemand außerhalb unseres Dorfes kannte. Seitdem kümmere ich mich um Schnee, Rasen und neugierige Besuchergruppen. Traurig bin ich darüber längst nicht mehr, denn im Gegensatz zu den aktiven Sportlern darf ich so viel Apfelkuchen essen, wie ich möchte.\n\nViele glauben, hier sei nur in der kalten Jahreszeit Betrieb. In Wirklichkeit trainieren unsere Mannschaften zwischen Mai und Oktober sogar wesentlich häufiger, und zwar auf nassen Kunststoffmatten, die sich beinahe genauso anfühlen wie frisch gefallener Schnee. Heute haben Sie großes Glück, weil um elf Uhr die Jugendgruppe übt und Sie aus nächster Nähe zuschauen dürfen. Die jüngste Springerin ist gerade neun geworden und wahrscheinlich mutiger als ihre gesamte Verwandtschaft. Ihr Vater steht übrigens bei jedem Sprung mit geschlossenen Augen neben mir.\n\nNach oben kommen Sie mit unserem Aufzug, der leider nur acht Personen gleichzeitig aufnimmt. Wer lieber zu Fuß geht, schafft die 462 Stufen in ungefähr zwanzig Minuten und kommt unterwegs an fünf interessanten Informationstafeln vorbei. Auf der Plattform weht fast immer ein kräftiger Wind. Schließen Sie deshalb vorher alle Knöpfe an Ihren Jacken, und halten Sie Hüte, Mützen und Schals gut fest. Im Fangnetz unter dem Turm liegen inzwischen neunzehn verschiedene Kopfbedeckungen, die offenbar niemand mehr abholen möchte.\n\nHäufig werde ich gefragt, ob die Springer denn überhaupt keine Angst haben. Selbstverständlich hat sie jeder, und wer etwas anderes behauptet, der lügt. Gefährlich wird es nach meiner Erfahrung erst, wenn dieses Gefühl vollständig verschwindet, weil man dann unvorsichtig wird. Unsere Trainerin benutzt übrigens einen einfachen, aber erstaunlich wirksamen Trick. Vor dem Start singen die Kinder laut ihr Lieblingslied, denn wer singt, vergisst wenigstens nicht zu atmen. Seitdem fließen dort oben kaum noch Tränen, höchstens bei den Eltern.\n\nNach der Besichtigung treffen wir uns im Gasthaus neben dem Parkplatz, wo bereits eine warme Suppe auf Sie wartet. Die gehört zu Ihrer Eintrittskarte, Getränke bezahlt dagegen jeder selbst. Wer danach noch Zeit hat, probiert im Erdgeschoss für vier Euro unser neuestes Gerät aus. Man stellt sich auf ein Brett, setzt eine Spezialbrille auf und erlebt einen kompletten Sprung, ohne den Boden zu verlassen. Meine Schwiegermutter hat anschließend zwei Tage lang kein einziges Wort mehr mit mir gesprochen!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie warten an einer Haltestelle und hören, wie sich zwei frühere Arbeitskollegen, Margot und Elmar, unterhalten.",
+   "turns": [
+    {
+     "who": "Margot",
+     "text": "Elmar, ich traue meinen Augen nicht! Hängt da drüben an der Hauswand wirklich ein riesiges Foto von dir?"
+    },
+    {
+     "who": "Elmar",
+     "text": "Ja, das bin ich, in einem Wintermantel für vierhundert Euro. Auf so etwas wäre ich selbst niemals gekommen! Im Juni habe ich an der Käsetheke angestanden, als mich plötzlich eine fremde junge Frau fragte, ob sie meinen weißen Bart fotografieren darf. Natürlich habe ich sofort an einen Trick gedacht und vorsichtshalber meine Geldbörse festgehalten, schließlich liest man solche Geschichten ständig in der Zeitung."
+    },
+    {
+     "who": "Margot",
+     "text": "Und dann hast du trotzdem gleich zugesagt?"
+    },
+    {
+     "who": "Elmar",
+     "text": "Überhaupt nicht! Sie hat mir die Visitenkarte ihrer Agentur gegeben, und die ist zu Hause direkt im Altpapier gelandet. Gefunden hat sie dort meine Enkelin, die jede Modezeitschrift kennt. Drei Abende lang hat sie ununterbrochen auf mich eingeredet, und am Ende habe ich nur angerufen, damit endlich wieder Ruhe ist."
+    },
+    {
+     "who": "Margot",
+     "text": "So ein Fototermin ist bestimmt angenehm. Man steht gemütlich herum, lächelt freundlich und bekommt zwischendurch Kaffee."
+    },
+    {
+     "who": "Elmar",
+     "text": "Von wegen, das war Schwerstarbeit! Fotografiert wurde Ende August auf einer Dachterrasse, bei einunddreißig Grad im Schatten. Unter dem Mantel musste ich zusätzlich einen Wollpullover und einen dicken Schal tragen, und eine Assistentin hat mir alle fünf Minuten die Stirn abgewischt. Abends war ich so erschöpft wie früher nach zwei Schichten hintereinander."
+    },
+    {
+     "who": "Margot",
+     "text": "Dann hat es sich wenigstens finanziell gelohnt, oder?"
+    },
+    {
+     "who": "Elmar",
+     "text": "Neunhundert Euro für einen einzigen Tag, so viel habe ich in unserer alten Firma in einer ganzen Woche verdient! Ein Drittel davon hat selbstverständlich meine Enkelin bekommen, denn ohne sie wäre die Karte für immer im Müll geblieben. Für den Rest habe ich mir ein ordentliches Fahrrad gekauft, von dem ich seit meiner Pensionierung geträumt habe. Nur den eleganten Mantel durfte ich leider nicht behalten."
+    },
+    {
+     "who": "Margot",
+     "text": "Schau mal genauer hin, jemand hat dir mit schwarzem Filzstift eine Brille ins Gesicht gemalt! Ärgert dich das nicht?"
+    },
+    {
+     "who": "Elmar",
+     "text": "Im Gegenteil, die steht mir doch ausgezeichnet! Meine Frau hat das Plakat sofort fotografiert und an die gesamte Verwandtschaft verschickt, sogar an unsere Tante in Kanada. Zu Hause trage ich nämlich seit fünfzehn Jahren dieselbe Strickjacke mit Löchern, deshalb muss sie jedes Mal lachen, wenn sie hier vorbeikommt."
+    },
+    {
+     "who": "Margot",
+     "text": "Und wie geht es jetzt weiter mit deiner neuen Karriere?"
+    },
+    {
+     "who": "Elmar",
+     "text": "Zwei weitere Angebote gab es schon. Beim ersten ging es um Werbung für einen Treppenlift, aber dafür fühle ich mich mit neunundsechzig entschieden zu jung, schließlich fahre ich täglich Rad. Das zweite gefällt mir wesentlich besser, denn im Mai werden in Österreich Wanderschuhe fotografiert, und dafür suchen sie ausdrücklich ein älteres Ehepaar. Meine Frau hat zwar eine Weile gezögert, aber seit gestern steht fest, dass sie mitkommt."
+    },
+    {
+     "who": "Margot",
+     "text": "Dann hängt ihr ja demnächst zu zweit an jeder Haltestelle!"
+    },
+    {
+     "who": "Elmar",
+     "text": "Hoffentlich ohne gemalten Schnurrbart bei meiner Frau, die versteht da nämlich weniger Spaß als ich. So, da kommt mein Bus, grüß bitte alle ehemaligen Kollegen von mir!"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Tierschützerin Kathrin Westphal und dem Cafébesitzer Wolfram Buschmann über die Frage: „Soll man Tauben in der Stadt füttern dürfen?“",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend, liebe Hörerinnen und Hörer, und herzlich willkommen bei „Standpunkte“. Kaum ein Vogel lebt so zahlreich in unseren Innenstädten wie die Taube, und kaum einer sorgt für so viel Ärger. Wer sie in München füttert, riskiert ein Bußgeld von bis zu tausend Euro, und auch anderswo ist es häufig verboten. Ob das vernünftig ist, darüber diskutiere ich heute mit Kathrin Westphal, die sich in Lüdenscheid ehrenamtlich um Stadttauben kümmert, und mit Wolfram Buschmann, der dort direkt am Marktplatz ein Café besitzt. Herr Buschmann, wie sieht es bei Ihnen morgens um acht aus?"
+    },
+    {
+     "who": "Buschmann",
+     "text": "Bevor ich die erste Tasse Kaffee verkaufe, schrubbe ich vierzig Minuten lang Tische, Stühle und Sonnenschirme, und angenehm ist diese Arbeit wirklich nicht. Im Sommer landen die Tiere sogar zwischen den Gästen und holen sich den Kuchen direkt vom Teller. Schuld daran sind ein paar Leute, die jeden Morgen tütenweise altes Brot auf dem Marktplatz verteilen und dann zufrieden nach Hause gehen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Westphal, haben Sie Verständnis für diesen Ärger?"
+    },
+    {
+     "who": "Westphal",
+     "text": "Durchaus, und altes Brot gehört tatsächlich nicht auf den Boden, weil es die Tiere krank macht. Trotzdem vergessen viele Menschen, woher die Tauben eigentlich kommen. Unsere Urgroßeltern haben sie als Haustiere gehalten, und ihre Nachkommen leben jetzt auf der Straße, wo sie kaum geeignetes Futter finden. Ein hungriger Vogel löst sich ja nicht einfach in Luft auf, sondern sucht eben auf den Tischen von Herrn Buschmann, und deshalb macht ein allgemeines Verbot das Problem eher größer."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das klingt überraschend. Auf meinem eigenen Balkon haben vor zwei Jahren Tauben gebrütet, ausgerechnet hinter der Gießkanne, und deshalb konnte ich sechs Wochen lang nicht mehr draußen sitzen. Herr Buschmann, was erwarten Sie eigentlich von der Stadt?"
+    },
+    {
+     "who": "Buschmann",
+     "text": "Dass sie ihre eigenen Vorschriften ernst nimmt. Bei uns steht das Verbot zwar seit neun Jahren auf einem Schild, aber bezahlen musste meines Wissens noch niemand etwas. Das Ordnungsamt arbeitet nämlich bis sechzehn Uhr, und danach kommen die Leute mit ihren Tüten. Ich dagegen habe inzwischen viertausend Euro für Schutznetze ausgegeben, damit die Vögel wenigstens nicht unter meinem Dach übernachten."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Westphal, was halten Sie davon, das Verbot strenger durchzusetzen?"
+    },
+    {
+     "who": "Westphal",
+     "text": "Wenig, denn wer Mitleid mit den Tieren hat, füttert sie dann eben heimlich in der Nacht. Sinnvoller finde ich ein Modell, das es in Augsburg schon seit 1997 gibt. Dort hat man mehrere Taubenhäuser eingerichtet, in denen die Vögel gesunde Körner bekommen und in Ruhe brüten können. Freiwillige tauschen die frisch gelegten Eier anschließend gegen künstliche aus, sodass die Zahl der Tauben nicht weiter wächst, und die meiste Zeit verbringen die Tiere in ihrem eigenen Haus."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ein Kollege von mir wohnt in Augsburg und war anfangs sehr skeptisch. Inzwischen putzt seine Tochter dort jeden zweiten Sonntag freiwillig ein solches Taubenhaus, und beim Mittagessen gibt es seitdem kein anderes Thema mehr. Könnte Sie dieses Modell überzeugen, Herr Buschmann?"
+    },
+    {
+     "who": "Buschmann",
+     "text": "Wenn es funktioniert, habe ich überhaupt nichts dagegen. Mich stört allerdings, dass für so etwas plötzlich Geld vorhanden ist, während der Spielplatz hinter meinem Café seit zwei Jahren gesperrt ist. Außerdem bleibt die Frage, wo dieses Haus stehen soll. Jeder findet die Idee wunderbar, solange es nicht neben der eigenen Terrasse gebaut wird."
+    },
+    {
+     "who": "Westphal",
+     "text": "Teuer wird das Ganze nicht, jedenfalls verglichen mit den jetzigen Ausgaben. Allein für die Fassade unseres Rathauses bezahlt die Stadt jedes Jahr neunzehntausend Euro, nur damit sie wieder sauber aussieht. Einen passenden Platz haben wir übrigens bereits gefunden, nämlich das oberste Stockwerk des Parkhauses am Bahnhof. Dort wohnt niemand, und vom Marktplatz ist es weit genug entfernt, uns fehlt also lediglich noch die Genehmigung."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Von diesem Vorschlag höre ich heute zum ersten Mal, was sagen Sie dazu, Herr Buschmann?"
+    },
+    {
+     "who": "Buschmann",
+     "text": "Gegen diesen Ort hätte ich nichts einzuwenden, nur das Verbot auf dem Marktplatz müsste bestehen bleiben, sonst kommen die Vögel sofort wieder zurück. Meine Stammgäste wären Ihnen bestimmt dankbar. Einige von ihnen trinken ihren Kaffee inzwischen selbst bei strahlendem Sonnenschein lieber drinnen, weil ihnen draußen schon einmal etwas auf den Kopf gefallen ist."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Westphal, könnten Sie unter diesen Umständen ein Verbot akzeptieren?"
+    },
+    {
+     "who": "Westphal",
+     "text": "Ja, denn sobald es ein Taubenhaus gibt, muss auf dem Marktplatz wirklich niemand mehr füttern. Wichtig wäre mir nur, dass die Stadt das freundlich erklärt, statt den älteren Damen mit ihren Brottüten gleich eine Rechnung zu schicken. Viele von ihnen sind einsam und freuen sich darüber, wenn man sie fragt, ob sie in unserem Verein mithelfen möchten."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Da haben sich ja zwei beinahe geeinigt! Vielen Dank, dass Sie beide bei uns waren. Und Sie, liebe Hörerinnen und Hörer, gehen Sie morgen mit anderen Augen über Ihren Marktplatz? Rufen Sie uns an, unsere Leitungen bleiben noch bis zweiundzwanzig Uhr geöffnet. Nach den Nachrichten geht es weiter mit klassischer Musik."
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Beim ersten Punkt helfen Adjektive und Maße („fast zwei Meter hoch“, „dunkelblau gestrichen“); beim zweiten Punkt genügt ein guter Grund, zwei sind besser. Schreiben 2: Wer aus der eigenen Heimat erzählt, sammelt leicht Inhalt, muss danach aber wieder zu Susannas Frage zurückkehren und eine Meinung sagen. Schreiben 3: Der Vorschlag ist der wichtigste Satz, denn ohne ihn bleibt das Problem ungelöst. Sprechen 1: Punkt 3 lässt sich gut mit Punkt 1 verbinden („Zwei Stunden sind genug, wenn wir nur fünf Orte nehmen“); solche Verbindungen zeigen Interaktion. Sprechen 2: Beide Themen haben eine Entweder-oder-Frage; auf Folie 4 sollte man beide Seiten nennen und erst danach eine klare Entscheidung treffen.",
+  "lesen": {
+   "1": {
+    "type": "N",
+    "note": "„Die Autobahn ist für solche Fahrzeuge natürlich verboten“, sie fuhren also nur durch Dörfer."
+   },
+   "2": {
+    "type": "A",
+    "note": "„Eigentlich wollte ich diese Reise mit meinem Bruder unternehmen“; Ilse „ist für ihn eingesprungen“."
+   },
+   "3": {
+    "type": "P",
+    "note": "„Am dritten Tag durfte sie zum ersten Mal selbst ans Steuer“."
+   },
+   "4": {
+    "type": "K",
+    "note": "Es gab „zwar regelmäßig lange Schlangen“, aber „beim Überholen winkten uns die meisten Autofahrer sogar fröhlich zu“."
+   },
+   "5": {
+    "type": "P",
+    "note": "Der Direktor eines Landwirtschaftsmuseums half, „der uns einen Reifen aus seiner Sammlung auslieh“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Morgen geht es trotzdem mit der Bahn nach Hause“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Romane“ und „Kopenhagen“ (b) sowie „Bestatter“ (a) sind Wortfallen; c: Gespräch mit jemandem, „dem man im Alltag vermutlich niemals begegnen würde“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„Geld bekommen sie für ihre Teilnahme nicht“; bei persönlichen Themen dürfen sie „jederzeit schweigen“ (b, N)."
+   },
+   "9": {
+    "type": "K",
+    "note": "Statt „eines ernsten Herrn im schwarzen Anzug“ saß dort „ein fröhlicher Mann im Blumenhemd“; „Zwilling“ (a) ist eine Wortfalle."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Arztpraxis“ (a) und „Spital“ (c) sind Wortfallen; b: Ärzte können „auch einen Museumsbesuch verschreiben“."
+   },
+   "11": {
+    "type": "P",
+    "note": "Es hilft Menschen, die „kaum noch das Haus verlassen“, und auf dem Rundgang „bewegt man sich ganz nebenbei“; „keinen Franken“ (b, N), „keineswegs ersetzen“ (c, N)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„Trotzdem besucht er inzwischen jeden Donnerstag eine Ausstellung“; „Verschwunden sind sie dadurch natürlich nicht“ (b, N)."
+   },
+   "13": {
+    "type": "P",
+    "note": "Am Dampfer „schleifen, streichen und schrauben“ Freiwillige „Jeden zweiten Samstag“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„für Menschen über sechzig“ mit einer „geduldigen Trainerin“."
+   },
+   "15": {
+    "type": "P",
+    "note": "Dort probieren Erwachsene „ihren ersten Tauchgang“ aus."
+   },
+   "16": {
+    "type": "P",
+    "note": "Boote „vermieten wir stundenweise von Mai bis September“; „auch Vierbeiner sind an Bord willkommen“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„Ihr altes Boot nehmen wir gern in Zahlung“."
+   },
+   "18": {
+    "type": "Z",
+    "note": "Das Restaurantschiff (e) fährt „ausschließlich freitags“."
+   },
+   "19": {
+    "type": "B",
+    "note": "Der Kurs bereitet auf „die staatliche Fischereiprüfung“ vor, Teilnahme „ab 14 Jahren“."
+   },
+   "20": {
+    "type": "B",
+    "note": "„Solange das so ist, gehören Kochlöffel für mich in die Familie und nicht auf den Stundenplan“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Ohne ein paar praktische Unterrichtsstunden ernähre ich mich dann vermutlich hauptsächlich von Tiefkühlpizza“ = Sie wünscht sich solche Stunden."
+   },
+   "22": {
+    "type": "K",
+    "note": "„Früher hielt ich das für eine Aufgabe der Eltern“, inzwischen meint sie: „Besser könnte Schulunterricht meiner Meinung nach kaum funktionieren“."
+   },
+   "23": {
+    "type": "K",
+    "note": "„Ein weiteres Pflichtfach“ lehnt sie ab: „Viel sinnvoller wären freiwillige Kochkurse in den Ferien“ = anderer Vorschlag."
+   },
+   "24": {
+    "type": "B",
+    "note": "„Der Vorschlag kommt also gerade rechtzeitig“, wenn die Jugendlichen „wirklich selbst am Herd stehen“."
+   },
+   "25": {
+    "type": "K",
+    "note": "Er kocht selbst gern, aber: „Sobald aus einer Leidenschaft ein Schulfach wird, verlieren viele Kinder die Freude daran“."
+   },
+   "26": {
+    "type": "P",
+    "note": "„Deshalb wünsche ich mir diese zwei Stunden lieber heute als morgen“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Es gibt ihn „im Rathaus, in der Stadtbibliothek und in sämtlichen Schwimmbädern“; „Online-Bestellungen sind leider nicht möglich“ (b, N)."
+   },
+   "28": {
+    "type": "Z",
+    "note": "„höchstens drei Veranstaltungen“; „beliebig oft“ (a, W) gilt nur für Freibäder und Museen."
+   },
+   "29": {
+    "type": "P",
+    "note": "„melden Sie bitte mindestens zwei Tage vorher ab“; „fünf Euro“ (b, W) kostet nur ein neuer Ausweis."
+   },
+   "30": {
+    "type": "N",
+    "note": "„Unsere Ausflüge finden auch bei Regen statt, nur bei Unwetter sagen wir sie ab“ (b)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "N",
+    "note": "„Erfurt erreichen wir trotz dieser unangenehmen Panne pünktlich um 16.12 Uhr“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„setzen Sie sich in die erste Klasse“, und zwar ohne „Aufpreis“; im „Speisewagen“ gibt es nur ein Getränk (c, W)."
+   },
+   "3": {
+    "type": "P",
+    "note": "„ich habe viel zu schnell geantwortet, dass schließlich alle zu seiner Feier kommen“."
+   },
+   "4": {
+    "type": "P",
+    "note": "Bei Anrufen des Vaters „wechselst du bitte sofort das Thema, und unserer Mutter erzählst du am besten ebenfalls nichts“."
+   },
+   "5": {
+    "type": "N",
+    "note": "Er hat sich gemeldet, aber seine Zahlen „allerdings nicht stimmten“."
+   },
+   "6": {
+    "type": "Z",
+    "note": "„Abholen kann man das Geld nur noch bis zum Monatsende“; „telefonische Auskünfte gibt es aus Sicherheitsgründen nicht“ (b, N)."
+   },
+   "7": {
+    "type": "Z",
+    "note": "„Gesendet wird die Aufnahme am zweiten Mai“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„Klatschen Sie außerdem erst, wenn sich der Dirigent zu Ihnen umdreht“; „lautlos genügt diesmal nicht“ (a, N)."
+   },
+   "9": {
+    "type": "A",
+    "note": "Der Stoff „wird nicht mehr hergestellt“, die Arbeit kann also noch nicht beginnen."
+   },
+   "10": {
+    "type": "P",
+    "note": "„fünf ähnliche Muster“, danach „entscheiden Sie anschließend in Ruhe“; die Muster kommen „per Post“ (a), und „Teurer wird es dadurch nicht“ (b, N)."
+   },
+   "11": {
+    "type": "P",
+    "note": "Er hat sich „das Knie verletzt, und damit war meine Karriere beendet, bevor mich irgendjemand außerhalb unseres Dorfes kannte“ (b, N)."
+   },
+   "12": {
+    "type": "Z",
+    "note": "„zwischen Mai und Oktober sogar wesentlich häufiger“ als im Winter."
+   },
+   "13": {
+    "type": "P",
+    "note": "„halten Sie Hüte, Mützen und Schals gut fest“; die „Informationstafeln“ (c, W) stehen an der Treppe."
+   },
+   "14": {
+    "type": "P",
+    "note": "„Gefährlich wird es nach meiner Erfahrung erst, wenn dieses Gefühl vollständig verschwindet“; „Selbstverständlich hat sie jeder“ (a, N)."
+   },
+   "15": {
+    "type": "P",
+    "note": "Die Suppe „gehört zu Ihrer Eintrittskarte, Getränke bezahlt dagegen jeder selbst“ (a, N); das Gerät kostet „vier Euro“ (c)."
+   },
+   "16": {
+    "type": "A",
+    "note": "Eine fremde Frau sprach ihn an; „Auf so etwas wäre ich selbst niemals gekommen!“"
+   },
+   "17": {
+    "type": "S",
+    "note": "Das vermutet Margot; „Überhaupt nicht!“ – die Karte „ist zu Hause direkt im Altpapier gelandet“."
+   },
+   "18": {
+    "type": "P",
+    "note": "„Drei Abende lang hat sie ununterbrochen auf mich eingeredet“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„bei einunddreißig Grad im Schatten“, „eine Assistentin hat mir alle fünf Minuten die Stirn abgewischt“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„Ein Drittel davon hat selbstverständlich meine Enkelin bekommen“."
+   },
+   "21": {
+    "type": "S",
+    "note": "Das glaubt nur Margot; „Im Gegenteil, die steht mir doch ausgezeichnet!“"
+   },
+   "22": {
+    "type": "P",
+    "note": "Gesucht wird „ein älteres Ehepaar“, und seine Frau steht als Partnerin „seit gestern“ fest."
+   },
+   "23": {
+    "type": "P",
+    "note": "Buschmann: „schrubbe ich vierzig Minuten lang Tische, Stühle und Sonnenschirme“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Westphal über altes Brot: „weil es die Tiere krank macht“."
+   },
+   "25": {
+    "type": "S",
+    "note": "Die Moderatorin: „deshalb konnte ich sechs Wochen lang nicht mehr draußen sitzen“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Buschmann: „bezahlen musste meines Wissens noch niemand etwas“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Westphal über Augsburg: „sodass die Zahl der Tauben nicht weiter wächst“."
+   },
+   "28": {
+    "type": "S",
+    "note": "Die Moderatorin: „putzt seine Tochter dort jeden zweiten Sonntag freiwillig ein solches Taubenhaus“."
+   },
+   "29": {
+    "type": "P",
+    "note": "Westphal: „Allein für die Fassade unseres Rathauses bezahlt die Stadt jedes Jahr neunzehntausend Euro“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Buschmann: Sie trinken ihren Kaffee „selbst bei strahlendem Sonnenschein lieber drinnen“."
+   }
+  }
+ }
+}

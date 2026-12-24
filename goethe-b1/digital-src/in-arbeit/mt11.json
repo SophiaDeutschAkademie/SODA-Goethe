@@ -1,0 +1,1275 @@
+{
+ "id": 11,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "E-Mail · Levke an Rosalie",
+    "date": "Sonntag, 24. Oktober",
+    "title": "Ostsee auf dem Balkon",
+    "paragraphs": [
+     "Liebe Rosalie,",
+     "du hast gefragt, warum auf meinem Profilbild plötzlich ein Strandkorb zu sehen ist – die Geschichte dahinter ist leider etwas länger. Ende September verbrachte ich mit meiner Schwester eine Woche an der Ostsee, und am letzten Urlaubstag entdeckten wir ein handgeschriebenes Schild, auf dem ein Verleiher seine ältesten Strandkörbe zum Kauf anbot. Eigentlich wollte ich sie mir bloß anschauen, aber eine halbe Stunde später gehörte mir einer davon – für 180 Euro.",
+     "Über den Transport hatte ich mir vor lauter Begeisterung keinerlei Gedanken gemacht. Meine Schwester hielt den Kauf von Anfang an für verrückt und erinnerte mich während der gesamten Heimfahrt daran, dass ich im zweiten Stock wohne. Mein Bruder versprach mir am Telefon zwar sofort seinen Lieferwagen, doch ausgerechnet am vereinbarten Samstag stand das Auto mit einem Motorschaden in der Werkstatt. Also musste ich ein Fahrzeug mieten, und die Mietgebühr war höher als der Preis für den Strandkorb.",
+     "Richtig kompliziert wurde es aber erst vor meiner Haustür. Vier hilfsbereite Nachbarn versuchten, den achtzig Kilo schweren Strandkorb durch das Treppenhaus zu tragen, doch bereits im ersten Stock blieben sie damit stecken. Auseinandernehmen konnten wir ihn auch nicht, weil die Schrauben durch die salzige Meeresluft völlig verrostet waren. Zum Glück arbeitete auf der Baustelle gegenüber gerade ein Kranführer, der uns eine Weile beobachtete, lachte und den Strandkorb schließlich in wenigen Minuten auf meinen Balkon hob. Geld wollte er dafür nicht annehmen, nur ein Stück von meinem Apfelkuchen.",
+     "Am nächsten Morgen stand meine Vermieterin vor der Wohnungstür, und ich rechnete fest mit Ärger. Sie machte sich tatsächlich Sorgen, ob der Balkon das zusätzliche Gewicht überhaupt aushält. Nachdem ein befreundeter Architekt alles überprüft hatte, war sie beruhigt – und setzte sich gleich selbst für eine Stunde in den Strandkorb.",
+     "Seitdem trinke ich dort jeden Nachmittag meinen Kaffee, sogar bei Regenwetter, denn das Dach ist erstaunlich dicht. Im Winter sollte der Strandkorb eigentlich in den Keller, aber nach diesem Abenteuer trägt ihn garantiert niemand mehr irgendwohin. Deshalb bekommt er eine wasserdichte Hülle und bleibt, wo er ist. Komm mich doch im Frühjahr besuchen, am besten mit einer warmen Decke!"
+    ],
+    "closing": "Liebe Grüße, Levke"
+   },
+   "example": {
+    "no": "0",
+    "text": "Levke hat mit ihrer Schwester Urlaub am Meer gemacht.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Levke hatte nicht geplant, einen Strandkorb zu kaufen.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Levkes Schwester fand den Kauf am Anfang gut.",
+     "answer": "F"
+    },
+    {
+     "no": "3",
+     "text": "Für den Transport musste Levke mehr bezahlen als für den Strandkorb.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "Die Nachbarn haben den Strandkorb über die Treppe nach oben gebracht.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Die Vermieterin möchte, dass Levke den Strandkorb wieder verkauft.",
+     "answer": "F"
+    },
+    {
+     "no": "6",
+     "text": "Der Strandkorb steht auch in der kalten Jahreszeit draußen.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Vier Wochen zur Probe",
+     "lead": "Eine Kleinstadt lädt Fremde zum kostenlosen Wohnen ein.",
+     "paragraphs": [
+      "Die Kleinstadt Birkenwerth in Brandenburg hat seit 1990 ungefähr ein Drittel ihrer Einwohner verloren, weil vor allem junge Menschen nach der Schule weggezogen sind. Da inzwischen zahlreiche Wohnungen leer stehen, geht die Stadtverwaltung nun einen ungewöhnlichen Weg: Wer sich vorstellen kann, dauerhaft aufs Land zu ziehen, darf vier Wochen lang kostenlos in einer möblierten Wohnung leben.",
+      "Als Gegenleistung erwartet Birkenwerth kein Geld, sondern Interesse an den Menschen vor Ort. Jedem Gast steht eine einheimische Familie zur Seite, die ihn zum Fußballverein, zur Chorprobe oder zum Grillabend mitnimmt. „Schöne Wohnungen gibt es auch anderswo“, erklärt Bürgermeisterin Gesine Harms, „unsere Gäste sollen herausfinden, ob ihnen das Leben in dieser Gemeinschaft gefällt.“",
+      "Auf die ersten zehn Plätze haben sich über zweihundert Personen beworben, darunter viele Familien aus Berlin. Ausgewählt wurden hauptsächlich Bewerber, die ihren Beruf am eigenen Schreibtisch ausüben können, denn Arbeitsplätze sind in der Umgebung knapp. Drei der zehn Gäste sind nach der Probezeit tatsächlich nach Birkenwerth gezogen. Einige Stadträte halten das Projekt trotzdem für zu teuer, doch die Bürgermeisterin widerspricht: Jeder zusätzliche Einwohner bringe der Kleinstadt langfristig mehr Geld ein, als ein solcher Probemonat kostet."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitung",
+     "example": {
+      "no": "0",
+      "stem": "In Birkenwerth …",
+      "options": {
+       "a": "fehlen Wohnungen für Familien.",
+       "b": "leben heute weniger Menschen als früher.",
+       "c": "wurde 1990 eine neue Schule eröffnet."
+      },
+      "answer": "b"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es darum, wie …",
+       "options": {
+        "a": "junge Leute eine Arbeit finden.",
+        "b": "eine Stadt um neue Bewohner wirbt.",
+        "c": "Familien auf dem Land günstig Urlaub machen."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "8",
+       "stem": "Von den Gästen wird erwartet, dass sie …",
+       "options": {
+        "a": "am Leben im Ort teilnehmen.",
+        "b": "einen kleinen Teil der Miete bezahlen.",
+        "c": "im Haushalt helfen."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "9",
+       "stem": "Bessere Chancen auf einen Platz hatten Bewerber, die …",
+       "options": {
+        "a": "in einer Großstadt lebten.",
+        "b": "mit der ganzen Familie umziehen wollten.",
+        "c": "von zu Hause aus arbeiten konnten."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Zu Fuss durch den Berg",
+     "lead": "Ein stillgelegter Bahntunnel wird zum Ausflugsziel.",
+     "paragraphs": [
+      "Fast neunzig Jahre lang fuhren die Züge durch den 1,4 Kilometer langen Gamsfluh-Tunnel. Seit die Bahngesellschaft eine neue Strecke benutzt, gehört der Tunnel den Fussgängern – allerdings nur samstags und nur in Begleitung. Der Verein „Alte Bergstrecke“, der die endgültige Schliessung verhindert hat, veranstaltet dort zwischen April und Oktober regelmässig Rundgänge.",
+      "Da es im Tunnel keine elektrische Beleuchtung gibt, erhält jeder Gast am Eingang eine jener Laternen, mit denen früher die Kondukteure* arbeiteten. Unterwegs berichten ehemalige Bahnangestellte, wie der Tunnel gebaut wurde und weshalb im Winter 1951 ein Personenzug drei Tage lang darin feststeckte. Genau in der Mitte löschen alle für eine Minute ihre Laternen. „Plötzlich ist es so dunkel und still, dass die Leute automatisch flüstern“, erzählt Vereinspräsident Urs Hagemann.",
+      "Weil im Tunnel auch im Hochsommer nur acht Grad herrschen und der Boden stellenweise nass ist, sind warme Kleidung und feste Schuhe vorgeschrieben. Wer trotzdem in Sandalen erscheint, darf nicht mitgehen und erhält sein Eintrittsgeld nicht zurück. Eine vorherige Anmeldung brauchen ausschliesslich Gruppen ab zehn Personen. Der Rundgang kostet 15 Franken und dauert ungefähr neunzig Minuten. Mit den Einnahmen finanziert der Verein die jährlichen Sicherheitskontrollen."
+     ],
+     "footnote": "*Kondukteur = Schweizer Standard für „Schaffner“",
+     "source": "aus einer Schweizer Broschüre",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "den Bau einer neuen Bahnstrecke.",
+        "b": "die Geschichte eines Schweizer Bahnvereins.",
+        "c": "Führungen an einem besonderen Ort."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "11",
+       "stem": "Während des Rundgangs …",
+       "options": {
+        "a": "wird es für kurze Zeit völlig dunkel.",
+        "b": "muss man leise sprechen.",
+        "c": "fährt man ein Stück mit einer alten Bahn."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "12",
+       "stem": "Mitgehen kann nur, wer …",
+       "options": {
+        "a": "sich vorher anmeldet.",
+        "b": "passend angezogen ist.",
+        "c": "mindestens zehn Jahre alt ist."
+       },
+       "answer": "b"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten möchten etwas kaufen, verkaufen oder ausleihen.",
+   "example": {
+    "no": "0",
+    "text": "Familie Wille hat für die Urlaubsreise zu viel Gepäck und möchte etwas für das Autodach leihen.",
+    "answer": "e"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Herr Tönnies hat alte Briefmarken geerbt und möchte wissen, was sie wert sind.",
+     "answer": "c"
+    },
+    {
+     "no": "14",
+     "text": "Mareen ist am Samstag zu einer Hochzeit eingeladen, will sich dafür aber kein Kleid kaufen.",
+     "answer": "i"
+    },
+    {
+     "no": "15",
+     "text": "Thilo sucht alte Türen für sein Bauernhaus, kann sie aber nicht selbst abholen.",
+     "answer": "b"
+    },
+    {
+     "no": "16",
+     "text": "Frau Karimi näht Taschen und sucht ein Geschäft, das diese für sie verkauft.",
+     "answer": "j"
+    },
+    {
+     "no": "17",
+     "text": "Kaspar möchte am Sonntag mit den Kindern Schlitten fahren, hat aber selbst keinen.",
+     "answer": "h"
+    },
+    {
+     "no": "18",
+     "text": "Frau Quandt möchte alten Schmuck verkaufen und das Geld sofort mitnehmen.",
+     "answer": "0"
+    },
+    {
+     "no": "19",
+     "text": "Familie Moradi möchte für die alten Schultaschen ihrer Kinder noch Geld bekommen.",
+     "answer": "f"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "pinned",
+     "header": "",
+     "tag": "",
+     "title": "Ranzen für alle",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Steht bei Ihnen noch ein alter Ranzen im Keller? Unsere ehrenamtlichen Helferinnen reinigen ihn gründlich und verschenken ihn anschließend an bedürftige Familien. Bezahlen können wir Ihnen dafür leider nichts."
+     ],
+     "footer": "Annahme: montags und mittwochs 9–12 Uhr"
+    },
+    {
+     "letter": "b",
+     "design": "stripes",
+     "header": "",
+     "tag": "",
+     "title": "ZWEITE RUNDE",
+     "subtitle": "Historische Baustoffe",
+     "facts": [],
+     "body": [
+      "Zimmertüren, Kachelöfen und Holzböden aus abgerissenen Häusern, sorgfältig geprüft und gereinigt. Innerhalb von fünfzig Kilometern liefern wir gegen einen geringen Aufpreis und tragen alles bis in Ihre Wohnung."
+     ],
+     "footer": "Türen ab 120 €"
+    },
+    {
+     "letter": "c",
+     "design": "serif",
+     "header": "AUKTIONSHAUS SEIDLER",
+     "tag": "",
+     "title": "Was ist es wert?",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Münzen, Briefmarken, Schmuck oder Gemälde? Jeden Donnerstag schätzen unsere Fachleute kostenlos den Wert Ihrer Erbstücke. Verkauft wird zweimal jährlich bei unseren Auktionen, das Geld erhalten Sie vier Wochen später."
+     ],
+     "footer": ""
+    },
+    {
+     "letter": "d",
+     "design": "stamp",
+     "header": "",
+     "tag": "",
+     "title": "GOLDANKAUF PER POST",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Schicken Sie uns Ihren alten Goldschmuck bequem im versicherten Paket. Nach einer sorgfältigen Prüfung überweisen wir Ihnen innerhalb einer Woche den aktuellen Tagespreis auf Ihr Bankkonto."
+     ],
+     "footer": "Kein Ladengeschäft"
+    },
+    {
+     "letter": "e",
+     "design": "corp",
+     "header": "",
+     "tag": "",
+     "title": "Autozubehör Overbeck",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zu wenig Platz im Kofferraum? Bei uns mieten Sie Dachboxen und Fahrradträger tageweise oder für die gesamten Ferien. Die Montage übernimmt unsere Werkstatt, und zwar ohne zusätzliche Kosten."
+     ],
+     "footer": "ab 6 € pro Tag"
+    },
+    {
+     "letter": "f",
+     "design": "notebook",
+     "header": "",
+     "tag": "",
+     "title": "Ranzenbörse",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wir verkaufen für Sie gut erhaltene Ranzen, Rucksäcke und Federmäppchen. Geben Sie alles am Freitagnachmittag in der Turnhalle der Grundschule ab. Vom Verkaufspreis bekommen Sie achtzig Prozent, den Rest erhält der Förderverein."
+     ],
+     "footer": "Verkauf: Samstag, 9–13 Uhr"
+    },
+    {
+     "letter": "g",
+     "design": "inverse",
+     "header": "",
+     "tag": "",
+     "title": "Modehaus Bellini",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Elegante Abendkleider für Hochzeitsfeiern und Bälle, jetzt bis zu fünfzig Prozent reduziert! Notwendige Änderungen erledigt unsere hauseigene Schneiderei innerhalb von drei Tagen."
+     ],
+     "footer": "REDUZIERTE WARE IST VOM UMTAUSCH AUSGESCHLOSSEN"
+    },
+    {
+     "letter": "h",
+     "design": "route",
+     "header": "",
+     "tag": "",
+     "title": "RUTSCHPARTIE",
+     "subtitle": "",
+     "facts": [
+      "Waldparkplatz – Hügel – Teestube"
+     ],
+     "body": [
+      "Endlich liegt genügend Schnee! Auf unseren stabilen Holzmodellen sausen Kinder und Erwachsene sicher den Hügel hinunter. Verleih stunden- und tageweise, auch am Wochenende; Schutzhelme in sämtlichen Größen sind inbegriffen."
+     ],
+     "footer": "6 € pro Stunde"
+    },
+    {
+     "letter": "i",
+     "design": "ticket",
+     "deco": {
+      "stub": "Verleih"
+     },
+     "header": "",
+     "tag": "",
+     "title": "Einmal Prinzessin",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wozu etwas Teures kaufen, das danach jahrelang im Kleiderschrank hängt? Über dreihundert festliche Modelle warten auf Sie. Abholung ab Donnerstag, Rückgabe bis Montag, die Reinigung ist inbegriffen."
+     ],
+     "footer": "Leihgebühr ab 45 €"
+    },
+    {
+     "letter": "j",
+     "design": "sign",
+     "header": "",
+     "tag": "",
+     "title": "REGALGLÜCK",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Sie möchten selbst gemachte Taschen, Kerzen oder Keramikfiguren anbieten? Mieten Sie bei uns ein Regal mitten in der Altstadt! Um den Verkauf kümmert sich unser Team, Sie bekommen am Monatsende die gesamten Einnahmen."
+     ],
+     "footer": "Monatsmiete 30 €"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für einen Putzdienst der Schülerinnen und Schüler, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass Schülerinnen und Schüler ihre Klassenzimmer selbst putzen sollen.",
+   "header": "LESERKOMMENTARE",
+   "site": "Leserforum · Schule und Familie",
+   "example": {
+    "no": "0",
+    "name": "Norbert",
+    "byline": "Norbert, 58, Kassel",
+    "text": "Ich unterrichte seit dreißig Jahren Mathematik und finde nach fast jeder Stunde Papier, Apfelreste und leere Dosen auf dem Boden. Wer danach selbst mit dem Besen durch das Klassenzimmer gehen müsste, würde bestimmt nichts mehr einfach fallen lassen. Fünfzehn Minuten täglich schaden garantiert niemandem, und meine Kollegen sehen das genauso.",
+    "answer": "J"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Wilma",
+     "byline": "Wilma, 44, Passau",
+     "text": "Als mir meine Tochter begeistert von diesem Vorschlag erzählte, habe ich ihr zuerst zugestimmt. Dann ist mir eingefallen, dass sie vormittags sechs Stunden Unterricht hat und nachmittags noch lange am Schreibtisch sitzt. Kinder brauchen zwischendurch endlich einmal Zeit zum Spielen. Zum Aufräumen und Putzen haben sie schließlich am Wochenende in ihrem eigenen Zimmer Gelegenheit.",
+     "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Enzo",
+     "byline": "Enzo, 17, Zürich",
+     "text": "Letztes Jahr war ich als Austauschschüler in Japan, wo das gemeinsame Putzen zum normalen Stundenplan gehört. Am Anfang fand ich das ziemlich komisch, aber nach wenigen Wochen freute ich mich richtig auf diese zwanzig Minuten mit Musik. Außerdem lernt man seine Mitschüler dabei viel besser kennen als im Unterricht. Das fehlt mir hier.",
+     "answer": "J"
+    },
+    {
+     "no": "22",
+     "name": "Irmgard",
+     "byline": "Irmgard, 66, Bremen",
+     "text": "Fast vierzig Jahre lang habe ich als Reinigungskraft an einer Gesamtschule gearbeitet. Das ist ein richtiger Beruf mit gefährlichen Putzmitteln, schweren Maschinen und genauen Vorschriften, und davon leben viele Familien. Wenn Jugendliche diese Arbeit plötzlich kostenlos erledigen, verlieren meine früheren Kolleginnen ihre Stelle. Statt darüber zu diskutieren, sollte man sie lieber ordentlich bezahlen.",
+     "answer": "N"
+    },
+    {
+     "no": "23",
+     "name": "Tamino",
+     "byline": "Tamino, 29, Leipzig",
+     "text": "In meiner Schulzeit mussten immer die fegen, die im Unterricht gestört hatten. Seitdem verbinde ich Putzen mit Strafe, und das geht bestimmt nicht nur mir so. Schulen sollten Jugendlichen lieber beibringen, wie man eine Steuererklärung ausfüllt oder einen Mietvertrag liest. Wie ein Staubsauger funktioniert, findet früher oder später jeder ohne Lehrer heraus.",
+     "answer": "N"
+    },
+    {
+     "no": "24",
+     "name": "Selma",
+     "byline": "Selma, 35, Graz",
+     "text": "Manche Eltern meinen, dass Kinder zum Lernen in die Schule gehen und nicht zum Arbeiten. Als Kinderpsychologin kann ich darüber nur staunen. Wer gemeinsam mit anderen für einen sauberen Raum sorgt, übernimmt Verantwortung, und genau das muss man ebenfalls lernen. Meine eigenen Söhne dürften gern sofort damit anfangen.",
+     "answer": "J"
+    },
+    {
+     "no": "25",
+     "name": "Ludger",
+     "byline": "Ludger, 52, Trier",
+     "text": "An unserer Realschule haben wir das zwei Jahre lang ausprobiert, allerdings nur in den Klassenzimmern und nicht auf den Toiletten. Seitdem müssen wir deutlich weniger beschädigte Möbel ersetzen, und mit dem gesparten Geld konnten wir neue Musikinstrumente kaufen. Meiner Meinung nach sollten sich möglichst viele Schulen ein Beispiel daran nehmen.",
+     "answer": "J"
+    },
+    {
+     "no": "26",
+     "name": "Annelie",
+     "byline": "Annelie, 23, Bern",
+     "text": "Selbstverständlich soll jeder seinen eigenen Müll wegräumen, das habe ich schon im Kindergarten gelernt. Zwischen dem Aufheben eines Taschentuchs und dem Wischen eines ganzen Fußbodens besteht jedoch ein großer Unterschied. Für richtige Sauberkeit sind Fachleute zuständig, schließlich bittet auch niemand die Patienten, im Krankenhaus die Fenster zu putzen.",
+     "answer": "N"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten mit Ihren Kindern eine Trampolinhalle besuchen und lesen die Hallenregeln.",
+   "doc": {
+    "title": "HALLENREGELN · TRAMPOLINHALLE SPRUNGKRAFT",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Anmeldung",
+      "text": "Vor dem ersten Besuch füllen sämtliche Gäste auf unserer Internetseite ein Anmeldeformular aus, für Minderjährige übernehmen das die Eltern. Ohne ausgefülltes Formular dürfen wir niemanden in die Halle lassen; an der Kasse ist eine nachträgliche Anmeldung leider nicht möglich."
+     },
+     {
+      "heading": "Eintritt und Sprungzeit",
+      "text": "Eine Eintrittskarte gilt sechzig Minuten und kostet 14 Euro, jede zusätzliche halbe Stunde 5 Euro. Erscheinen Sie bitte spätestens zwanzig Minuten vor Beginn, denn bei Verspätungen können wir Ihre Sprungzeit nicht verlängern."
+     },
+     {
+      "heading": "Kleidung",
+      "text": "Betreten dürfen Sie die Trampoline ausschließlich mit rutschfesten Socken, die Sie an der Kasse für 3 Euro erhalten und bei jedem weiteren Besuch wiederverwenden können. Schmuck, Armbanduhren und Gürtel gehören in die Schließfächer; deren Benutzung ist selbstverständlich kostenlos."
+     },
+     {
+      "heading": "Kinder",
+      "text": "Für Kinder unter sechs Jahren gibt es einen abgetrennten Bereich, in dem ständig eine erwachsene Begleitperson anwesend sein muss. Ältere Kinder können alle übrigen Trampoline benutzen, während ihre Eltern gemütlich im Café warten."
+     },
+     {
+      "heading": "Sicherheit",
+      "text": "Auf jedem Trampolin darf immer nur eine einzige Person springen. Saltos dürfen ausschließlich Gäste machen, die unseren Einführungskurs besucht haben. Für Verletzungen, die durch eigene Unvorsichtigkeit entstehen, übernehmen wir keine Verantwortung. Wer trotz mehrfacher Ermahnung nicht auf unser Personal hört, muss die Halle ohne Rückzahlung des Eintrittspreises verlassen."
+     },
+     {
+      "heading": "Gruppen und Feiern",
+      "text": "Geburtstagsgruppen ab acht Kindern melden sich bitte mindestens eine Woche vorher telefonisch an. Selbst gebackenen Kuchen dürfen Sie in diesem Fall mitbringen, sämtliche anderen Speisen und Getränke bestellen Sie bitte in unserem Café."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Das Anmeldeformular …",
+     "options": {
+      "a": "bekommt man an der Kasse.",
+      "b": "gibt es nur im Internet.",
+      "c": "brauchen ausschließlich Minderjährige."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "stem": "Wer zu spät kommt, …",
+     "options": {
+      "a": "kann weniger lange springen.",
+      "b": "darf erst nach einer halben Stunde hinein.",
+      "c": "muss 5 Euro mehr bezahlen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "stem": "Kinder ab sechs Jahren …",
+     "options": {
+      "a": "brauchen eine erwachsene Begleitperson.",
+      "b": "haben einen eigenen Bereich.",
+      "c": "dürfen ohne ihre Eltern springen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "30",
+     "stem": "Zu einer Geburtstagsfeier darf man …",
+     "options": {
+      "a": "ohne Anmeldung kommen.",
+      "b": "etwas Süßes mitbringen.",
+      "c": "eigene Getränke mitnehmen."
+     },
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Herr Nowicki erfährt, wann er seine Prüfung hat.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Herr Nowicki soll zurückrufen, um …",
+     "options": {
+      "a": "den Prüfungstermin zu bestätigen.",
+      "b": "eine Fahrstunde zu vereinbaren.",
+      "c": "nach dem Treffpunkt zu fragen."
+     },
+     "answer": "b"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Jemand hat seine Einkäufe vergessen.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Im Erdgeschoss kann man heute …",
+       "options": {
+        "a": "Kochbücher aus sechs Ländern kaufen.",
+        "b": "an einem Kochkurs teilnehmen.",
+        "c": "umsonst verschiedene Speisen essen."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Sascha möchte das ganze Wochenende freihaben.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Valerie soll heute noch …",
+       "options": {
+        "a": "der Vorgesetzten Bescheid geben.",
+        "b": "Sascha auf dem Handy zurückrufen.",
+        "c": "Saschas Schwester zum Flughafen bringen."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Ein altes Gebäude bekommt einen neuen Platz.",
+       "answer": "R"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "In der Bahnhofstraße …",
+       "options": {
+        "a": "hat man die beste Aussicht.",
+        "b": "darf abends kein Auto stehen.",
+        "c": "wird bald ein Museum eröffnet."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "In dem Gebäude ist ein Feuer ausgebrochen.",
+       "answer": "F"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Bei diesem Alarm soll man …",
+       "options": {
+        "a": "mit dem Aufzug nach unten fahren.",
+        "b": "das Haus ohne Gepäck verlassen.",
+        "c": "zum Parkplatz gehen und warten."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Frau Moreau muss ihre Feier auf einen anderen Tag verschieben.",
+       "answer": "F"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Wenn Frau Moreaus Gruppe am Freitag kommt, …",
+       "options": {
+        "a": "bezahlt sie weniger als geplant.",
+        "b": "muss sie eigene Schuhe mitbringen.",
+        "c": "darf sie nur zwei Stunden bleiben."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie nehmen an einer Führung durch einen Radiosender teil. Zu Beginn begrüßt der Redakteur, Herr Dreyer, die Gruppe.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Herr Dreyer …",
+     "options": {
+      "a": "hat vor seiner Arbeit beim Radio studiert.",
+      "b": "ist als Praktikant zum Radio gekommen.",
+      "c": "macht zurzeit ein Praktikum beim Radio."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "stem": "Die Gruppe sieht das Studio zuletzt, weil …",
+     "options": {
+      "a": "die Führung immer dort endet.",
+      "b": "die Technik zuerst geprüft wird.",
+      "c": "dort noch gearbeitet wird."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "13",
+     "stem": "Die Lieder für die Sendungen …",
+     "options": {
+      "a": "suchen die Moderatoren selbst aus.",
+      "b": "wählt meistens ein Programm aus.",
+      "c": "bestimmen jeden Tag die Hörer."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Im Studio …",
+     "options": {
+      "a": "darf man nur leise miteinander sprechen.",
+      "b": "ist Fotografieren erlaubt.",
+      "c": "sind Handys nicht gestattet."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "stem": "Zwei Personen aus der Gruppe können heute …",
+     "options": {
+      "a": "selbst ins Mikrofon sprechen.",
+      "b": "live im Radio zu hören sein.",
+      "c": "in der Kantine ein Interview geben."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie sitzen im Park und hören, wie sich zwei Freunde, Fenja und Mirko, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Fenja war am Dienstag rechtzeitig in dem Gebäude.",
+     "answer": "R"
+    },
+    {
+     "no": "17",
+     "text": "Der Mann im Aufzug arbeitete schon in der Firma.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Im Aufzug haben die beiden zusammen für das Gespräch geübt.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Fenja konnte die Firma vom Aufzug aus anrufen.",
+     "answer": "F"
+    },
+    {
+     "no": "20",
+     "text": "Das Vorstellungsgespräch hat noch am selben Tag stattgefunden.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Der Mann hat am Ende auch eine Arbeit in der Firma gefunden.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "Fenja will in Zukunft wieder mit dem Aufzug fahren.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit dem Vogelschützer Arvid Köster und der Tierärztin Cosima Vetter über die Frage: „Sollen Katzen im Frühling im Haus bleiben?“",
+   "speakers": {
+    "a": "Moderatorin",
+    "b": "Arvid Köster",
+    "c": "Cosima Vetter"
+   },
+   "example": {
+    "no": "0",
+    "text": "Kein Tier haben die Deutschen häufiger zu Hause als Katzen.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Manche Katzen werden aggressiv, wenn sie nicht mehr hinausdürfen.",
+     "answer": "c"
+    },
+    {
+     "no": "24",
+     "text": "Im Frühling können viele Vögel vor einer Katze noch nicht fliehen.",
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "text": "Für Vögel ist Glas eine größere Gefahr als Katzen.",
+     "answer": "c"
+    },
+    {
+     "no": "26",
+     "text": "Eine Katze hat ihre Familie nachts wach gehalten.",
+     "answer": "a"
+    },
+    {
+     "no": "27",
+     "text": "Es genügt, wenn Katzen zu bestimmten Tageszeiten im Haus bleiben.",
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "text": "Wer mit seiner Katze regelmäßig spielt, schützt damit auch andere Tiere.",
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "text": "An einem Ort durften Katzen zeitweise nicht frei herumlaufen.",
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "text": "Ein besonders großes Problem sind Katzen, die niemandem gehören.",
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie waren am Samstag zum ersten Mal in Ihrem Leben in der Oper. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
+    ],
+    "points": [
+     "Beschreiben Sie: Wie war der Abend?",
+     "Begründen Sie: Warum sind Sie in die Oper gegangen?",
+     "Machen Sie einen Vorschlag für einen gemeinsamen Theaterbesuch."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an einen Freund, ca. 90 Wörter",
+     "text": "Betreff: Mein erster Abend in der Oper\n\nLieber Rasmus,\n\nam Samstag war ich zum ersten Mal in der Oper! Wir haben „Die Zauberflöte“ gesehen. Die Kostüme waren wunderschön, und die Musik hat mir viel besser gefallen, als ich gedacht hatte. Nur die Sitze waren nach drei Stunden ziemlich unbequem.\n\nHingegangen bin ich, weil mir meine Kolleginnen zum Geburtstag zwei Karten geschenkt haben. Allein hätte ich mich das wahrscheinlich nie getraut.\n\nHast du Lust, nächsten Monat mit mir ins Stadttheater zu gehen? Am 12. März gibt es dort eine Komödie. Ich könnte die Karten besorgen.\n\nLiebe Grüße\nNoemi"
+    },
+    "typicalErrors": "Der Abend wird beschrieben, aber der Grund fehlt · Vorschlag ohne Zeitpunkt · Sie statt du."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Krank zur Arbeit gehen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Zuschauerforum · Leben im Gespräch",
+     "label": "Gästebuch",
+     "author": "Hartmut · 18.02. 21:14 Uhr",
+     "text": "Ich war in zwanzig Jahren kein einziges Mal krankgeschrieben. Mit ein bisschen Husten kann man doch arbeiten! Wenn ich zu Hause bleibe, müssen meine Kollegen alles für mich erledigen. Meine Frau findet das unvernünftig, weil ich dann vielleicht das ganze Büro anstecke. Wer hat recht?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 90 Wörter",
+     "text": "Hartmut möchte seinen Kollegen helfen, und das finde ich sympathisch. Trotzdem gebe ich seiner Frau recht. Wer hustet und trotzdem ins Büro geht, steckt andere an. Dann sind am Ende fünf Leute krank und nicht nur einer.\n\nAußerdem macht man mit Fieber viel mehr Fehler. Letztes Jahr bin ich selbst mit einer Grippe zur Arbeit gegangen. Danach musste ich zwei Wochen im Bett bleiben, weil ich mich nicht ausgeruht hatte.\n\nBei einer leichten Erkältung könnte man vielleicht zu Hause am Computer arbeiten. Wer aber richtig krank ist, sollte sich ausruhen."
+    },
+    "typicalErrors": "Hartmuts Beitrag nur zusammenfassen, statt eine eigene Meinung zu schreiben · keine Beispiele · deutlich unter 80 Wörtern."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Gestern Vormittag gab es in Ihrer Firma eine wichtige Besprechung. Sie haben den Termin leider verpasst."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Ihren Abteilungsleiter, Herrn Steffen. Entschuldigen Sie sich höflich, erklären Sie, warum Sie nicht dabei waren, und machen Sie einen Vorschlag. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an den Abteilungsleiter, ca. 50 Wörter",
+     "text": "Sehr geehrter Herr Steffen,\n\nbitte entschuldigen Sie, dass ich gestern nicht bei der Besprechung war. Ich musste meine Tochter mit Fieber aus dem Kindergarten abholen und konnte in der Eile niemandem Bescheid geben. Könnte ich das Protokoll bekommen? Heute Nachmittag hätte ich auch Zeit für ein kurzes Gespräch.\n\nMit freundlichen Grüßen\nLeandro Kovács"
+    },
+    "typicalErrors": "Kein Vorschlag (Protokoll, Gespräch) · Hallo Herr Steffen oder Liebe Grüße · keine Entschuldigung."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+    "text": "Guten Tag, Herr Nowicki, hier ist die Fahrschule Brackmann. Für Ihre praktische Prüfung haben wir endlich einen Termin bekommen, und zwar am 14. März um acht Uhr morgens. Die Prüferin wartet nicht vor unserem Büro, sondern direkt am Hauptbahnhof auf Sie. Damit Sie vorher noch einmal üben können, schenken wir Ihnen eine zusätzliche Fahrstunde. Rufen Sie uns bitte zurück und sagen Sie uns, wann Sie dafür Zeit haben. Und vergessen Sie am Prüfungstag auf keinen Fall Ihren Personalausweis!"
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Durchsage in einem Einkaufszentrum.",
+     "text": "Liebe Kundinnen und Kunden, zunächst ein dringender Hinweis: Neben der Rolltreppe steht seit einer Stunde ein voller Einkaufswagen. Falls er Ihnen gehört, beeilen Sie sich, denn darin schmelzen gerade vier Packungen Speiseeis! Alle anderen Besucher erwartet heute im Erdgeschoss ein besonderes Programm: Köche aus sechs Ländern bereiten dort kleine Vorspeisen zu, die Sie kostenlos probieren dürfen. Die Rezepte gibt es an der Information. Wegen dieser Veranstaltung haben alle Geschäfte zwei Stunden länger geöffnet, also bis 22 Uhr."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Valerie, hier spricht Sascha. Ich habe eine große Bitte: Könntest du am Samstag meine Frühschicht übernehmen? Meine Schwester zieht für immer nach Kanada, und ich möchte sie unbedingt zum Flughafen bringen. Im Gegenzug übernehme ich deinen Sonntagsdienst, dann hast du den ganzen Tag frei. Unsere Stationsleiterin ist damit einverstanden, sie braucht nur noch deine Zusage. Schreib ihr also heute noch eine kurze Nachricht. Mich erreichst du erst morgen wieder, mein Akku ist nämlich fast leer. Tausend Dank!"
+    },
+    {
+     "scene": "Sie hören eine Meldung im Radio.",
+     "text": "In der kommenden Nacht zieht ein ganzes Haus um! Auf einem riesigen Spezialfahrzeug reist die zweihundert Jahre alte Poststation vom Marktplatz ins Freilichtmuseum. Damit sie durch die Bahnhofstraße passt, müssen dort sämtliche Autos bis achtzehn Uhr verschwinden, andernfalls werden sie abgeschleppt. Zuschauer sind herzlich willkommen, die beste Aussicht hat man von der Fußgängerbrücke. Losfahren kann der Transport allerdings nur bei schwachem Wind; ob es klappt, erfahren Sie ab zwanzig Uhr in unserem Programm."
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Bürogebäude.",
+     "text": "Sehr geehrte Damen und Herren, in fünfzehn Minuten beginnt in diesem Gebäude ein Probealarm. Es besteht keine Gefahr, trotzdem bitten wir Sie alle, daran teilzunehmen. Sobald Sie das Signal hören, verlassen Sie das Haus bitte über die Treppen, denn die Aufzüge werden automatisch abgeschaltet. Taschen und Laptops lassen Sie einfach im Büro liegen. Der Treffpunkt ist diesmal nicht der Parkplatz, sondern die Wiese hinter der Kantine. Nach ungefähr zwanzig Minuten dürfen Sie an Ihren Arbeitsplatz zurückkehren."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Frau Moreau, hier ist das Bowlingcenter Rheinpark. Sie haben für Freitagabend zwei Bahnen für sechzehn Personen reserviert, aber leider ist eine der beiden Bahnen defekt, und das Ersatzteil kommt voraussichtlich erst nächste Woche. Sie haben nun zwei Möglichkeiten: Entweder verschieben Sie Ihre Feier um eine Woche, oder Sie spielen am Freitag auf nur einer Bahn, dafür aber zwei Stunden länger und zum halben Preis. Rufen Sie uns bitte bis morgen Mittag an. Bowlingschuhe bekommen Sie natürlich wie immer bei uns."
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie nehmen an einer Führung durch einen Radiosender teil. Zu Beginn begrüßt der Redakteur, Herr Dreyer, die Gruppe.",
+   "text": "Guten Tag und herzlich willkommen bei Radio Flusswelle! Mein Name ist Bjarne Dreyer, ich bin Redakteur und arbeite inzwischen seit sechzehn Jahren in diesem Haus. Eigentlich wollte ich damals bloß ein dreimonatiges Praktikum machen, um die Wartezeit bis zum Studienbeginn zu überbrücken. Das Studium habe ich dann allerdings nie angefangen, weil mir die Arbeit hier einfach zu gut gefallen hat, und das habe ich bis heute nicht bereut.\n\nBevor wir losgehen, erkläre ich Ihnen kurz den Ablauf. Zuerst besuchen wir die Nachrichtenredaktion, danach das Musikarchiv und erst zum Schluss das Studio. Normalerweise machen wir es umgekehrt, aber heute läuft dort bis elf Uhr noch die Morgensendung, und die Kollegen möchten wir natürlich nicht stören. In der Nachrichtenredaktion beginnt der Arbeitstag übrigens schon um vier Uhr morgens, wenn die meisten von Ihnen wahrscheinlich noch schlafen. Von den ungefähr dreihundert Meldungen, die uns täglich aus der ganzen Welt erreichen, schaffen es höchstens zwanzig in die Sendung.\n\nIm Musikarchiv zeige ich Ihnen dann, wie unser Programm entsteht. Viele Hörerinnen und Hörer glauben nämlich, dass die Moderatoren ihre persönlichen Lieblingslieder spielen. Früher war das tatsächlich so, heute funktioniert es leider anders: Ein Computerprogramm schlägt die Titel vor, und unsere Musikredakteurin kontrolliert danach die Reihenfolge, damit zum Beispiel nicht drei langsame Stücke hintereinander kommen. Nur am Sonntagabend bestimmt das Publikum selbst, was gespielt wird – telefonisch oder über unsere App.\n\nIm Studio dürfen Sie der Moderatorin eine Weile bei der Arbeit zusehen, aber dafür gelten ein paar einfache Regeln. Über der Tür hängt eine rote Lampe, und solange sie leuchtet, ist das Mikrofon eingeschaltet, sodass im Raum niemand sprechen darf, nicht einmal leise. Ihre Handys lassen Sie bitte in den Schließfächern am Empfang, denn sie können die empfindliche Technik stören. Das gilt leider auch für alle, die bloß ein paar Erinnerungsfotos machen möchten. Dafür fotografieren wir am Ende die ganze Gruppe und schicken Ihnen das Bild per E-Mail.\n\nUnd jetzt das Beste: Zwei von Ihnen dürfen nachher im kleinen Nebenstudio einen Wetterbericht aufnehmen. Keine Angst, der wird nicht gesendet, Sie bekommen die Aufnahme lediglich als Erinnerung, die Sie zu Hause Ihrer Familie vorspielen können. Wer Lust hat, sagt mir in der Pause Bescheid; falls sich mehrere melden, entscheidet das Los. Insgesamt dauert die Führung ungefähr neunzig Minuten, und anschließend beantworte ich in der Kantine bei einer Tasse Kaffee gern Ihre Fragen. So, dann folgen Sie mir bitte nach oben – die Treppe ist gleich hier links!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie sitzen im Park und hören, wie sich zwei Freunde, Fenja und Mirko, unterhalten.",
+   "turns": [
+    {
+     "who": "Mirko",
+     "text": "Fenja, endlich! Erzähl mal, wie ist denn dein Vorstellungsgespräch am Dienstag gelaufen?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Frag lieber nicht, Mirko! Das Gespräch hat am Dienstag nämlich überhaupt nicht stattgefunden, weil ich auf dem Weg dorthin im Aufzug stecken geblieben bin, genau zwischen dem vierten und dem fünften Stockwerk."
+    },
+    {
+     "who": "Mirko",
+     "text": "Ach du Schreck, wie lange hat das denn gedauert?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Siebzig Minuten, dabei war ich extra eine halbe Stunde früher gekommen, damit garantiert nichts schiefgeht. Eigentlich wollte ich sogar die Treppe nehmen, aber mit den neuen Schuhen war mir das einfach zu anstrengend."
+    },
+    {
+     "who": "Mirko",
+     "text": "Und warst du die ganze Zeit allein da drin?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Zum Glück nicht, neben mir stand nämlich ein ungefähr fünfzigjähriger Mann in einem eleganten dunklen Anzug. Ich dachte natürlich sofort, dass das bestimmt mein zukünftiger Vorgesetzter ist, und habe deshalb ununterbrochen freundlich gelächelt, obwohl mir in engen Räumen sonst immer schlecht wird."
+    },
+    {
+     "who": "Mirko",
+     "text": "Lass mich raten: Es war wirklich der Chef, und du hast die Stelle sofort bekommen?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Eben nicht! Nach einer halben Stunde hat er mir verraten, dass er selbst zu einem Vorstellungsgespräch in diese Firma wollte, und zwar für genau dieselbe Stelle wie ich."
+    },
+    {
+     "who": "Mirko",
+     "text": "Das gibt es doch nicht, dann wart ihr ja eigentlich Konkurrenten!"
+    },
+    {
+     "who": "Fenja",
+     "text": "Im Prinzip schon, aber er war unglaublich hilfsbereit. Er hat mir seine Wasserflasche gegeben und mich mit lustigen Geschichten aus seinem letzten Familienurlaub beruhigt. Später haben wir uns sogar gegenseitig die Fragen gestellt, die in solchen Gesprächen normalerweise vorkommen, und uns überlegt, welche Antworten einen guten Eindruck machen."
+    },
+    {
+     "who": "Mirko",
+     "text": "Und warum habt ihr nicht einfach in der Firma angerufen?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Das haben wir ja mehrmals versucht, aber im Aufzug hatten wir beide keinen Empfang. Nur über den Notrufknopf konnten wir eine Technikerin erreichen, die allerdings mit ihrem Wagen selbst im Stau stand, und deshalb hat das Ganze so ewig gedauert."
+    },
+    {
+     "who": "Mirko",
+     "text": "Und was ist passiert, als ihr endlich draußen wart?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Da saß die Personalchefin längst in ihrer nächsten Besprechung. Am Nachmittag hat sie sich aber telefonisch bei uns entschuldigt und uns beide für den Donnerstag noch einmal eingeladen. Diesmal bin ich selbstverständlich zu Fuß hinaufgegangen, und das Gespräch war überraschend angenehm, weil ich die meisten Fragen ja schon kannte."
+    },
+    {
+     "who": "Mirko",
+     "text": "Jetzt mach es nicht so spannend, hast du die Stelle bekommen?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Ja, gestern kam der Anruf! Am ersten März fange ich dort in der Kundenberatung an, zunächst allerdings nur für zwölf Monate."
+    },
+    {
+     "who": "Mirko",
+     "text": "Herzlichen Glückwunsch, das ist ja großartig! Und dein Bekannter aus dem Aufzug ist jetzt vermutlich enttäuscht?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Überhaupt nicht, denn ihm haben sie eine Stelle in der Buchhaltung angeboten, die sowieso besser zu seiner Berufserfahrung passt. Wir werden also tatsächlich Kollegen, und nächste Woche gehen wir zusammen essen, um das ordentlich zu feiern."
+    },
+    {
+     "who": "Mirko",
+     "text": "Dann fährst du ab März also jeden Morgen mit diesem Aufzug in den fünften Stock?"
+    },
+    {
+     "who": "Fenja",
+     "text": "Vergiss es, ich nehme in Zukunft ausschließlich die Treppe! Bequeme Schuhe habe ich mir übrigens schon besorgt."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit dem Vogelschützer Arvid Köster und der Tierärztin Cosima Vetter über die Frage: „Sollen Katzen im Frühling im Haus bleiben?“",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend und herzlich willkommen bei „Standpunkte“. In deutschen Haushalten leben ungefähr sechzehn Millionen Katzen, damit sind sie die beliebtesten Haustiere überhaupt. Viele Besitzerinnen und Besitzer lassen ihre Tiere jederzeit nach draußen und finden hin und wieder einen toten Vogel vor der Terrassentür. Sollte man Katzen deshalb im Frühling, wenn überall junge Vögel aus den Nestern kommen, lieber im Haus behalten? Darüber diskutiere ich mit dem Vogelschützer Arvid Köster und mit der Tierärztin Cosima Vetter, die selbst zwei Katzen besitzt. Frau Vetter, was halten Sie von diesem Vorschlag?"
+    },
+    {
+     "who": "Vetter",
+     "text": "Ehrlich gesagt überhaupt nichts. Reine Wohnungskatzen vermissen natürlich nichts, weil sie nie etwas anderes kennengelernt haben. Wenn ein Tier aber seit Jahren jeden Morgen durch sämtliche Nachbargärten spaziert, kann man es nicht plötzlich einsperren. Was dann passiert, erlebe ich regelmäßig in meiner Tierarztpraxis: Solche Katzen zerkratzen Möbel und Tapeten, fressen kaum noch oder greifen sogar ihre eigenen Besitzer an."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Köster, warum wünschen Sie sich trotzdem eine solche Regelung?"
+    },
+    {
+     "who": "Köster",
+     "text": "Weil es für unzählige Vögel um Leben und Tod geht. Nach Schätzungen töten Katzen in Deutschland jährlich mindestens zwanzig Millionen Vögel, wahrscheinlich sogar wesentlich mehr. Am gefährlichsten sind die Wochen zwischen April und Juli, denn die Jungvögel verlassen ihr Nest, bevor sie richtig fliegen können. Hilflos sitzen sie dann auf dem Rasen, rufen ununterbrochen nach ihren Eltern und haben gegen eine hungrige Katze nicht die geringste Chance."
+    },
+    {
+     "who": "Vetter",
+     "text": "Das bestreite ich überhaupt nicht, aber an Fensterscheiben sterben nach denselben Schätzungen jährlich über hundert Millionen Vögel, und trotzdem verlangt niemand, dass wir in Häusern ohne Fenster wohnen. Außerdem finden die Tiere in modernen Gärten kaum noch Nahrung, weil dort statt Blumen und Büschen hauptsächlich Steine liegen. Wer den Vögeln wirklich helfen möchte, sollte zuerst seinen eigenen Garten verändern, bevor er auf die Katzen schimpft."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ich gebe zu, dass ich in dieser Frage nicht vollkommen neutral bin. Unser Kater hat mir letztes Jahr ausgerechnet am Muttertag eine tote Amsel auf das Kopfkissen gelegt, vermutlich als besonderes Geschenk. Daraufhin durfte er zwei Wochen lang nicht in den Garten. Geschlafen hat während dieser Zeit allerdings niemand von uns, weil er jede Nacht stundenlang vor der Haustür saß und miaute. Herr Köster, wie hätten wir das geschickter machen können?"
+    },
+    {
+     "who": "Köster",
+     "text": "Man muss das Tier nur rechtzeitig an die neue Situation gewöhnen. Wer seine Katze bereits ab März jeden Tag ein bisschen länger drinnen behält, bekommt im April normalerweise keine Schwierigkeiten mehr. Außerdem verlangt niemand, dass sie wochenlang ununterbrochen eingesperrt wird. Den Vögeln wäre bereits geholfen, wenn die Katze am frühen Morgen und in der Abenddämmerung zu Hause bliebe, denn zu diesen Zeiten jagt sie am häufigsten. Tagsüber darf sie meinetwegen gemütlich draußen in der Sonne liegen."
+    },
+    {
+     "who": "Vetter",
+     "text": "Damit könnte ich leben, solange die Besitzer das freiwillig machen. Es gibt allerdings eine noch einfachere Lösung: hochwertiges Futter mit viel Fleisch und täglich zehn Minuten gemeinsames Spielen. Eine Untersuchung britischer Wissenschaftler hat gezeigt, dass solche Katzen deutlich seltener tote Tiere nach Hause bringen. Das kostet kaum Zeit, und außerdem haben beide Seiten ihren Spaß daran."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "In der badischen Kleinstadt Walldorf hat man es dagegen mit einem Verbot versucht. Weil dort eine äußerst seltene Vogelart lebt, durften Katzen ab 2022 mehrere Sommer lang ausschließlich an der Leine nach draußen, jedenfalls in einem Teil der Stadt. Wer sich nicht daran gehalten hat, musste mit einer Geldstrafe von fünfhundert Euro rechnen. Frau Vetter, was haben Sie gedacht, als Sie davon erfahren haben?"
+    },
+    {
+     "who": "Vetter",
+     "text": "Zuerst habe ich gelacht, weil ich mir meine eigenen beiden an der Leine vorgestellt habe. Eigentlich ist das aber überhaupt nicht lustig. Wer soll denn kontrollieren, welche Katze gerade durch welchen Garten läuft? Am Ende fotografieren Nachbarn gegenseitig ihre Haustiere und streiten sich jahrelang vor Gericht, und den Vögeln ist damit trotzdem nicht geholfen."
+    },
+    {
+     "who": "Köster",
+     "text": "Ein Verbot für ganz Deutschland möchte ich ebenfalls nicht. Viel größere Sorgen machen mir nämlich die ungefähr zwei Millionen Katzen, die überhaupt keinen Besitzer haben. Sie bekommen nirgendwo regelmäßig Futter, sind häufig krank und leben ausschließlich von dem, was sie selbst fangen. Um diese Tiere müssten sich die Städte endlich kümmern, und zwar nicht erst dann, wenn sich Anwohner beschweren. Davon hätten am Ende alle etwas, die Katzen genauso wie die Vögel."
+    },
+    {
+     "who": "Vetter",
+     "text": "Dabei könnten wir sogar zusammenarbeiten! In unserer Praxis behandeln wir solche Tiere seit Jahren kostenlos, aber ohne finanzielle Unterstützung schaffen wir das nicht mehr lange. Und meine eigenen Katzen bleiben ab sofort jeden Morgen bis neun Uhr im Haus, das verspreche ich Ihnen."
+    },
+    {
+     "who": "Köster",
+     "text": "Abgemacht! Dafür bringe ich Ihnen nächste Woche ein paar dichte Büsche für Ihren Garten mit, in denen die Vögel ungestört ihre Nester bauen können."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Dann war dieser Abend ja schon ein voller Erfolg. Herzlichen Dank, Frau Vetter und Herr Köster, für das lebhafte Gespräch! Und jetzt sind Sie an der Reihe, liebe Hörerinnen und Hörer: Rufen Sie uns an und erzählen Sie uns, was Ihre Katze darf und was nicht. Einen schönen Abend noch!"
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1 verlangt drei verschiedene Sprechhandlungen (beschreiben, begründen, vorschlagen); oft wird nur der Abend beschrieben und der Grund vergessen. Schreiben 2: Hartmuts Beitrag stellt zwei Meinungen gegenüber (den Kollegen helfen – niemanden anstecken), damit eine eigene Position nötig wird. Schreiben 3 prüft das Register: Abteilungsleiter = Sie-Form, Entschuldigung, Erklärung und ein konkreter Vorschlag. Sprechen 1: Der Punkt „Wie informieren wir die anderen?“ wird am häufigsten vergessen. Sprechen 2: An Folie 3 (Heimatland) und Folie 4 (Meinung mit Begründung) zeigt sich, ob jemand das Niveau B1 erreicht.",
+  "lesen": {
+   "1": {
+    "type": "A",
+    "note": "„Eigentlich wollte ich sie mir bloß anschauen“ – gekauft hat sie trotzdem, also ohne Plan."
+   },
+   "2": {
+    "type": "Z",
+    "note": "„hielt den Kauf von Anfang an für verrückt“ – sie war nie dafür."
+   },
+   "3": {
+    "type": "P",
+    "note": "„die Mietgebühr war höher als der Preis für den Strandkorb“."
+   },
+   "4": {
+    "type": "A",
+    "note": "Sie „versuchten“ es nur; „bereits im ersten Stock blieben sie damit stecken“. Am Ende half der Kran."
+   },
+   "5": {
+    "type": "K",
+    "note": "Sie „machte sich tatsächlich Sorgen“, aber nach der Prüfung „war sie beruhigt“."
+   },
+   "6": {
+    "type": "A",
+    "note": "„sollte der Strandkorb eigentlich in den Keller“, aber er „bleibt, wo er ist“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „junge“ und „Arbeitsplätze“ (a) sowie „Familien“ und „kostenlos“ (c) sind Wortfallen; b fasst den Inhalt zusammen."
+   },
+   "8": {
+    "type": "P",
+    "note": "„zum Fußballverein, zur Chorprobe oder zum Grillabend“ = am Leben im Ort teilnehmen; „kein Geld“ (b); die Familie hilft den Gästen, nicht umgekehrt (c)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„ihren Beruf am eigenen Schreibtisch ausüben können“ = von zu Hause aus arbeiten; „Familien aus Berlin“ (a, b) haben sich zwar beworben, hatten dadurch aber keinen Vorteil."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „neue Strecke“ (a) und „Verein“ (b) sind Wortfallen; c fasst „Rundgänge“ im Tunnel zusammen."
+   },
+   "11": {
+    "type": "P",
+    "note": "„löschen alle für eine Minute ihre Laternen“ = kurze Zeit völlig dunkel; „flüstern“ (b) tun die Leute von selbst, nicht weil sie müssen."
+   },
+   "12": {
+    "type": "B",
+    "note": "„sind warme Kleidung und feste Schuhe vorgeschrieben“; „ausschliesslich Gruppen ab zehn Personen“ müssen sich anmelden (a); von zehn Jahren (c) ist nicht die Rede."
+   },
+   "13": {
+    "type": "P",
+    "note": "„schätzen unsere Fachleute kostenlos den Wert Ihrer Erbstücke“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„Leihgebühr“, „Abholung ab Donnerstag“; das Modehaus (g) verkauft nur."
+   },
+   "15": {
+    "type": "P",
+    "note": "„Innerhalb von fünfzig Kilometern liefern wir“."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Um den Verkauf kümmert sich unser Team“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„Auf unseren stabilen Holzmodellen“ fährt man „den Hügel hinunter“ = Schlitten; „auch am Wochenende“."
+   },
+   "18": {
+    "type": "Z",
+    "note": "Das Auktionshaus (c) zahlt erst „vier Wochen später“, d nur per Überweisung „innerhalb einer Woche“; j ist für „selbst gemachte“ Sachen."
+   },
+   "19": {
+    "type": "N",
+    "note": "„Vom Verkaufspreis bekommen Sie achtzig Prozent“; bei a gibt es kein Geld („Bezahlen können wir Ihnen dafür leider nichts“)."
+   },
+   "20": {
+    "type": "K",
+    "note": "Meinungswechsel: Zuerst hat sie „zugestimmt“, jetzt findet sie: „Kinder brauchen zwischendurch endlich einmal Zeit zum Spielen“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„freute ich mich richtig auf diese zwanzig Minuten“; „Das fehlt mir hier“ = er möchte es auch an seiner Schule."
+   },
+   "22": {
+    "type": "P",
+    "note": "„verlieren meine früheren Kolleginnen ihre Stelle“ – die Reinigungskräfte sollte man „lieber ordentlich bezahlen“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Alternativvorschlag: „Schulen sollten Jugendlichen lieber beibringen, wie man eine Steuererklärung ausfüllt“."
+   },
+   "24": {
+    "type": "S",
+    "note": "Was „Manche Eltern meinen“, ist nicht ihre Ansicht; „Meine eigenen Söhne dürften gern sofort damit anfangen“."
+   },
+   "25": {
+    "type": "P",
+    "note": "„Meiner Meinung nach sollten sich möglichst viele Schulen ein Beispiel daran nehmen“."
+   },
+   "26": {
+    "type": "K",
+    "note": "„Selbstverständlich soll jeder seinen eigenen Müll wegräumen“, aber: „Für richtige Sauberkeit sind Fachleute zuständig“."
+   },
+   "27": {
+    "type": "N",
+    "note": "„auf unserer Internetseite“, „an der Kasse ist eine nachträgliche Anmeldung leider nicht möglich“ (a); ausfüllen müssen es „sämtliche Gäste“ (c)."
+   },
+   "28": {
+    "type": "P",
+    "note": "„bei Verspätungen können wir Ihre Sprungzeit nicht verlängern“; „5 Euro“ kostet nur eine zusätzliche halbe Stunde (c, Z)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„können alle übrigen Trampoline benutzen, während ihre Eltern gemütlich im Café warten“; a und b gelten „unter sechs Jahren“."
+   },
+   "30": {
+    "type": "B",
+    "note": "„Selbst gebackenen Kuchen dürfen Sie in diesem Fall mitbringen“; „sämtliche anderen Speisen und Getränke“ gibt es im Café (c)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "„Neben der Rolltreppe steht seit einer Stunde ein voller Einkaufswagen“; gesucht wird sein Besitzer."
+   },
+   "2": {
+    "type": "P",
+    "note": "„kleine Vorspeisen zu, die Sie kostenlos probieren dürfen“; „sechs Ländern“ (a) und „Köche“ (b) sind Wortfallen."
+   },
+   "3": {
+    "type": "Z",
+    "note": "Er sucht nur für die „Frühschicht“ am Samstag Ersatz; am Sonntag „übernehme ich deinen Sonntagsdienst“."
+   },
+   "4": {
+    "type": "S",
+    "note": "„Schreib ihr also heute noch eine kurze Nachricht“ – „ihr“ = der Stationsleiterin; Sascha ist nicht erreichbar (b)."
+   },
+   "5": {
+    "type": "P",
+    "note": "„zieht ein ganzes Haus um“, und zwar „vom Marktplatz ins Freilichtmuseum“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„müssen dort sämtliche Autos bis achtzehn Uhr verschwinden“; gut sieht man „von der Fußgängerbrücke“ (a, S); das Museum gibt es schon (c, W)."
+   },
+   "7": {
+    "type": "W",
+    "note": "„Es besteht keine Gefahr“ – es ist nur ein „Probealarm“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„Taschen und Laptops lassen Sie einfach im Büro liegen“; Aufzüge „werden automatisch abgeschaltet“ (a); Treffpunkt „nicht der Parkplatz“ (c, N)."
+   },
+   "9": {
+    "type": "B",
+    "note": "„Entweder … oder“: Sie kann auch am Freitag kommen."
+   },
+   "10": {
+    "type": "P",
+    "note": "„zum halben Preis“ = weniger; „zwei Stunden länger“ (c, Z); Schuhe gibt es dort (b)."
+   },
+   "11": {
+    "type": "A",
+    "note": "„Eigentlich wollte ich damals bloß ein dreimonatiges Praktikum machen“; „Das Studium habe ich dann allerdings nie angefangen“ (a)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„läuft dort bis elf Uhr noch die Morgensendung“ = dort wird noch gearbeitet; „Normalerweise machen wir es umgekehrt“ (a)."
+   },
+   "13": {
+    "type": "Z",
+    "note": "„heute funktioniert es leider anders: Ein Computerprogramm schlägt die Titel vor“; a galt „Früher“, c „Nur am Sonntagabend“."
+   },
+   "14": {
+    "type": "N",
+    "note": "„Ihre Handys lassen Sie bitte in den Schließfächern“; auch für „Erinnerungsfotos“ sind sie verboten (b); „nicht einmal leise“ (a)."
+   },
+   "15": {
+    "type": "P",
+    "note": "„im kleinen Nebenstudio einen Wetterbericht aufnehmen“; „der wird nicht gesendet“ (b); in der Kantine werden nur Fragen beantwortet (c)."
+   },
+   "16": {
+    "type": "P",
+    "note": "„extra eine halbe Stunde früher gekommen“ = rechtzeitig; verpasst hat sie das Gespräch nur wegen des Aufzugs."
+   },
+   "17": {
+    "type": "A",
+    "note": "„Ich dachte natürlich sofort, dass das bestimmt mein zukünftiger Vorgesetzter ist“ – aber: „Eben nicht!“"
+   },
+   "18": {
+    "type": "P",
+    "note": "„haben wir uns sogar gegenseitig die Fragen gestellt, die in solchen Gesprächen normalerweise vorkommen“."
+   },
+   "19": {
+    "type": "A",
+    "note": "„mehrmals versucht, aber im Aufzug hatten wir beide keinen Empfang“."
+   },
+   "20": {
+    "type": "Z",
+    "note": "Am Dienstagnachmittag kam nur der Anruf; eingeladen wurden sie „für den Donnerstag“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„ihm haben sie eine Stelle in der Buchhaltung angeboten“; „Wir werden also tatsächlich Kollegen“."
+   },
+   "22": {
+    "type": "S",
+    "note": "Das fragt nur Mirko; Fenja: „Vergiss es, ich nehme in Zukunft ausschließlich die Treppe!“"
+   },
+   "23": {
+    "type": "P",
+    "note": "Vetter: „Solche Katzen zerkratzen Möbel und Tapeten, fressen kaum noch oder greifen sogar ihre eigenen Besitzer an“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Köster: „bevor sie richtig fliegen können“; „nicht die geringste Chance“."
+   },
+   "25": {
+    "type": "Z",
+    "note": "Vetter: „an Fensterscheiben sterben … jährlich über hundert Millionen Vögel“, durch Katzen „mindestens zwanzig Millionen“."
+   },
+   "26": {
+    "type": "S",
+    "note": "Die Moderatorin erzählt von zu Hause: „Geschlafen hat während dieser Zeit allerdings niemand von uns“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Köster: „Den Vögeln wäre bereits geholfen, wenn die Katze am frühen Morgen und in der Abenddämmerung zu Hause bliebe“."
+   },
+   "28": {
+    "type": "P",
+    "note": "Vetter: „täglich zehn Minuten gemeinsames Spielen“; „deutlich seltener tote Tiere nach Hause bringen“."
+   },
+   "29": {
+    "type": "S",
+    "note": "Nur die Moderatorin berichtet von Walldorf: „ausschließlich an der Leine nach draußen“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Köster: „Viel größere Sorgen machen mir nämlich die ungefähr zwei Millionen Katzen, die überhaupt keinen Besitzer haben“."
+   }
+  }
+ }
+}

@@ -12,6 +12,7 @@
 | `sprechen-data.json`, `build-sprechen.py` | 말하기 시험 대비 가이드(`../sprechen-guide.html`)의 글, Teil 1 대화 10편, Teil 2 발표 10편, Teil 3 문답 10편, 이를 HTML로 만드는 스크립트. 발표 단어 수를 빌드할 때 검사합니다 |
 | `erklaerung/` | Modelltest별 해설 페이지 원본(`erklaerung/README.md`). 해설 파일이 있으면 `erklaerung/add-buttons.py`가 시험 페이지에 「해설」 버튼을 넣습니다 |
 | `schreibuebung/` | Modelltest별 작문 연습 페이지 원본(`schreibuebung/README.md`): A2 답안을 주어진 B1 표현으로 고쳐 쓰는 연습. `schreibuebung/add-links.py`가 시험 페이지의 Schreiben 영역에 「작문 연습」 줄을 넣습니다 |
+| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 11–20회)의 PDF와 `mtN.json`. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
 | `validate.py` | `data/mtN.json` 형식 검사 |
 | `logo-small.png` | 시험 화면 왼쪽 위 로고 |
 | `fonts/pretendard-soda.woff` | 시험 화면 글꼴 Pretendard 중 화면에 쓰는 글자만 담은 파일(SIL OFL 1.1, `fonts/Pretendard-OFL.txt`) |
