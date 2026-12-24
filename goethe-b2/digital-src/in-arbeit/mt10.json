@@ -1,0 +1,1502 @@
+{
+  "id": 10,
+  "lesen": {
+    "t1": {
+      "instruction": "Sie lesen in einem Forum, wie Menschen über Sprachnachrichten denken. Auf welche der vier Personen treffen die einzelnen Aussagen zu? Die Personen können mehrmals gewählt werden.",
+      "forum": {
+        "title": "Sprachnachrichten – praktisch oder unhöflich?",
+        "posts": [
+          {
+            "letter": "a",
+            "name": "Doris",
+            "time": "12.01. · 09:14 Uhr",
+            "paragraphs": [
+              "Meine Nichte hat mir jahrelang Sprachnachrichten geschickt, die fast so lange dauerten wie die Tagesschau. Ich sollte dann zwölf Minuten zuhören, ohne ein einziges Mal nachfragen zu können, und am Ende wusste ich nicht mehr, was sie eigentlich von mir wollte. Irgendwann habe ich ihr vorgeschlagen, stattdessen einfach anzurufen. Seitdem telefonieren wir jeden Sonntag und klären in drei Minuten, wofür sie früher eine ganze Aufnahme gebraucht hat. Außerdem lachen wir wieder gemeinsam, was mit einer Maschine dazwischen nie funktioniert hat. Im Zug stören mich Sprachnachrichten allerdings weiterhin. Manche Leute halten ihr Handy wie ein Stück Brot vor den Mund und erzählen dem gesamten Wagen, was der Arzt gesagt hat. Ich arbeite am Empfang eines Krankenhauses und habe den ganzen Tag Stimmen im Ohr. Abends möchte ich lieber lesen, was mir jemand mitteilen will, und zwar dann, wenn es mir passt."
+            ]
+          },
+          {
+            "letter": "b",
+            "name": "Theo",
+            "time": "12.01. · 13:47 Uhr",
+            "paragraphs": [
+              "Ich nehme fast jede Nachricht auf, am liebsten auf dem Fußweg zur Universität, weil mir beim Gehen die besten Gedanken kommen und ich dabei ohnehin nicht tippen kann. Getippte Nachrichten klingen bei mir schnell unfreundlich, obwohl ich das überhaupt nicht so meine. An der Stimme hört man dagegen sofort, ob jemand einen Witz macht oder sich wirklich ärgert. Natürlich weiß ich, dass nicht jeder von Sprachnachrichten begeistert ist, besonders wenn er gerade in einer Vorlesung sitzt. Deshalb halte ich mich inzwischen an zwei Regeln: Keine Sprachnachricht dauert länger als eine Minute, und gleich im ersten Satz sage ich, worum es geht. Wichtige Termine und Adressen schicke ich außerdem immer als Textnachricht hinterher. Auf diese Idee hat mich mein Mitbewohner gebracht, der sich wochenlang über meine Monologe beschwert hatte. Heute hört er sie beim Abwaschen, und manchmal lacht er sogar an den richtigen Stellen."
+            ]
+          },
+          {
+            "letter": "c",
+            "name": "Filiz",
+            "time": "13.01. · 20:32 Uhr",
+            "paragraphs": [
+              "Meine Großmutter lebt in Izmir, ist vierundachtzig und findet die Buchstaben auf dem Display viel zu klein, weigert sich aber, eine Brille aufzusetzen. Seit ihr mein Cousin gezeigt hat, wie man eine Sprachnachricht aufnimmt, meldet sie sich jeden Morgen bei der ganzen Familie. Im Hintergrund hört man den Teekessel, die Nachbarin und die Katze, und ich habe das Gefühl, mit am Tisch zu sitzen, obwohl uns über zweitausend Kilometer trennen. Zum Geburtstag hat sie mir sogar ein Lied gesungen. Ich lösche keine einzige dieser Nachrichten, denn irgendwann werden sie das Wertvollste sein, was mir von ihr bleibt. Nebenbei verbessern sie auch mein Türkisch, das in den letzten Jahren ziemlich gelitten hat. Mit meinen Kollegen schreibe ich dagegen lieber, weil ich in einer Besprechung schlecht das Handy ans Ohr halten kann. Es kommt eben immer darauf an, wer am anderen Ende ist."
+            ]
+          },
+          {
+            "letter": "d",
+            "name": "Arno",
+            "time": "14.01. · 06:55 Uhr",
+            "paragraphs": [
+              "Ich führe einen kleinen Gartenbaubetrieb, und leider haben auch meine Kunden die Sprachnachricht entdeckt. Da steht dann jemand im Regen vor seiner Hecke und beschreibt mir vier Minuten lang, was ihn daran stört, nur seine Adresse vergisst er. Wenn ich abends eine Rechnung schreibe und eine bestimmte Zahl brauche, muss ich mir die Nachricht noch einmal von vorn anhören und ständig zurückspulen. Eine Zeit lang habe ich Sprachnachrichten einfach ignoriert und dadurch zwei große Aufträge verloren, über die sich nun die Konkurrenz freut. Inzwischen benutze ich ein Programm, das Gesprochenes automatisch in Text umwandelt. Bei Dialekt kommt dabei manchmal ziemlicher Unsinn heraus. Neulich wurde aus einem Kirschbaum ein Kirchturm, aber das Wichtigste verstehe ich trotzdem. Am liebsten wäre es mir allerdings immer noch, wenn die Leute mir einfach eine kurze E-Mail schreiben würden."
+            ]
+          }
+        ]
+      },
+      "example": {
+        "no": "0",
+        "text": "Wer bewahrt Sprachnachrichten als Erinnerung auf?",
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "1",
+          "text": "Wem ist durch sein Verhalten ein Geschäft entgangen?",
+          "answer": "d"
+        },
+        {
+          "no": "2",
+          "text": "Wer hat Angst, schriftlich falsch verstanden zu werden?",
+          "answer": "b"
+        },
+        {
+          "no": "3",
+          "text": "Wer hat eine Verwandte dazu gebracht, etwas zu ändern?",
+          "answer": "a"
+        },
+        {
+          "no": "4",
+          "text": "Wer hat auf die Kritik eines anderen reagiert?",
+          "answer": "b"
+        },
+        {
+          "no": "5",
+          "text": "Wen stört es, fremde Leute reden zu hören?",
+          "answer": "a"
+        },
+        {
+          "no": "6",
+          "text": "Wer nutzt eine technische Hilfe?",
+          "answer": "d"
+        },
+        {
+          "no": "7",
+          "text": "Wessen Sprachkenntnisse profitieren von den Nachrichten?",
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "text": "Wer hat Mühe, Informationen später wiederzufinden?",
+          "answer": "d"
+        },
+        {
+          "no": "9",
+          "text": "Wer wählt je nach Gesprächspartner die passende Form?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie lesen in einer Zeitschrift einen Artikel über Flaschenpost. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+      "title": "Post aus dem Meer",
+      "lead": "Eine Flaschenpost gilt als romantisch. Dabei hat sie lange Zeit vor allem der Wissenschaft gedient, und manchmal tut sie das noch immer.",
+      "paragraphs": [
+        "Als die Australierin Tonya Illman im Januar 2018 an einem einsamen Strand spazieren ging, hob sie eine alte Flasche auf, die sie zu Hause ins Regal stellen wollte. [0] Erst als die feuchte Papierrolle trocken war, konnte ihre Familie einige deutsche Wörter und ein Datum lesen: 12. Juni 1886.",
+        "Auf dem Zettel standen außerdem der Name des Schiffs „Paula“, seine Position im Indischen Ozean und die Bitte, die Flaschenpost an die Deutsche Seewarte in Hamburg zu schicken. [10] Sie wollte herausfinden, wie das Wasser in den Weltmeeren strömt, damit Schiffe schneller und sicherer ans Ziel kommen.",
+        "Zwischen 1864 und 1933 warfen deutsche Kapitäne deshalb Tausende von Flaschen ins Meer. [11] Trotzdem waren sie wertvoll, denn aus Abwurf- und Fundort ließ sich ungefähr berechnen, in welche Richtung und wie schnell sich das Wasser bewegte.",
+        "Ob der Zettel aus Australien echt war, musste zunächst überprüft werden. [12] In einem deutschen Archiv entdeckte man nämlich das Tagebuch der „Paula“, in dem der Kapitän den Wurf der Flasche an jenem Tag mit derselben Handschrift notiert hatte.",
+        "Heute verfolgen Satelliten die Strömungen wesentlich genauer. [13] Vor einigen Jahren warfen Forschende aus Oldenburg Zehntausende kleine Holztafeln in die Nordsee, um zu verstehen, an welchen Küsten sich Plastikmüll sammelt. Wer eine Tafel fand, konnte ihre Nummer und den Fundort im Internet eintragen.",
+        "Die meisten Flaschen stammen allerdings von Privatleuten, von Kindern am letzten Ferientag ebenso wie von Verliebten auf einer Kreuzfahrt. [14] Angela Lorenzen, die auf einer Insel in der Nordsee ein kleines Museum leitet, hat in dreißig Jahren über vierhundert solcher Nachrichten gesammelt und jede einzelne beantwortet.",
+        "Nicht jeder freut sich über ihre Briefe. [15] Einmal schrieb ihr ein Mann, er sei inzwischen mit einer anderen verheiratet, und bat sie, seine Liebeserklärung zu verbrennen. Lorenzen hat sie trotzdem aufgehoben und zeigt sie ohne Namen in ihrer Ausstellung. Wer selbst eine Flaschenpost ins Meer wirft, sollte ihrer Meinung nach Glas statt Plastik verwenden und eine Postadresse angeben, denn Telefonnummern ändern sich zu oft."
+      ],
+      "source": "aus einer deutschen Zeitschrift",
+      "example": {
+        "no": "0",
+        "text": "Dass etwas darin steckte, bemerkte sie zunächst nicht."
+      },
+      "sentences": {
+        "a": "Den entscheidenden Beweis lieferte ein unscheinbares Heft.",
+        "b": "Zurück nach Hamburg kamen jedoch nur einige Hundert Zettel.",
+        "c": "Mancher Absender hat längst ein neues Leben begonnen.",
+        "d": "Für die Fahrt nach Australien brauchte es nur wenige Wochen.",
+        "e": "Diese Behörde hatte die Kapitäne um Mithilfe gebeten.",
+        "f": "Seitdem wird der Strand jeden Morgen von Schulklassen gereinigt.",
+        "g": "Ganz verschwunden ist die alte Methode damit aber nicht.",
+        "h": "Sie alle hoffen auf eine Antwort aus der Ferne."
+      },
+      "unused": [
+        "d",
+        "f"
+      ],
+      "items": [
+        {
+          "no": "10",
+          "answer": "e"
+        },
+        {
+          "no": "11",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "answer": "a"
+        },
+        {
+          "no": "13",
+          "answer": "g"
+        },
+        {
+          "no": "14",
+          "answer": "h"
+        },
+        {
+          "no": "15",
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie lesen in einer Zeitung einen Artikel über Aberglauben im Alltag. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+      "tasksIntro": "Lesen Sie die Aufgaben 16 bis 21 zum Artikel „Dreimal auf Holz geklopft“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "title": "Dreimal auf Holz geklopft",
+      "lead": "Schwarze Katzen, die Zahl Dreizehn, der Glückspullover für die Prüfung: Kaum jemand hält sich für abergläubisch, und trotzdem verhalten sich viele so. Ein Psychologe weiß, warum.",
+      "paragraphs": [
+        "In manchen Flugzeugen folgt auf die zwölfte Sitzreihe sofort die vierzehnte, und viele Hotels verzichten auf ein Zimmer mit der Nummer dreizehn. Fragt man die Gäste, erklären fast alle, sie seien selbstverständlich nicht abergläubisch. Bietet man ihnen jedoch genau dieses Zimmer an, hätten viele plötzlich lieber ein anderes.",
+        "Für den Psychologen Bernhard Nolte ist das kein Widerspruch. Das menschliche Gehirn sei darauf spezialisiert, Zusammenhänge zu entdecken, und manchmal entdecke es auch Zusammenhänge, die gar nicht existieren. Wer eine wichtige Prüfung in einem roten Pullover bestanden habe, ziehe ihn beim nächsten Mal wieder an. Für unsere Vorfahren sei diese Fähigkeit überlebenswichtig gewesen, denn hinter einem Geräusch im Gebüsch habe durchaus ein Raubtier stecken können.",
+        "Dass Freitag, der 13., gefährlicher sei als andere Tage, widerlegen die Zahlen. Mehrere Versicherungen haben ihre Statistiken ausgewertet und festgestellt, dass an einem solchen Freitag sogar etwas weniger Schäden gemeldet werden als an anderen Freitagen. Nolte vermutet den Grund im Verhalten der Menschen. Wer mit einem Unglück rechne, fahre langsamer und steige vorsichtiger auf die Leiter.",
+        "Überraschend war dagegen das Ergebnis eines Versuchs an der Universität Köln, bei dem Studierende Golfbälle in ein Loch spielen sollten. Einer Gruppe sagte man vorher, ihr Ball habe bisher immer Glück gebracht, und tatsächlich traf sie häufiger. Als andere Forschende den Versuch später mit mehr Personen durchführten, ließ sich der Unterschied allerdings nicht bestätigen. Nolte warnt deshalb davor, sich auf Glücksbringer zu verlassen, statt zu üben.",
+        "Besonders verbreitet sind kleine Rituale dort, wo viel vom Zufall abhängt. Torhüter betreten den Rasen immer mit demselben Fuß, Schauspielerinnen lassen sich vor der Premiere über die Schulter spucken, und Seeleute vermeiden es, an Bord zu pfeifen. Je weniger Einfluss Menschen auf ein Ergebnis hätten, desto stärker sei der Wunsch nach einem Ritual, erklärt Nolte. Am Ergebnis ändere das Ritual zwar nichts, aber es beruhige die Nerven.",
+        "Bedenklich wird Aberglaube nach seiner Erfahrung erst, wenn er den Alltag bestimmt. Nolte berichtet von einer Klientin, die jedes Mal umkehrte, wenn ihr eine schwarze Katze begegnete, und dadurch wichtige Termine verpasste. In solchen Fällen lässt er die Betroffenen einen Monat lang aufschreiben, welches Unglück sie erwarten und was anschließend wirklich passiert. Die meisten seien erstaunt, wie selten sie recht behielten.",
+        "Ganz frei von Aberglauben ist auch Nolte nicht. Vor jedem Vortrag klopft er dreimal auf Holz, obwohl er sämtliche Gegenargumente kennt. Fragt man ihn nach dem Grund, erzählt er von einem berühmten Physiker, der ein Hufeisen über seiner Haustür befestigt hatte. Seinen Gästen habe dieser erklärt, es helfe angeblich auch denjenigen, die nicht daran glaubten."
+      ],
+      "source": "aus einer deutschen Tageszeitung",
+      "example": {
+        "no": "0",
+        "stem": "Viele Hotelgäste …",
+        "options": {
+          "a": "fragen ausdrücklich nach Zimmer dreizehn.",
+          "b": "meiden die Dreizehn, ohne es zuzugeben.",
+          "c": "bemerken die fehlende Zimmernummer sofort."
+        },
+        "answer": "b"
+      },
+      "items": [
+        {
+          "no": "16",
+          "stem": "Aberglaube entsteht laut Nolte, weil Menschen …",
+          "options": {
+            "a": "Gefahren meistens zu spät erkennen.",
+            "b": "sich nur an Erfolge erinnern.",
+            "c": "Zufälliges miteinander verbinden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "17",
+          "stem": "An einem Freitag, dem 13., passiert weniger, weil …",
+          "options": {
+            "a": "viele besser aufpassen.",
+            "b": "Versicherungen davor warnen.",
+            "c": "kaum jemand arbeiten geht."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "18",
+          "stem": "Das Ergebnis des Versuchs mit den Golfbällen …",
+          "options": {
+            "a": "beweist die Kraft von Glücksbringern.",
+            "b": "hing von der Übung der Spieler ab.",
+            "c": "gilt inzwischen als unsicher."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "19",
+          "stem": "Rituale sind bei Menschen beliebt, die …",
+          "options": {
+            "a": "besonders gern vor Publikum auftreten.",
+            "b": "den Ausgang kaum steuern können.",
+            "c": "sich körperlich viel bewegen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "stem": "Nolte lässt Betroffene …",
+          "options": {
+            "a": "Erwartung und Wirklichkeit vergleichen.",
+            "b": "wichtige Termine auf später verschieben.",
+            "c": "schwarzen Katzen aus dem Weg gehen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "21",
+          "stem": "Nolte selbst …",
+          "options": {
+            "a": "glaubt inzwischen an Glücksbringer.",
+            "b": "folgt ebenfalls einem Ritual.",
+            "c": "hat zu Hause ein Hufeisen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie lesen in einer Zeitschrift Meinungsäußerungen zur Frage, ob ältere Autofahrer regelmäßig einen Fahrtest machen sollten. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Die Äußerung a ist das Beispiel und kann nicht noch einmal verwendet werden.",
+      "title": "Noch einmal zur Prüfung?",
+      "example": {
+        "no": "0",
+        "text": "Ein freundlicher Rat hilft mehr als eine Prüfung",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "22",
+          "text": "Das Geburtsdatum allein verrät nichts über das Können",
+          "answer": "f"
+        },
+        {
+          "no": "23",
+          "text": "Erst bessere Verbindungen, dann strengere Regeln",
+          "answer": "d"
+        },
+        {
+          "no": "24",
+          "text": "Was der Körper nicht mehr schafft, übernimmt die Technik",
+          "answer": "h"
+        },
+        {
+          "no": "25",
+          "text": "Das größere Risiko sitzt woanders am Steuer",
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "text": "So viele Prüfungen könnte überhaupt niemand durchführen",
+          "answer": "g"
+        },
+        {
+          "no": "27",
+          "text": "Das Urteil eines Fremden würde den Familienfrieden retten",
+          "answer": "c"
+        }
+      ],
+      "texts": [
+        {
+          "letter": "a",
+          "text": "Als Fahrlehrerin begleite ich ältere Autofahrer auf ihren gewohnten Strecken, und fast alle nehmen zwei oder drei nützliche Hinweise mit nach Hause. Müssten sie dabei um ihren Führerschein fürchten, wären sie nervös und würden ihre Schwierigkeiten eher verschweigen als zugeben.",
+          "byline": "Magda, Stralsund"
+        },
+        {
+          "letter": "b",
+          "text": "Wer schwere Unfälle verhindern möchte, sollte bei den jungen Autofahrern anfangen, die nachts mit vier Freunden im Auto über Landstraßen rasen. Gemessen an ihrer Zahl verursachen sie wesentlich mehr Unfälle als Leute wie meine Großeltern, die höchstens zweimal in der Woche zum Einkaufen fahren.",
+          "byline": "Pascal, Marburg"
+        },
+        {
+          "letter": "c",
+          "text": "Bei meinem Vater steige ich kaum noch ins Auto, aber jedes Gespräch darüber endet mit zugeschlagenen Türen, weil er glaubt, wir wollten ihm seine Freiheit nehmen. Einer unabhängigen Prüferin würde er vermutlich zuhören, und wir könnten beim Abendessen wieder über etwas anderes sprechen.",
+          "byline": "Jasmin, Krefeld"
+        },
+        {
+          "letter": "d",
+          "text": "In unserem Dorf fährt morgens ein Bus in die Kreisstadt und abends einer zurück, sodass meine Frau und ich ohne Auto für jeden Einkauf einen ganzen Tag brauchen würden. Bevor uns jemand den Führerschein wegnimmt, soll er uns bitte zuerst einen vernünftigen Fahrplan geben.",
+          "byline": "Ferdinand, Lüneburg"
+        },
+        {
+          "letter": "e",
+          "text": "Mit neunundsiebzig habe ich mein Auto verkauft, ohne dass mich jemand dazu gedrängt hätte. Von dem Geld, das ich seitdem jeden Monat spare, leiste ich mir regelmäßig ein Taxi und komme entspannter an als früher. Der Abschied war viel einfacher als gedacht.",
+          "byline": "Heidi, Linz"
+        },
+        {
+          "letter": "f",
+          "text": "Ich kenne Achtzigjährige, die jeden Morgen schwimmen gehen, und Vierzigjährige, die nach einer Krankheit kaum noch den Kopf drehen können. Ob jemand sicher Auto fährt, hängt von seiner Gesundheit ab. Ein Fahrtest, über den ausschließlich das Alter entscheidet, trifft deshalb häufig die Falschen.",
+          "byline": "Amir, Bochum"
+        },
+        {
+          "letter": "g",
+          "text": "Schon heute warten Fahrschüler bei uns monatelang auf einen Termin, weil überall Prüferinnen und Prüfer gesucht werden. Kämen mehrere Millionen ältere Autofahrer hinzu, würde das gesamte System zusammenbrechen. Über den Sinn solcher Fahrtests braucht man unter diesen Bedingungen eigentlich gar nicht zu diskutieren.",
+          "byline": "Roland, Cottbus"
+        },
+        {
+          "letter": "h",
+          "text": "Mein Schwiegervater ist einundachtzig und fährt seit letztem Jahr ein Auto, das selbstständig bremst, den Abstand hält und bei Müdigkeit eine Pause vorschlägt. Seitdem machen wir uns deutlich weniger Sorgen. Solche Assistenzsysteme sollte der Staat bezahlen, statt ältere Autofahrer mit einem Fahrtest zu belasten.",
+          "byline": "Vanessa, Ingolstadt"
+        }
+      ],
+      "unused": [
+        "e"
+      ]
+    },
+    "t5": {
+      "instruction": "Sie möchten sich in einem Krankenhaus behandeln lassen und lesen die Hausordnung. Welche der Überschriften aus dem Inhaltsverzeichnis passen zu den Paragrafen? Vier Überschriften werden nicht gebraucht.",
+      "title": "Hausordnung",
+      "subtitle": "Klinikum am Stadtpark · Stand 1. Februar",
+      "headings": {
+        "a": "Aufnahme und Unterlagen",
+        "b": "Besuchszeiten",
+        "c": "Mahlzeiten",
+        "d": "Abwesenheit von der Station",
+        "e": "Wertgegenstände",
+        "f": "Telefon und Internet",
+        "g": "Rauchen",
+        "h": "Entlassung"
+      },
+      "unused": [
+        "a",
+        "c",
+        "f",
+        "h"
+      ],
+      "example": {
+        "no": "0",
+        "label": "§ 0",
+        "paragraphs": [
+          "Zigaretten, auch elektronische, dürfen ausschließlich im gekennzeichneten Bereich neben dem Haupteingang konsumiert werden. In sämtlichen Patientenzimmern und auf den Fluren lösen Rauchmelder automatisch Alarm aus; die Kosten für den Einsatz der Feuerwehr trägt die verantwortliche Person."
+        ],
+        "answer": "g"
+      },
+      "items": [
+        {
+          "no": "28",
+          "label": "§ 28",
+          "paragraphs": [
+            "Patientinnen und Patienten informieren das Pflegepersonal, wenn sie sich länger als dreißig Minuten in der Cafeteria oder im Park aufhalten. Während der ärztlichen Untersuchungen am Vormittag ist das Zimmer nicht zu verlassen; Spaziergänge außerhalb des Klinikgeländes müssen schriftlich genehmigt werden."
+          ],
+          "answer": "d"
+        },
+        {
+          "no": "29",
+          "label": "§ 29",
+          "paragraphs": [
+            "Schmuck, größere Geldbeträge und elektronische Geräte bleiben nach Möglichkeit zu Hause. Kleinere Gegenstände können im abschließbaren Nachtschrank aufbewahrt oder am Tag der Aufnahme gegen eine Quittung an der Kasse hinterlegt werden; für Verluste übernimmt das Klinikum keine Haftung."
+          ],
+          "answer": "e"
+        },
+        {
+          "no": "30",
+          "label": "§ 30",
+          "paragraphs": [
+            "Angehörige und Freunde sind täglich zwischen 14 und 19 Uhr willkommen, höchstens jedoch drei Personen gleichzeitig. Längere Unterhaltungen und Telefongespräche sind aus Rücksicht auf andere Kranke im Aufenthaltsraum zu führen; Kinder unter zwölf Jahren dürfen nur in Begleitung eines Erwachsenen kommen."
+          ],
+          "answer": "b"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": [
+        {
+          "no": "01",
+          "type": "rf",
+          "text": "Die Frau möchte sich neue Stiefel kaufen.",
+          "answer": "F"
+        },
+        {
+          "no": "02",
+          "type": "abc",
+          "stem": "Der Schuhmacher …",
+          "options": {
+            "a": "empfiehlt ihr ein anderes Geschäft.",
+            "b": "hat erst am Donnerstag wieder Zeit.",
+            "c": "macht die Arbeit schneller als üblich."
+          },
+          "answer": "c"
+        }
+      ],
+      "texts": [
+        {
+          "label": "Text 1",
+          "items": [
+            {
+              "no": "1",
+              "type": "rf",
+              "text": "Die beiden erwarten am Sonntagnachmittag Besuch von Verwandten.",
+              "answer": "R"
+            },
+            {
+              "no": "2",
+              "type": "abc",
+              "stem": "Den Gästen wollen die beiden …",
+              "options": {
+                "a": "Eis mit warmen Früchten anbieten.",
+                "b": "die gelungenen Stücke des Kuchens geben.",
+                "c": "etwas vom Bäcker servieren."
+              },
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "label": "Text 2",
+          "items": [
+            {
+              "no": "3",
+              "type": "rf",
+              "text": "Der Flug nach Lissabon findet erst am nächsten Tag statt.",
+              "answer": "F"
+            },
+            {
+              "no": "4",
+              "type": "abc",
+              "stem": "Wer sich freiwillig meldet, …",
+              "options": {
+                "a": "darf als Erster einsteigen.",
+                "b": "bekommt den gesamten Flugpreis zurück.",
+                "c": "übernachtet kostenlos im Hotel."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 3",
+          "items": [
+            {
+              "no": "5",
+              "type": "rf",
+              "text": "Die Frau bittet ihren Kollegen um Unterstützung.",
+              "answer": "R"
+            },
+            {
+              "no": "6",
+              "type": "abc",
+              "stem": "Der Kollege …",
+              "options": {
+                "a": "kennt die Folien schon auswendig.",
+                "b": "hält den Vortrag an ihrer Stelle.",
+                "c": "schreibt ihr einige Stichwörter auf."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 4",
+          "items": [
+            {
+              "no": "7",
+              "type": "rf",
+              "text": "Der Mann spricht über die Bedingungen bei seiner Arbeit.",
+              "answer": "R"
+            },
+            {
+              "no": "8",
+              "type": "abc",
+              "stem": "Der Taucher …",
+              "options": {
+                "a": "beobachtet gern seltene Fische.",
+                "b": "arbeitet meistens ohne Sicht.",
+                "c": "macht im Winter eine längere Pause."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 5",
+          "items": [
+            {
+              "no": "9",
+              "type": "rf",
+              "text": "Die Frau hat ein Geburtstagsgeschenk noch nicht eingelöst.",
+              "answer": "F"
+            },
+            {
+              "no": "10",
+              "type": "abc",
+              "stem": "In der Luft …",
+              "options": {
+                "a": "war sie überraschend ruhig.",
+                "b": "bekam sie plötzlich Höhenangst.",
+                "c": "wackelte der Korb ständig."
+              },
+              "answer": "a"
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "context": "In der Sendung „Handwerk und Klang“ spricht die Moderatorin mit der Geigenbauerin Isabel Gerlach über ihren Beruf.",
+      "items": [
+        {
+          "no": "11",
+          "stem": "Was sagt Frau Gerlach über das Holz?",
+          "options": {
+            "a": "Es muss viele Jahre ruhen.",
+            "b": "Es kommt aus der eigenen Region.",
+            "c": "Es ist besonders teuer."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "12",
+          "stem": "Womit verdient Frau Gerlach hauptsächlich ihr Geld?",
+          "options": {
+            "a": "Mit dem Verkauf selbst gebauter Geigen.",
+            "b": "Mit Unterricht für Kinder.",
+            "c": "Mit beschädigten Instrumenten."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "13",
+          "stem": "Wie findet Frau Gerlach heraus, was Kunden stört?",
+          "options": {
+            "a": "Sie beobachtet sie beim Spielen.",
+            "b": "Sie lässt sich alles genau erklären.",
+            "c": "Sie probiert die Geige selbst aus."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "14",
+          "stem": "Was zeigen Untersuchungen über berühmte alte Geigen?",
+          "options": {
+            "a": "Sie lassen sich viel leichter spielen.",
+            "b": "Am Klang erkennt sie kaum jemand.",
+            "c": "Sie werden oft falsch gelagert."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "15",
+          "stem": "Frau Gerlach kam zu ihrem Beruf, weil …",
+          "options": {
+            "a": "ihre Eltern es ihr empfohlen hatten.",
+            "b": "sie keinen Studienplatz bekam.",
+            "c": "ihr Instrument beschädigt war."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "16",
+          "stem": "Billige Geigen kritisiert Frau Gerlach, weil sie …",
+          "options": {
+            "a": "nach kurzer Zeit kaputtgehen.",
+            "b": "Anfängern den Mut nehmen.",
+            "c": "ihr Kunden wegnehmen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Geschwister und Einzelkinder“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "speakers": {
+        "a": "Moderator",
+        "b": "Frau Behnke, Psychologin",
+        "c": "Herr Böhm, Einzelkind"
+      },
+      "example": {
+        "no": "0",
+        "text": "Als Kind fand ich meine Geschwister oft lästig.",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "17",
+          "text": "Einzelkinder sind nicht egoistischer als andere.",
+          "answer": "b"
+        },
+        {
+          "no": "18",
+          "text": "Von Auseinandersetzungen unter Geschwistern profitiert man.",
+          "answer": "a"
+        },
+        {
+          "no": "19",
+          "text": "Die Reihenfolge der Geburt prägt den Charakter kaum.",
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "text": "Um meine Eltern muss ich mich später allein kümmern.",
+          "answer": "c"
+        },
+        {
+          "no": "21",
+          "text": "Geschwister wohnen besser nicht zu nah beieinander.",
+          "answer": "a"
+        },
+        {
+          "no": "22",
+          "text": "Ein Spielkamerad ist kein Grund für ein weiteres Kind.",
+          "answer": "c"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Wie Supermärkte uns lenken“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "23",
+          "stem": "Frau Pfeiffer will zeigen, …",
+          "options": {
+            "a": "wo man am günstigsten einkauft.",
+            "b": "warum man mehr kauft als geplant.",
+            "c": "wie Supermärkte ihre Ware auswählen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "24",
+          "stem": "Obst und Gemüse liegen am Eingang, weil sie …",
+          "options": {
+            "a": "besonders schnell verderben.",
+            "b": "schwer zu transportieren sind.",
+            "c": "für gute Stimmung sorgen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "25",
+          "stem": "Die ruhige Musik bewirkt, dass Kunden …",
+          "options": {
+            "a": "sich mehr Zeit nehmen.",
+            "b": "freundlicher zum Personal sind.",
+            "c": "teure Marken wählen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "stem": "Preiswerte Produkte findet man, wenn man …",
+          "options": {
+            "a": "bekannte Marken kauft.",
+            "b": "sich danach bückt.",
+            "c": "Kinder mitnimmt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "stem": "Eine Höchstmenge pro Person soll …",
+          "options": {
+            "a": "den Vorrat schützen.",
+            "b": "Streit unter Kunden vermeiden.",
+            "c": "zum Kaufen verführen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "stem": "Ein Korb ist besser, weil man …",
+          "options": {
+            "a": "das Gewicht bemerkt.",
+            "b": "schneller vorankommt.",
+            "c": "keine Liste braucht."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "29",
+          "stem": "Eltern empfiehlt Frau Pfeiffer, …",
+          "options": {
+            "a": "ohne ihre Kinder einzukaufen.",
+            "b": "den Kindern Süßigkeiten zu verbieten.",
+            "c": "eine bestimmte Kasse zu wählen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "stem": "Frau Pfeiffer selbst …",
+          "options": {
+            "a": "geht nur noch mit Liste einkaufen.",
+            "b": "kauft manchmal etwas Ungeplantes.",
+            "c": "meidet große Supermärkte."
+          },
+          "answer": "b"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Das Modul Schreiben hat zwei Teile. In Teil 1 schreiben Sie einen Forumsbeitrag. In Teil 2 schreiben Sie eine Nachricht. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf die Antwortbogen. Wörterbücher und Mobiltelefone sind nicht erlaubt.",
+    "tasks": [
+      {
+        "no": 1,
+        "minutes": 50,
+        "words": 150,
+        "situation": [
+          "Sie schreiben einen Forumsbeitrag zum Thema „Überstunden“."
+        ],
+        "points": [
+          "Äußern Sie Ihre Meinung zu regelmäßigen Überstunden.",
+          "Nennen Sie Gründe, warum viele Menschen länger arbeiten als vereinbart.",
+          "Nennen Sie andere Möglichkeiten, viel Arbeit zu bewältigen.",
+          "Nennen Sie Vorteile dieser anderen Möglichkeiten."
+        ],
+        "instruction": "Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+        "model": {
+          "label": "Forumsbeitrag, ca. 160 Wörter",
+          "text": "Liebe Forumsmitglieder,\n\nbei meiner letzten Stelle war es normal, jeden Tag eine Stunde länger zu bleiben. Seit ich die Firma gewechselt habe, denke ich anders darüber.\n\nGegen einzelne Überstunden habe ich nichts, etwa wenn jemand krank ist. Zur Gewohnheit sollten sie meiner Meinung nach aber nicht werden, weil darunter die Gesundheit und die Familie leiden.\n\nDass trotzdem so viele länger arbeiten als vereinbart, hat verschiedene Ursachen. Oft fehlt Personal, und manche hoffen auf eine Beförderung oder brauchen das zusätzliche Geld. Andere trauen sich einfach nicht, vor dem Chef nach Hause zu gehen.\n\nDabei gibt es andere Möglichkeiten, viel Arbeit zu bewältigen. Man kann Aufgaben besser verteilen, unnötige Besprechungen streichen oder in besonders arbeitsreichen Monaten eine Aushilfe einstellen.\n\nDavon profitieren beide Seiten: Die Beschäftigten sind ausgeruht und machen weniger Fehler, und der Betrieb spart auf Dauer Geld, weil seltener jemand ausfällt.\n\nKurz gesagt: Wer jeden Abend am längsten bleibt, leistet nicht unbedingt am meisten. Wie ist das bei euch?"
+        },
+        "typicalErrors": "Punkt 3 verfehlt (Urlaub nach den Überstunden statt anderer Lösungen) · keine eigene Meinung · zu kurz."
+      },
+      {
+        "no": 2,
+        "minutes": 25,
+        "words": 100,
+        "situation": [
+          "Sie arbeiten bei einer Versicherung. Gestern Abend haben Sie auf der Rückfahrt von einem Kundentermin Ihren Dienstlaptop im Zug liegen lassen. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Zimmermann."
+        ],
+        "points": [
+          "Beschreiben Sie, wie das passiert ist.",
+          "Bitten Sie um Verständnis für Ihr Versehen.",
+          "Machen Sie einen Vorschlag, wie Sie in den nächsten Tagen arbeiten können.",
+          "Zeigen Sie Verständnis für die Situation Ihres Vorgesetzten."
+        ],
+        "instruction": "Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+        "model": {
+          "label": "Nachricht an den Vorgesetzten, ca. 120 Wörter",
+          "text": "Betreff: Verlust meines Dienstlaptops\n\nSehr geehrter Herr Zimmermann,\n\nleider habe ich eine unangenehme Nachricht für Sie: Gestern Abend habe ich meinen Dienstlaptop im Zug vergessen.\n\nWeil der Wagen sehr voll war, hatte ich die Tasche auf die Gepäckablage gelegt, und beim Umsteigen in Fulda habe ich sie dort liegen lassen. Den Verlust habe ich sofort der Bahn und unserer IT-Abteilung gemeldet.\n\nMir ist bewusst, dass ich Ihnen damit zusätzliche Arbeit bereite, gerade jetzt vor dem Jahresabschluss.\n\nTrotzdem hoffe ich auf Ihr Verständnis, denn so etwas ist mir in sechs Jahren noch nie passiert.\n\nBis das Gerät gefunden oder ersetzt wird, könnte ich an dem freien Arbeitsplatz im zweiten Stock arbeiten. Alle wichtigen Unterlagen sind auf dem Server gespeichert.\n\nMit freundlichen Grüßen\nTorben Rösler"
+        },
+        "typicalErrors": "Kein Vorschlag für die nächsten Tage · Schuld nur bei der Bahn gesucht · Hallo Herr Zimmermann oder LG."
+      }
+    ]
+  },
+  "index": {
+    "hoeren": {
+      "t1": "Fünf kurze Texte",
+      "t2": "Interview mit einer Geigenbauerin: Beruf und Handwerk",
+      "t3": "Radiogespräch: Geschwister und Einzelkinder",
+      "t4": "Vortrag: Wie Supermärkte uns lenken"
+    },
+    "schreiben": [
+      "Forumsbeitrag: Überstunden",
+      "Nachricht an den Vorgesetzten"
+    ],
+    "sprechen": {
+      "vortrag": [
+        "Freizeit mit Kindern",
+        "Konflikte lösen",
+        "Geschenke machen",
+        "In einer neuen Stadt ankommen"
+      ],
+      "diskussion": "Sollten Eltern Fotos ihrer Kinder im Internet zeigen dürfen?"
+    }
+  },
+  "notes": "Aus den Inhaltsdaten von Goethe B2 Modelltest 10 erzeugt und mit dem Text des PDFs abgeglichen; Antworten aus dem Lösungsschlüssel (S. 17), Musterlösungen von S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungs­bestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (in der untersten Reihe versteckt → sich danach bückt; Eine viel kleinere, als in den Ratgebern steht → kaum).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (das Hufeisen kommt vor, gehörte aber dem Physiker und nicht Nolte).",
+      "A": "Erwartung vs. Ergebnis – anders als die Leute denken; viel einfacher als gedacht; Dieser Eindruck täuscht gewaltig.",
+      "K": "Konzession – Die Tabellen kenne ich, aber …; Um mein Einkommen fürchte ich weniger, eher …; Natürlich, ich würde allerdings …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (an welcher Stelle jemand das Gesicht verzieht → beobachtet sie beim Spielen).",
+      "N": "Negation/Einschränkung – nur, höchstens, selten, solange, keineswegs, vielmehr.",
+      "S": "Sprecher/Quelle – wer sagt es? Der Moderator urteilt selbst über Streit und Abstand unter Geschwistern; das Vorurteil über Einzelkinder nennt er dagegen nur, widerlegt wird es von der Psychologin.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (diese Behörde, sie alle, die alte Methode), Konnektoren (jedoch, trotzdem, nämlich) und fehlende Bezugswörter entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "d",
+        "type": "P",
+        "note": "„dadurch zwei große Aufträge verloren“."
+      },
+      "2": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Getippte Nachrichten klingen bei mir schnell unfreundlich“."
+      },
+      "3": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ihr vorgeschlagen, stattdessen einfach anzurufen“; bei c hat der Cousin geholfen."
+      },
+      "4": {
+        "answer": "b",
+        "type": "P",
+        "note": "„mein Mitbewohner gebracht, der sich wochenlang über meine Monologe beschwert hatte“."
+      },
+      "5": {
+        "answer": "a",
+        "type": "P",
+        "note": "„erzählen dem gesamten Wagen, was der Arzt gesagt hat“."
+      },
+      "6": {
+        "answer": "d",
+        "type": "P",
+        "note": "„ein Programm, das Gesprochenes automatisch in Text umwandelt“."
+      },
+      "7": {
+        "answer": "c",
+        "type": "P",
+        "note": "„verbessern sie auch mein Türkisch“."
+      },
+      "8": {
+        "answer": "d",
+        "type": "P",
+        "note": "„noch einmal von vorn anhören und ständig zurückspulen“."
+      },
+      "9": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Es kommt eben immer darauf an, wer am anderen Ende ist“."
+      },
+      "10": {
+        "answer": "e",
+        "type": "T",
+        "note": "„Sie wollte herausfinden“: Gemeint ist „Diese Behörde“, also die Seewarte in Hamburg."
+      },
+      "11": {
+        "answer": "b",
+        "type": "T",
+        "note": "„Trotzdem waren sie wertvoll“ = die Zettel, obwohl „nur einige Hundert“ zurückkamen."
+      },
+      "12": {
+        "answer": "a",
+        "type": "T",
+        "note": "„nämlich das Tagebuch“ erklärt, welches „Heft“ der Beweis war."
+      },
+      "13": {
+        "answer": "g",
+        "type": "T",
+        "note": "„die alte Methode“ steht im Gegensatz zu den Satelliten; der Folgesatz gibt ein Beispiel."
+      },
+      "14": {
+        "answer": "h",
+        "type": "T",
+        "note": "„Sie alle“ = die Kinder und die Verliebten; danach geht es ums Beantworten."
+      },
+      "15": {
+        "answer": "c",
+        "type": "T",
+        "note": "„Mancher Absender“ begründet „Nicht jeder freut sich“; es folgt das Beispiel des verheirateten Mannes."
+      },
+      "16": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Zusammenhänge, die gar nicht existieren“; a: Für die Vorfahren war das sogar „überlebenswichtig“."
+      },
+      "17": {
+        "answer": "a",
+        "type": "P",
+        "note": "„fahre langsamer und steige vorsichtiger auf die Leiter“; b: Versicherungen haben nur gezählt."
+      },
+      "18": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ließ sich der Unterschied allerdings nicht bestätigen“; a gilt nur für den ersten Versuch."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Je weniger Einfluss Menschen auf ein Ergebnis hätten“; a passt nicht zu den Seeleuten."
+      },
+      "20": {
+        "answer": "a",
+        "type": "P",
+        "note": "„welches Unglück sie erwarten und was anschließend wirklich passiert“; b, c gehören zum Problem der Klientin."
+      },
+      "21": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Vor jedem Vortrag klopft er dreimal auf Holz“; c: Das Hufeisen gehörte dem Physiker."
+      },
+      "22": {
+        "answer": "f",
+        "type": "P",
+        "note": "„hängt von seiner Gesundheit ab“."
+      },
+      "23": {
+        "answer": "d",
+        "type": "P",
+        "note": "„zuerst einen vernünftigen Fahrplan geben“."
+      },
+      "24": {
+        "answer": "h",
+        "type": "P",
+        "note": "„das selbstständig bremst, den Abstand hält“."
+      },
+      "25": {
+        "answer": "b",
+        "type": "P",
+        "note": "„verursachen sie wesentlich mehr Unfälle als Leute wie meine Großeltern“."
+      },
+      "26": {
+        "answer": "g",
+        "type": "P",
+        "note": "„würde das gesamte System zusammenbrechen“."
+      },
+      "27": {
+        "answer": "c",
+        "type": "I",
+        "note": "„Einer unabhängigen Prüferin würde er vermutlich zuhören“."
+      },
+      "28": {
+        "answer": "d",
+        "type": "W",
+        "note": "„länger als dreißig Minuten“, „Spaziergänge außerhalb des Klinikgeländes“; „Cafeteria“ verleitet zu c."
+      },
+      "29": {
+        "answer": "e",
+        "type": "W",
+        "note": "„Schmuck, größere Geldbeträge“; „Tag der Aufnahme“ verleitet zu a, „elektronische Geräte“ zu f."
+      },
+      "30": {
+        "answer": "b",
+        "type": "W",
+        "note": "„täglich zwischen 14 und 19 Uhr willkommen“; „Telefongespräche“ verleitet zu f."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "R",
+        "type": "I",
+        "note": "„in zwei Stunden steht deine halbe Familie vor der Tür“; „sonntags“ hat die Bäckerei schon geschlossen."
+      },
+      "2": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ein großes Glas Kirschen, die könnte ich erhitzen“; b: „den können wir niemandem anbieten“."
+      },
+      "3": {
+        "answer": "F",
+        "type": "W",
+        "note": "Nur vier Personen sollen „auf die Maschine morgen früh um sieben Uhr ausweichen“."
+      },
+      "4": {
+        "answer": "c",
+        "type": "P",
+        "note": "„bezahlen wir auch ein Zimmer in der Nähe des Flughafens“; b: Es gibt nur zweihundertfünfzig Euro."
+      },
+      "5": {
+        "answer": "R",
+        "type": "P",
+        "note": "„Könntest du das vielleicht übernehmen“."
+      },
+      "6": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Einverstanden, ich rede“; a: „habe ich noch nie gesehen“; c: Die Stichwörter schreibt die Kollegin."
+      },
+      "7": {
+        "answer": "R",
+        "type": "P",
+        "note": "Er beschreibt Sicht, Sicherheit und Kälte."
+      },
+      "8": {
+        "answer": "b",
+        "type": "P",
+        "note": "„wo man die Hand vor Augen nicht sieht“; a: „nicht zwischen bunten Fischen“."
+      },
+      "9": {
+        "answer": "F",
+        "type": "P",
+        "note": "„Letzten Samstag, nachdem der Termin dreimal wegen des Windes verschoben worden war“."
+      },
+      "10": {
+        "answer": "a",
+        "type": "P",
+        "note": "„dort oben habe ich davon nichts gemerkt“; c: Das Gegenteil stimmt, weil dort „nichts wackelt“."
+      },
+      "11": {
+        "answer": "a",
+        "type": "P",
+        "note": "„die mindestens zehn Jahre gelagert wurden“."
+      },
+      "12": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Beschäftigt bin ich vor allem mit Reparaturen“; „Davon lebt meine Werkstatt“; a: „höchstens vier neue Instrumente“."
+      },
+      "13": {
+        "answer": "a",
+        "type": "I",
+        "note": "„an welcher Stelle jemand das Gesicht verzieht“; b: Das verrät mehr „als eine halbstündige Erklärung“."
+      },
+      "14": {
+        "answer": "b",
+        "type": "P",
+        "note": "„konnten die meisten sie nicht unterscheiden“."
+      },
+      "15": {
+        "answer": "c",
+        "type": "P",
+        "note": "„meine Geige die Treppe hinuntergefallen“; a: Die Eltern haben „auf ein Medizinstudium gehofft“."
+      },
+      "16": {
+        "answer": "b",
+        "type": "P",
+        "note": "„nach einem halben Jahr enttäuscht aufgibt“; c: „Um mein Einkommen fürchte ich weniger“."
+      },
+      "17": {
+        "answer": "b",
+        "type": "P",
+        "note": "Behnke: „obwohl es in großen Untersuchungen nicht bestätigt wird“; der Moderator nennt nur das Vorurteil."
+      },
+      "18": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „mehr fürs Leben lernt als in jeder Schule“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "Behnke: „Eine viel kleinere, als in den Ratgebern steht“."
+      },
+      "20": {
+        "answer": "c",
+        "type": "P",
+        "note": "Böhm: „kann ich diese Verantwortung mit niemandem teilen“."
+      },
+      "21": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „dass ein bisschen Abstand den meisten guttut“."
+      },
+      "22": {
+        "answer": "c",
+        "type": "P",
+        "note": "Böhm: „würden wir jedenfalls kein zweites Kind bekommen“."
+      },
+      "23": {
+        "answer": "b",
+        "type": "P",
+        "note": "„eigentlich nur Milch und Brot brauchen“, aber „mit einem vollen Wagen verlassen“."
+      },
+      "24": {
+        "answer": "c",
+        "type": "P",
+        "note": "„verbessern jedoch unsere Laune“; a: „empfindliche Erdbeeren“ sprechen eher gegen diesen Platz."
+      },
+      "25": {
+        "answer": "a",
+        "type": "P",
+        "note": "„bleiben länger im Geschäft“."
+      },
+      "26": {
+        "answer": "b",
+        "type": "P",
+        "note": "„günstigere Produkte in der untersten Reihe versteckt“; a: Dort oben „die teuren Marken stehen“."
+      },
+      "27": {
+        "answer": "c",
+        "type": "N",
+        "note": "„soll das selten verhindern, dass ein Produkt ausgeht“; „deutlich mehr Packungen gekauft“."
+      },
+      "28": {
+        "answer": "a",
+        "type": "P",
+        "note": "„jede zusätzliche Packung am eigenen Arm spürt“."
+      },
+      "29": {
+        "answer": "c",
+        "type": "P",
+        "note": "„eine Kasse ohne Schokolade“."
+      },
+      "30": {
+        "answer": "b",
+        "type": "P",
+        "note": "„mit einer Ananas nach Hause gekommen“; a: Die Liste empfiehlt sie den Zuhörern."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 2 ×, d 3 ×",
+      "lesen2": "d und f bleiben übrig",
+      "lesen3": "",
+      "lesen4": "e bleibt ohne Überschrift",
+      "lesen5": "a, c, f, h nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 2 ×, b 3 ×, c 3 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz           andere",
+      "Lesen 1, je Beitrag             133–143    127–156           138–160",
+      "Lesen 2, ohne Lückensätze           319         310          330–360",
+      "Lesen 3, Artikel                    418         406          480–490",
+      "Lesen 4, je Äußerung              40–44      33–44             55–70",
+      "Lesen 5, § 0 und § 28–30            155         153          205–250",
+      "Hören 1, je Text                  79–96      74–97            82–117",
+      "Hören 2, Interview                  463         443              437",
+      "Hören 3, Gespräch                   532         517              544",
+      "Hören 4, Vortrag                    404         415              580",
+      "Lesen 3, Aufgaben                   113         118                –",
+      "Hören 4, Aufgaben                   133         121                –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderatorin 35 % (8) · Gast 65 % (8). Modellsatz",
+      "35 : 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle",
+      "Items beziehen sich auf den Gast.",
+      "Hören 3        Moderator 47 % (12) · Behnke 33 % (6) · Böhm 21",
+      "% (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+      "satz 44 : 29 : 26 (10 : 6 : 5). Der Moderator erzählt",
+      "von seinen Schwestern und ist zweimal die Lösung;",
+      "die Namen fallen regelmäßig, und die Aufgaben ver-",
+      "teilen sich über das ganze Gespräch.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
+      "ben a 8 × · b 9 × · c 8 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "Gespräch in einer Schuhmacherei",
+        "turns": [
+          {
+            "who": "Kundin",
+            "text": "Guten Tag, bei diesem Stiefel ist leider der Absatz abgebrochen. Kann man das noch reparieren?"
+          },
+          {
+            "who": "Schuhmacher",
+            "text": "Natürlich, ich würde allerdings gleich beide Absätze erneuern, sonst laufen Sie nachher schief. Bis Donnerstag wäre das erledigt."
+          },
+          {
+            "who": "Kundin",
+            "text": "Das ist ungünstig, ich fliege nämlich morgen Abend nach Norwegen, und andere warme Schuhe habe ich nicht."
+          },
+          {
+            "who": "Schuhmacher",
+            "text": "Dann ziehe ich Ihre Stiefel ausnahmsweise vor, und Sie können sie morgen gegen sechzehn Uhr abholen. Dafür müsste ich fünf Euro zusätzlich berechnen."
+          },
+          {
+            "who": "Kundin",
+            "text": "Einverstanden, das ist es mir wert."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch zwischen Partnern",
+          "turns": [
+            {
+              "who": "Mann",
+              "text": "Riechst du das auch? Der Kuchen ist oben ganz schwarz, und in zwei Stunden steht deine halbe Familie vor der Tür."
+            },
+            {
+              "who": "Frau",
+              "text": "Ach du meine Güte, ich habe beim Telefonieren die Zeit vergessen – schneiden wir das Verbrannte einfach ab?"
+            },
+            {
+              "who": "Mann",
+              "text": "Der ist auch innen trocken wie Sand, den können wir niemandem anbieten."
+            },
+            {
+              "who": "Frau",
+              "text": "Dann laufe ich eben schnell zur Bäckerei."
+            },
+            {
+              "who": "Mann",
+              "text": "Die hat sonntags nur bis mittags geöffnet, aber im Keller steht noch ein großes Glas Kirschen, die könnte ich erhitzen und mit Vanilleeis servieren."
+            },
+            {
+              "who": "Frau",
+              "text": "Das ist sogar besser, meine Tante hat meinen Kuchen ohnehin immer nur aus Höflichkeit gegessen."
+            }
+          ]
+        },
+        {
+          "scene": "Durchsage am Flughafen",
+          "turns": [
+            {
+              "who": "Mitarbeiterin",
+              "text": "Sehr geehrte Damen und Herren, eine Information für alle Gäste des Fluges nach Lissabon am Ausgang B siebzehn. Für diesen Flug haben wir heute leider mehr Gäste als Plätze. Wir suchen deshalb vier Personen, die freiwillig auf die Maschine morgen früh um sieben Uhr ausweichen. Als Dankeschön erhalten sie zweihundertfünfzig Euro, und selbstverständlich bezahlen wir auch ein Zimmer in der Nähe des Flughafens. Wenn Sie es nicht eilig haben, melden Sie sich bitte in den nächsten zehn Minuten am Schalter. Alle anderen Gäste bitten wir um etwas Geduld."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollegin",
+              "text": "Guten Morgen, hörst du mich überhaupt? Seit gestern Abend bekomme ich kaum noch einen Ton heraus."
+            },
+            {
+              "who": "Kollege",
+              "text": "Das klingt ja furchtbar, und ausgerechnet heute sollst du der Geschäftsleitung die neuen Zahlen vorstellen."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Genau deshalb komme ich zu dir. Könntest du das vielleicht übernehmen? Die Tabellen hast du schließlich mit mir zusammen vorbereitet."
+            },
+            {
+              "who": "Kollege",
+              "text": "Die Tabellen kenne ich, aber deine Folien habe ich noch nie gesehen."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Ich schicke sie dir sofort und schreibe dir zu jeder Folie zwei Stichwörter."
+            },
+            {
+              "who": "Kollege",
+              "text": "Einverstanden, ich rede, und du sitzt daneben und nickst."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporterin",
+              "text": "Herr Martens, Sie sind Berufstaucher – was bekommen Sie unter Wasser eigentlich zu sehen?"
+            },
+            {
+              "who": "Martens",
+              "text": "Meistens gar nichts, denn anders als die Leute denken, bin ich nicht zwischen bunten Fischen unterwegs, sondern in Häfen und Kanälen, wo man die Hand vor Augen nicht sieht. Ich schraube, säge und schweiße dort im Dunkeln und verlasse mich ganz auf meine Finger. Angst habe ich dabei nicht, weil ein Kollege an der Oberfläche ständig überwacht, wie viel Luft ich verbrauche. Unangenehm ist höchstens die Kälte, wenn das Wasser im Januar nur drei Grad hat."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freundinnen",
+          "turns": [
+            {
+              "who": "Freundin",
+              "text": "Hast du die Ballonfahrt, die wir dir zum Geburtstag geschenkt haben, endlich gemacht?"
+            },
+            {
+              "who": "Frau",
+              "text": "Letzten Samstag, nachdem der Termin dreimal wegen des Windes verschoben worden war. Normalerweise wird mir schon auf einer Leiter schwindlig, aber dort oben habe ich davon nichts gemerkt, vielleicht weil es so still ist und nichts wackelt. Aufregend wurde es erst bei der Landung, denn der Korb ist auf einem Acker umgekippt, und wir lagen alle lachend übereinander. Danach mussten wir helfen, den riesigen Ballon zusammenzufalten, was fast eine Stunde gedauert hat."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Herzlich willkommen bei „Handwerk und Klang“. In der Werkstatt von Isabel Gerlach riecht es nach Holz und Lack, und von der Decke hängen Instrumente, die noch keinen einzigen Ton von sich gegeben haben. Frau Gerlach, wie lange dauert es eigentlich, bis eine Geige fertig ist?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Ungefähr zweihundert Arbeitsstunden, die sich auf mehrere Monate verteilen, weil der Leim und später der Lack immer wieder trocknen müssen. Das Holz selbst ist allerdings wesentlich älter, denn ich verwende ausschließlich Fichte und Ahorn, die mindestens zehn Jahre gelagert wurden und ihre Form nicht mehr verändern."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bauen Sie denn von morgens bis abends neue Geigen, wie man beim Betreten Ihrer Werkstatt glauben könnte?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Dieser Eindruck täuscht gewaltig, denn im Jahr schaffe ich höchstens vier neue Instrumente. Beschäftigt bin ich vor allem mit Reparaturen, also damit, Risse zu kleben, Saiten zu erneuern und Schulgeigen in Ordnung zu bringen, auf denen ein Siebenjähriger gesessen hat. Davon lebt meine Werkstatt, und ehrlich gesagt macht mir das Freude."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Woran merken Sie, was einem Musiker an seinem Instrument nicht gefällt, wenn man über Klang so schwer sprechen kann?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Das ist tatsächlich das Schwierigste, denn der eine nennt seine Geige zu dunkel, der andere zu trocken, und jeder meint damit etwas anderes. Deshalb lasse ich mir zuerst etwas vorspielen und achte darauf, an welcher Stelle jemand das Gesicht verzieht, was mir meistens mehr verrät als eine halbstündige Erklärung."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Klingen die berühmten Geigen von Antonio Stradivari, die für mehrere Millionen Euro verkauft werden, wirklich besser als moderne Instrumente?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Mehrere Untersuchungen sprechen dagegen. Als erfahrene Musiker alte und neue Geigen in einem abgedunkelten Raum vergleichen sollten, konnten die meisten sie nicht unterscheiden, und viele bevorzugten sogar ein modernes Instrument. Trotzdem verstehe ich die Begeisterung, weil in so einer Geige dreihundert Jahre Musikgeschichte stecken."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wie sind Sie selbst zu diesem ungewöhnlichen Beruf gekommen, stammen Sie vielleicht aus einer Musikerfamilie?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Überhaupt nicht, angefangen hat alles mit einem Unfall. Mit fünfzehn ist mir meine Geige die Treppe hinuntergefallen, und weil mich der Geigenbauer bei der Reparatur zusehen ließ, wusste ich nach zwei Stunden, was ich werden wollte. Meine Eltern haben noch jahrelang auf ein Medizinstudium gehofft."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Beunruhigt es Sie nicht, dass man eine Schülergeige inzwischen für hundert Euro im Internet bestellen kann?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Um mein Einkommen fürchte ich weniger, eher um die Kinder. Auf einem schlechten Instrument klingt selbst ein begabtes Kind fürchterlich, sodass es nach einem halben Jahr enttäuscht aufgibt und sich für unmusikalisch hält. Aus diesem Grund verleihe ich ordentliche Geigen für fünfzehn Euro im Monat."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Lohnt es sich Ihrer Meinung nach, die Geige meines Großvaters untersuchen zu lassen, die seit Jahrzehnten unbenutzt auf unserem Dachboden liegt?"
+        },
+        {
+          "who": "Gerlach",
+          "text": "Auf jeden Fall, solange Sie nicht vorher selbst daran herumschrauben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das verspreche ich Ihnen. Frau Gerlach, herzlichen Dank für das Gespräch."
+        },
+        {
+          "who": "Gerlach",
+          "text": "Ich danke Ihnen, und bringen Sie die Geige bald vorbei."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Geschwister und Einzelkinder“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Willkommen zu unserer Gesprächsrunde, in der es heute um Geschwister geht und um die Frage, ob man ohne sie etwas verpasst. Ich bin das mittlere von drei Kindern und hätte meine beiden Schwestern früher am liebsten gegen einen Hund getauscht. Bei mir sind die Psychologin Frau Behnke und Herr Böhm, der allein bei seinen Eltern aufgewachsen ist. Frau Behnke, sind Geschwister wirklich so wichtig?"
+        },
+        {
+          "who": "Behnke",
+          "text": "Zumindest ist es die längste Beziehung unseres Lebens, denn die Eltern verlieren wir irgendwann, und Partner lernen wir erst als Erwachsene kennen. Nur Geschwister begleiten uns von der Kindheit bis ins Alter."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Böhm, haben Sie als Kind einen Bruder vermisst?"
+        },
+        {
+          "who": "Böhm",
+          "text": "Eigentlich nur im Urlaub, wenn es am Strand langweilig wurde, denn zu Hause hatte ich zwei Nachbarskinder, die praktisch bei uns gewohnt haben."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, von Einzelkindern heißt es ja gern, sie seien verwöhnt und könnten nicht teilen."
+        },
+        {
+          "who": "Behnke",
+          "text": "Dieses Vorurteil hält sich seit über hundert Jahren, obwohl es in großen Untersuchungen nicht bestätigt wird. Ob jemand großzügig ist, hängt von der Erziehung ab und davon, wie viel er mit anderen Kindern zusammen war."
+        },
+        {
+          "who": "Moderator",
+          "text": "Meine Schwestern behaupten bis heute, dass ich nie etwas abgeben wollte, und deshalb gab es bei uns ständig Streit. Im Nachhinein finde ich aber, dass man dabei mehr fürs Leben lernt als in jeder Schule. Herr Böhm, mit wem haben Sie gestritten?"
+        },
+        {
+          "who": "Böhm",
+          "text": "Mit meinen Eltern, und die waren leider ziemlich gut im Argumentieren."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, spielt es eine Rolle, ob man als Erster oder als Letzter geboren wird?"
+        },
+        {
+          "who": "Behnke",
+          "text": "Eine viel kleinere, als in den Ratgebern steht, denn dass der Älteste immer vernünftig und der Jüngste rebellisch sei, lässt sich wissenschaftlich nicht belegen. Wir erinnern uns bloß an die Beispiele, die dazu passen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Böhm, gibt es etwas, was Ihnen als Erwachsenem Sorgen macht?"
+        },
+        {
+          "who": "Böhm",
+          "text": "Ja, meine Eltern sind beide über siebzig, und wenn sie einmal Hilfe brauchen, kann ich diese Verantwortung mit niemandem teilen. Darüber denke ich öfter nach, als mir lieb ist."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, verteilen Geschwister diese Aufgabe denn gerecht untereinander?"
+        },
+        {
+          "who": "Behnke",
+          "text": "Selten, denn meistens hilft derjenige, der in der Nähe wohnt, und genau darüber zerstreiten sich viele Familien. Solche Fragen sollte man rechtzeitig besprechen, solange die Eltern noch gesund sind."
+        },
+        {
+          "who": "Moderator",
+          "text": "Meine Schwestern und ich verstehen uns erst richtig gut, seit wir in verschiedenen Städten leben, und ich bin überzeugt, dass ein bisschen Abstand den meisten guttut. Herr Böhm, beneiden Sie mich jetzt?"
+        },
+        {
+          "who": "Böhm",
+          "text": "Ein wenig schon, vor allem an Weihnachten, wenn bei uns fünf Personen am Tisch sitzen und bei den Eltern meiner Frau zweiundzwanzig."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, was können Eltern tun, damit sich ihre Kinder später gut verstehen?"
+        },
+        {
+          "who": "Behnke",
+          "text": "Sie möglichst selten miteinander vergleichen. Sätze wie „Nimm dir ein Beispiel an deiner Schwester“ sind gut gemeint, bleiben aber jahrzehntelang im Gedächtnis."
+        },
+        {
+          "who": "Moderator",
+          "text": "Den Satz kenne ich auswendig. Herr Böhm, soll Ihre Tochter denn noch ein Geschwisterchen bekommen?"
+        },
+        {
+          "who": "Böhm",
+          "text": "Das lassen wir offen. Nur damit sie jemanden zum Spielen hat, würden wir jedenfalls kein zweites Kind bekommen, denn dafür gibt es schließlich den Kindergarten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, was raten Sie Geschwistern, die seit Jahren nicht mehr miteinander reden?"
+        },
+        {
+          "who": "Behnke",
+          "text": "Nicht auf eine Entschuldigung zu warten, sondern eine Postkarte zu schreiben. Zwei freundliche Sätze genügen oft, und verlieren kann man dabei nichts."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Behnke, Herr Böhm, vielen Dank für dieses anregende Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Wie Supermärkte uns lenken“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "„Liebe Kundinnen und Kunden“, so spricht man Sie im Supermarkt an, und so möchte ich Sie heute Abend ebenfalls begrüßen. Mein Name ist Cornelia Pfeiffer, ich bin Konsumforscherin und kann Ihnen nach zwölf Jahren Forschung versichern, dass im Supermarkt kaum etwas zufällig an seinem Platz steht. Heute möchte ich Ihnen erklären, weshalb viele Kunden, die eigentlich nur Milch und Brot brauchen, das Geschäft trotzdem mit einem vollen Wagen verlassen.",
+        "Beginnen wir am Eingang, wo Kunden fast überall zuerst in die Obst- und Gemüseabteilung gelangen. Praktisch ist das keineswegs, weil empfindliche Erdbeeren dadurch ganz unten im Einkaufswagen landen und später von Getränkeflaschen zerdrückt werden. Die leuchtenden Farben verbessern jedoch unsere Laune, und wer sein Gewissen mit einem Salat beruhigt hat, greift danach umso leichter zur Schokolade.",
+        "Lebensmittel, die nahezu jeder braucht, liegen dagegen möglichst weit auseinander. Das Kühlregal steht deshalb fast immer ganz hinten. Wer Milch holen möchte, muss den gesamten Supermarkt durchqueren und kommt dabei an Hunderten von Produkten vorbei, an die er zu Hause gar nicht gedacht hat. Unterstützt wird das durch langsame Musik, denn Untersuchungen zufolge gehen die Kunden dadurch ebenfalls langsamer und bleiben länger im Geschäft.",
+        "Am Regal selbst entscheidet die Höhe. Produkte, die sich direkt vor unseren Augen befinden, werden am häufigsten gekauft, weshalb dort die teuren Marken stehen, während günstigere Produkte in der untersten Reihe versteckt sind. Süßigkeiten liegen übrigens oft so tief, dass ein Sechsjähriger sie ohne Hilfe erreicht.",
+        "Vorsichtig sollten Sie bei Sonderangeboten sein. Steht auf einem Schild, dass jeder Kunde höchstens drei Packungen mitnehmen darf, soll das selten verhindern, dass ein Produkt ausgeht. Vielmehr entsteht der Eindruck einer einmaligen Gelegenheit, und in Versuchen haben Kunden mit einer solchen Begrenzung deutlich mehr Packungen gekauft als ohne.",
+        "Was können Sie nun dagegen unternehmen? Schreiben Sie eine Einkaufsliste, gehen Sie niemals hungrig in den Supermarkt, und nehmen Sie statt des großen Einkaufswagens lieber einen Korb, denn wer jede zusätzliche Packung am eigenen Arm spürt, überlegt viel genauer, ob er sie wirklich braucht.",
+        "Zum Schluss noch ein Wort zur Kasse, an der Familien oft minutenlang direkt neben Schokoriegeln und Kaugummi warten müssen. Manche Supermärkte haben inzwischen eine Kasse ohne Schokolade eingerichtet, und als Mutter von Zwillingen kann ich Ihnen diese nur empfehlen. Ärgern Sie sich aber nicht, wenn trotzdem einmal etwas im Einkaufswagen landet, das nicht auf der Liste stand. Auch ich bin gestern mit einer Ananas nach Hause gekommen, obwohl ich eigentlich Waschmittel brauchte. Herzlichen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Freizeit mit Kindern",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, die Freizeit mit Kindern zu verbringen (z. B. einen Ausflug).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Konflikte lösen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, einen Konflikt zu lösen (z. B. ein klärendes Gespräch).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Geschenke machen",
+        "points": [
+          "Beschreiben Sie mehrere Arten von Geschenken (z. B. Gutscheine).",
+          "Beschreiben Sie eine Art genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "In einer neuen Stadt ankommen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, sich in einer neuen Stadt einzuleben (z. B. einen Sprachkurs).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollten Eltern Fotos ihrer Kinder im Internet zeigen dürfen?",
+      "stichpunkte": [
+        "Wer kann solche Bilder sehen?",
+        "Was denken die Kinder später darüber?",
+        "Wie bleiben Verwandte in Kontakt?",
+        "Ab welchem Alter entscheidet man selbst?"
+      ]
+    }
+  }
+}

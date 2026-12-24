@@ -1,0 +1,1503 @@
+{
+  "id": 11,
+  "lesen": {
+    "t1": {
+      "instruction": "Sie lesen in einem Forum, wie Menschen über Nachtarbeit denken. Auf welche der vier Personen treffen die einzelnen Aussagen zu? Die Personen können mehrmals gewählt werden.",
+      "forum": {
+        "title": "Arbeiten, wenn andere schlafen – wie geht es euch damit?",
+        "posts": [
+          {
+            "letter": "a",
+            "name": "Burak",
+            "time": "16.02. · 14:05 Uhr",
+            "paragraphs": [
+              "Auf meiner Station im Krankenhaus arbeite ich freiwillig fast nur nachts, was viele meiner Kolleginnen nicht verstehen. Tagsüber klingelt ständig das Telefon, Ärzte und Angehörige wollen etwas wissen, und für die Patienten bleiben selten mehr als fünf Minuten. Nachts setze ich mich dagegen manchmal zu jemandem ans Bett, der nicht einschlafen kann, und erfahre in einer halben Stunde mehr über ihn als tagsüber in einer ganzen Woche. Das zusätzliche Geld für die Nachtarbeit nehme ich natürlich gern, entscheidend ist es für mich aber nicht. Schwierig war am Anfang nur das Schlafen am Vormittag, weil der Nachbar über mir gerade seine Küche renovierte. Nachdem ich einen freundlichen Zettel mit meinen Arbeitszeiten ins Treppenhaus gehängt hatte, begann er mit dem Bohren immer erst nach dem Mittagessen. Meine Freunde treffe ich jetzt zum Frühstück, das für mich eigentlich ein Abendessen ist."
+            ]
+          },
+          {
+            "letter": "b",
+            "name": "Gesa",
+            "time": "16.02. · 19:31 Uhr",
+            "paragraphs": [
+              "Achtzehn Jahre lang stand ich um zwei Uhr morgens in meiner Bäckerei, weil schon mein Großvater um diese Zeit angefangen hatte. Dann fand ich drei Jahre hintereinander keinen einzigen Auszubildenden, denn welcher Sechzehnjährige geht freiwillig um acht Uhr abends ins Bett? Seit letztem Herbst bereiten wir den Teig schon nachmittags vor und lassen ihn über Nacht im Kühlraum ruhen, sodass wir morgens ab sechs nur noch backen müssen. Einige Stammkunden waren überzeugt, dass das Brot durch die Umstellung schlechter werden würde. Ich habe ihnen beide Sorten zum Probieren hingestellt, ohne zu verraten, welche die neue war, und fast alle haben sich für genau diese entschieden. Inzwischen lernen zwei junge Leute bei mir, und mein Mann und ich frühstücken zum ersten Mal seit unserer Hochzeit gemeinsam. Die Nachtarbeit war bei uns offenbar bloß eine Gewohnheit und keine Notwendigkeit."
+            ]
+          },
+          {
+            "letter": "c",
+            "name": "Lothar",
+            "time": "17.02. · 11:22 Uhr",
+            "paragraphs": [
+              "Seit einunddreißig Jahren fahre ich Taxi, die meiste Zeit davon nachts. Zwischen drei und fünf Uhr gehört die Stadt mir ganz allein, alle Ampeln blinken gelb, und am Flussufer begegnet mir höchstens ein neugieriger Fuchs. Auf diese beiden Stunden möchte ich bis heute nicht verzichten. Früher habe ich nach der Nachtarbeit kurz geschlafen und war wieder frisch. Mit sechzig brauchte ich plötzlich drei Tage, um mich von einer einzigen Nacht zu erholen, und mein Hausarzt hat mir sehr deutlich erklärt, welche Folgen das für mein Herz haben kann. Seitdem fahre ich nur noch freitags und samstags, obwohl ich dadurch erheblich weniger verdiene. Könnte ich noch einmal von vorn anfangen, würde ich wieder Taxi fahren, meine Zeit aber anders einteilen. Als meine Töchter klein waren, habe ich an den meisten Abenden im Auto gesessen, statt ihnen Geschichten vorzulesen. So etwas lässt sich nicht nachholen."
+            ]
+          },
+          {
+            "letter": "d",
+            "name": "Kira",
+            "time": "18.02. · 03:17 Uhr",
+            "paragraphs": [
+              "Neben meinem Studium sitze ich dreimal in der Woche von zweiundzwanzig bis sechs Uhr am Empfang eines kleinen Hotels. In der ersten Nacht habe ich bei jedem Geräusch erschrocken zur Tür geschaut und war erleichtert, als es endlich hell wurde. Mittlerweile kenne ich den Kühlschrank, der um halb zwei brummt, und den Lieferanten, der um vier die Handtücher bringt. Dazwischen passiert meistens gar nichts, und mein Chef hat nichts dagegen, dass ich während dieser Stunden lerne. Zwei Hausarbeiten und der größte Teil meiner Abschlussarbeit sind an diesem Empfang entstanden, und bezahlt wurde ich dafür auch noch. Trotzdem zähle ich die Monate. Wer regelmäßig nachts arbeitet und tagsüber schläft, weiß irgendwann nicht mehr, ob gerade Dienstag oder Donnerstag ist. Nach der letzten Prüfung suche ich mir eine Stelle, bei der ich mein Mittagessen wieder mittags esse."
+            ]
+          }
+        ]
+      },
+      "example": {
+        "no": "0",
+        "text": "Wer hat sich von einer Familientradition verabschiedet?",
+        "answer": "b"
+      },
+      "items": [
+        {
+          "no": "1",
+          "text": "Wem tut es leid, etwas versäumt zu haben?",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "text": "Wer hat nachts mehr Zeit für andere Menschen?",
+          "answer": "a"
+        },
+        {
+          "no": "3",
+          "text": "Wer findet inzwischen leichter Nachwuchs?",
+          "answer": "b"
+        },
+        {
+          "no": "4",
+          "text": "Für wen ist die Nachtarbeit nur eine Lösung auf Zeit?",
+          "answer": "d"
+        },
+        {
+          "no": "5",
+          "text": "Wer hat mit einem kleinen Hinweis ein Problem gelöst?",
+          "answer": "a"
+        },
+        {
+          "no": "6",
+          "text": "Wer arbeitet seiner Gesundheit zuliebe seltener?",
+          "answer": "c"
+        },
+        {
+          "no": "7",
+          "text": "Wer musste andere erst von einer Änderung überzeugen?",
+          "answer": "b"
+        },
+        {
+          "no": "8",
+          "text": "Wer nutzt die Arbeitszeit auch für eigene Zwecke?",
+          "answer": "d"
+        },
+        {
+          "no": "9",
+          "text": "Wem gefällt die Stadt am besten, wenn sie leer ist?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie lesen in einer Zeitschrift einen Artikel über versunkene Dörfer. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+      "title": "Wenn das alte Dorf wieder auftaucht",
+      "lead": "Vor mehr als hundert Jahren verschwanden in Hessen drei Dörfer in einem Stausee. In trockenen Jahren kann man dort heute wieder spazieren gehen.",
+      "paragraphs": [
+        "Für seinen liebsten Sonntagsspaziergang braucht Harald Vollmer nicht nur wasserdichte Schuhe, sondern auch den richtigen Wasserstand. [0] Erst wenn der Wasserstand des hessischen Edersees im Spätsommer ausreichend gesunken ist, kann er über die steinerne Brücke gehen, die schon seine Großmutter auf dem Schulweg benutzt hat.",
+        "Die Brücke gehörte früher zu Asel, einem von drei Dörfern, die verschwinden mussten, als ab 1908 eine fast fünfzig Meter hohe Staumauer entstand. [10] In trockenen Sommermonaten führte dieser Fluss nämlich häufig so wenig Wasser, dass die Frachtschiffe wochenlang festlagen. Außerdem hoffte man, mithilfe der Staumauer Strom erzeugen und Überschwemmungen verhindern zu können.",
+        "Nach ihrer Meinung gefragt wurden die Bewohner der drei Dörfer damals nicht. [11] Manche Familien gründeten gemeinsam ein neues Dorf am späteren Seeufer, andere zogen zu Verwandten in die Nachbarorte, und eine der Kirchen wurde Stein für Stein an einem anderen Ort wieder aufgebaut.",
+        "Was von den drei Dörfern übrig blieb, wurde zerstört, bevor im Herbst 1913 das Wasser stieg. [12] Geschont wurden lediglich die Friedhöfe, deren Gräber man mit schweren Betonplatten abdeckte.",
+        "Jahrzehntelang interessierten sich hauptsächlich Einheimische dafür, was unter der Wasseroberfläche verborgen lag. [13] Sobald der Wasserstand sinkt, kommt zuerst die Brücke zum Vorschein, anschließend folgen die Grundmauern der Häuser und schließlich sogar die alten Dorfstraßen, auf denen dann Tausende Besucher unterwegs sind.",
+        "Nicht alle am See freuen sich über trockene Jahre. [14] Ihre Boote liegen im Schlamm, und die Anlegestellen enden mitten auf einer Wiese. Mancher Urlauber, der eigentlich nur schwimmen wollte, schließt sich deshalb einer Führung von Harald Vollmer an.",
+        "Vollmer erzählt den Urlaubern gern, dass seine Großmutter den Edersee ihr Leben lang nicht leiden konnte. [15] Mit fünfundachtzig ließ sie sich schließlich überreden und stand bei niedrigem Wasserstand noch einmal dort, wo früher ihre Haustür gewesen war. Lange habe sie geschwiegen, erinnert sich ihr Enkel, und dann bloß gefragt, wer hier seit fünfundsiebzig Jahren nicht mehr gefegt habe."
+      ],
+      "source": "aus einer deutschen Zeitschrift",
+      "example": {
+        "no": "0",
+        "text": "Die meiste Zeit des Jahres liegt sein Weg nämlich tief unter Wasser."
+      },
+      "sentences": {
+        "a": "Den Segelvereinen verdirbt die Trockenheit oft die halbe Saison.",
+        "b": "Heute gehören die Ruinen zu den bekanntesten Sehenswürdigkeiten der Region.",
+        "c": "Sie bekamen zwar eine Entschädigung, verloren aber Haus, Stall und Felder.",
+        "d": "Einen Ausflug dorthin lehnte sie jedes Mal ab.",
+        "e": "Seitdem ist das Baden dort streng verboten.",
+        "f": "Soldaten benutzten die leeren Häuser für ihre Schießübungen.",
+        "g": "Deshalb ist die Brücke nur noch für Radfahrer geöffnet.",
+        "h": "Der neue Stausee sollte vor allem die Weser mit Wasser versorgen."
+      },
+      "unused": [
+        "e",
+        "g"
+      ],
+      "items": [
+        {
+          "no": "10",
+          "answer": "h"
+        },
+        {
+          "no": "11",
+          "answer": "c"
+        },
+        {
+          "no": "12",
+          "answer": "f"
+        },
+        {
+          "no": "13",
+          "answer": "b"
+        },
+        {
+          "no": "14",
+          "answer": "a"
+        },
+        {
+          "no": "15",
+          "answer": "d"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie lesen in einer Zeitung einen Artikel über die Leidenschaft des Sammelns. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+      "tasksIntro": "Lesen Sie die Aufgaben 16 bis 21 zum Artikel „Ein Stück fehlt immer“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "title": "Ein Stück fehlt immer",
+      "lead": "Briefmarken, Schallplatten oder Zuckertütchen: Millionen Menschen sammeln Dinge, die sie eigentlich nicht brauchen. Eine Kulturwissenschaftlerin erklärt, was dahintersteckt.",
+      "paragraphs": [
+        "Vor vierzig Jahren steckte ein Wiener Buchhalter in einem Kaffeehaus ein Zuckertütchen ein, heute besitzt er elftausend davon. Wozu er sie braucht, kann er selbst nicht sagen. Die Kulturwissenschaftlerin Liane Seifert hat für ihr neues Buch fast zweihundert Sammler befragt, und kaum jemand konnte ihr genau erklären, wie es zu seiner Sammlung gekommen war.",
+        "Häufig wird behauptet, dass uns das Sammeln seit der Steinzeit im Blut liege. Diese Erklärung überzeugt Seifert nur teilweise. Unsere Vorfahren hätten Nüsse und Beeren gesammelt, um den Winter zu überstehen, und niemand habe sich über eine besonders seltene Nuss gefreut. Wer heute Modellautos sammle, wolle dagegen etwas Außergewöhnliches besitzen, was den anderen Sammlern noch fehle.",
+        "Fast alle Sammler bestätigten, dass ihnen die Suche mehr Freude bereite als der Besitz. Eine Sammlerin war elf Jahre lang auf Flohmärkten unterwegs, weil ihr eine bestimmte Porzellantasse fehlte. Als sie die Tasse endlich in den Händen hielt, empfand sie statt Begeisterung vor allem eine große Leere, und schon am nächsten Morgen begann sie, sich für Teekannen zu interessieren.",
+        "Eine amerikanische Untersuchung legt außerdem nahe, dass Sammler sich nach Kontrolle sehnen, besonders wenn in ihrer Umgebung vieles unsicher geworden ist. In einer Sammlung hat jedes Stück seinen festen Platz, und niemand mischt sich in die Entscheidungen des Sammlers ein. Seifert berichtet von einem Notarzt, der nach jedem schwierigen Einsatz eine halbe Stunde lang seine Münzen sortiert. Andere Leute bräuchten danach Yoga, sagt er.",
+        "Unter Kindern ist das Sammeln laut Seifert besonders verbreitet. Zwischen sieben und zwölf Jahren besitze fast jedes Kind mindestens eine Schachtel mit Steinen, Karten oder Aufklebern. Beim Tauschen auf dem Schulhof lernten Kinder nebenbei, wie man den Wert eines Stückes einschätze und geschickt verhandle. Eltern sollten deshalb nicht jeden Stein heimlich im Garten entsorgen.",
+        "Bedenklich werde das Sammeln erst, wenn die Sammlung den Sammler allmählich aus seinem eigenen Leben verdränge. Wie viele Stücke jemand besitze, sei dafür nicht entscheidend. Seifert interessiert sich vielmehr dafür, ob ein Sammler seine Sammlung noch gern zeigt oder ob er schon lange keine Besucher mehr in die Wohnung lässt.",
+        "Unangenehm ist vielen Sammlern die Frage, was später aus ihrer Sammlung wird. Museen lehnen die meisten Angebote ab, und die eigenen Kinder möchten selten elftausend Zuckertütchen erben. Seifert empfiehlt deshalb, sich rechtzeitig unter jüngeren Sammlern umzusehen. Sie selbst sammelt angeblich überhaupt nichts. In ihrem Arbeitszimmer stehen allerdings vierundsechzig Kaffeetassen aus verschiedenen Museen. „Aber die benutze ich ja alle“, versichert sie."
+      ],
+      "source": "aus einer deutschen Tageszeitung",
+      "example": {
+        "no": "0",
+        "stem": "Die meisten Sammler, mit denen Seifert gesprochen hat, …",
+        "options": {
+          "a": "haben ihr Hobby von den Eltern übernommen.",
+          "b": "möchten nicht über ihre Sammlung reden.",
+          "c": "wissen nicht genau, wie es anfing."
+        },
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "16",
+          "stem": "Anders als in der Steinzeit geht es heutigen Sammlern darum, …",
+          "options": {
+            "a": "sich von anderen zu unterscheiden.",
+            "b": "für schlechte Zeiten vorzusorgen.",
+            "c": "möglichst viele Gegenstände zu besitzen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "17",
+          "stem": "Die Frau mit der Porzellantasse …",
+          "options": {
+            "a": "verkaufte sie schon am nächsten Tag.",
+            "b": "suchte sich sofort ein neues Ziel.",
+            "c": "freute sich jahrelang über ihren Fund."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "18",
+          "stem": "Seine Münzen helfen dem Notarzt dabei, …",
+          "options": {
+            "a": "während der Arbeit wach zu bleiben.",
+            "b": "schnellere Entscheidungen zu treffen.",
+            "c": "innerlich zur Ruhe zu kommen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "19",
+          "stem": "Kinder profitieren vom Sammeln, weil sie …",
+          "options": {
+            "a": "mehr Zeit draußen in der Natur verbringen.",
+            "b": "erste Erfahrungen als Händler machen.",
+            "c": "ihr Zimmer besser aufräumen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "stem": "Seifert macht sich Sorgen um Sammler, die …",
+          "options": {
+            "a": "sich von anderen zurückziehen.",
+            "b": "mehrere Tausend Stücke besitzen.",
+            "c": "zu viel Geld ausgeben."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "21",
+          "stem": "Wer seine Sammlung später abgeben möchte, sollte …",
+          "options": {
+            "a": "ein größeres Museum überzeugen.",
+            "b": "die eigenen Kinder früh dafür begeistern.",
+            "c": "jemanden mit demselben Hobby suchen."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie lesen in einer Zeitschrift Meinungsäußerungen zur Frage, ob Hafenstädte weniger Kreuzfahrtschiffe zulassen sollten. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Die Äußerung a ist das Beispiel und kann nicht noch einmal verwendet werden.",
+      "title": "Willkommen für sechs Stunden?",
+      "example": {
+        "no": "0",
+        "text": "Ohne diese Kundschaft könnte ich schließen",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "22",
+          "text": "Strom vom Land würde die Anwohner entlasten",
+          "answer": "c"
+        },
+        {
+          "no": "23",
+          "text": "Lieber jeden Tag ein Schiff als fünf auf einmal",
+          "answer": "e"
+        },
+        {
+          "no": "24",
+          "text": "Eine Stadt allein kann wenig ausrichten",
+          "answer": "h"
+        },
+        {
+          "no": "25",
+          "text": "Satt kommen sie an, satt fahren sie wieder ab",
+          "answer": "g"
+        },
+        {
+          "no": "26",
+          "text": "Den niedrigen Preis der Reise bezahlen andere",
+          "answer": "d"
+        },
+        {
+          "no": "27",
+          "text": "Endlich ein Urlaub ohne Hindernisse",
+          "answer": "b"
+        }
+      ],
+      "texts": [
+        {
+          "letter": "a",
+          "text": "In meinem Andenkenladen am Hafen verkaufe ich Wollmützen, Postkarten und friesischen Tee. Legt morgens ein Kreuzfahrtschiff an, verdiene ich bis mittags mehr als sonst in einer ganzen Woche. Ohne diese Passagiere könnte ich spätestens im Winter meine Ladenmiete nicht mehr bezahlen.",
+          "byline": "Silvia, Bremerhaven"
+        },
+        {
+          "letter": "b",
+          "text": "Seit einem Motorradunfall sitze ich im Rollstuhl, und jahrelang bestand jede Urlaubsreise aus Treppen, engen Badezimmertüren und hilflosen Kellnern. Auf Kreuzfahrtschiffen gibt es überall Aufzüge, und ich besichtige in einer Woche vier verschiedene Länder, ohne ein einziges Mal meinen Koffer packen zu müssen.",
+          "byline": "Jochen, Gießen"
+        },
+        {
+          "letter": "c",
+          "text": "Wir wohnen direkt neben der Anlegestelle. Solange ein Kreuzfahrtschiff im Hafen liegt, laufen seine Motoren weiter, weil an Bord Beleuchtung und Klimaanlagen gebraucht werden, und auf unserem Balkontisch sammelt sich schwarzer Staub. Dabei müsste man bloß ein dickes Kabel zum Schiff legen.",
+          "byline": "Mehmet, Cuxhaven"
+        },
+        {
+          "letter": "d",
+          "text": "Vier Jahre lang habe ich auf Kreuzfahrtschiffen Kabinen gereinigt, sieben Tage pro Woche und manchmal neun Monate ohne Unterbrechung. Geschlafen haben wir zu zweit in einem fensterlosen Raum. Passagiere, die für eine Woche Mittelmeer dreihundert Euro bezahlen, sollten sich fragen, wie das möglich ist.",
+          "byline": "Udo, Emden"
+        },
+        {
+          "letter": "e",
+          "text": "Samstags legen an der Donau so viele Kreuzfahrtschiffe gleichzeitig an, dass ich als Stadtführerin meine Gruppe in der überfüllten Altstadt kaum zusammenhalten kann. Montags stehe ich dagegen allein vor dem Dom. Würde man die Ankünfte gleichmäßig über die Woche verteilen, hätten alle Beteiligten mehr davon.",
+          "byline": "Iris, Wien"
+        },
+        {
+          "letter": "f",
+          "text": "Zur goldenen Hochzeit haben wir unseren Eltern eine Kreuzfahrt nach Norwegen geschenkt. Während unsere Mutter sich schon am zweiten Tag langweilte, lernte unser Vater beim Tanzabend ständig neue Leute kennen. Nächstes Jahr fährt sie in die Berge und er wieder nach Norwegen.",
+          "byline": "Karsten, Hildesheim"
+        },
+        {
+          "letter": "g",
+          "text": "Eigentlich müsste ich mich als Cafébesitzerin über jedes Kreuzfahrtschiff freuen. Die meisten Passagiere haben jedoch gerade reichlich gefrühstückt und wollen pünktlich zum Mittagessen wieder an Bord sein. Bestellt wird höchstens ein Mineralwasser, gefragt wird vor allem nach der Toilette und dem kostenlosen Internet.",
+          "byline": "Tanja, Wismar"
+        },
+        {
+          "letter": "h",
+          "text": "Lehnt unser Stadtrat Kreuzfahrtschiffe ab, liegen sie am nächsten Morgen eben im Nachbarhafen, und der Westwind bringt uns die Abgase trotzdem. Strengere Umweltvorschriften ergeben nur Sinn, wenn sie an der gesamten Ostseeküste gelten und nicht bloß in einer einzigen Stadt.",
+          "byline": "Dilek, Greifswald"
+        }
+      ],
+      "unused": [
+        "f"
+      ]
+    },
+    "t5": {
+      "instruction": "Sie möchten Theaterkarten kaufen und lesen die Geschäftsbedingungen. Welche der Überschriften aus dem Inhaltsverzeichnis passen zu den Paragrafen? Vier Überschriften werden nicht gebraucht.",
+      "title": "Allgemeine Geschäftsbedingungen",
+      "subtitle": "Stadttheater am Kanal · Stand 1. September",
+      "headings": {
+        "a": "Reservierung und Bezahlung",
+        "b": "Ermäßigungen",
+        "c": "Umtausch und Rückgabe",
+        "d": "Einlass und Verspätung",
+        "e": "Garderobe",
+        "f": "Foto- und Tonaufnahmen",
+        "g": "Programmänderungen",
+        "h": "Gutscheine"
+      },
+      "unused": [
+        "a",
+        "b",
+        "e",
+        "h"
+      ],
+      "example": {
+        "no": "0",
+        "label": "§ 0",
+        "paragraphs": [
+          "Das Fotografieren und das Mitschneiden von Vorstellungen sind grundsätzlich untersagt. Mobiltelefone müssen während der gesamten Aufführung vollständig ausgeschaltet bleiben; bei wiederholten Verstößen kann das Einlasspersonal Besucherinnen und Besucher aus dem Zuschauerraum verweisen."
+        ],
+        "answer": "f"
+      },
+      "items": [
+        {
+          "no": "28",
+          "label": "§ 28",
+          "paragraphs": [
+            "Wer verhindert ist, kann bereits bezahlte Eintrittskarten bis drei Werktage vor der Vorstellung durch Karten für einen anderen Termin ersetzen lassen; dafür wird eine Bearbeitungsgebühr von zwei Euro erhoben. Eine Auszahlung des Kaufpreises ist ausgeschlossen, auf Wunsch wird stattdessen ein Gutschein ausgestellt."
+          ],
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "label": "§ 29",
+          "paragraphs": [
+            "Erkrankt ein Mitglied des Ensembles, behält sich das Stadttheater vor, die Rolle anders zu besetzen oder ein anderes Stück aufzuführen. Ausschließlich bei vollständigem Ausfall einer Vorstellung werden die Kosten erstattet; die Eintrittskarten sind dafür innerhalb von vierzehn Tagen einzureichen."
+          ],
+          "answer": "g"
+        },
+        {
+          "no": "30",
+          "label": "§ 30",
+          "paragraphs": [
+            "Fünfzehn Minuten vor Vorstellungsbeginn werden die Türen zum Zuschauerraum geöffnet. Mäntel und größere Taschen sind vorher an der Garderobe abzugeben. Besucherinnen und Besucher, die erst während der Aufführung eintreffen, dürfen ihre Plätze aus Rücksicht auf die Mitwirkenden frühestens in der Pause einnehmen."
+          ],
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": [
+        {
+          "no": "01",
+          "type": "rf",
+          "text": "Der Mann braucht ein Geschenk zum Abschied.",
+          "answer": "R"
+        },
+        {
+          "no": "02",
+          "type": "abc",
+          "stem": "Die Verkäuferin rät dem Kunden, …",
+          "options": {
+            "a": "etwas anderes zu kaufen.",
+            "b": "den Strauß später abzuholen.",
+            "c": "die Blumen schicken zu lassen."
+          },
+          "answer": "a"
+        }
+      ],
+      "texts": [
+        {
+          "label": "Text 1",
+          "items": [
+            {
+              "no": "1",
+              "type": "rf",
+              "text": "Die beiden haben ihren Schlüssel verloren.",
+              "answer": "F"
+            },
+            {
+              "no": "2",
+              "type": "abc",
+              "stem": "Die beiden entscheiden sich dafür, …",
+              "options": {
+                "a": "durch ein Fenster einzusteigen.",
+                "b": "den Schlüsseldienst kommen zu lassen.",
+                "c": "eine Verwandte um Hilfe zu bitten."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 2",
+          "items": [
+            {
+              "no": "3",
+              "type": "rf",
+              "text": "Die Polizei sucht nach einem entlaufenen Tier.",
+              "answer": "R"
+            },
+            {
+              "no": "4",
+              "type": "abc",
+              "stem": "Wer das Känguru entdeckt, soll …",
+              "options": {
+                "a": "die Polizei verständigen.",
+                "b": "es mit etwas Futter beruhigen.",
+                "c": "es in eine Decke einwickeln."
+              },
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "label": "Text 3",
+          "items": [
+            {
+              "no": "5",
+              "type": "rf",
+              "text": "Der Frau ist etwas Unangenehmes passiert.",
+              "answer": "R"
+            },
+            {
+              "no": "6",
+              "type": "abc",
+              "stem": "Der Chef …",
+              "options": {
+                "a": "erwartet eine Entschuldigung.",
+                "b": "möchte Besprechungen verkürzen.",
+                "c": "schreibt in Zukunft nur noch E-Mails."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 4",
+          "items": [
+            {
+              "no": "7",
+              "type": "rf",
+              "text": "Die Frau führt abends Touristen durch eine Kirche.",
+              "answer": "F"
+            },
+            {
+              "no": "8",
+              "type": "abc",
+              "stem": "Unpraktisch findet die Frau nur, dass …",
+              "options": {
+                "a": "sie so viele Treppen steigen muss.",
+                "b": "sie dort nachts ganz allein ist.",
+                "c": "es oben keine Toilette gibt."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 5",
+          "items": [
+            {
+              "no": "9",
+              "type": "rf",
+              "text": "Die Frau berichtet von einem Auftritt im Fernsehen.",
+              "answer": "R"
+            },
+            {
+              "no": "10",
+              "type": "abc",
+              "stem": "Die Frau ist zufrieden, weil sie …",
+              "options": {
+                "a": "neue Bekannte gefunden hat.",
+                "b": "alle Fragen beantworten konnte.",
+                "c": "eine Reise gewonnen hat."
+              },
+              "answer": "a"
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "context": "In der Sendung „Unter der Lupe“ spricht die Moderatorin mit dem Bodenbiologen Lutz Krause über Regenwürmer.",
+      "items": [
+        {
+          "no": "11",
+          "stem": "Herr Krause beschäftigt sich mit Regenwürmern, weil er …",
+          "options": {
+            "a": "auf einem Bauernhof aufgewachsen ist.",
+            "b": "schon als Kind gern im Garten spielte.",
+            "c": "Reisen auf dem Meer nicht verträgt."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "12",
+          "stem": "Mit Senf bringt Herr Krause die Regenwürmer dazu, …",
+          "options": {
+            "a": "nach oben zu kommen.",
+            "b": "mehr Erde zu fressen.",
+            "c": "noch tiefer zu graben."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "13",
+          "stem": "Was passiert, wenn man einen Regenwurm teilt?",
+          "options": {
+            "a": "Es entstehen daraus zwei neue Tiere.",
+            "b": "Eine Hälfte lebt vielleicht weiter.",
+            "c": "Beide Hälften sterben sofort."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "14",
+          "stem": "Warum Regenwürmer bei Regen auftauchen, …",
+          "options": {
+            "a": "ist noch nicht endgültig geklärt.",
+            "b": "hängt mit ihrer Angst vor dem Ertrinken zusammen.",
+            "c": "liegt an ihrer Suche nach Nahrung."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "15",
+          "stem": "Bei einem Gewitter sind Regenwürmer nützlich, weil …",
+          "options": {
+            "a": "sie die Wurzeln der Pflanzen schützen.",
+            "b": "der Boden dann mehr Nährstoffe enthält.",
+            "c": "sie Überschwemmungen verhindern."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "16",
+          "stem": "Was empfiehlt Herr Krause für den eigenen Garten?",
+          "options": {
+            "a": "Regelmäßig umzugraben.",
+            "b": "Weniger aufzuräumen.",
+            "c": "Häufiger zu düngen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Extremsport“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "speakers": {
+        "a": "Moderator",
+        "b": "Herr Wenzel, Psychologe",
+        "c": "Frau Scholz, Eiskletterin"
+      },
+      "example": {
+        "no": "0",
+        "text": "Gefahren gehe ich lieber aus dem Weg.",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "17",
+          "text": "Extremsportler sind meistens sehr vorsichtig.",
+          "answer": "b"
+        },
+        {
+          "no": "18",
+          "text": "Für ihre Rettung sollten Extremsportler selbst zahlen.",
+          "answer": "a"
+        },
+        {
+          "no": "19",
+          "text": "Meine Angst hilft mir, Fehler zu vermeiden.",
+          "answer": "c"
+        },
+        {
+          "no": "20",
+          "text": "Meinem Kind zuliebe gehe ich weniger Risiken ein.",
+          "answer": "c"
+        },
+        {
+          "no": "21",
+          "text": "Videos bringen Jugendliche auf dumme Ideen.",
+          "answer": "a"
+        },
+        {
+          "no": "22",
+          "text": "Mut kann man auch im Alltag beweisen.",
+          "answer": "b"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Wie Farben auf uns wirken“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "23",
+          "stem": "Herr Hübner …",
+          "options": {
+            "a": "zweifelt an einfachen Ratschlägen.",
+            "b": "lebt am liebsten zwischen bunten Wänden.",
+            "c": "hat seinen Beruf aufgegeben."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "24",
+          "stem": "Die rosa Gefängniszellen …",
+          "options": {
+            "a": "gab es ausschließlich in Amerika.",
+            "b": "erfüllten die Erwartungen nicht.",
+            "c": "machten die Häftlinge krank."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "25",
+          "stem": "Die Studierenden in Pisa …",
+          "options": {
+            "a": "stritten sich in roten Zimmern häufiger.",
+            "b": "durften ihre Farbe wählen.",
+            "c": "fühlten sich überall ähnlich."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "stem": "Welche Gefühle Menschen mit Farben verbinden, …",
+          "options": {
+            "a": "hängt vor allem vom Alter ab.",
+            "b": "unterscheidet sich weltweit kaum.",
+            "c": "verändert sich seit einigen Jahren."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "stem": "Rote Sportkleidung …",
+          "options": {
+            "a": "ist wohl kein echter Vorteil.",
+            "b": "macht Sportler aggressiver.",
+            "c": "ist bei Wettkämpfen nicht erlaubt."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "28",
+          "stem": "Besonders nützlich sind Farben, wenn sie …",
+          "options": {
+            "a": "die Stimmung verbessern sollen.",
+            "b": "zu den Möbeln passen.",
+            "c": "bei der Orientierung helfen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "stem": "Vor dem Streichen sollte man …",
+          "options": {
+            "a": "einen Fachmann fragen.",
+            "b": "mehrere Ratgeber vergleichen.",
+            "c": "die Farbe gründlich testen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "stem": "Das schwarze Zimmer …",
+          "options": {
+            "a": "gefällt der Tochter offenbar.",
+            "b": "wurde bald neu gestrichen.",
+            "c": "macht die Tochter allmählich traurig."
+          },
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Das Modul Schreiben hat zwei Teile. In Teil 1 schreiben Sie einen Forumsbeitrag. In Teil 2 schreiben Sie eine Nachricht. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf die Antwortbogen. Wörterbücher und Mobiltelefone sind nicht erlaubt.",
+    "tasks": [
+      {
+        "no": 1,
+        "minutes": 50,
+        "words": 150,
+        "situation": [
+          "Sie schreiben einen Forumsbeitrag zum Thema „Fitnessuhren und Gesundheits-Apps“."
+        ],
+        "points": [
+          "Äußern Sie Ihre Meinung zu Fitnessuhren und Gesundheits-Apps.",
+          "Nennen Sie Gründe, warum viele Menschen solche Uhren und Apps nutzen.",
+          "Nennen Sie andere Möglichkeiten, auf die eigene Gesundheit zu achten.",
+          "Nennen Sie Vorteile dieser anderen Möglichkeiten."
+        ],
+        "instruction": "Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+        "model": {
+          "label": "Forumsbeitrag, ca. 170 Wörter",
+          "text": "Hallo an alle,\n\nmeine Schwester hat mir eine Fitnessuhr geschenkt, die mich seitdem jeden Abend lobt oder kritisiert.\n\nFür den Anfang finde ich solche Geräte nützlich, weil sie zeigen, wie wenig man sich tatsächlich bewegt. Bedenklich wird es meiner Meinung nach aber, wenn jemand seiner Uhr mehr glaubt als dem eigenen Körper.\n\nDass die Uhren so beliebt sind, hat verschiedene Gründe. Viele Menschen arbeiten den ganzen Tag im Sitzen und brauchen etwas, was sie ans Aufstehen erinnert. Außerdem macht es Spaß, die eigenen Ergebnisse mit denen der Freunde zu vergleichen.\n\nUm gesund zu bleiben, braucht man jedoch keine Technik. Man kann mit dem Fahrrad zur Arbeit fahren, in einen Sportverein eintreten oder sich mit einer Kollegin zum Laufen verabreden. Und einmal im Jahr sollte man sich beim Hausarzt untersuchen lassen.\n\nWer mit anderen Sport treibt, gibt nicht so schnell auf und lernt nebenbei nette Leute kennen. Ein Arzt kann im Gegensatz zu einer App auch erklären, was die Zahlen bedeuten.\n\nIch trage meine Uhr inzwischen nur noch, um zu wissen, wie spät es ist. Und ihr?"
+        },
+        "typicalErrors": "Punkt 3 verfehlt (andere Uhren und Apps statt anderer Wege) · keine eigene Meinung · zu kurz."
+      },
+      {
+        "no": 2,
+        "minutes": 25,
+        "words": 100,
+        "situation": [
+          "Sie arbeiten in einem Möbelgeschäft. Gestern hat sich ein Kunde bei Ihrer Vorgesetzten, Frau Ackermann, über Sie beschwert, weil Sie angeblich unfreundlich waren. Schreiben Sie eine Nachricht an Frau Ackermann."
+        ],
+        "points": [
+          "Erklären Sie, was aus Ihrer Sicht passiert ist.",
+          "Zeigen Sie Verständnis für den Ärger Ihrer Vorgesetzten.",
+          "Machen Sie einen Vorschlag, wie man den Kunden zufriedenstellen könnte.",
+          "Bitten Sie um Verständnis für Ihre Reaktion."
+        ],
+        "instruction": "Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+        "model": {
+          "label": "Nachricht an die Vorgesetzte, ca. 120 Wörter",
+          "text": "Betreff: Beschwerde eines Kunden\n\nSehr geehrte Frau Ackermann,\n\ngern möchte ich Ihnen schildern, wie es zu der gestrigen Beschwerde gekommen ist.\n\nDass Sie darüber verärgert sind, kann ich gut nachvollziehen, denn unser Geschäft lebt von zufriedenen Kunden.\n\nKurz vor Ladenschluss wollte der Kunde ein Sofa zurückgeben, das er vor acht Monaten gekauft hatte. Als ich ihm erklärte, dass das nicht mehr möglich ist, wurde er laut, und ich brach das Gespräch ab.\n\nBitte haben Sie Verständnis dafür, dass ich in diesem Moment ungeduldig war. Ich hatte den ganzen Tag allein gearbeitet und keine Pause gemacht.\n\nAls Entschuldigung könnten wir dem Kunden anbieten, sein Sofa kostenlos reinigen zu lassen. Wenn Sie einverstanden sind, würde ich ihn noch heute anrufen.\n\nMit freundlichen Grüßen\nJanina Horn"
+        },
+        "typicalErrors": "Nur Vorwürfe gegen den Kunden · kein Vorschlag · Liebe Frau Ackermann oder LG."
+      }
+    ]
+  },
+  "index": {
+    "hoeren": {
+      "t1": "Fünf kurze Texte",
+      "t2": "Interview mit einem Bodenbiologen: Regenwürmer",
+      "t3": "Radiogespräch: Extremsport",
+      "t4": "Vortrag: Wie Farben auf uns wirken"
+    },
+    "schreiben": [
+      "Forumsbeitrag: Fitnessuhren und Gesundheits-Apps",
+      "Nachricht an die Vorgesetzte"
+    ],
+    "sprechen": {
+      "vortrag": [
+        "Freundschaften pflegen",
+        "Selbstständig arbeiten",
+        "Hausmittel",
+        "Daten im Internet schützen"
+      ],
+      "diskussion": "Sollten in deutschen Großstädten mehr Hochhäuser gebaut werden?"
+    }
+  },
+  "notes": "Aus den Inhaltsdaten von Goethe B2 Modelltest 11 erzeugt und mit dem Text des PDFs abgeglichen; Antworten aus dem Lösungsschlüssel (S. 17), Musterlösungen von S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungs­bestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (keine Besucher mehr in die Wohnung lässt → sich von anderen zurückziehen; aus eigener Tasche bezahlen → selbst zahlen).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (die Treppenstufen kommen vor, an sie hat sich die Türmerin aber schnell gewöhnt).",
+      "A": "Erwartung vs. Ergebnis – Furchtbar, jedenfalls auf den ersten Blick; Im Gegenteil, die meisten hängen sehr am Leben; in Wirklichkeit habe ich sie selten so fröhlich erlebt.",
+      "K": "Konzession – Das zusätzliche Geld … nehme ich natürlich gern, entscheidend ist es für mich aber nicht; Solche Vorstellungen sind stark, aber …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (gibt es überall Aufzüge → ein Urlaub ohne Hindernisse; hatten beide Farben nahezu gleich oft gewonnen → kein echter Vorteil).",
+      "N": "Negation/Einschränkung – höchstens, kaum, selten, nur noch, erst, keineswegs.",
+      "S": "Sprecher/Quelle – wer sagt es? Über Angst und Aufregung sprechen alle drei, aber nur Frau Scholz redet von ihrer eigenen Angst; über Rettungskosten und Filme im Internet urteilt der Moderator selbst.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (dieser Fluss, sie, ihre, dorthin), Zeitangaben (jahrzehntelang, heute) und fehlende Bezugswörter entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "c",
+        "type": "P",
+        "note": "„statt ihnen Geschichten vorzulesen. So etwas lässt sich nicht nachholen“."
+      },
+      "2": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Nachts setze ich mich dagegen manchmal zu jemandem ans Bett“."
+      },
+      "3": {
+        "answer": "b",
+        "type": "P",
+        "note": "„keinen einzigen Auszubildenden“, aber: „Inzwischen lernen zwei junge Leute bei mir“."
+      },
+      "4": {
+        "answer": "d",
+        "type": "P",
+        "note": "„zähle ich die Monate“; „Nach der letzten Prüfung suche ich mir eine Stelle“."
+      },
+      "5": {
+        "answer": "a",
+        "type": "P",
+        "note": "„einen freundlichen Zettel mit meinen Arbeitszeiten ins Treppenhaus gehängt“."
+      },
+      "6": {
+        "answer": "c",
+        "type": "P",
+        "note": "„welche Folgen das für mein Herz haben kann“; „nur noch freitags und samstags“."
+      },
+      "7": {
+        "answer": "b",
+        "type": "I",
+        "note": "Stammkunden glaubten, „dass das Brot durch die Umstellung schlechter werden würde“; die Probe überzeugte sie."
+      },
+      "8": {
+        "answer": "d",
+        "type": "P",
+        "note": "„mein Chef hat nichts dagegen, dass ich während dieser Stunden lerne“."
+      },
+      "9": {
+        "answer": "c",
+        "type": "P",
+        "note": "„Zwischen drei und fünf Uhr gehört die Stadt mir ganz allein“."
+      },
+      "10": {
+        "answer": "h",
+        "type": "T",
+        "note": "„dieser Fluss“ im Folgesatz = die Weser; „nämlich“ erklärt, warum sie Wasser brauchte."
+      },
+      "11": {
+        "answer": "c",
+        "type": "T",
+        "note": "„Sie“ = „die Bewohner der drei Dörfer“; danach geht es darum, wohin die Familien zogen."
+      },
+      "12": {
+        "answer": "f",
+        "type": "T",
+        "note": "Die Schießübungen erklären „wurde zerstört“; „Geschont wurden lediglich die Friedhöfe“ nennt die Ausnahme."
+      },
+      "13": {
+        "answer": "b",
+        "type": "T",
+        "note": "„Heute“ steht im Gegensatz zu „Jahrzehntelang“; der Folgesatz beschreibt die Ruinen."
+      },
+      "14": {
+        "answer": "a",
+        "type": "T",
+        "note": "„Ihre Boote“ = die der Segelvereine; sie freuen sich nicht über trockene Jahre."
+      },
+      "15": {
+        "answer": "d",
+        "type": "T",
+        "note": "„dorthin“ = an den Edersee; „schließlich überreden“ setzt voraus, dass sie vorher ablehnte."
+      },
+      "16": {
+        "answer": "a",
+        "type": "P",
+        "note": "„etwas Außergewöhnliches besitzen, was den anderen Sammlern noch fehle“; b gilt für die Vorfahren."
+      },
+      "17": {
+        "answer": "b",
+        "type": "P",
+        "note": "„schon am nächsten Morgen begann sie, sich für Teekannen zu interessieren“; c: Sie empfand „eine große Leere“."
+      },
+      "18": {
+        "answer": "c",
+        "type": "I",
+        "note": "„Andere Leute bräuchten danach Yoga“; a: Er sortiert die Münzen erst „nach jedem schwierigen Einsatz“."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "„wie man den Wert eines Stückes einschätze und geschickt verhandle“."
+      },
+      "20": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ob er schon lange keine Besucher mehr in die Wohnung lässt“; b: Die Zahl ist „nicht entscheidend“."
+      },
+      "21": {
+        "answer": "c",
+        "type": "P",
+        "note": "„sich rechtzeitig unter jüngeren Sammlern umzusehen“; a: „Museen lehnen die meisten Angebote ab“."
+      },
+      "22": {
+        "answer": "c",
+        "type": "I",
+        "note": "„laufen seine Motoren weiter“; „Dabei müsste man bloß ein dickes Kabel zum Schiff legen“."
+      },
+      "23": {
+        "answer": "e",
+        "type": "P",
+        "note": "„Würde man die Ankünfte gleichmäßig über die Woche verteilen“."
+      },
+      "24": {
+        "answer": "h",
+        "type": "P",
+        "note": "„wenn sie an der gesamten Ostseeküste gelten“."
+      },
+      "25": {
+        "answer": "g",
+        "type": "P",
+        "note": "„gerade reichlich gefrühstückt“; „pünktlich zum Mittagessen wieder an Bord“."
+      },
+      "26": {
+        "answer": "d",
+        "type": "I",
+        "note": "„für eine Woche Mittelmeer dreihundert Euro bezahlen“; „sieben Tage pro Woche“ wird gearbeitet."
+      },
+      "27": {
+        "answer": "b",
+        "type": "I",
+        "note": "„gibt es überall Aufzüge“; f erzählt nur von zwei verschiedenen Vorlieben."
+      },
+      "28": {
+        "answer": "c",
+        "type": "W",
+        "note": "„durch Karten für einen anderen Termin ersetzen lassen“; „bezahlte“ verleitet zu a, „Gutschein“ zu h."
+      },
+      "29": {
+        "answer": "g",
+        "type": "W",
+        "note": "„ein anderes Stück aufzuführen“; „werden die Kosten erstattet“ verleitet zu c."
+      },
+      "30": {
+        "answer": "d",
+        "type": "W",
+        "note": "„erst während der Aufführung eintreffen“; „an der Garderobe abzugeben“ verleitet zu e."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "F",
+        "type": "W",
+        "note": "Der Schlüssel ist nicht weg, er steckt „noch von innen“."
+      },
+      "2": {
+        "answer": "c",
+        "type": "P",
+        "note": "„meine Schwester hat noch einen Ersatzschlüssel“; a lehnt die Frau ab, b ist ihr zu teuer."
+      },
+      "3": {
+        "answer": "R",
+        "type": "P",
+        "note": "„das durch ein offenes Tor entkommen ist“."
+      },
+      "4": {
+        "answer": "a",
+        "type": "P",
+        "note": "„rufen Sie die Polizei an“; c haben „Zwei Autofahrer“ vergeblich versucht."
+      },
+      "5": {
+        "answer": "R",
+        "type": "P",
+        "note": "„Dein Mikrofon war während der ganzen Videokonferenz eingeschaltet“."
+      },
+      "6": {
+        "answer": "b",
+        "type": "P",
+        "note": "„nach zwanzig Minuten beenden“; a: „Das brauchst du nicht“; c war nur ein Scherz der Frau."
+      },
+      "7": {
+        "answer": "F",
+        "type": "W",
+        "note": "Sie arbeitet auf dem Kirchturm und bläst dort „jede halbe Stunde in ein Horn“."
+      },
+      "8": {
+        "answer": "c",
+        "type": "I",
+        "note": "„wer zur Toilette muss, muss wieder ganz hinunter“; a: „schnell gewöhnt“; b: „einsam fühle ich mich nicht“."
+      },
+      "9": {
+        "answer": "R",
+        "type": "P",
+        "note": "Sie war „Kandidatin in einer Quizsendung“ und stand „vor den Studiokameras“."
+      },
+      "10": {
+        "answer": "a",
+        "type": "P",
+        "note": "„fünf andere Verlierer, mit denen ich bis zwei Uhr morgens gelacht habe“; b scheiterte am Fußball."
+      },
+      "11": {
+        "answer": "c",
+        "type": "P",
+        "note": "„wurde ich so seekrank, dass der Kapitän umkehren musste“."
+      },
+      "12": {
+        "answer": "a",
+        "type": "P",
+        "note": "„verlassen sie innerhalb weniger Minuten ihre Gänge“; c: Das tun sie nur „bei Trockenheit“."
+      },
+      "13": {
+        "answer": "b",
+        "type": "N",
+        "note": "„Mit viel Glück wächst dem vorderen Teil des Regenwurms ein neues Ende“."
+      },
+      "14": {
+        "answer": "a",
+        "type": "P",
+        "note": "„ehrlich gesagt wissen wir es nicht“; b: Sie „überleben problemlos mehrere Tage unter Wasser“."
+      },
+      "15": {
+        "answer": "c",
+        "type": "P",
+        "note": "„kann der Boden enorme Regenmengen aufnehmen“; b: Der Dünger hat nichts mit dem Gewitter zu tun."
+      },
+      "16": {
+        "answer": "b",
+        "type": "I",
+        "note": "„Hauptsächlich mit Faulheit“; a: Wer „den gesamten Garten umgräbt“, schadet den Tieren."
+      },
+      "17": {
+        "answer": "b",
+        "type": "P",
+        "note": "Wenzel: „überprüfen jedes Seil zweimal und kehren um, sobald das Wetter schlechter wird“."
+      },
+      "18": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „sollte den Hubschrauber meiner Meinung nach aus eigener Tasche bezahlen“."
+      },
+      "19": {
+        "answer": "c",
+        "type": "P",
+        "note": "Scholz: „weil mich die Angst warnt, bevor ich etwas Dummes mache“."
+      },
+      "20": {
+        "answer": "c",
+        "type": "P",
+        "note": "Scholz: „heute genügt mir die zweitsteilste“."
+      },
+      "21": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderator: „dazu ermutigen, gefährliche Dinge nachzumachen“."
+      },
+      "22": {
+        "answer": "b",
+        "type": "P",
+        "note": "Wenzel: „Wer zum ersten Mal allein verreist oder vor hundert Leuten singt“."
+      },
+      "23": {
+        "answer": "a",
+        "type": "P",
+        "note": "„desto misstrauischer werde ich gegenüber einfachen Regeln“; b: Bei ihm sind „alle Wände weiß“."
+      },
+      "24": {
+        "answer": "b",
+        "type": "P",
+        "note": "„konnten die beruhigende Wirkung der Farbe jedoch nicht bestätigen“."
+      },
+      "25": {
+        "answer": "c",
+        "type": "P",
+        "note": "„unterschieden sich die Gruppen kaum voneinander“."
+      },
+      "26": {
+        "answer": "b",
+        "type": "P",
+        "note": "„sind sie sich erstaunlich einig“; Ausnahmen gab es „nur in wenigen besonders heißen Ländern“."
+      },
+      "27": {
+        "answer": "a",
+        "type": "I",
+        "note": "„hatten beide Farben nahezu gleich oft gewonnen“."
+      },
+      "28": {
+        "answer": "c",
+        "type": "P",
+        "note": "„finden sich Besucher schneller zurecht“; a: „nicht unsere Gefühle beeinflussen“."
+      },
+      "29": {
+        "answer": "c",
+        "type": "P",
+        "note": "„eine Woche lang an verschiedene Wände“; b: „Vergessen Sie die Ratgeber“."
+      },
+      "30": {
+        "answer": "a",
+        "type": "P",
+        "note": "„habe ich sie selten so fröhlich erlebt“; c gilt nur nach den Ratgebern."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 3 ×, d 2 ×",
+      "lesen2": "e und g bleiben übrig",
+      "lesen3": "",
+      "lesen4": "f bleibt ohne Überschrift",
+      "lesen5": "a, b, e, h nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 3 ×, b 2 ×, c 3 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                 hier Modellsatz           andere",
+      "Lesen 1, je Beitrag              135–143    127–156           138–160",
+      "Lesen 2, ohne Lückensätze            304         310          330–360",
+      "Lesen 3, Artikel                     397         406          480–490",
+      "Lesen 4, je Äußerung               40–45      33–44             55–70",
+      "Lesen 5, § 0 und § 28–30             155         153          205–250",
+      "Hören 1, je Text                   81–97      74–97            82–117",
+      "Hören 2, Interview                   460         443              437",
+      "Hören 3, Gespräch                    540         517              544",
+      "Hören 4, Vortrag                     425         415              580",
+      "Lesen 3, Aufgaben                    131         118                –",
+      "Hören 4, Aufgaben                    135         121                –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderatorin 35 % (8) · Gast 65 % (8). Modellsatz",
+      "35 : 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle",
+      "Items beziehen sich auf den Gast.",
+      "Hören 3        Moderator 46 % (12) · Wenzel 33 % (6) · Scholz 22",
+      "% (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+      "satz 44 : 29 : 26 (10 : 6 : 5). Der Moderator vertritt ei-",
+      "gene Meinungen und ist zweimal die Lösung; die Na-",
+      "men fallen regelmäßig, und die Aufgaben verteilen",
+      "sich über das ganze Gespräch.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
+      "ben a 9 × · b 7 × · c 9 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "Gespräch im Blumenladen",
+        "turns": [
+          {
+            "who": "Kunde",
+            "text": "Guten Tag, ich hätte gern zwanzig Rosen für eine Kollegin, die heute ihren letzten Arbeitstag hat."
+          },
+          {
+            "who": "Verkäuferin",
+            "text": "Sehr gern, aber wie lange müssen die Rosen denn ohne Wasser auskommen?"
+          },
+          {
+            "who": "Kunde",
+            "text": "Die Feier beginnt erst um sechs, und anschließend fährt die Kollegin noch mit dem Zug zu ihrer Tochter nach Lübeck."
+          },
+          {
+            "who": "Verkäuferin",
+            "text": "Dann würde ich Ihnen lieber diese Orchidee im Topf empfehlen. Sie übersteht den Abend problemlos und blüht in zwei Monaten immer noch."
+          },
+          {
+            "who": "Kunde",
+            "text": "Das überzeugt mich, dann packen Sie mir bitte die Orchidee ein."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch vor der Wohnungstür",
+          "turns": [
+            {
+              "who": "Frau",
+              "text": "Sag jetzt bitte nicht, dass der Wohnungsschlüssel noch von innen steckt."
+            },
+            {
+              "who": "Mann",
+              "text": "Ich wollte doch nur kurz den Müll hinunterbringen, und da hat der Wind die Tür zugeschlagen."
+            },
+            {
+              "who": "Frau",
+              "text": "Und das ausgerechnet am Feiertag, der Schlüsseldienst verlangt heute bestimmt zweihundert Euro."
+            },
+            {
+              "who": "Mann",
+              "text": "Das Küchenfenster steht offen, vielleicht leiht uns Herr Petri seine Leiter."
+            },
+            {
+              "who": "Frau",
+              "text": "In den zweiten Stock kletterst du mir nicht hinauf, aber meine Schwester hat noch einen Ersatzschlüssel, und die wohnt gleich um die Ecke."
+            },
+            {
+              "who": "Mann",
+              "text": "Dann ruf sie an, mein Handy liegt nämlich auf dem Küchentisch."
+            }
+          ]
+        },
+        {
+          "scene": "Meldung im Radio",
+          "turns": [
+            {
+              "who": "Sprecherin",
+              "text": "Und nun noch eine ungewöhnliche Bitte der Polizei: In der Umgebung von Altenfeld ist seit gestern Nachmittag ein Känguru unterwegs, das durch ein offenes Tor entkommen ist. Das ungefähr einen Meter große Tier hört auf den Namen Trudi und gilt als freundlich, erschrickt aber leicht. Halten Sie also unbedingt Abstand, nehmen Sie Ihren Hund an die Leine und rufen Sie die Polizei an. Zwei Autofahrer haben bereits versucht, Trudi mit einer Decke einzufangen. Das Ergebnis waren eine zerbrochene Brille und ein Känguru, das seitdem noch schneller läuft."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollegin",
+              "text": "Warum grinsen heute eigentlich alle, wenn sie mich sehen?"
+            },
+            {
+              "who": "Kollege",
+              "text": "Hast du es wirklich nicht gemerkt? Dein Mikrofon war während der ganzen Videokonferenz eingeschaltet."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Oh nein, dann haben alle gehört, wie ich mich mit meiner Katze unterhalten habe?"
+            },
+            {
+              "who": "Kollege",
+              "text": "Und wie du ihr erklärt hast, dass man die gesamte Sitzung durch eine einzige E-Mail hätte ersetzen können."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Am besten entschuldige ich mich gleich beim Chef."
+            },
+            {
+              "who": "Kollege",
+              "text": "Das brauchst du nicht, er hat laut gelacht und will die Sitzungen ab sofort nach zwanzig Minuten beenden."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporter",
+              "text": "Frau Vogel, als Türmerin steigen Sie fast täglich dreihundert Stufen auf einen Kirchturm hinauf – womit sind Sie dort oben beschäftigt?"
+            },
+            {
+              "who": "Vogel",
+              "text": "Bis Mitternacht blase ich jede halbe Stunde in ein Horn, damit alle wissen, dass es nirgends brennt. Früher hing davon das Leben der ganzen Stadt ab, heute ist es hauptsächlich eine schöne Tradition, obwohl ich tatsächlich schon zweimal einen Brand entdeckt habe. An die Treppenstufen habe ich mich schnell gewöhnt, und einsam fühle ich mich nicht, weil unten fast immer Spaziergänger winken. Bloß Kaffee trinke ich vorher keinen, denn wer zur Toilette muss, muss wieder ganz hinunter."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Freund",
+              "text": "Du warst doch im Frühjahr Kandidatin in einer Quizsendung, wie ist es gelaufen?"
+            },
+            {
+              "who": "Frau",
+              "text": "Furchtbar, jedenfalls auf den ersten Blick. Zu Hause auf dem Sofa kenne ich fast jede Antwort, aber vor den Studiokameras war mein Kopf vollkommen leer, und als es bei der dritten Frage um Fußball ging, war der Abend für mich beendet. Geärgert habe ich mich genau zehn Minuten lang, denn hinter der Bühne saßen fünf andere Verlierer, mit denen ich bis zwei Uhr morgens gelacht habe. Seitdem treffen wir uns monatlich in einer Kneipe und stellen uns gegenseitig Quizfragen."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Tag und herzlich willkommen bei „Unter der Lupe“. Lutz Krause erforscht Tiere, die den meisten von uns erst auffallen, wenn sie nach einem Regenschauer auf dem Gehweg liegen, nämlich Regenwürmer. Herr Krause, wie kommt man auf die Idee, sein ganzes Berufsleben mit Regenwürmern zu verbringen?"
+        },
+        {
+          "who": "Krause",
+          "text": "Ursprünglich wollte ich Wale erforschen, aber schon auf der ersten Forschungsreise wurde ich so seekrank, dass der Kapitän umkehren musste. Daraufhin schickte mich mein Professor mit einem Spaten auf die nächste Wiese, und gleich im ersten Loch entdeckte ich mehr Lebewesen als in jedem Aquarium."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und wie zählt man Regenwürmer, die unterirdisch leben und sich bei Trockenheit noch tiefer in die Erde zurückziehen?"
+        },
+        {
+          "who": "Krause",
+          "text": "Mit gewöhnlichem Senf, den wir mit Wasser verrühren und auf die Wiese gießen. Weil Regenwürmer die Schärfe auf ihrer empfindlichen Haut nicht ertragen, verlassen sie innerhalb weniger Minuten ihre Gänge, sodass wir sie nur noch einsammeln, zählen, abspülen und wieder zurücksetzen müssen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Als Kind habe ich gelernt, dass aus einem zerschnittenen Regenwurm zwei lebendige Regenwürmer werden, stimmt das eigentlich?"
+        },
+        {
+          "who": "Krause",
+          "text": "Leider hält sich diese Geschichte hartnäckig, obwohl sie falsch ist. Mit viel Glück wächst dem vorderen Teil des Regenwurms ein neues Ende, während der hintere Teil auf jeden Fall stirbt, weil ihm der Kopf fehlt. Verzichten Sie also bitte auf eigene Versuche."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Weshalb kommen Regenwürmer überhaupt an die Oberfläche, sobald es regnet, haben sie Angst, dort unten zu ertrinken?"
+        },
+        {
+          "who": "Krause",
+          "text": "Das vermuten viele, aber Regenwürmer atmen über die Haut und überleben problemlos mehrere Tage unter Wasser. Manche Wissenschaftler glauben, dass Regenwürmer das feuchte Wetter für einen Umzug nutzen, andere glauben, dass sie das Geräusch der Regentropfen mit einem hungrigen Maulwurf verwechseln, aber ehrlich gesagt wissen wir es nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Welche Bedeutung haben Regenwürmer für uns Menschen, würden wir ihr Verschwinden überhaupt bemerken?"
+        },
+        {
+          "who": "Krause",
+          "text": "Spätestens beim nächsten Gewitter, denn durch ihre Gänge kann der Boden enorme Regenmengen aufnehmen, die sonst über die Felder in unsere Keller laufen würden. Außerdem verwandeln Regenwürmer abgestorbene Blätter in hervorragenden Dünger, und unter einer gesunden Wiese wiegen sie zusammen häufig mehr als die Kühe, die darauf stehen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Dann müssten sich ja alle Gartenbesitzer über Regenwürmer freuen, aber womit kann man den Tieren etwas Gutes tun?"
+        },
+        {
+          "who": "Krause",
+          "text": "Hauptsächlich mit Faulheit. Wer jeden Herbst den gesamten Garten umgräbt und sämtliche Blätter entfernt, zerstört die Gänge der Regenwürmer und nimmt ihnen gleichzeitig die Nahrung weg. Bei mir sieht es im November ziemlich unordentlich aus, aber mein Nachbar beschwert sich längst nicht mehr darüber."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und was sagt Ihre Familie dazu, dass Sie sich den ganzen Tag mit Regenwürmern beschäftigen?"
+        },
+        {
+          "who": "Krause",
+          "text": "Meine Tochter gibt ihnen Vornamen, und meine Frau verlangt lediglich, dass ich sie nicht neben dem Käse im Kühlschrank aufbewahre."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Beim nächsten Regenschauer werde ich jedenfalls genauer aufpassen, wohin ich trete. Herr Krause, herzlichen Dank für das Gespräch."
+        },
+        {
+          "who": "Krause",
+          "text": "Gern geschehen, und grüßen Sie Ihre Regenwürmer von mir."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Extremsport“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und willkommen zu unserer Gesprächsrunde über Extremsport. Das Gefährlichste, was ich in meiner Freizeit unternehme, ist Radfahren ohne Regenjacke, und dabei soll es auch bleiben. Bei mir sind Herr Wenzel, der als Psychologe Extremsportler berät, und Frau Scholz, die im Winter gefrorene Wasserfälle hinaufklettert. Herr Wenzel, sind Extremsportler lebensmüde?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Im Gegenteil, die meisten hängen sehr am Leben, bereiten sich monatelang vor, überprüfen jedes Seil zweimal und kehren um, sobald das Wetter schlechter wird. Leichtsinnig sind eher Wanderer, die in Turnschuhen auf einen Gletscher steigen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Scholz, wie sind Sie ausgerechnet zum Eisklettern gekommen?"
+        },
+        {
+          "who": "Scholz",
+          "text": "Durch eine verlorene Wette mit meinem Bruder. Nach einer Stunde konnte ich die Arme nicht mehr heben, wusste aber genau, dass ich wiederkomme."
+        },
+        {
+          "who": "Moderator",
+          "text": "Eines ärgert mich trotzdem. Nach einem Unfall fliegen andere Menschen bei schlechtem Wetter ins Gebirge und bringen sich selbst in Gefahr. Wer sich freiwillig auf Extremsport einlässt, sollte den Hubschrauber meiner Meinung nach aus eigener Tasche bezahlen. Herr Wenzel, wonach suchen Extremsportler eigentlich?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Häufig heißt es, sie seien süchtig nach Aufregung, aber vielen geht es vor allem um Ruhe im Kopf, denn wer an einer Eiswand hängt, denkt nicht an offene Rechnungen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Scholz, haben Sie beim Klettern manchmal Angst?"
+        },
+        {
+          "who": "Scholz",
+          "text": "Jedes Mal, und darüber bin ich froh, weil mich die Angst warnt, bevor ich etwas Dummes mache. Sollte sie einmal ausbleiben, fahre ich sofort nach Hause."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Wenzel, kann man lernen, mit so viel Aufregung umzugehen?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Ja, allerdings nur in kleinen Schritten. Wer sich regelmäßig etwas Schwieriges zutraut, merkt irgendwann, dass Herzklopfen nichts Schlimmes ist und von selbst wieder nachlässt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Scholz, Sie haben inzwischen einen dreijährigen Sohn, hat das etwas verändert?"
+        },
+        {
+          "who": "Scholz",
+          "text": "Sehr viel sogar. Früher habe ich mir immer die steilste Wand ausgesucht, heute genügt mir die zweitsteilste, und allein klettere ich überhaupt nicht mehr."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herr Wenzel, Extremsport gilt als Männersache, stimmt das noch?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Immer weniger, beim Klettern und beim Tauchen sind längst viele Frauen dabei, und nach meiner Erfahrung sprechen sie auch offener über Misserfolge."
+        },
+        {
+          "who": "Moderator",
+          "text": "Frau Scholz, wie viel Zeit kostet Sie das Eisklettern?"
+        },
+        {
+          "who": "Scholz",
+          "text": "Mehr, als man denkt. Ich trainiere viermal in der Woche und studiere vor jeder Tour tagelang Wetterberichte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Mein fünfzehnjähriger Neffe schaut sich stundenlang an, wie junge Männer über Hausdächer springen, und vorige Woche stand er selbst auf unserer Garage. Für mich steht fest, dass solche Filme im Internet Jugendliche dazu ermutigen, gefährliche Dinge nachzumachen. Herr Wenzel, wie sollten Eltern darauf reagieren?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Nicht mit einem Verbot, das macht die Sache nur spannender. Besser ist ein Kurs, in dem Ihr Neffe unter Anleitung springen darf und nebenbei erfährt, wie viele misslungene Versuche hinter jeder schönen Aufnahme stecken."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das werde ich meiner Schwester ausrichten. Frau Scholz, ist Ihnen beim Klettern schon einmal etwas passiert?"
+        },
+        {
+          "who": "Scholz",
+          "text": "Einmal ist neben mir ein Eisblock von der Größe eines Kühlschranks in die Tiefe gestürzt, und seitdem trage ich meinen Helm sogar beim Frühstück, behauptet jedenfalls mein Mann."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und Menschen wie ich, die am liebsten auf dem Sofa sitzen, verpassen die etwas, Herr Wenzel?"
+        },
+        {
+          "who": "Wenzel",
+          "text": "Nur wenn sie nie etwas Neues wagen, und dafür braucht niemand einen Wasserfall. Wer zum ersten Mal allein verreist oder vor hundert Leuten singt, spürt dasselbe Herzklopfen und ist danach genauso stolz."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dann melde ich mich gleich morgen in einem Chor an. Herr Wenzel, Frau Scholz, vielen Dank für das Gespräch."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Der Redner spricht über das Thema „Wie Farben auf uns wirken“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren, schön, dass trotz des Regens so viele gekommen sind. Mein Name ist Olaf Hübner, ich bin Farbforscher, und bevor Sie fragen: Ja, bei mir zu Hause sind alle Wände weiß. Mit meinem persönlichen Geschmack hat das wenig zu tun, denn je länger ich die Wirkung von Farben untersuche, desto misstrauischer werde ich gegenüber einfachen Regeln.",
+        "Beginnen wir mit einem berühmten Beispiel. Ende der Siebzigerjahre berichtete ein amerikanischer Wissenschaftler, dass aggressive Häftlinge in einer rosa gestrichenen Zelle innerhalb weniger Minuten ruhiger wurden, woraufhin auch europäische Gefängnisse zu rosa Farbe griffen. Spätere Untersuchungen konnten die beruhigende Wirkung der Farbe jedoch nicht bestätigen, und in Deutschland wurden mehrere Zellen schon nach wenigen Monaten wieder weiß gestrichen.",
+        "Ähnlich enttäuschend verlief eine Untersuchung in einem Studentenwohnheim in Pisa, in dem über vierhundert junge Leute ein Jahr lang in gelben, grünen, blauen oder roten Zimmern wohnten. Am beliebtesten waren zwar die blauen Zimmer, doch als man die Bewohner nach ihrer Stimmung befragte, unterschieden sich die Gruppen kaum voneinander.",
+        "Heißt das, dass uns Farben gleichgültig sind? Keineswegs, denn sobald man Menschen fragt, welche Gefühle zu einer bestimmten Farbe passen, sind sie sich erstaunlich einig. Bei einer Befragung in dreißig Ländern stand Rot überwiegend für Liebe und Wut, Gelb für Freude und Schwarz für Trauer, und nur in wenigen besonders heißen Ländern wurde Gelb selten mit etwas Positivem verbunden.",
+        "Solche Vorstellungen sind stark, aber sie gewinnen noch kein Spiel. Lange glaubte man, dass Sportler in roter Kleidung häufiger siegen als ihre blau gekleideten Gegner, weil das bei den Olympischen Spielen 2004 tatsächlich der Fall war. Als zwanzig Jahre später mehrere Tausend Wettkämpfe ausgewertet wurden, hatten beide Farben nahezu gleich oft gewonnen.",
+        "Zuverlässig wirken Farben vor allem dann, wenn sie nicht unsere Gefühle beeinflussen, sondern unsere Aufmerksamkeit lenken sollen. In einem Krankenhaus finden sich Besucher schneller zurecht, wenn jede Station ihre eigene Farbe hat, und ein gelber Streifen auf der letzten Treppenstufe verhindert mehr Stürze als jedes Warnschild.",
+        "Und wenn Sie nun Ihr Schlafzimmer streichen möchten? Vergessen Sie die Ratgeber, die Ihnen beruhigendes Blau empfehlen, und streichen Sie stattdessen einen großen Karton in Ihrer Lieblingsfarbe. Stellen Sie ihn eine Woche lang an verschiedene Wände und betrachten Sie die Farbe morgens, mittags und abends, denn das Licht verändert sie stärker, als die meisten glauben.",
+        "Meine Tochter hat ihr Zimmer übrigens vollständig schwarz gestrichen, ohne mich vorher zu fragen. Nach allem, was in solchen Ratgebern steht, müsste sie seitdem tieftraurig sein, aber in Wirklichkeit habe ich sie selten so fröhlich erlebt wie in diesem Winter. Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Freundschaften pflegen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, Freundschaften zu pflegen (z. B. regelmäßige Treffen).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Selbstständig arbeiten",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, sich selbstständig zu machen (z. B. ein eigenes Café).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Hausmittel",
+        "points": [
+          "Beschreiben Sie mehrere Hausmittel gegen leichte Beschwerden (z. B. Kräutertee).",
+          "Beschreiben Sie ein Hausmittel genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Daten im Internet schützen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, persönliche Daten zu schützen (z. B. sichere Passwörter).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollten in deutschen Großstädten mehr Hochhäuser gebaut werden?",
+      "stichpunkte": [
+        "Wo gibt es noch freie Flächen?",
+        "Wie verändert sich das Stadtbild?",
+        "Wer kann sich dort eine Wohnung leisten?",
+        "Wie lebt man im zwanzigsten Stock?"
+      ]
+    }
+  }
+}

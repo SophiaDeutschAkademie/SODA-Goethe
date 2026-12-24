@@ -12,6 +12,7 @@
 | `guide-data.json`, `build-guide.py` | 쓰기 시험 대비 가이드(`../schreiben-guide.html`)의 글과 모범 답안 20편, 이를 HTML로 만드는 스크립트. 모범 답안의 단어 수가 범위 안인지 빌드할 때 검사합니다 |
 | `sprechen-data.json`, `build-sprechen.py` | 말하기 시험 대비 가이드(`../sprechen-guide.html`)의 글, Teil 1 발표 10편, Teil 2 토론 10편, 이를 HTML로 만드는 스크립트. 발표 단어 수를 빌드할 때 검사합니다 |
 | `index-style.css` | `index.html`의 스타일 |
+| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 8–11회)의 PDF와 `mtN.json`. `build-index.py`가 목록에 「작업 중」으로만 넣고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
 | `validate.py` | `data/mtN.json` 형식 검사 |
 | `logo-small.png`, `logo-index.png` | 시험 화면, 목록 페이지의 로고 |
 | `fonts/pretendard-soda.woff`, `fonts/pretendard-index.woff` | Pretendard 중 시험 화면, 목록 페이지에 쓰는 글자만 담은 파일(SIL OFL 1.1, `fonts/Pretendard-OFL.txt`) |
@@ -37,6 +38,7 @@ python3 digital-src/build-sprechen.py
 1. 이 앱 폴더에 `Goethe B2 Modelltest N.pdf`와 `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`를 올립니다.
 2. `SCHEMA.md` 형식으로 `data/mtN.json`을 만들고 `validate.py`로 확인합니다. 정답은 PDF의 Lösungsschlüssel과 대조합니다.
 3. `build-digital.py`, `build-index.py`를 차례로 실행합니다.
+   음원이 아직 없으면 PDF와 `mtN.json`을 `in-arbeit/`에 두고 `build-index.py`만 실행합니다. 목록에 「작업 중」으로 나옵니다.
 4. 해설을 만들 때는 `erklaerung/README.md`를 따릅니다(`pdf-texte.py` → `erkN_lesen.py`, `erkN_hoeren.py` → `build.py … web` → `build-index.py`).
 
 시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다.
