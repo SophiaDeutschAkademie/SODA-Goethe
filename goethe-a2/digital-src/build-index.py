@@ -234,7 +234,7 @@ def main():
     rng = f"{lo}–{hi}"
     pre = ('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-           '<meta name="color-scheme" content="light">\n<meta name="robots" content="noindex,nofollow">\n'
+           '<meta name="color-scheme" content="light">\n'
            "<script>(function(){var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;"
            f"else if(/^{nre}$/.test(h))p='m'+h;else if(/^d{nre}$/.test(h))p=h;"
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"

@@ -9,7 +9,7 @@ Goethe-Zertifikat A2, B1, B2 모의고사(Modelltest)입니다. 페이퍼 시험
 | `goethe-a2/` | Goethe-Zertifikat A2, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A1 답안을 A2 표현으로 고쳐 쓰기) |
 | `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
 | `goethe-b2/` | Goethe-Zertifikat B2, Modelltest 7개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`) |
-| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
+| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |
 | `index.html` | 이 저장소의 시작 페이지 (세 앱 목록, Lehrwerk 목차로 가는 링크) |
 
@@ -53,6 +53,26 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 | 해설, 작문 연습, 가이드 | Goethe A2 Modelltest 1 해설 \| SODA Modelltest |
 
 `tools/soda-theme.py`의 `TITLE_JS`는 인쇄할 때만 `|`를 `·`로 바꿉니다. 인쇄 창은 탭 제목을 PDF 파일 이름으로 쓰는데, `|`는 파일 이름에 쓸 수 없어 밑줄이 되기 때문입니다.
+
+## 검색 노출 (2026.12.25)
+
+네이버, 구글, 빙에서 모의고사를 찾을 수 있게 하는 부분입니다. 예전에는 목록과 가이드에 「검색에서 빼기」 태그(noindex)가 있어서 검색에 나오지 않았습니다. 지금은 디지털 시험 화면(`digital.html`)만 뺍니다.
+
+`tools/seo.py`가 시작 페이지, 목록(`index.html`), 시험 가이드, 해설, 작문 연습에 다음을 넣고, 저장소 맨 위에 `sitemap.xml`을 만듭니다.
+
+- `<title>`: 검색 결과에 나오는 제목입니다. 예) 괴테 B1 모의고사 10회 무료 (Goethe-Zertifikat B1) | SODA Modelltest
+- 설명, canonical 주소, 구조화 데이터(JSON-LD)
+- 카카오톡 · Teams 미리보기: 제목은 위 「링크 이름」 그대로이고, 그림은 SODA-Lehrwerk의 `assets/og/`에 있습니다(SODA-Lehrwerk의 `tools/og.py`로 만듭니다).
+
+페이지가 열리면 탭 제목이 링크 이름으로 바뀌므로, 주소를 복사해 붙였을 때 나오는 글자는 예전과 같습니다.
+
+`build-index.py`, `build-guide.py`, `build-sprechen.py`, `erklaerung/build.py`, `schreibuebung/build.py`는 파일을 쓴 뒤 이 도구를 자동으로 부릅니다. 페이지를 손으로 고쳤거나 회차를 새로 열었을 때는 한 번 실행합니다. 모의고사 개수와 주제는 목록에서 읽습니다.
+
+```
+python3 tools/seo.py
+```
+
+`sitemap.xml`은 맨 위 저장소 `sophiadeutschakademie.github.io`의 GitHub 작업이 날마다 읽어 전체 사이트맵에 넣고, 새 주소를 검색엔진에 알립니다. 검색에서 다시 빼고 싶은 페이지나 폴더는 `tools/seo.py` 위쪽의 `NOINDEX`에 적고 실행합니다.
 
 ## 말하기 실전 연습 링크
 
