@@ -759,23 +759,23 @@
     },
     {
      "no": "27",
-     "text": "Nur durch ständiges Wiederholen bleibt Gelerntes im Gedächtnis.",
-     "answer": "c"
-    },
-    {
-     "no": "28",
-     "text": "Eine tägliche Zeitgrenze für Hausaufgaben würde Lehrkräften zeigen, welche Aufgaben zu schwer sind.",
-     "answer": "c"
-    },
-    {
-     "no": "29",
      "text": "Laut Studien verbessern Hausaufgaben die Noten von Grundschulkindern kaum.",
      "answer": "a"
     },
     {
-     "no": "30",
+     "no": "28",
+     "text": "Was Kinder durch Hausaufgaben lernen, hilft ihnen später im Arbeitsleben.",
+     "answer": "c"
+    },
+    {
+     "no": "29",
      "text": "Der Verzicht auf Hausaufgaben bringt auch Vorteile für die Lehrerinnen und Lehrer.",
      "answer": "b"
+    },
+    {
+     "no": "30",
+     "text": "Eine tägliche Zeitgrenze für Hausaufgaben würde Lehrkräften zeigen, welche Aufgaben zu schwer sind.",
+     "answer": "c"
     }
    ]
   }
@@ -1253,20 +1253,20 @@
     "note": "Reuter: „in vielen Familien Ruhe eingekehrt“; Kühne erwähnt die Tränen nur (W)."
    },
    "27": {
-    "type": "P",
-    "note": "Kühne: „das bleibt nur hängen, wenn man es immer wieder macht“."
-   },
-   "28": {
-    "type": "S",
-    "note": "Kühne: „Wer nach zwanzig Minuten nicht fertig ist, hört auf, und die Lehrerin weiß dann, dass die Aufgabe zu schwer war“; Reuter stimmt der Zeitgrenze nur bedingt zu („wenn die Aufgaben freiwillig sind“), der Moderator fasst zusammen."
-   },
-   "29": {
     "type": "S",
     "note": "Der Moderator nennt die Untersuchungen; Kühne kommentiert sie nur („Ehrlich gesagt nicht“)."
    },
-   "30": {
+   "28": {
+    "type": "P",
+    "note": "Kühne: „Diese Selbstständigkeit braucht er später im Beruf“; der Moderator spricht nur über Noten."
+   },
+   "29": {
     "type": "P",
     "note": "Reuter: „Die Zeit, die ich spare, nutze ich für die Unterrichtsvorbereitung.“"
+   },
+   "30": {
+    "type": "S",
+    "note": "Kühne: „Wer nach zwanzig Minuten nicht fertig ist, hört auf, und die Lehrerin weiß dann, dass die Aufgabe zu schwer war“; Reuter stimmt der Zeitgrenze nur bedingt zu („wenn die Aufgaben freiwillig sind“), der Moderator fasst zusammen."
    }
   }
  }

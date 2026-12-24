@@ -585,11 +585,11 @@
               "no": "8",
               "stem": "Heute …",
               "options": {
-                "a": "gibt es in der Mensa günstiges Essen.",
-                "b": "fällt die Führung durch die Bibliothek aus.",
-                "c": "kann man direkt vor dem Hauptgebäude parken."
+                "a": "kann man direkt vor dem Hauptgebäude parken.",
+                "b": "fällt die Bibliotheksführung aus.",
+                "c": "gibt es in der Mensa günstiges Essen."
               },
-              "answer": "a",
+              "answer": "c",
               "type": "abc"
             }
           ]
@@ -739,13 +739,13 @@
         },
         {
           "no": "24",
-          "text": "Bei Sammelaktionen findet man keinen Abfall öfter als Zigarettenkippen.",
-          "answer": "a"
+          "text": "Auch im Freien kann der Rauch anderen Menschen schaden.",
+          "answer": "b"
         },
         {
           "no": "25",
-          "text": "Auch im Freien kann der Rauch anderen Menschen schaden.",
-          "answer": "b"
+          "text": "Bei Sammelaktionen findet man keinen Abfall öfter als Zigarettenkippen.",
+          "answer": "a"
         },
         {
           "no": "26",
@@ -1198,7 +1198,7 @@
       },
       "8": {
         "type": "P",
-        "note": "„Mittagessen zum Studentenpreis“ = günstiges Essen in der Mensa; die Führung findet statt (b); die Parkplätze vorne sind voll (c)."
+        "note": "„Mittagessen zum Studentenpreis“ = günstiges Essen in der Mensa; die Führung findet statt (b); die Parkplätze vorne sind voll (a)."
       },
       "9": {
         "type": "Z",
@@ -1261,12 +1261,12 @@
         "note": "Brenner: „Wir Raucher stehen ja heute schon vor jeder Tür im Regen.“"
       },
       "24": {
-        "type": "S",
-        "note": "Der Moderator nennt die Kippen bei Aufräumaktionen; Brenner reagiert nur („Das ärgert mich auch“)."
-      },
-      "25": {
         "type": "P",
         "note": "Wolf: Auf der Parkbank „atmen Sie die Schadstoffe genauso ein“."
+      },
+      "25": {
+        "type": "S",
+        "note": "Der Moderator nennt die Kippen bei Aufräumaktionen; Brenner reagiert nur („Das ärgert mich auch“)."
       },
       "26": {
         "type": "P",

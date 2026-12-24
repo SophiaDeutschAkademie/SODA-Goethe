@@ -525,11 +525,11 @@
        "type": "abc",
        "stem": "Wer zum Flughafen will, …",
        "options": {
-        "a": "braucht ab Frankfurt eine zusätzliche Fahrkarte.",
-        "b": "muss die Reise mit der S-Bahn fortsetzen.",
-        "c": "steigt bereits in Mannheim in einen anderen Zug um."
+        "a": "braucht eine zusätzliche Fahrkarte.",
+        "b": "steigt bereits in Mannheim in einen anderen Zug um.",
+        "c": "muss die Reise mit der S-Bahn fortsetzen."
        },
-       "answer": "b"
+       "answer": "c"
       }
      ]
     },
@@ -764,13 +764,13 @@
     },
     {
      "no": "28",
-     "text": "Wer eine Lehre macht, leistet ebenfalls einen Beitrag für die Allgemeinheit.",
-     "answer": "c"
+     "text": "Für manche Eltern wäre es finanziell schwierig, ihr Kind zwölf Monate lang zu versorgen.",
+     "answer": "a"
     },
     {
      "no": "29",
-     "text": "Für manche Eltern wäre es finanziell schwierig, ihr Kind zwölf Monate lang zu versorgen.",
-     "answer": "a"
+     "text": "Wer eine Lehre macht, leistet ebenfalls einen Beitrag für die Allgemeinheit.",
+     "answer": "c"
     },
     {
      "no": "30",
@@ -1174,7 +1174,7 @@
    },
    "2": {
     "type": "S",
-    "note": "„die S-Bahn-Linie 8“ = die Reise mit der S-Bahn fortsetzen. Mannheim gilt für Reisende nach Mainz (c); „Ihre Fahrkarte gilt dort weiter“ (a)."
+    "note": "„die S-Bahn-Linie 8“ = die Reise mit der S-Bahn fortsetzen. Mannheim gilt für Reisende nach Mainz (b); „Ihre Fahrkarte gilt dort weiter“ (a)."
    },
    "3": {
     "type": "P",
@@ -1277,12 +1277,12 @@
     "note": "Lea: „400 Euro im Monat … davon kann niemand leben.“ Brenner spricht dagegen von den Pflegekräften, nicht vom sozialen Jahr."
    },
    "28": {
-    "type": "P",
-    "note": "Brenner nennt die Lehre „auch ein Dienst an der Gesellschaft, nur bezahlt“."
-   },
-   "29": {
     "type": "S",
     "note": "Der Moderator zieht den Schluss: „nicht jede Familie kann ihr Kind ein Jahr lang finanziell unterstützen“ – Lea nennt nur ihre eigenen 400 Euro."
+   },
+   "29": {
+    "type": "P",
+    "note": "Brenner nennt die Lehre „auch ein Dienst an der Gesellschaft, nur bezahlt“."
    },
    "30": {
     "type": "P",

@@ -589,7 +589,7 @@
        "stem": "Heute …",
        "options": {
         "a": "ist die Aussichtsplattform gesperrt.",
-        "b": "ist der Zoo länger geöffnet als sonst.",
+        "b": "ist der Zoo länger geöffnet.",
         "c": "ist ein Teil des Zoos geschlossen."
        },
        "answer": "c"
@@ -736,23 +736,23 @@
    "items": [
     {
      "no": "23",
-     "text": "Seit im Café kein Bargeld mehr angenommen wird, warten die Kunden kürzer.",
-     "answer": "b"
-    },
-    {
-     "no": "24",
-     "text": "Wer bar bezahlt, hat seine Ausgaben besser im Griff.",
-     "answer": "c"
-    },
-    {
-     "no": "25",
      "text": "Die Zahl der Läden, in denen man nur noch bargeldlos zahlen kann, wächst.",
      "answer": "a"
     },
     {
-     "no": "26",
+     "no": "24",
+     "text": "Seit im Café kein Bargeld mehr angenommen wird, warten die Kunden kürzer.",
+     "answer": "b"
+    },
+    {
+     "no": "25",
      "text": "Ohne Bargeld im Laden ist die Arbeit sicherer geworden.",
      "answer": "b"
+    },
+    {
+     "no": "26",
+     "text": "Wer bar bezahlt, hat seine Ausgaben besser im Griff.",
+     "answer": "c"
     },
     {
      "no": "27",
@@ -1254,20 +1254,20 @@
     "note": "Frau Kaya hatte „Angst, dass sie absagt“, aber „sie hat sofort zugesagt“ = Einladung angenommen."
    },
    "23": {
-    "type": "P",
-    "note": "Scholz: „Die Schlange ist nur noch halb so lang.“"
-   },
-   "24": {
-    "type": "K",
-    "note": "Hartmann: „Wenn das Portemonnaie leer ist, ist Schluss.“ = Ausgaben im Griff; Scholz hält mit der App dagegen."
-   },
-   "25": {
     "type": "S",
     "note": "Die Moderatorin sagt es in der Einleitung („immer mehr Geschäfte, die gar kein Bargeld mehr annehmen“); Scholz nennt nur ihr eigenes Café."
    },
-   "26": {
+   "24": {
+    "type": "P",
+    "note": "Scholz: „Die Schlange ist nur noch halb so lang.“"
+   },
+   "25": {
     "type": "P",
     "note": "Scholz: Einbrüche wegen der Kasse – „Seit keine Scheine mehr im Laden liegen, schlafe ich ruhiger“."
+   },
+   "26": {
+    "type": "K",
+    "note": "Hartmann: „Wenn das Portemonnaie leer ist, ist Schluss.“ = Ausgaben im Griff; Scholz hält mit der App dagegen."
    },
    "27": {
     "type": "P",

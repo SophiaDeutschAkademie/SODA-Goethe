@@ -360,17 +360,17 @@
    "items": [
     {
      "no": "20",
-     "name": "Sabine",
-     "byline": "Sabine, 44, Hannover",
-     "text": "Ich arbeite als Tierärztin, und für mich ist Silvester die schlimmste Nacht des Jahres. Hunde zittern stundenlang unter dem Bett, Katzen rennen in Panik davon, und am Neujahrstag bringen mir Spaziergänger Vögel, die in der Silvesternacht gegen Fensterscheiben geprallt sind. Ein großes Feuerwerk der Stadt, weit weg von den Wohnhäusern, wäre für mich in Ordnung. Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören, denn sie bedeutet für die Tiere eine enorme Belastung.",
-     "answer": "J"
-    },
-    {
-     "no": "21",
      "name": "Markus",
      "byline": "Markus, 39, Köln",
      "text": "Ich kann gut verstehen, dass sich viele über den Lärm und den Müll am Neujahrsmorgen ärgern. Trotzdem halte ich ein Verbot für den falschen Weg. Wer soll die Einhaltung des Verbots in der Silvesternacht überwachen? Polizei und Feuerwehr sind ohnehin ausgelastet. Viele würden ihre Raketen und Böller dann eben im Ausland besorgen, und die sind oft viel gefährlicher als die geprüften Produkte bei uns. Mehr Sicherheit bringt ein Verbot also nicht.",
      "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Sabine",
+     "byline": "Sabine, 44, Hannover",
+     "text": "Ich arbeite als Tierärztin, und für mich ist Silvester die schlimmste Nacht des Jahres. Hunde zittern stundenlang unter dem Bett, Katzen rennen in Panik davon, und am Neujahrstag bringen mir Spaziergänger Vögel, die in der Silvesternacht gegen Fensterscheiben geprallt sind. Ein großes Feuerwerk der Stadt, weit weg von den Wohnhäusern, wäre für mich in Ordnung. Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören, denn sie bedeutet für die Tiere eine enorme Belastung.",
+     "answer": "J"
     },
     {
      "no": "22",
@@ -527,7 +527,7 @@
        "stem": "Die Kinder der Skischule …",
        "options": {
         "a": "versammeln sich heute woanders als sonst.",
-        "b": "haben heute Nachmittag wegen des Windes frei.",
+        "b": "haben heute Nachmittag frei.",
         "c": "treffen sich heute wie immer an der Gipfelbahn."
        },
        "answer": "a"
@@ -592,11 +592,11 @@
        "type": "abc",
        "stem": "Die Schließfächer …",
        "options": {
-        "a": "kosten heute einen Euro pro Fach.",
-        "b": "sind heute wegen der Veranstaltung geschlossen.",
-        "c": "sind am Ende kostenlos."
+        "a": "kosten einen Euro.",
+        "b": "sind am Ende kostenlos.",
+        "c": "sind heute wegen der Veranstaltung geschlossen."
        },
-       "answer": "c"
+       "answer": "b"
       }
      ]
     },
@@ -1141,12 +1141,12 @@
     "note": "„mit Gleichaltrigen“, aber nicht mit Studierenden = Berufstätige „zwischen 25 und 32“, „Studierende bitte nicht anfragen“; h mischt alle Altersgruppen."
    },
    "20": {
-    "type": "P",
-    "note": "„Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören“ – nur ein Feuerwerk der Stadt wäre ihr recht."
-   },
-   "21": {
     "type": "K",
     "note": "„Ich kann gut verstehen … Trotzdem …“ – Verständnis, dann Ablehnung."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören“ – nur ein Feuerwerk der Stadt wäre ihr recht."
    },
    "22": {
     "type": "B",
@@ -1216,7 +1216,7 @@
    },
    "8": {
     "type": "P",
-    "note": "Ein-Euro-Münze, „die Sie anschließend zurückbekommen“ = am Ende kostenlos; geschlossen ist nur das Café (b, W)."
+    "note": "Ein-Euro-Münze, „die Sie anschließend zurückbekommen“ = am Ende kostenlos; geschlossen ist nur das Café (c, W)."
    },
    "9": {
     "type": "Z",

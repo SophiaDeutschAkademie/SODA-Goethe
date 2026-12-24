@@ -145,16 +145,16 @@ LESEN3 = {
 
 LESEN4 = {
   "intro": "섣달그믐날(Silvester)에 개인이 하는 불꽃놀이를 금지하려는 도시들에 대한 기사에 달린 독자 의견입니다. 글쓴이가 ‘금지’에 찬성하면 Ja, 반대하면 Nein입니다.",
-  "tip": "질문은 ‘이 사람이 개인 불꽃놀이의 금지에 찬성하는가’입니다. 불꽃놀이를 좋아하는 사람이 Nein, 없애자는 사람이 Ja이므로 거꾸로 고르지 않도록 조심하십시오. 질문이 묻는 것은 개인의 불꽃놀이입니다. 시가 여는 불꽃놀이는 괜찮다고 해도 개인의 것을 없애자고 하면 Ja입니다(20번). 완전히 금지하는 대신 구역을 나누자는 사람(22번)과, 조건이 채워지지 않아 개인의 폭죽을 남겨 두자는 사람(25번)은 Nein입니다. 이해한다는 말로 시작하는 글(21번), 가족의 의견으로 시작하는 글(24번), 생각이 바뀐 글(23번)은 뒤쪽을 보십시오.",
+  "tip": "질문은 ‘이 사람이 개인 불꽃놀이의 금지에 찬성하는가’입니다. 불꽃놀이를 좋아하는 사람이 Nein, 없애자는 사람이 Ja이므로 거꾸로 고르지 않도록 조심하십시오. 질문이 묻는 것은 개인의 불꽃놀이입니다. 시가 여는 불꽃놀이는 괜찮다고 해도 개인의 것을 없애자고 하면 Ja입니다(21번). 완전히 금지하는 대신 구역을 나누자는 사람(22번)과, 조건이 채워지지 않아 개인의 폭죽을 남겨 두자는 사람(25번)은 Nein입니다. 이해한다는 말로 시작하는 글(20번), 가족의 의견으로 시작하는 글(24번), 생각이 바뀐 글(23번)은 뒤쪽을 보십시오.",
   "items": [
-    {"no": "20", "ans": "J",
-     "basis": [["Ein großes Feuerwerk der Stadt, weit weg von den Wohnhäusern, wäre für mich in Ordnung. Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören, denn sie bedeutet für die Tiere eine enorme Belastung.", "주택에서 멀리 떨어진 곳에서 시가 여는 큰 불꽃놀이라면 저는 괜찮아요. 하지만 길마다 로켓 폭죽과 폭음탄을 터뜨려 대는 일은 이제 그만해야 해요. 동물들에게 엄청난 부담이 되니까요."]],
-     "why": "수의사 Sabine에게 섣달그믐은 동물들 때문에 1년 중 가장 힘든 밤입니다. 시의 큰 불꽃놀이는 괜찮다고 하지만, 길마다 터뜨리는 것(Die Knallerei … in jeder einzelnen Straße)은 그만해야 한다고 합니다. 이것이 개인의 불꽃놀이이므로 금지에 찬성입니다. Ja입니다.",
-     "trap": "„wäre für mich in Ordnung“(괜찮을 것이다)을 보고 불꽃놀이에 찬성하는 사람이라고 생각해 Nein을 고르기 쉽습니다. 괜찮다는 것은 시의 불꽃놀이이고, 질문은 개인의 불꽃놀이에 대한 것입니다."},
-    {"no": "21", "ans": "N",
+    {"no": "20", "ans": "N",
      "basis": [["Ich kann gut verstehen, dass sich viele über den Lärm und den Müll am Neujahrsmorgen ärgern. Trotzdem halte ich ein Verbot für den falschen Weg.", "많은 사람이 새해 아침의 소음과 쓰레기에 화를 내는 건 잘 이해해요. 그래도 저는 금지가 잘못된 길이라고 생각해요."]],
      "why": "먼저 이해한다고 하고, Trotzdem(그래도) 뒤에서 금지는 잘못된 길(den falschen Weg)이라고 합니다. 금지를 지키는지 감시할 사람이 없고, 사람들이 외국에서 더 위험한 폭죽을 살 것이라는 이유를 듭니다. 마지막 문장 „Mehr Sicherheit bringt ein Verbot also nicht“도 같은 뜻입니다. Nein입니다.",
      "trap": "첫 문장 „Ich kann gut verstehen, dass …“만 읽고 Ja를 고르기 쉽습니다. 이해한다는 말은 찬성이 아닙니다."},
+    {"no": "21", "ans": "J",
+     "basis": [["Ein großes Feuerwerk der Stadt, weit weg von den Wohnhäusern, wäre für mich in Ordnung. Die Knallerei mit Raketen und Böllern in jeder einzelnen Straße muss aber endlich aufhören, denn sie bedeutet für die Tiere eine enorme Belastung.", "주택에서 멀리 떨어진 곳에서 시가 여는 큰 불꽃놀이라면 저는 괜찮아요. 하지만 길마다 로켓 폭죽과 폭음탄을 터뜨려 대는 일은 이제 그만해야 해요. 동물들에게 엄청난 부담이 되니까요."]],
+     "why": "수의사 Sabine에게 섣달그믐은 동물들 때문에 1년 중 가장 힘든 밤입니다. 시의 큰 불꽃놀이는 괜찮다고 하지만, 길마다 터뜨리는 것(Die Knallerei … in jeder einzelnen Straße)은 그만해야 한다고 합니다. 이것이 개인의 불꽃놀이이므로 금지에 찬성입니다. Ja입니다.",
+     "trap": "„wäre für mich in Ordnung“(괜찮을 것이다)을 보고 불꽃놀이에 찬성하는 사람이라고 생각해 Nein을 고르기 쉽습니다. 괜찮다는 것은 시의 불꽃놀이이고, 질문은 개인의 불꽃놀이에 대한 것입니다."},
     {"no": "22", "ans": "N",
      "basis": [["Statt das Feuerwerk ganz zu verbieten, sollte jede Stadt Zonen festlegen: In der Altstadt und in der Nähe von Krankenhäusern und Altenheimen darf niemand Böller zünden, auf großen Plätzen und Wiesen am Stadtrand dagegen schon.", "불꽃놀이를 완전히 금지하는 대신, 도시마다 구역을 정해야 해요. 구시가지와 병원, 양로원 근처에서는 아무도 폭죽을 터뜨리면 안 되고, 반면 도시 외곽의 큰 광장과 풀밭에서는 해도 돼요."]],
      "why": "Statt das Feuerwerk ganz zu verbieten(불꽃놀이를 완전히 금지하는 대신)이 금지에 반대한다는 표시입니다. Eva는 구역을 나누어 일부 장소에서는 계속 할 수 있게 하자고 합니다. 자기 도시에서 이 규칙(Regelung)이 잘 통한다고도 합니다. Nein입니다.",

@@ -560,7 +560,7 @@
        "type": "abc",
        "stem": "Wer mit dem Auto kommt, …",
        "options": {
-        "a": "kann kostenlos direkt am Marktplatz parken.",
+        "a": "parkt kostenlos am Marktplatz.",
         "b": "fährt vom Messegelände mit dem Bus weiter.",
         "c": "bezahlt zwölf Euro für einen Parkplatz am Messegelände."
        },
@@ -582,7 +582,7 @@
        "type": "abc",
        "stem": "Das Angebot in der Sportabteilung …",
        "options": {
-        "a": "gilt bis Ende der Woche für alle Laufschuhe.",
+        "a": "gilt die ganze Woche.",
         "b": "gilt nur bis zum Abend.",
         "c": "gilt heute für alle Artikel im dritten Stock."
        },
@@ -605,7 +605,7 @@
        "stem": "Die Sonnenbrille …",
        "options": {
         "a": "ist in zehn Minuten fertig.",
-        "b": "kann am Samstag abgeholt werden.",
+        "b": "ist am Samstag fertig.",
         "c": "braucht noch einige Tage."
        },
        "answer": "c"
@@ -745,23 +745,23 @@
     },
     {
      "no": "26",
-     "text": "Für viele Eltern ist es wichtig, dass ihr Kind während des Schultags erreichbar ist.",
-     "answer": "a"
-    },
-    {
-     "no": "27",
      "text": "Durch ein Verbot verschwinden die Schwierigkeiten nicht, sie treten dann nur außerhalb der Schule auf.",
      "answer": "c"
     },
     {
+     "no": "27",
+     "text": "Für viele Eltern ist es wichtig, dass ihr Kind während des Schultags erreichbar ist.",
+     "answer": "a"
+    },
+    {
      "no": "28",
-     "text": "Die jüngsten Schüler sind noch nicht in der Lage, sich selbst Regeln zu geben.",
-     "answer": "b"
+     "text": "Aus dem Ausland gibt es bereits Ergebnisse zu Handyverboten.",
+     "answer": "a"
     },
     {
      "no": "29",
-     "text": "Aus dem Ausland gibt es bereits Ergebnisse zu Handyverboten.",
-     "answer": "a"
+     "text": "Die jüngsten Schüler sind noch nicht in der Lage, sich selbst Regeln zu geben.",
+     "answer": "b"
     },
     {
      "no": "30",
@@ -1260,20 +1260,20 @@
     "note": "Weiß: „wenn wir das nicht in der Schule lernen, wo dann?“ und „dann bitte mit Unterricht dazu“; Lindner hat nur „nichts einzuwenden“."
    },
    "26": {
-    "type": "S",
-    "note": "Der Moderator: „sie wollen ihr Kind tagsüber erreichen können“ = erreichbar; Lindner antwortet mit dem Sekretariat."
-   },
-   "27": {
     "type": "P",
     "note": "Weiß: „verschiebt das Problem nur nach Hause“, „passiert dann eben nach 16 Uhr“ = außerhalb der Schule."
    },
-   "28": {
-    "type": "P",
-    "note": "Lindner: „Die brauchen klare Grenzen, die sie sich nicht selbst setzen können.“"
+   "27": {
+    "type": "S",
+    "note": "Der Moderator: „sie wollen ihr Kind tagsüber erreichen können“ = erreichbar; Lindner antwortet mit dem Sekretariat."
    },
-   "29": {
+   "28": {
     "type": "S",
     "note": "Der Moderator nennt Norwegen („Schulen mit Verbot bessere Noten“) = Ausland; Lindner spricht nur über ihre Schule."
+   },
+   "29": {
+    "type": "P",
+    "note": "Lindner: „Die brauchen klare Grenzen, die sie sich nicht selbst setzen können.“"
    },
    "30": {
     "type": "P",

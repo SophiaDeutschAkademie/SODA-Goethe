@@ -1793,6 +1793,8 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
         '<div class="bx ' + (pass ? 'ok' : 'no') + '"><small>Bestehensgrenze 60 Punkte</small><b>' + (pass ? 'bestanden' : 'nicht bestanden') + '</b></div></div>' +
         '<div class="tparts">' + Object.keys(sc.per).map(function (k) { return '<span>Teil ' + k + ' · ' + sc.per[k].c + '/' + sc.per[k].n + '</span>'; }).join('') + '</div>' +
         '<p class="note" style="margin:0 0 12px">30문항 중 18문항(60점) 이상이면 합격선입니다. 점수 = 정답 수 × 100 ÷ 30.</p>';
+      /* 이 시험을 푼 뒤에 문항을 고쳐 정답이 달라졌으면 알립니다(점수와 ✓/✗는 푼 날 저장한 것). */
+      if (sc.rows.some(function (r) { return ITEM[r.no] && ITEM[r.no].answer !== r.a; })) h += '<p class="note" style="margin:0 0 12px">이 시험을 푼 뒤에 문항을 고쳤습니다. 점수와 ✓/✗는 푼 날의 정답으로 채점한 것입니다. 아래 표의 문항과 선지는 고친 뒤의 글이라 답과 맞지 않는 줄이 있을 수 있습니다.</p>';
       h += '<table class="rv"><thead><tr><th>Nr.</th><th>Aufgabe</th><th>Ihre Antwort</th><th>Lösung</th><th></th></tr></thead><tbody>';
       var lastT = 0;
       sc.rows.forEach(function (r) {

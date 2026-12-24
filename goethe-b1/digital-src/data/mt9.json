@@ -527,7 +527,7 @@
        "options": {
         "a": "sollen ihre Zelte abbauen und die Nacht im Auto verbringen.",
         "b": "dürfen an einem anderen Ort übernachten.",
-        "c": "bekommen an der Rezeption ein neues Zelt."
+        "c": "bekommen ein neues Zelt."
        },
        "answer": "b"
       }
@@ -547,11 +547,11 @@
        "type": "abc",
        "stem": "Tarek soll …",
        "options": {
-        "a": "für alle Helfer etwas zu essen mitbringen.",
+        "a": "ein Gerät mitbringen, falls er eines hat.",
         "b": "gleich zur neuen Wohnung in der Gartenstraße kommen.",
-        "c": "ein Gerät mitbringen, falls er eines hat."
+        "c": "etwas zu essen mitbringen."
        },
-       "answer": "c"
+       "answer": "a"
       }
      ]
     },
@@ -739,32 +739,32 @@
    "items": [
     {
      "no": "23",
-     "text": "Aus manchen Regionen ist der Zug für Geschäftsreisen keine echte Alternative.",
-     "answer": "b"
-    },
-    {
-     "no": "24",
      "text": "Von Stadtmitte zu Stadtmitte ist man auf bestimmten Strecken mit der Bahn schneller am Ziel.",
      "answer": "c"
     },
     {
-     "no": "25",
-     "text": "Die Reisezeit lässt sich in der Bahn sinnvoller nutzen als in der Luft.",
-     "answer": "c"
+     "no": "24",
+     "text": "Aus manchen Regionen ist der Zug für Geschäftsreisen keine echte Alternative.",
+     "answer": "b"
     },
     {
-     "no": "26",
+     "no": "25",
      "text": "Ein Nachbarland hat eine solche Regel schon eingeführt.",
      "answer": "a"
     },
     {
-     "no": "27",
+     "no": "26",
      "text": "Viele Beschäftigte in der Gegend könnten durch ein Verbot ihre Stelle verlieren.",
      "answer": "b"
     },
     {
+     "no": "27",
+     "text": "Seit 2019 ist die Zahl der Flüge innerhalb Deutschlands um fast die Hälfte gesunken.",
+     "answer": "a"
+    },
+    {
      "no": "28",
-     "text": "Im Vergleich zum Fliegen ist Bahnfahren zu teuer.",
+     "text": "Die Reisezeit lässt sich in der Bahn sinnvoller nutzen als in der Luft.",
      "answer": "c"
     },
     {
@@ -774,8 +774,8 @@
     },
     {
      "no": "30",
-     "text": "Seit 2019 ist die Zahl der Flüge innerhalb Deutschlands um fast die Hälfte gesunken.",
-     "answer": "a"
+     "text": "Im Vergleich zum Fliegen ist Bahnfahren zu teuer.",
+     "answer": "c"
     }
    ]
   }
@@ -1199,7 +1199,7 @@
    },
    "4": {
     "type": "P",
-    "note": "„Akkuschrauber mit, wenn du einen hast“ = ein Gerät, falls er eines hat; das Essen macht die Mutter (a, S); Treffpunkt ist die alte Wohnung (b)."
+    "note": "„Akkuschrauber mit, wenn du einen hast“ = ein Gerät, falls er eines hat; das Essen macht die Mutter (c, S); Treffpunkt ist die alte Wohnung (b)."
    },
    "5": {
     "type": "P",
@@ -1275,35 +1275,35 @@
    },
    "23": {
     "type": "P",
-    "note": "Krüger: Für viele Geschäftsleute ist das Flugzeug „die einzige vernünftige Verbindung“; Ebert sieht dagegen „eine gute Alternative“."
+    "note": "Ebert: Mit Anfahrt, Kontrolle und Warten ist der ICE „von Bahnhof zu Bahnhof“ „am Ende schneller“."
    },
    "24": {
     "type": "P",
-    "note": "Ebert: Mit Anfahrt, Kontrolle und Warten ist der ICE „von Bahnhof zu Bahnhof“ „am Ende schneller“."
+    "note": "Krüger: Für viele Geschäftsleute ist das Flugzeug „die einzige vernünftige Verbindung“; Ebert sieht dagegen „eine gute Alternative“."
    },
    "25": {
-    "type": "P",
-    "note": "Ebert: „Im Zug kann ich arbeiten … Im Flugzeug sitze ich eingeklemmt.“"
-   },
-   "26": {
     "type": "S",
     "note": "Die Moderatorin nennt das Verbot in Frankreich; Ebert spricht danach nur über das Bahnnetz."
    },
-   "27": {
+   "26": {
     "type": "P",
     "note": "Krüger: „ein großer Teil dieser Stellen in Gefahr“ – über 800 Beschäftigte am Flughafen."
    },
+   "27": {
+    "type": "S",
+    "note": "Nur die Moderatorin nennt Jahr und Zahl („Seit 2019 … fast halbiert“); Krüger bestätigt nur allgemein: „Das merken wir an unserem Flughafen jeden Tag.“"
+   },
    "28": {
     "type": "P",
-    "note": "Ebert: „Die Bahn muss günstiger werden.“ – Flug 39 Euro, Zug 120."
+    "note": "Ebert: „Im Zug kann ich arbeiten … Im Flugzeug sitze ich eingeklemmt.“"
    },
    "29": {
     "type": "P",
     "note": "Krüger: „Treibstoff aus Pflanzenresten und altem Speiseöl“, ein Drittel weniger Kerosin."
    },
    "30": {
-    "type": "S",
-    "note": "Nur die Moderatorin nennt Jahr und Zahl („Seit 2019 … fast halbiert“); Krüger bestätigt nur allgemein: „Das merken wir an unserem Flughafen jeden Tag.“"
+    "type": "P",
+    "note": "Ebert: „Die Bahn muss günstiger werden.“ – Flug 39 Euro, Zug 120."
    }
   }
  }

@@ -545,7 +545,7 @@
        "options": {
         "a": "Petra wie gewohnt vor ihrem Haus abholen.",
         "b": "unterwegs noch am Bahnhof halten.",
-        "c": "Frau Kraus vom Bahnhof aus anrufen."
+        "c": "Frau Kraus anrufen."
        },
        "answer": "b"
       }
@@ -740,13 +740,13 @@
     },
     {
      "no": "24",
-     "text": "Der ursprüngliche Zweck der Sommerzeit war es, weniger Strom zu verbrauchen.",
-     "answer": "a"
+     "text": "Was die Uhr anzeigt, ist den Tieren im Stall gleichgültig.",
+     "answer": "c"
     },
     {
      "no": "25",
-     "text": "Was die Uhr anzeigt, ist den Tieren im Stall gleichgültig.",
-     "answer": "c"
+     "text": "Der ursprüngliche Zweck der Sommerzeit war es, weniger Strom zu verbrauchen.",
+     "answer": "a"
     },
     {
      "no": "26",
@@ -1266,12 +1266,12 @@
     "note": "Böhm: Nach der Umstellung „schlafen viele Menschen schlechter“."
    },
    "24": {
-    "type": "S",
-    "note": "Die Moderatorin nennt den Grund; Steiner bestätigt nur („So hat man es uns damals erklärt“)."
-   },
-   "25": {
     "type": "P",
     "note": "Steiner: „Den Kühen ist egal, was auf der Uhr steht.“"
+   },
+   "25": {
+    "type": "S",
+    "note": "Die Moderatorin nennt den Grund; Steiner bestätigt nur („So hat man es uns damals erklärt“)."
    },
    "26": {
     "type": "P",

@@ -564,11 +564,11 @@
        "type": "abc",
        "stem": "Die Autofahrer sollen …",
        "options": {
-        "a": "bis gegen 18 Uhr auf der A7 warten.",
+        "a": "wegen der Sperrung einen Umweg fahren.",
         "b": "über die A1 bei Bargteheide ausweichen.",
-        "c": "einen Umweg fahren."
+        "c": "bis gegen 18 Uhr auf der A7 warten."
        },
-       "answer": "c"
+       "answer": "a"
       }
      ]
     },
@@ -609,7 +609,7 @@
        "stem": "Herr Lang …",
        "options": {
         "a": "kann das Rad auch am Sonntag in der Werkstatt abholen.",
-        "b": "bekommt den neuen Sattel ohne zusätzliche Kosten eingebaut.",
+        "b": "bekommt den neuen Sattel kostenlos.",
         "c": "muss mehr als die genannten 60 Euro bezahlen."
        },
        "answer": "c"
@@ -759,13 +759,13 @@
     },
     {
      "no": "28",
-     "text": "Die nötigen Bauarbeiten an Ampeln und Kreuzungen kosten viel Geld.",
-     "answer": "c"
+     "text": "Vor allem die jüngsten und die ältesten Fußgänger würden profitieren.",
+     "answer": "b"
     },
     {
      "no": "29",
-     "text": "Vor allem die jüngsten und die ältesten Fußgänger würden profitieren.",
-     "answer": "b"
+     "text": "Die nötigen Bauarbeiten an Ampeln und Kreuzungen kosten viel Geld.",
+     "answer": "c"
     },
     {
      "no": "30",
@@ -1197,7 +1197,7 @@
    },
    "6": {
     "type": "W",
-    "note": "Die A1 wird erwähnt, dort ist die Baustelle aber beendet (b); 18 Uhr ist die Prognose, kein Rat (a); „über Bad Segeberg“ = Umweg."
+    "note": "Die A1 wird erwähnt, dort ist die Baustelle aber beendet (b); 18 Uhr ist die Prognose, kein Rat (c); „über Bad Segeberg“ = Umweg."
    },
    "7": {
     "type": "P",
@@ -1284,12 +1284,12 @@
     "note": "Die Moderatorin nennt die bestehenden 30er-Zonen; Weber greift sie nur auf („Richtig, und dort sehen wir auch, wem es nützt“)."
    },
    "28": {
-    "type": "Z",
-    "note": "Demir: Ampeln, Kreuzungen, Schilder – „über zwei Millionen Euro“; Weber verweist auf „ohnehin geplanten Bauarbeiten“."
-   },
-   "29": {
     "type": "P",
     "note": "Weber: Kinder „schätzen Entfernungen und Geschwindigkeiten schlecht ein“, ältere Menschen „brauchen länger“."
+   },
+   "29": {
+    "type": "Z",
+    "note": "Demir: Ampeln, Kreuzungen, Schilder – „über zwei Millionen Euro“; Weber verweist auf „ohnehin geplanten Bauarbeiten“."
    },
    "30": {
     "type": "S",
