@@ -202,7 +202,7 @@
           "no": "18",
           "stem": "Maximierer …",
           "options": {
-            "a": "treffen meist die beste Wahl.",
+            "a": "treffen am Ende meistens die beste Wahl.",
             "b": "sind nach dem Kauf zufrieden.",
             "c": "zweifeln auch nach einer guten Wahl."
           },
@@ -527,7 +527,7 @@
           "options": {
             "a": "Sie finden dort geeignete Bäume.",
             "b": "Sie finden Futter und haben kaum Feinde.",
-            "c": "Sie werden von Anwohnern gefüttert."
+            "c": "Sie werden dort von vielen Anwohnern gefüttert."
           },
           "answer": "b"
         },
@@ -556,7 +556,7 @@
           "stem": "Laut Frau Heller beschweren sich Anwohner …",
           "options": {
             "a": "über Angriffe auf Spaziergänger.",
-            "b": "über Lärm und Schmutz durch die Kolonien.",
+            "b": "über Lärm und Schmutz.",
             "c": "über Schäden in ihren Gärten."
           },
           "answer": "b"
@@ -675,7 +675,7 @@
           "no": "27",
           "stem": "Im Schlaf …",
           "options": {
-            "a": "löscht das Gehirn Unwichtiges.",
+            "a": "löscht das Gehirn unwichtige Informationen.",
             "b": "ruht sich das Gehirn aus.",
             "c": "wird Gelerntes dauerhaft gespeichert."
           },
@@ -1136,8 +1136,8 @@
       "sung; die Namen fallen regelmäßig, und die drei",
       "Stimmen (zwei Frauen, ein Mann) sind gut zu",
       "unterscheiden.",
-      "Optionen       Die Lösung ist in 5 von 25 Fällen die längste Option,",
-      "in 13 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
       "ben a 8 × · b 9 × · c 8 ×."
     ]
   },

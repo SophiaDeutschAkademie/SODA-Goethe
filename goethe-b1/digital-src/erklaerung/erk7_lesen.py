@@ -197,7 +197,7 @@ LESEN5 = {
      "vocab": [["lediglich", "~만, 단지(= nur)"], ["der Tarif, -e", "요금"], ["die Reservierung, -en", "예약"]]},
     {"no": "29", "ans": "c",
      "basis": [["Bei Maschinen wie Fliesenschneidern und Bohrhämmern erläutert Ihnen unser Fachpersonal vor der Abholung die Bedienung des jeweiligen Geräts. Diese Einweisung ist kostenlos, aber verpflichtend; planen Sie dafür etwa 15 Minuten ein.", "타일 절단기와 해머 드릴 같은 기계는 찾아가기 전에 저희 전문 직원이 그 기기의 사용법을 설명해 드립니다. 이 사용 안내는 무료이지만 반드시 받아야 합니다. 15분쯤 걸린다고 생각하십시오."]],
-     "why": "verpflichtend(의무인)이므로 설명을 꼭 들어야 합니다. erläutert Ihnen … die Bedienung(사용법을 설명한다)이 보기 c의 sich die Bedienung des Geräts erklären lassen(기기의 사용법을 설명 듣다)입니다. erläutern과 erklären은 같은 뜻입니다.",
+     "why": "verpflichtend(의무인)이므로 설명을 꼭 들어야 합니다. erläutert Ihnen … die Bedienung(사용법을 설명한다)이 보기 c의 sich das Gerät genau erklären lassen(기기에 대해 자세히 설명 듣다)입니다. erläutern과 erklären은 같은 뜻입니다.",
      "wrong": {"a": "„Diese Einweisung ist kostenlos“ 사용 안내는 무료입니다. 보기의 extra bezahlen(따로 돈을 내다)이 틀립니다.",
                "b": "Gewerbeanmeldung(사업자 등록증)의 사본은 회사 고객(Firmenkunden)만 냅니다. 해머 드릴과는 관계가 없습니다."},
      "vocab": [["erläutern", "설명하다"], ["die Einweisung, -en", "사용 안내, 사용법 교육"], ["verpflichtend", "의무인"]]},

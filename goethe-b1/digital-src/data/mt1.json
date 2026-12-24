@@ -80,7 +80,7 @@
        "stem": "In diesem Text geht es um …",
        "options": {
         "a": "eine Stadt, die auf öffentlichen Flächen Lebensmittel für alle anbaut.",
-        "b": "eine Schulklasse, die sich um die Kräuterbeete am Bahnhof kümmert.",
+        "b": "eine Schulklasse, die sich um die Kräuterbeete vor dem Bahnhof kümmert.",
         "c": "Ehrenamtliche, die Obst und Gemüse an Bedürftige verteilen."
        },
        "answer": "a"
@@ -132,7 +132,7 @@
        "no": "11",
        "stem": "Ruth Kessler …",
        "options": {
-        "a": "hatte mehr Lesestoff, als sie selbst noch brauchen konnte.",
+        "a": "hatte mehr Lesestoff, als sie noch brauchen konnte.",
         "b": "zahlt der Gemeinde für die Kabine eine hohe Jahresmiete.",
         "c": "hat die Regale für die Kabine selbst gezimmert."
        },
@@ -674,7 +674,7 @@
      "options": {
       "a": "kann man sich gegen Gebühr im Dorf ausleihen.",
       "b": "dürfen nur mit einem eigenen Helm benutzt werden.",
-      "c": "kann man auf dem Hof ausleihen, ohne dafür zu bezahlen."
+      "c": "kann man auf dem Hof ohne Bezahlung ausleihen."
      },
      "answer": "c"
     }

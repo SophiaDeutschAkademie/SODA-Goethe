@@ -537,7 +537,7 @@
      "options": {
       "a": "sie ihn selbst nicht mehr sicher beherrschen.",
       "b": "er in vielen Berufen ausdrücklich unerwünscht ist.",
-      "c": "sie fürchten, für weniger gebildet gehalten zu werden."
+      "c": "sie fürchten, damit weniger gebildet zu wirken."
      },
      "answer": "c"
     },
@@ -576,7 +576,7 @@
      "stem": "Herr Wendel wünscht sich, dass Menschen …",
      "options": {
       "a": "Dialekt als eigenes Schulfach lernen.",
-      "b": "je nach Situation zwischen den Varianten wechseln.",
+      "b": "je nach Situation die Sprachform wechseln.",
       "c": "ihre Kinder konsequent auf Hochdeutsch erziehen."
      },
      "answer": "b"
@@ -637,7 +637,7 @@
      "options": {
       "a": "halten sich für bessere Zuhörer, als sie sind.",
       "b": "hören im Beruf besser zu.",
-      "c": "können sich schlecht konzentrieren."
+      "c": "können sich beim Zuhören schlecht konzentrieren."
      },
      "answer": "a"
     },
@@ -1136,8 +1136,8 @@
    "eine eigene Meinung und ist zweimal die Lösung; die",
    "Runde ist gemischt (zwei Frauen, ein Mann), die Na-",
    "men fallen regelmäßig.",
-   "Optionen       Die Lösung ist in 2 von 25 Fällen die längste Option,",
-   "in 16 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+   "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+   "in 18 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
    "ben a 8 × · b 8 × · c 9 ×."
   ]
  },

@@ -89,7 +89,7 @@ HOEREN2 = {
                ["Gefährlich wird es, wenn es nachts nicht mehr abkühlt. Dann kann sich der Körper im Schlaf nicht erholen", "위험해지는 것은 밤에 더 이상 식지 않을 때입니다. 그러면 몸이 자는 동안 회복할 수 없습니다"]],
      "why": "Hartung 박사는 한낮의 더위가 아니라(gar nicht die Mittagshitze) 밤에 식지 않는 것이 위험하다고 합니다. 그러면 몸이 자는 동안 회복하지 못합니다. 보기 b의 sich der Körper nachts kaum noch erholen kann(밤에 몸이 거의 회복하지 못한다)과 같습니다.",
      "wrong": {"a": "„Das eigentliche Problem ist gar nicht die Mittagshitze“ 한낮의 더위는 진짜 문제가 아니라고 분명히 말합니다.",
-               "c": "그늘(Schatten)은 나무 이야기(13번)에서 나옵니다. 거리에 그늘이 없다는 것을 가장 큰 문제로 말하지 않습니다."}},
+               "c": "그늘(Schatten)은 나무 이야기(13번)에서 나옵니다. 거리에 그늘이 부족하다는 것을 가장 큰 문제로 말하지 않습니다."}},
     {"no": "12", "ans": "c",
      "stko": "Hartung 씨에 따르면 특히 위험한 사람들은 … 사람들입니다.",
      "basis": [["Überraschend ist für viele, wo die Gefahr am größten ist: nicht in den Hochhäusern, sondern in Dachwohnungen alter Häuser, die kaum gedämmt sind.", "많은 사람이 놀라는 것은 위험이 가장 큰 곳입니다. 고층 건물이 아니라 단열이 거의 안 된 오래된 집의 꼭대기 층입니다."]],

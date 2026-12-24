@@ -134,7 +134,7 @@
        "no": "11",
        "stem": "Wer an einem Tag für Einsätze eingeteilt ist, …",
        "options": {
-        "a": "muss die verlorene Arbeitszeit später nacharbeiten.",
+        "a": "muss die verlorene Arbeitszeit an einem anderen Tag nacharbeiten.",
         "b": "bekommt dafür vom Arbeitgeber einen höheren Lohn.",
         "c": "darf bei Alarm ohne Weiteres seinen Job unterbrechen."
        },
@@ -476,7 +476,7 @@
      "no": "28",
      "stem": "Wer ein Gerät über das Wochenende braucht, …",
      "options": {
-      "a": "kann von einem günstigeren Wochenendtarif profitieren.",
+      "a": "kann vom günstigeren Wochenendtarif profitieren.",
       "b": "muss es spätestens zwei Wochen vorher reservieren.",
       "c": "muss für Samstag und Sonntag zwei Miettage bezahlen."
      },
@@ -488,7 +488,7 @@
      "options": {
       "a": "muss man für die Einweisung extra bezahlen.",
       "b": "muss man eine Kopie der Gewerbeanmeldung vorlegen.",
-      "c": "muss man sich die Bedienung des Geräts erklären lassen."
+      "c": "muss man sich das Gerät genau erklären lassen."
      },
      "answer": "c"
     },

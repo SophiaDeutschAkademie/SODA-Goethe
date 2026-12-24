@@ -40,13 +40,13 @@ LESEN1 = {
   ]}
 
 LESEN2 = {
-  "tip": "두 글 모두 첫 문항(7번, 10번)은 글 전체의 주제를 묻습니다. 글에 나오는 단어로 만든 보기를 조심하십시오. 수영장 글의 Schulklassen, Hallenbad, Schwimmlehrer(7번 a, c), Pedibus 글의 Haltestellen, Linienbus, Elterntaxis(10번 a, b)는 본문에 나오지만 주제가 아닙니다. 정답은 본문과 다른 말로 바뀌어 나옵니다(Nichtschwimmer → Erwachsene, die erst spät im Leben Schwimmstunden nehmen). 두 번째 글은 스위스 신문이어서 ß 대신 ss를 씁니다(Fuss, Strasse, Grosseltern). 나머지 문항에서는 eigentlich(원래), erst(~에야), nur(~만) 같은 말을 확인하십시오. 9번은 ‘50퍼센트 할인’과 ‘무료’, ‘일요일 오전’과 ‘저녁’을 구별해야 합니다.",
+  "tip": "두 글 모두 첫 문항(7번, 10번)은 글 전체의 주제를 묻습니다. 글에 나오는 단어로 만든 보기를 조심하십시오. 수영장 글의 Schulklassen, Hallenbad, Schwimmlehrer(7번 a, c), Pedibus 글의 Haltestellen, Linienbus, Elterntaxis(10번 a, b)는 본문에 나오지만 주제가 아닙니다. 정답은 본문과 다른 말로 바뀌어 나옵니다(Nichtschwimmer → Erwachsene, die erst spät Schwimmstunden nehmen). 두 번째 글은 스위스 신문이어서 ß 대신 ss를 씁니다(Fuss, Strasse, Grosseltern). 나머지 문항에서는 eigentlich(원래), erst(~에야), nur(~만) 같은 말을 확인하십시오. 9번은 ‘50퍼센트 할인’과 ‘무료’, ‘일요일 오전’과 ‘저녁’을 구별해야 합니다.",
   "texts": [
     {"intro": "Lindenau의 실내 수영장이 수영을 배운 적이 없는 어른들을 위한 강좌를 연다는 기사입니다. 화요일 저녁 20시에 다른 손님 없이 진행합니다.",
      "items": [
        {"no": "7", "ans": "b",
         "basis": [["Zehn Nichtschwimmer zwischen 25 und 68 Jahren stehen dann im flachen Becken – Menschen, die als Kinder nie die Gelegenheit hatten, schwimmen zu lernen.", "그 시간이면 수영을 못하는 25세에서 68세 사이의 사람 열 명이 얕은 풀에 서 있습니다. 어릴 때 수영을 배울 기회가 없었던 사람들입니다."]],
-        "why": "어릴 때 수영을 배우지 못한 어른들이 이제 배운다는 것이 글 전체의 내용입니다. 보기 b의 Erwachsene, die erst spät im Leben Schwimmstunden nehmen(인생에서 늦게야 수영 수업을 받는 어른들)이 이 뜻입니다. Erwachsene는 제목 아래 요약(lead)에 나오는 말입니다.",
+        "why": "어릴 때 수영을 배우지 못한 어른들이 이제 배운다는 것이 글 전체의 내용입니다. 보기 b의 Erwachsene, die erst spät Schwimmstunden nehmen(늦게야 수영 수업을 받는 어른들)이 이 뜻입니다. Erwachsene는 제목 아래 요약(lead)에 나오는 말입니다.",
         "wrong": {"a": "Schulklassen(학교 학급)은 그 시간에 수영장에서 더는 훈련하지 않는다는 말로 한 번 나올 뿐입니다. Hallenbad는 장소일 뿐입니다.",
                   "c": "„Wolff sucht deshalb dringend weitere Schwimmlehrerinnen und Schwimmlehrer mit Erfahrung.“ 경험 있는 강사를 더 찾는다는 말입니다. 강사를 양성한다는(ausbilden) 말이 아니고, 글의 주제도 아닙니다."},
         "vocab": [["der Nichtschwimmer, -", "수영을 못하는 사람"], ["das Becken, -", "(수영장의) 풀"], ["die Gelegenheit, -en", "기회"]]},

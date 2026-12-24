@@ -107,7 +107,7 @@ HOEREN2 = {
      "stko": "시즌이 끝날 때 …",
      "basis": [["Wer den ganzen Sommer über bleibt und zuverlässig arbeitet, kann sich anschließend für die Wintersaison bewerben; drei Ihrer Vorgängerinnen und Vorgänger arbeiten heute fest bei uns.", "여름 내내 남아서 성실하게 일한 사람은 이어서 겨울 시즌에 지원할 수 있습니다. 여러분보다 먼저 일했던 사람 중 세 명은 지금 저희 호텔의 정직원입니다."]],
      "why": "여름 내내 성실하게 일하면 겨울 시즌에 지원할 수 있고, 실제로 세 명이 정직원이 되었습니다(arbeiten heute fest bei uns). 보기 c의 haben gute Kräfte die Chance, auch im Winter zu arbeiten(일 잘하는 사람은 겨울에도 일할 기회가 있다)과 같습니다. 지원할 수 있다(sich bewerben können)가 die Chance haben(기회가 있다)으로, zuverlässig arbeiten이 gute Kräfte로, Wintersaison이 im Winter로 바뀌었습니다.",
-     "wrong": {"a": "„aber bitte sagen Sie uns eine Woche vorher, dass Sie eines möchten“ 증명서(Zeugnis)는 원하는 사람이 일주일 전에 말해야 받습니다. 모두가 받는 것이 아닙니다.",
+     "wrong": {"a": "„aber bitte sagen Sie uns eine Woche vorher, dass Sie eines möchten“ 증명서(Zeugnis)는 원하는 사람이 일주일 전에 말해야 받습니다. 모두가 자동으로(automatisch) 받는 것이 아닙니다.",
                "b": "팁(Trinkgeld)은 저녁마다 모아서 금요일마다 그 주에 일한 사람에게 나눕니다: „verteilen es am Freitag an alle, die in der Woche gearbeitet haben“. 시즌이 끝날 때의 일이 아닙니다."}},
   ]}
 

@@ -94,7 +94,7 @@ HOEREN2 = {
      "stko": "Sander 씨는 번역을 시작하기 전에 …",
      "basis": [["Ich lese ihn zuerst zweimal ganz, ohne eine Zeile zu übersetzen.", "먼저 한 줄도 옮기지 않고 소설 전체를 두 번 읽어요."],
                ["Erst wenn ich den Ton eines Buches im Ohr habe, fange ich an.", "책의 어조가 귀에 익어야 비로소 시작해요."]],
-     "why": "Sander 씨는 번역을 시작하기 전에 소설을 두 번 다 읽고, 책의 어조(Ton)가 귀에 들릴 때 시작합니다. 보기 c의 den Ton des ganzen Buches zu erfassen(책 전체의 어조를 파악하다)이 이것입니다.",
+     "why": "Sander 씨는 번역을 시작하기 전에 소설을 두 번 다 읽고, 책의 어조(Ton)가 귀에 들릴 때 시작합니다. 보기 c의 den Ton des Buches erfassen(책의 어조를 파악하다)이 이것입니다.",
      "wrong": {"a": "몇 장을 시험 삼아 먼저 번역한다는 말은 없습니다. 오히려 한 줄도 번역하지 않고 읽는다고 합니다.",
                "b": "„aber erst ganz am Ende, wenn die Übersetzung fertig ist“ 작가와는 번역을 다 마친 뒤에 이야기합니다. 시작하기 전이 아닙니다."}},
     {"no": "13", "ans": "b",

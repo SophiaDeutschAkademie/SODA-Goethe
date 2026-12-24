@@ -451,7 +451,7 @@
      "options": {
       "a": "darf man nur ein einziges Mal verlängern.",
       "b": "kann man ausschließlich am Schalter verlängern.",
-      "c": "kann man insgesamt bis zu zwölf Wochen behalten."
+      "c": "kann man maximal zwölf Wochen lang behalten."
      },
      "answer": "c"
     },

@@ -212,7 +212,7 @@
      "no": "19",
      "stem": "In den Experimenten zeigte sich, dass die Versuchspersonen …",
      "options": {
-      "a": "Aufgaben lieber anderen überließen.",
+      "a": "unangenehme Aufgaben lieber anderen Leuten überließen.",
       "b": "ihr späteres Ich wie einen Fremden behandelten.",
       "c": "sich für später zu viel vornahmen."
      },
@@ -422,7 +422,7 @@
        "options": {
         "a": "ihre Stimme ausbilden zu lassen.",
         "b": "nach einem Umzug Anschluss zu finden.",
-        "c": "besser mit Stress umgehen zu können."
+        "c": "besser mit Stress im Beruf umgehen zu können."
        },
        "answer": "b"
       }
@@ -486,7 +486,7 @@
        "type": "abc",
        "stem": "Die meisten Tiere werden zurückgebracht, weil die Halter …",
        "options": {
-        "a": "die Kosten falsch einschätzen.",
+        "a": "die hohen Kosten falsch einschätzen.",
         "b": "den Zeitaufwand unterschätzen.",
         "c": "keine passende Wohnung haben."
        },
@@ -528,7 +528,7 @@
      "options": {
       "a": "es mittags in der Stadt zu heiß wird.",
       "b": "sich der Körper nachts kaum noch erholen kann.",
-      "c": "es in vielen Straßen keinen Schatten gibt."
+      "c": "es in den meisten Straßen viel zu wenig Schatten gibt."
      },
      "answer": "b"
     },
@@ -537,7 +537,7 @@
      "stem": "Besonders gefährdet sind laut Frau Hartung Menschen, die …",
      "options": {
       "a": "in modernen Hochhäusern wohnen.",
-      "b": "sich tagsüber viel draußen aufhalten.",
+      "b": "sich tagsüber sehr lange draußen aufhalten.",
       "c": "unter schlecht gedämmten Dächern leben."
      },
      "answer": "c"
@@ -578,7 +578,7 @@
      "options": {
       "a": "die nötige Technik.",
       "b": "die Bereitschaft, sich unbeliebt zu machen.",
-      "c": "das Geld, um neue Grünflächen anzulegen."
+      "c": "das Geld, um zusätzliche Grünflächen anzulegen."
      },
      "answer": "b"
     }
@@ -656,7 +656,7 @@
      "no": "25",
      "stem": "Vertrauen entsteht vor allem durch …",
      "options": {
-      "a": "gemeinsame Ausflüge.",
+      "a": "gemeinsame Ausflüge mit dem ganzen Team.",
       "b": "Einzelgespräche mit der Leitung.",
       "c": "verlässliches Verhalten im Alltag."
      },
@@ -708,7 +708,7 @@
      "options": {
       "a": "mit Misserfolgen zu beginnen.",
       "b": "Schweigen sofort zu beenden.",
-      "c": "die Agenda vorab zu senden."
+      "c": "die Tagesordnung vorab zu senden."
      },
      "answer": "a"
     }
@@ -1137,8 +1137,8 @@
    "sung; die Namen fallen regelmäßig, und die drei",
    "Stimmen (zwei Frauen, ein Mann) sind gut zu",
    "unterscheiden.",
-   "Optionen       Die Lösung ist in 8 von 25 Fällen die längste Option,",
-   "in 11 die mittlere, in 6 die kürzeste; Lösungsbuchsta-",
+   "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+   "in 19 die mittlere, in 6 die kürzeste; Lösungsbuchsta-",
    "ben a 8 × · b 8 × · c 9 ×."
   ]
  },

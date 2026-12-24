@@ -213,7 +213,7 @@
      "stem": "Was gilt nach Kahles Erfahrung für viele Erwachsene?",
      "options": {
       "a": "Sie führen täglich Tagebuch.",
-      "b": "Sie brauchen einen Schreibkurs.",
+      "b": "Sie brauchen einen Kurs, um ihre Schrift zu verbessern.",
       "c": "Sie schreiben mit Übung bald wieder sicher."
      },
      "answer": "c"
@@ -485,7 +485,7 @@
        "type": "abc",
        "stem": "Was sagt Frau Keller über Apps?",
        "options": {
-        "a": "Sie bestimmen Pilze meist zuverlässig.",
+        "a": "Sie bestimmen Pilze in den meisten Fällen zuverlässig.",
         "b": "Pilzberatungen empfehlen sie.",
         "c": "Sie eignen sich für eine erste Einschätzung."
        },
@@ -657,7 +657,7 @@
      "options": {
       "a": "bei gezielter Suche.",
       "b": "in entspannten Momenten.",
-      "c": "nach dem Aufwachen."
+      "c": "morgens kurz nach dem Aufwachen."
      },
      "answer": "b"
     },
@@ -665,7 +665,7 @@
      "no": "26",
      "stem": "Wer ständig aufs Handy schaut, …",
      "options": {
-      "a": "findet schneller Lösungen.",
+      "a": "findet schneller kreative Lösungen.",
       "b": "entspannt sich besser.",
       "c": "lässt dem Kopf keinen Freiraum."
      },
@@ -695,7 +695,7 @@
      "no": "29",
      "stem": "Einschränkungen …",
      "options": {
-      "a": "bremsen neue Ideen.",
+      "a": "bremsen die Entstehung neuer Ideen.",
       "b": "kosten viel Geld.",
       "c": "fördern den Einfallsreichtum."
      },
@@ -1135,8 +1135,8 @@
    "gene Meinungen und ist zweimal die Lösung; die Na-",
    "men fallen regelmäßig, und die drei Stimmen (zwei",
    "Männer, eine Frau) sind gut zu unterscheiden.",
-   "Optionen       Die Lösung ist in 5 von 25 Fällen die längste Option,",
-   "in 15 die mittlere, in 5 die kürzeste; Lösungsbuchsta-",
+   "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+   "in 20 die mittlere, in 5 die kürzeste; Lösungsbuchsta-",
    "ben a 8 × · b 9 × · c 8 ×."
   ]
  },

@@ -183,7 +183,7 @@
      "stem": "Laut Maren Albrecht fühlt sich ein Mensch einsam, wenn …",
      "options": {
       "a": "er lange allein wohnt.",
-      "b": "er weniger Kontakte hat als andere.",
+      "b": "er deutlich weniger Kontakte hat als andere.",
       "c": "seine Beziehungen ihn nicht erfüllen."
      },
      "answer": "c"
@@ -204,7 +204,7 @@
      "options": {
       "a": "führt meist zu Depressionen.",
       "b": "setzt den Körper unter Stress.",
-      "c": "schadet mehr als Rauchen."
+      "c": "ist noch schädlicher als Rauchen."
      },
      "answer": "b"
     },
@@ -464,7 +464,7 @@
        "stem": "Während des Urlaubs der Frau …",
        "options": {
         "a": "gießt Herr Brandt ihre Blumen.",
-        "b": "nimmt ihre Schwester die Pakete an.",
+        "b": "nimmt ihre Schwester die Pakete für sie an.",
         "c": "kümmert sich Herr Brandt um ihre Post."
        },
        "answer": "c"
@@ -537,7 +537,7 @@
      "options": {
       "a": "übersetzt sie zur Probe einzelne Kapitel.",
       "b": "bespricht sie schwierige Stellen mit dem Autor.",
-      "c": "versucht sie, den Ton des ganzen Buches zu erfassen."
+      "c": "will sie den Ton des Buches erfassen."
      },
      "answer": "c"
     },
@@ -576,7 +576,7 @@
      "stem": "Jungen Übersetzern empfiehlt Frau Sander vor allem, …",
      "options": {
       "a": "möglichst lange im Ausland zu leben.",
-      "b": "zunächst nur Sachtexte zu übersetzen.",
+      "b": "zunächst nur einfache Sachtexte zu übersetzen.",
       "c": "an ihrem eigenen Deutsch zu arbeiten."
      },
      "answer": "c"
@@ -655,7 +655,7 @@
      "no": "25",
      "stem": "Die Zahl von 21 Tagen …",
      "options": {
-      "a": "stammt aus London.",
+      "a": "stammt aus einer Untersuchung in London.",
       "b": "gilt für einfache Gewohnheiten.",
       "c": "ist wissenschaftlich nicht belegt."
      },
@@ -1136,8 +1136,8 @@
    "zählt eigene Erfahrungen und ist zweimal die Lö-",
    "sung; die Runde ist gemischt (zwei Männer, eine",
    "Frau), die Namen fallen regelmäßig.",
-   "Optionen       Die Lösung ist in 6 von 25 Fällen die längste Option,",
-   "in 12 die mittlere, in 7 die kürzeste; Lösungsbuchsta-",
+   "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+   "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
    "ben a 9 × · b 7 × · c 9 ×."
   ]
  },

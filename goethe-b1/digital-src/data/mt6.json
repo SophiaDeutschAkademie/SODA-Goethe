@@ -136,7 +136,7 @@
        "stem": "Wer nicht allein zu einem kühlen Raum kommen kann, …",
        "options": {
         "a": "wird von der Krankenschwester des Pfarrsaals abgeholt.",
-        "b": "wird nach Anmeldung von Freiwilligen dorthin gebracht.",
+        "b": "wird nach Anmeldung von Freiwilligen hingebracht.",
         "c": "wird an heißen Tagen von einer Ärztin angerufen."
        },
        "answer": "b"
@@ -459,7 +459,7 @@
      "no": "28",
      "stem": "Ein Kind, das am Montag Fieber hatte, …",
      "options": {
-      "a": "darf erst wiederkommen, wenn es einen Tag lang beschwerdefrei war.",
+      "a": "muss noch einen Tag ohne Beschwerden zu Hause bleiben.",
       "b": "braucht ein ärztliches Attest, bevor es wieder in die Kita darf.",
       "c": "kann zurück in die Gruppe, sobald das Fieber weg ist."
      },
@@ -643,7 +643,7 @@
      "no": "12",
      "stem": "Nach dem letzten Läufer …",
      "options": {
-      "a": "holen die Helfer den Müll mit einem Auto ab.",
+      "a": "holen die Helfer den gesamten Müll mit einem Auto ab.",
       "b": "bringen die Helfer ihren Platz wieder in Ordnung.",
       "c": "ist die Arbeit der Helfer sofort zu Ende."
      },
@@ -655,7 +655,7 @@
      "options": {
       "a": "nicht von seiner Seite gehen, bis Sanitäter da sind.",
       "b": "ihm eine Tablette gegen die Beschwerden geben.",
-      "c": "ihn selbst zur nächsten Station bringen."
+      "c": "ihn selbst zur nächsten Station der Sanitäter bringen."
      },
      "answer": "a"
     },

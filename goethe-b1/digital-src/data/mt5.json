@@ -81,7 +81,7 @@
        "stem": "In diesem Text geht es um …",
        "options": {
         "a": "Schulklassen, die im Hallenbad schwimmen lernen.",
-        "b": "Erwachsene, die erst spät im Leben Schwimmstunden nehmen.",
+        "b": "Erwachsene, die erst spät Schwimmstunden nehmen.",
         "c": "ein Hallenbad, das dringend neue Schwimmlehrer ausbildet."
        },
        "answer": "b"
@@ -459,7 +459,7 @@
      "stem": "Wer eine Buchung 30 Minuten vor Fahrtbeginn absagt, …",
      "options": {
       "a": "hat dadurch keine zusätzlichen Kosten.",
-      "b": "darf vier Wochen lang nichts mehr reservieren.",
+      "b": "darf vier Wochen lang kein Fahrzeug mehr reservieren.",
       "c": "muss trotzdem einen Teil des Fahrpreises zahlen."
      },
      "answer": "c"
@@ -526,7 +526,7 @@
        "stem": "Die Ersatzbusse …",
        "options": {
         "a": "fahren wie sonst die Straßenbahn am Ausgang Süd ab.",
-        "b": "kann man mit der Eintrittskarte ohne Zusatzkosten nutzen.",
+        "b": "kann man mit der Eintrittskarte kostenlos nutzen.",
         "c": "bringen die Fans direkt zu den Parkplätzen am Stadion."
        },
        "answer": "b"
@@ -653,8 +653,8 @@
      "stem": "Im Kostümfundus …",
      "options": {
       "a": "dürfen nur Kinder etwas anprobieren.",
-      "b": "kann man Kostüme ausleihen.",
-      "c": "darf man einzelne Kleidungsstücke anprobieren."
+      "b": "kann man Kostüme für den Fasching ausleihen.",
+      "c": "darf man einzelne Stücke anprobieren."
      },
      "answer": "c"
     },

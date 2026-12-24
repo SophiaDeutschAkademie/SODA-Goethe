@@ -48,7 +48,7 @@ LESEN2 = {
        {"no": "7", "ans": "c",
         "basis": [["Jeden Mittwoch um 15 Uhr wird es im Supermarkt von Stefan Kröger in Oberkirchen schlagartig still", "매주 수요일 15시가 되면 Oberkirchen에 있는 Stefan Kröger의 슈퍼마켓은 갑자기 조용해집니다."],
                   ["Ihr Sohn ist Autist, und für ihn endete jeder Einkauf wegen des Lärms und des grellen Lichts in Tränen.", "그 어머니의 아들은 자폐가 있어서, 소음과 눈부신 조명 때문에 장보기가 매번 울음으로 끝났습니다."]],
-        "why": "매주 수요일 한 시간 동안 음악과 안내 방송을 끄고 조명을 낮춘다는 것이 글 전체의 내용입니다. 계기는 소음(Lärm) 때문에 장보기가 힘든 아이의 어머니가 보낸 편지였고, 지금은 조용히 장을 보고 싶은 여러 손님이 이용합니다. 가게 안이 너무 시끄럽다고 느끼는 사람들을 위한 서비스(Angebot)이므로 보기 c와 같습니다. Angebot은 본문에도 나오는 핵심 단어이고, 나머지는 다른 말로 바뀌었습니다(in Geschäften oft zu laut).",
+        "why": "매주 수요일 한 시간 동안 음악과 안내 방송을 끄고 조명을 낮춘다는 것이 글 전체의 내용입니다. 계기는 소음(Lärm) 때문에 장보기가 힘든 아이의 어머니가 보낸 편지였고, 지금은 조용히 장을 보고 싶은 여러 손님이 이용합니다. 가게 안이 너무 시끄럽다고 느끼는 사람들을 위한 서비스(Angebot)이므로 보기 c와 같습니다. Angebot은 본문에도 나오는 핵심 단어이고, 나머지는 다른 말로 바뀌었습니다(in Geschäften zu laut).",
         "wrong": {"a": "가게는 문을 닫지 않습니다. 그 시간에도 손님이 장을 보고 „Kasse mit Zeit“에서 계산합니다. 멈추는 것은 음악과 안내 방송입니다. Supermarkt, Mittwoch, Stunde는 본문의 단어이지만 schließt(문을 닫다)가 틀렸습니다.",
                   "b": "„Auch beim Kassenpersonal stößt die stille Stunde auf Zustimmung.“ 계산대 직원들도 조용한 시간에 찬성한다는 말이 한 번 나올 뿐입니다. 직원들이 바라서 생긴 것이 아닙니다."},
         "vocab": [["verstummen", "(소리가) 멎다"], ["unterbleiben", "(어떤 일이) 행해지지 않다"], ["der Lärm", "소음"]]},

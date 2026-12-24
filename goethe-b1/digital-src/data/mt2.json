@@ -543,7 +543,7 @@
        "stem": "Nele bittet Jan, …",
        "options": {
         "a": "Proviant für unterwegs mitzubringen.",
-        "b": "mit dem Auto zum Waldcafé zu fahren.",
+        "b": "sie mit dem Auto zum Waldcafé zu fahren.",
         "c": "die Getränke für alle mitzubringen."
        },
        "answer": "a"
@@ -667,7 +667,7 @@
      "no": "15",
      "stem": "Am Ende der Saison …",
      "options": {
-      "a": "bekommen alle Mitarbeitenden ein qualifiziertes Zeugnis.",
+      "a": "bekommen alle Mitarbeitenden automatisch ein qualifiziertes Zeugnis.",
       "b": "verteilt das Hotel das gesammelte Trinkgeld an alle.",
       "c": "haben gute Kräfte die Chance, auch im Winter zu arbeiten."
      },

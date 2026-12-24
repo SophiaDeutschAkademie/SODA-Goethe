@@ -75,7 +75,7 @@ LESEN2 = {
         "vocab": [["die Hitze", "더위"], ["aushalten", "견디다"], ["heuer (오스트리아)", "올해(= in diesem Jahr)"]]},
        {"no": "11", "ans": "b",
         "basis": [["Wer den Weg nicht allein schafft, kann sich von Freiwilligen des Roten Kreuzes abholen lassen; ein Anruf am Vortag genügt.", "혼자서 올 수 없는 사람은 적십자 자원봉사자들이 데리러 오게 할 수 있습니다. 전날 전화 한 통이면 됩니다."]],
-        "why": "Freiwillige des Roten Kreuzes(적십자 자원봉사자)가 보기 b의 Freiwillige이고, ein Anruf am Vortag(전날의 전화)가 nach Anmeldung(신청한 뒤)입니다. abholen lassen(데리러 오게 하다)이므로 자원봉사자가 공간까지 데려다줍니다(gebracht).",
+        "why": "Freiwillige des Roten Kreuzes(적십자 자원봉사자)가 보기 b의 Freiwillige이고, ein Anruf am Vortag(전날의 전화)가 nach Anmeldung(신청한 뒤)입니다. abholen lassen(데리러 오게 하다)이므로 자원봉사자가 공간까지 데려다줍니다(hingebracht).",
         "wrong": {"a": "간호사(Krankenschwester)는 일주일에 두 번 들러 혈압을 재는 사람입니다. 사람을 데리러 간다는 말은 없습니다.",
                   "c": "전화를 거는 사람은 의사가 아니라 자원봉사자(Ehrenamtliche)이고, 미리 신청한 노인에게 안부를 묻는 전화입니다. 공간까지 오는 방법과는 다른 이야기입니다."},
         "vocab": [["der/die Freiwillige, -n", "자원봉사자"], ["der Vortag, -e", "전날"], ["genügen", "충분하다"]]},
@@ -181,7 +181,7 @@ LESEN4 = {
 
 LESEN5 = {
   "intro": "아들이 9월부터 다닐 어린이집(Kita) Sonnenblume의 규정입니다. 운영 시간, 아이 데려가기, 아플 때, 식사, 휴원 기간, 해지가 항목별로 나옵니다.",
-  "tip": "문항의 핵심 말(Großmutter … abholt, Fieber, Geburtstag, Sommerferien)로 해당 항목을 먼저 찾으십시오. 정답 보기는 규정의 말을 바꿔 씁니다. unterschriebene Vollmacht(서명한 위임장)는 unterzeichnetes Schreiben(27번), 24 Stunden(24시간)은 einen Tag lang(28번), in der Gruppe(반에서)는 vor Ort(29번), bis zum 31. März(3월 31일까지)는 lange vor den Sommerferien(30번)이 됩니다. 이번 규정에는 ‘두 가지가 모두 필요하다’는 문장이 있습니다. 다른 사람이 아이를 데려가려면 위임장과 신분증이 모두 있어야 하므로, 신분증만으로 된다는 보기(27번 b)는 틀립니다. 다른 항목의 말로 만든 오답도 조심하십시오. 27번 a의 전화는 늦게 데려올 때의 규칙이고, 28번 b의 진단서(Attest)는 알레르기에 대한 규칙입니다.",
+  "tip": "문항의 핵심 말(Großmutter … abholt, Fieber, Geburtstag, Sommerferien)로 해당 항목을 먼저 찾으십시오. 정답 보기는 규정의 말을 바꿔 씁니다. unterschriebene Vollmacht(서명한 위임장)는 unterzeichnetes Schreiben(27번), 24 Stunden(24시간)은 einen Tag(28번), in der Gruppe(반에서)는 vor Ort(29번), bis zum 31. März(3월 31일까지)는 lange vor den Sommerferien(30번)이 됩니다. 이번 규정에는 ‘두 가지가 모두 필요하다’는 문장이 있습니다. 다른 사람이 아이를 데려가려면 위임장과 신분증이 모두 있어야 하므로, 신분증만으로 된다는 보기(27번 b)는 틀립니다. 다른 항목의 말로 만든 오답도 조심하십시오. 27번 a의 전화는 늦게 데려올 때의 규칙이고, 28번 b의 진단서(Attest)는 알레르기에 대한 규칙입니다.",
   "items": [
     {"no": "27", "ans": "c",
      "basis": [["Soll ausnahmsweise eine andere Person die Abholung übernehmen, ist der Kindertagesstätte vorab eine unterschriebene Vollmacht vorzulegen; zusätzlich muss sich die abholende Person mit einem Ausweis legitimieren.", "예외적으로 다른 사람이 아이를 데려가야 하면 어린이집에 미리 서명한 위임장을 내야 합니다. 또한 데려가는 사람은 신분증으로 본인임을 증명해야 합니다."]],
@@ -191,7 +191,7 @@ LESEN5 = {
      "vocab": [["die Vollmacht, -en", "위임장"], ["vorlegen", "(서류를) 내다, 제출하다"], ["sich legitimieren", "본인임을 증명하다"]]},
     {"no": "28", "ans": "a",
      "basis": [["nach Fieber, Erbrechen oder Durchfall muss Ihr Kind mindestens 24 Stunden beschwerdefrei gewesen sein, bevor eine Rückkehr in die Gruppe möglich ist", "열, 구토, 설사가 있었던 뒤에는 아이가 적어도 24시간 동안 증상이 없어야 반으로 돌아올 수 있습니다."]],
-     "why": "mindestens 24 Stunden beschwerdefrei(적어도 24시간 증상 없음)가 보기 a의 einen Tag lang beschwerdefrei(하루 동안 증상 없음)입니다. eine Rückkehr in die Gruppe(반으로 돌아옴)가 wiederkommen입니다. beschwerdefrei는 ‘증상이 없는’입니다.",
+     "why": "mindestens 24 Stunden beschwerdefrei(적어도 24시간 증상 없음)가 보기 a의 einen Tag ohne Beschwerden(증상 없는 하루)입니다. 그런 뒤에야 반으로 돌아올 수 있으므로(bevor eine Rückkehr in die Gruppe möglich ist) 그 하루는 집에 있어야 합니다(zu Hause bleiben). beschwerdefrei는 ‘증상이 없는’입니다.",
      "wrong": {"b": "의사의 진단서(Attest)는 음식 알레르기를 알릴 때 필요한 것입니다. 열이 난 뒤에 진단서를 내라는 말은 없습니다.",
                "c": "열이 내린 것만으로는 안 됩니다. 열이 내린 뒤 24시간이 지나야 하므로, sobald das Fieber weg ist(열이 내리자마자)는 틀립니다."},
      "vocab": [["beschwerdefrei", "증상이 없는"], ["die Rückkehr", "돌아옴, 복귀"], ["die Verabreichung, -en", "(약을) 주는 것, 투약"]]},

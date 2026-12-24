@@ -75,7 +75,7 @@ LESEN2 = {
         "vocab": [["ausgedient", "쓰임이 끝난, 낡은"], ["umwandeln in + Akk.", "~으로 바꾸다"], ["der Zweck, -e", "목적, 쓰임"]]},
        {"no": "11", "ans": "a",
         "basis": [["„Bei mir zu Hause stapelten sich Hunderte Bücher, die ich nie mehr lesen würde“, erzählt sie.", "„우리 집에는 다시는 읽지 않을 책 수백 권이 쌓여 있었어요“라고 Kessler 씨는 이야기합니다."]],
-        "why": "다시 읽지 않을 책이 집에 수백 권 쌓여 있었습니다. 보기 a의 hatte mehr Lesestoff, als sie selbst noch brauchen konnte(스스로 쓸 수 있는 것보다 읽을거리가 더 많았다)와 같습니다. der Lesestoff는 ‘읽을거리’입니다.",
+        "why": "다시 읽지 않을 책이 집에 수백 권 쌓여 있었습니다. 보기 a의 hatte mehr Lesestoff, als sie noch brauchen konnte(자기에게 필요한 것보다 읽을거리가 더 많았다)와 같습니다. der Lesestoff는 ‘읽을거리’입니다.",
         "wrong": {"b": "„für einen Franken pro Jahr“ 1년에 1프랑입니다. 높은 임대료가 아니라 거의 무료입니다.",
                   "c": "„Die Regale zimmerte ihr Nachbar, ein Schreiner.“ 책장은 이웃인 목수가 만들었습니다. selbst gezimmert(스스로 만들었다)가 틀립니다."},
         "vocab": [["sich stapeln", "쌓이다"], ["die Genehmigung, -en", "허가"], ["zimmern", "(나무로) 짜서 만들다"]]},

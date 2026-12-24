@@ -192,7 +192,7 @@ LESEN5 = {
      "vocab": [["der Verlust, -e", "분실"], ["umgehend", "즉시(= sofort)"], ["erheben (erhoben)", "(수수료를) 부과하다"]]},
     {"no": "28", "ans": "c",
      "basis": [["Die Leihfrist beträgt für Bücher und Zeitschriften vier Wochen, für Filme und Spiele zwei Wochen. Eine Verlängerung der Leihfrist um jeweils vier Wochen ist höchstens zweimal möglich – online, telefonisch oder am Schalter.", "대출 기간은 책과 잡지는 4주, 영화와 게임은 2주입니다. 대출 기간은 4주씩 최대 두 번까지 연장할 수 있으며, 온라인, 전화, 창구에서 신청할 수 있습니다."]],
-     "why": "책은 4주 동안 빌리고, 4주씩 두 번 연장할 수 있습니다. 4 + 4 + 4 = 12주이므로 보기 c의 insgesamt bis zu zwölf Wochen(모두 합해 12주까지)과 같습니다. 본문에 12라는 숫자는 없고 직접 계산해야 합니다.",
+     "why": "책은 4주 동안 빌리고, 4주씩 두 번 연장할 수 있습니다. 4 + 4 + 4 = 12주이므로 보기 c의 maximal zwölf Wochen lang(최대 12주 동안)과 같습니다. 본문에 12라는 숫자는 없고 직접 계산해야 합니다.",
      "wrong": {"a": "höchstens zweimal(최대 두 번)입니다. 한 번만이 아닙니다.",
                "b": "online, telefonisch oder am Schalter(온라인, 전화, 창구)로 세 가지 방법이 있습니다. ausschließlich am Schalter(오직 창구에서만)가 틀립니다."},
      "vocab": [["die Leihfrist, -en", "대출 기간"], ["die Verlängerung, -en", "연장"], ["jeweils", "각각, 매번"]]},

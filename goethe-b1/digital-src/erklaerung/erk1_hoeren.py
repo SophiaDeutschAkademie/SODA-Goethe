@@ -76,7 +76,7 @@ HOEREN1 = {
 HOEREN2 = {
   "title": "농가 민박 Sonnenhof의 환영 인사",
   "intro": "Allgäu의 농가에서 휴가 첫날 저녁에 주인 Monika Reiter가 손님들에게 식사, 농장에서 할 수 있는 일, 나들이에 대해 안내합니다. 한 번만 듣습니다.",
-  "tip": "듣기 전 60초 동안 문항 다섯 개의 핵심 말(Gäste – Mahlzeiten, Melken, Reiten, Wanderung, Fahrräder)에 표시하십시오. 문항 순서와 말하는 순서가 같으므로 핵심 말이 들리면 그 문항에 집중합니다. 주인은 되는 것과 안 되는 것을 nur, aber, dagegen으로 나누어 말합니다. 시각과 요일이 여러 번 나오므로 어느 활동의 것인지 구별하십시오(명단은 승마, 수요일 저녁은 등산 신청). 정답 보기는 들리는 말을 다른 말로 바꿉니다(Pflicht = unbedingt brauchen, kostenlos = ohne zu bezahlen).",
+  "tip": "듣기 전 60초 동안 문항 다섯 개의 핵심 말(Gäste – Mahlzeiten, Melken, Reiten, Wanderung, Fahrräder)에 표시하십시오. 문항 순서와 말하는 순서가 같으므로 핵심 말이 들리면 그 문항에 집중합니다. 주인은 되는 것과 안 되는 것을 nur, aber, dagegen으로 나누어 말합니다. 시각과 요일이 여러 번 나오므로 어느 활동의 것인지 구별하십시오(명단은 승마, 수요일 저녁은 등산 신청). 정답 보기는 들리는 말을 다른 말로 바꿉니다(Pflicht = unbedingt brauchen, kostenlos = ohne Bezahlung).",
   "items": [
     {"no": "11", "ans": "b",
      "stko": "손님들은 …",
@@ -105,7 +105,7 @@ HOEREN2 = {
     {"no": "15", "ans": "c",
      "stko": "자전거는 …",
      "basis": [["Fahrräder können Sie sich bei uns kostenlos ausleihen; sie stehen in der Scheune, Helme ebenfalls.", "자전거는 저희 농장에서 무료로 빌리실 수 있습니다. 헛간에 있고, 헬멧도 거기 있습니다."]],
-     "why": "bei uns(우리 농장에서) kostenlos(무료로) 빌립니다. 보기 c의 kann man auf dem Hof ausleihen, ohne dafür zu bezahlen(농장에서 돈을 내지 않고 빌릴 수 있다)과 같습니다.",
+     "why": "bei uns(우리 농장에서) kostenlos(무료로) 빌립니다. 보기 c의 kann man auf dem Hof ohne Bezahlung ausleihen(농장에서 돈을 내지 않고 빌릴 수 있다)과 같습니다.",
      "wrong": {"a": "마을에는 야외 수영장과 식당 두 곳이 있다고만 했습니다. 자전거는 농장에서 무료로 빌립니다.",
                "b": "„Helme ebenfalls“ 헬멧도 헛간에 있습니다. 자기 헬멧을 가져와야 한다는 말은 없습니다."}},
   ]}

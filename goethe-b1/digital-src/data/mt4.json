@@ -82,7 +82,7 @@
        "options": {
         "a": "einen Supermarkt, der jeden Mittwoch eine Stunde lang schließt.",
         "b": "Kassenpersonal, das sich bei der Arbeit mehr Ruhe gewünscht hat.",
-        "c": "ein Angebot für Menschen, denen es in Geschäften oft zu laut ist."
+        "c": "ein Angebot für Menschen, denen es in Geschäften zu laut ist."
        },
        "answer": "c"
       },
@@ -524,7 +524,7 @@
        "options": {
         "a": "soll schon jetzt zu seinem Fahrzeug gehen.",
         "b": "verlässt das Schiff über Deck 2.",
-        "c": "soll warten, bis er über Lautsprecher aufgerufen wird."
+        "c": "soll zuerst auf eine Durchsage warten."
        },
        "answer": "c"
       }
@@ -544,7 +544,7 @@
        "type": "abc",
        "stem": "Sven soll …",
        "options": {
-        "a": "für eine Karte mit den Unterschriften aller Kollegen sorgen.",
+        "a": "für eine Karte mit allen Unterschriften sorgen.",
         "b": "das Geld für das Geschenk bei den Kollegen einsammeln.",
         "c": "um zwölf Uhr in die Kantine kommen."
        },

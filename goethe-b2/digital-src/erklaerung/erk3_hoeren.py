@@ -90,7 +90,7 @@ HOEREN2 = {
     {"no": "12", "ans": "c",
      "stko": "많은 사람이 사투리를 숨기는 것은 … 때문입니다.",
      "basis": [["Aber viele haben Sorge, im Büro als ungebildet oder provinziell zu gelten.", "하지만 많은 사람이 직장에서 교양이 없거나 촌스럽게 보일까 봐 걱정합니다."]],
-     "why": "많은 사람이 직장에서 교양 없거나 촌스럽게 보일까 봐(als ungebildet … zu gelten) 사투리를 쓰지 않습니다. 보기 c의 für weniger gebildet gehalten zu werden(덜 교양 있다고 여겨지다)이 이것을 바꿔 말한 것입니다.",
+     "why": "많은 사람이 직장에서 교양 없거나 촌스럽게 보일까 봐(als ungebildet … zu gelten) 사투리를 쓰지 않습니다. 보기 c의 weniger gebildet zu wirken(덜 교양 있어 보이다)이 이것을 바꿔 말한 것입니다.",
      "wrong": {"a": "„verlernt haben ihn die meisten also nicht“ 어머니와 통화하면 바로 사투리가 나오므로 대부분 잊어버린 것이 아닙니다.",
                "b": "„Verboten ist er auch in kaum einem Beruf.“ 사투리를 금지하는 직업은 거의 없습니다. kaum(거의 ~않다)을 놓치면 b를 고르게 됩니다."}},
     {"no": "13", "ans": "b",
@@ -118,7 +118,7 @@ HOEREN2 = {
      "stko": "Wendel 씨는 사람들이 … 바랍니다.",
      "basis": [["Ein eigenes Schulfach „Dialekt“, wie es manche fordern, halte ich für übertrieben.", "일부 사람들이 요구하는 것처럼 ‘사투리’라는 과목을 따로 두는 것은 지나치다고 봅니다."],
                ["Mir würde es schon reichen, wenn die Leute beides können: im Vorstellungsgespräch Hochdeutsch und am Küchentisch Dialekt, ohne sich für das eine oder das andere zu schämen.", "사람들이 둘 다 할 수 있으면 그것으로 충분합니다. 면접에서는 표준어, 식탁에서는 사투리를 쓰면서 어느 쪽도 부끄러워하지 않는 것입니다."]],
-     "why": "Wendel 박사는 사람들이 면접에서는 표준어, 집에서는 사투리를 쓰는 것처럼 둘 다 할 수 있기를 바랍니다. 상황에 따라 바꾸는 것이 보기 b의 je nach Situation zwischen den Varianten wechseln(상황에 따라 두 말을 바꿔 쓰다)입니다.",
+     "why": "Wendel 박사는 사람들이 면접에서는 표준어, 집에서는 사투리를 쓰는 것처럼 둘 다 할 수 있기를 바랍니다. 상황에 따라 바꾸는 것이 보기 b의 je nach Situation die Sprachform wechseln(상황에 따라 쓰는 말을 바꾸다)입니다.",
      "wrong": {"a": "„halte ich für übertrieben“ 사투리 과목은 지나치다고 봅니다. 그것을 요구하는 것은 다른 사람들(manche)입니다.",
                "c": "아이들에게 표준어만 쓰라는 말은 없습니다. 오히려 사투리를 쓰며 자라는 것이 도움이 된다고 했습니다."}},
   ]}

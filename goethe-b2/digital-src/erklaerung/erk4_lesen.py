@@ -152,7 +152,7 @@ LESEN3 = {
                ["Die Sicherheit komme jedoch schnell zurück, wenn man die Hand wieder regelmäßig benutze.", "하지만 손을 다시 꾸준히 쓰면 자신감은 금방 돌아온다고 합니다."]],
      "why": "많은 어른이 글씨가 서툴러져 부끄러워하지만, 다시 꾸준히 쓰면 금방 자신감이 돌아옵니다. 보기 c의 schreiben mit Übung bald wieder sicher(연습하면 곧 다시 자신 있게 쓴다)와 같습니다.",
      "wrong": {"a": "„etwa für ein Tagebuch“ 일기는 하루 몇 분 써 볼 수 있는 예일 뿐입니다. 많은 어른이 매일 일기를 쓴다는 말이 아닙니다.",
-               "b": "글쓰기 강좌가 필요하다는 말은 없습니다. 하루 몇 분이면 충분하다고 합니다."},
+               "b": "글씨를 고치는 데 강좌(Kurs)가 필요하다는 말은 없습니다. 하루 몇 분이면 충분하다고 합니다."},
      "vocab": [["ungelenk", "서투른"], ["sich schämen für + Akk.", "~을 부끄러워하다"], ["regelmäßig", "꾸준히, 규칙적으로"]]},
     {"no": "20", "ans": "a",
      "stko": "손으로 쓴 카드는 …",
