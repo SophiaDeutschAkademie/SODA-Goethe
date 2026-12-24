@@ -19,6 +19,7 @@ import itertools
 import json
 import os
 import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -607,3 +608,5 @@ page = f"""<!doctype html>
 """
 open(OUT, "w", encoding="utf-8").write(page)
 print(OUT, os.path.getsize(OUT), "bytes,", len(cps), "glyphs")
+if WEB:     # 저장소용: 검색용 태그와 sitemap.xml (tools/seo.py)
+    subprocess.run([sys.executable, os.path.join(APP, "..", "tools", "seo.py"), OUT], check=True)
