@@ -221,8 +221,8 @@
      "stem": "Martina arbeitet zurzeit nicht, weil …",
      "options": {
       "a": "sie mit dem Gips nicht gut tippen kann.",
-      "b": "ihr Chef ihr das Arbeiten verboten hat.",
-      "c": "sie in der Wohnung lieber Hörbücher hört."
+      "b": "ihr Arzt ihr die Arbeit am Computer verboten hat.",
+      "c": "der Weg zur Arbeit mit dem Bus zu weit ist."
      },
      "answer": "a"
     },
@@ -764,7 +764,7 @@
      "no": "13",
      "ans": "a",
      "typ": "P",
-     "note": "„am Computer nicht richtig schreiben“ = mit dem Gips nicht gut tippen; b: Der Chef sagt nur „zuerst ausruhen“; c: Die Hörbücher sind nicht der Grund."
+     "note": "„am Computer nicht richtig schreiben“ = mit dem Gips nicht gut tippen; b: Der Arzt spricht nur vom Gips; c: Mit dem Bus geht es zur Physiotherapie, nicht zur Arbeit."
     },
     {
      "no": "14",

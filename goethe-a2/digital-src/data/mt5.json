@@ -48,11 +48,11 @@
      "no": "3",
      "stem": "Horst Krämer möchte, dass die Besucher …",
      "options": {
-      "a": "bei der Reparatur nur zuschauen.",
-      "b": "bei der Arbeit aktiv helfen.",
-      "c": "ihre Geräte vorher zu Hause reparieren."
+      "a": "während der Reparatur im Café warten.",
+      "b": "ihre Geräte vorher genau beschreiben.",
+      "c": "bei der Arbeit aktiv helfen."
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "4",
@@ -137,11 +137,11 @@
      "no": "8",
      "stem": "Sie besuchen drei Tage lang Freunde und fahren mit dem Rad zum Bahnhof. Dort soll es in dieser Zeit sicher stehen.",
      "options": {
-      "a": "UG",
-      "b": "1. Stock",
+      "a": "1. Stock",
+      "b": "UG",
       "c": "anderer Stock"
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "9",
@@ -698,9 +698,9 @@
     },
     {
      "no": "3",
-     "ans": "b",
+     "ans": "c",
      "typ": "P",
-     "note": "„nicht nur zuschauen, sondern mithelfen“ = bei der Arbeit aktiv helfen; a: Wortfalle „zuschauen“."
+     "note": "„nicht nur zuschauen, sondern mithelfen“ = bei der Arbeit aktiv helfen; a: „Café“ steht nur im Namen (Wortfalle)."
     },
     {
      "no": "4",
@@ -730,9 +730,9 @@
     },
     {
      "no": "8",
-     "ans": "a",
+     "ans": "b",
      "typ": "P",
-     "note": "Rad soll sicher stehen → „Fahrradparkhaus (videoüberwacht“ im UG; b: „Verbindung zum Autoparkhaus“ ist für Autos."
+     "note": "Rad soll sicher stehen → „Fahrradparkhaus (videoüberwacht“ im UG; a: „Verbindung zum Autoparkhaus“ ist für Autos."
     },
     {
      "no": "9",

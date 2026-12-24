@@ -3,80 +3,80 @@
  "lesen": {
   "t1": {
    "instruction": "Sie lesen in einer Zeitung diesen Text. Wählen Sie für die Aufgaben 1 bis 5 die richtige Lösung a, b oder c.",
-   "title": "Bücher auf Rädern",
-   "lead": "Im Landkreis Celle fährt ein Bücherbus von Dorf zu Dorf. Am Steuer sitzt der erfahrene Busfahrer Klaus Reimann.",
+   "title": "Blumen selbst schneiden",
+   "lead": "Auf dem Feld von Anke Vogt bei Münster schneiden Kunden ihre Blumen selbst. Eine Verkäuferin gibt es dort nicht.",
    "paragraphs": [
-    "Klaus Reimann, 61, ist eigentlich Busfahrer. Mehr als 30 Jahre lang hat er Fahrgäste mit dem Linienbus durch Celle gefahren. Vor drei Jahren hat der Landkreis einen zuverlässigen Fahrer für den neuen Bücherbus gesucht. „Ich lese selbst sehr gern, deshalb habe ich mich gleich gemeldet“, erzählt Reimann. Weil er vorher keine Erfahrung in einer Bücherei hatte, hat er zuerst einen Kurs in der Stadtbücherei Celle besucht. Dort hat er die wichtigsten Regeln für die Ausleihe gelernt.",
-    "Von Dienstag bis Freitag hält der Bücherbus in zwölf Dörfern, in denen es keine eigene Bücherei gibt. In den Bücherregalen stehen ungefähr 4.000 Bücher, Zeitschriften, Hörbücher und Gesellschaftsspiele. Wenn ein Leser ein bestimmtes Buch sucht, das gerade nicht im Bus ist, bestellt Reimann es in der Stadtbücherei und bringt es beim nächsten Besuch mit. Diesen Service finden vor allem ältere Dorfbewohner wichtig, die keinen Führerschein haben und nicht mehr so weit laufen können.",
-    "Die Ausleihe kostet überhaupt nichts. Man braucht nur einen Leseausweis. Den stellt Reimann ohne lange Anmeldung direkt im Bus aus. Am ersten Samstag im Monat steht der Bücherbus nicht auf den Dörfern, sondern am Marktplatz in Celle. Dann kann jeder vorbeikommen und bei einem Kaffee mit dem Fahrer sprechen. Viele Besucher nutzen diese Möglichkeit gern. Der Bücherbus ist ein riesiger Erfolg: Im letzten Jahr haben die Leser fast 25.000 Bücher ausgeliehen, obwohl viele Dörfer nur wenige Einwohner haben."
+    "Anke Vogt, 46, war früher Krankenschwester. Vor sechs Jahren hat sie den Bauernhof ihrer Eltern übernommen, die dort 40 Jahre lang Kühe hatten. „Allein schaffe ich die Arbeit mit so vielen Tieren nicht, und ich wollte etwas Neues probieren“, erzählt sie. Zuerst hat sie hinter dem Haus nur ein paar Blumen für die Nachbarn gepflanzt. Heute wachsen auf ihrem großen Feld direkt an der Landstraße Tulpen, Rosen und Sonnenblumen, die bis zu zwei Meter hoch werden.",
+    "Von April bis Oktober kann man jeden Tag auf das Feld gehen, auch am Sonntag. Am Eingang liegen Messer, und auf einer Tafel stehen die Preise: Eine Rose kostet 90 Cent, eine Tulpe 60 Cent. Die Kunden schneiden ihre Blumen, zählen die Preise selbst zusammen und legen das Geld in eine Kasse. „Natürlich bezahlen nicht alle“, sagt Vogt. „Aber die meisten sind ehrlich, und eine Verkäuferin wäre viel teurer.“ Wer kein Kleingeld hat, kann seit diesem Jahr auch mit dem Handy bezahlen.",
+    "Viele Besucher kommen nicht nur wegen der Blumen. Familien machen auf dem Feld Fotos, und Kinder spielen zwischen den hohen Sonnenblumen Verstecken. Nur Hunde sind verboten, weil sie oft etwas kaputt machen. Im September zeigt Vogt den Besuchern außerdem, wie man aus einfachen Blumen einen schönen Strauß macht. Der Kurs ist kostenlos, aber es gibt nur zwölf Plätze. Deshalb muss man sich vorher telefonisch anmelden. Im nächsten Jahr möchte Vogt auch Erdbeeren pflanzen."
    ],
    "source": "aus einer deutschen Tageszeitung",
-   "tasksIntro": "Lesen Sie die Aufgaben 1 bis 5 zum Artikel „Bücher auf Rädern“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "tasksIntro": "Lesen Sie die Aufgaben 1 bis 5 zum Artikel „Blumen selbst schneiden“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
    "example": {
     "no": "0",
-    "stem": "Klaus Reimann …",
+    "stem": "Anke Vogt …",
     "options": {
-     "a": "ist seit drei Jahren Bibliothekar in Celle.",
-     "b": "arbeitet mit einem Bus, in dem es Bücher gibt.",
-     "c": "liest jeden Tag in der Grundschule vor."
+     "a": "arbeitet als Krankenschwester in Münster.",
+     "b": "hat ein Feld, auf dem Blumen wachsen.",
+     "c": "verkauft auf dem Markt Blumen und Obst."
     },
     "answer": "b"
    },
    "items": [
     {
      "no": "1",
-     "stem": "Bevor Klaus Reimann den Bücherbus gefahren hat, …",
+     "stem": "Anke Vogt hat auf dem Hof keine Kühe mehr, …",
      "options": {
-      "a": "hat er schon einmal in einer Bücherei gearbeitet.",
-      "b": "ist er schon lange beruflich Bus gefahren.",
-      "c": "hat er drei Jahre lang keine feste Arbeit gehabt."
+      "a": "weil sie lieber wieder im Krankenhaus arbeitet.",
+      "b": "weil das für eine Person zu viel Arbeit war.",
+      "c": "weil es dort zu wenig Platz für Tiere gab."
      },
      "answer": "b"
     },
     {
      "no": "2",
-     "stem": "Der Bücherbus …",
+     "stem": "Auf dem Feld …",
      "options": {
-      "a": "hält jeden Tag in zwölf Dörfern.",
-      "b": "steht jeden Samstag am Marktplatz.",
-      "c": "besucht Orte ohne eigene Bibliothek."
-     },
-     "answer": "c"
-    },
-    {
-     "no": "3",
-     "stem": "Wenn jemand ein Buch sucht, das nicht im Bus ist, …",
-     "options": {
-      "a": "kann Herr Reimann es für ihn besorgen.",
-      "b": "muss er es selbst in der Stadtbücherei bestellen.",
-      "c": "muss er es in Celle selbst abholen."
-     },
-     "answer": "a"
-    },
-    {
-     "no": "4",
-     "stem": "Wer im Bus Bücher ausleihen möchte, …",
-     "options": {
-      "a": "muss für jede Ausleihe etwas bezahlen.",
-      "b": "bekommt die nötige Karte vom Fahrer.",
-      "c": "muss sich vorher in Celle anmelden."
+      "a": "findet man das ganze Jahr Blumen.",
+      "b": "kann man auch am Wochenende Blumen holen.",
+      "c": "hilft eine Verkäuferin beim Schneiden der Blumen."
      },
      "answer": "b"
     },
     {
-     "no": "5",
-     "stem": "Am ersten Samstag im Monat …",
+     "no": "3",
+     "stem": "Die Kunden …",
      "options": {
-      "a": "fährt der Bücherbus wie sonst in die zwölf Dörfer.",
-      "b": "kann man im Bücherbus einen Kurs besuchen.",
-      "c": "kann man den Fahrer in der Stadt treffen."
+      "a": "müssen ein eigenes Messer mitbringen.",
+      "b": "bezahlen für alle Blumen den gleichen Preis.",
+      "c": "rechnen selbst aus, was ihre Blumen kosten."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "4",
+     "stem": "Anke Vogt sagt, dass …",
+     "options": {
+      "a": "die meisten Kunden richtig bezahlen.",
+      "b": "sie bald eine Verkäuferin sucht.",
+      "c": "man nur noch mit dem Handy bezahlen kann."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "5",
+     "stem": "Wer im September den Kurs machen möchte, …",
+     "options": {
+      "a": "muss dafür etwas bezahlen.",
+      "b": "bringt Blumen aus dem eigenen Garten mit.",
+      "c": "muss vorher bei Frau Vogt anrufen."
      },
      "answer": "c"
     }
    ],
    "image": "img/mt7-lesen-foto.jpg",
-   "imageAlt": "Ein Bücherbus mit offener Seitentür und Bücherregalen steht vor Fachwerkhäusern; zwei Menschen tragen Bücher.",
-   "quote": "„Ich lese selbst sehr gern, deshalb habe ich mich gleich gemeldet.“"
+   "imageAlt": "Auf einem Blumenfeld schneidet eine Frau eine Sonnenblume, eine andere Frau hält Tulpen und Rosen im Arm; zwischen ihnen steht eine kleine Kasse.",
+   "quote": "„Ich wollte etwas Neues probieren.“"
   },
   "t2": {
    "instruction": "Sie sind im Sportzentrum Seepark. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. In welchen Stock gehen Sie? Wählen Sie die richtige Lösung a, b oder c.",
@@ -157,11 +157,11 @@
      "no": "10",
      "stem": "Gestern nach dem Schwimmen war Ihre Jacke nicht mehr da. Vielleicht hat jemand sie gefunden.",
      "options": {
-      "a": "EG",
-      "b": "1. Stock",
+      "a": "1. Stock",
+      "b": "EG",
       "c": "anderer Stock"
      },
-     "answer": "a"
+     "answer": "b"
     }
    ]
   },
@@ -170,18 +170,18 @@
    "mail": {
     "from": "Marta Fischer",
     "to": "Jana Berger",
-    "subject": "Ich habe einen Hund!",
+    "subject": "Ich spiele Theater!",
     "greeting": "Liebe Jana,",
     "closing": [
      "Liebe Grüße",
      "deine Marta"
     ],
     "paragraphs": [
-     "stell dir vor: Seit drei Wochen habe ich einen Hund! Er heißt Bruno, ist zwei Jahre alt und kommt aus dem Tierheim. Ich wollte schon immer einen Hund haben, aber in meiner früheren Wohnung war dafür nie genug Platz. Seit dem Umzug im Frühling habe ich endlich eine größere Wohnung mit Garten, in dem Bruno spielen kann. Schon beim ersten Besuch im Tierheim habe ich mich für Bruno entschieden, weil er mich so freundlich angesehen hat.",
-     "Anfangs war es ziemlich schwierig. Wenn ich morgens zur Arbeit gegangen bin, hat Bruno stundenlang gebellt, und die Nachbarn waren gar nicht begeistert. Eine ältere Nachbarin hat sich sogar beim Vermieter beschwert, obwohl ich mich sofort entschuldigt habe. Zum Glück wohnt meine Arbeitskollegin Sabine in der Nachbarschaft. Sie kommt jetzt täglich in der Mittagspause vorbei und geht eine halbe Stunde mit Bruno spazieren. Seitdem ist die Situation wirklich viel besser.",
-     "Morgens und abends gehe ich selbst mit ihm im Stadtpark spazieren. Dort habe ich schon viele nette Hundebesitzer kennengelernt, mit denen ich mich gern unterhalte. Die Spaziergänge tun mir richtig gut, und Bruno ist danach auch viel ruhiger, weil er dort lange mit anderen Hunden spielen kann.",
-     "Und jetzt zu meiner Bitte: Meine Schwester feiert ihre Hochzeit am 17. Oktober in Dresden, und ich fahre schon am Freitag hin, damit ich ihr bei den Vorbereitungen helfen kann. Bruno kann ich leider nicht mitnehmen, denn in dem Hotel, in dem alle Hochzeitsgäste übernachten, sind keine Hunde erlaubt. Hättest du Lust, ihn von Freitag bis Sonntag zu dir zu nehmen? Hundefutter, Leine und seine Lieblingsdecke bringe ich natürlich mit.",
-     "Sag mir bitte bis zum Wochenende Bescheid. Wenn es bei dir nicht möglich ist, suche ich eine andere Lösung. Bruno ist übrigens sehr lieb und schläft nachts meistens ruhig, wenn man abends noch einmal mit ihm spazieren geht. Ich würde mich freuen, wenn ihr beide euch gut versteht."
+     "stell dir vor: Seit drei Monaten spiele ich Theater! Früher habe ich nach der Arbeit meistens nur müde auf dem Sofa gesessen und ferngesehen. Dann habe ich in der Bäckerei neben meinem Büro einen Zettel entdeckt: Eine Theatergruppe hat neue Leute gesucht, auch ohne Erfahrung. Zuerst wollte ich nicht hingehen, weil ich Angst hatte, vor vielen Menschen zu sprechen. Aber mein Kollege Daniel ist mitgekommen, und jetzt machen wir beide mit.",
+     "Wir proben jeden Dienstag in der Aula einer Grundschule. Die Gruppe hat vierzehn Mitglieder, und wir verstehen uns sehr gut, obwohl die Jüngste neunzehn und der Älteste vierundsiebzig ist. Ich spiele eine reiche Dame, die in jedem Hotel Probleme macht. Das ist lustig, aber ich muss sehr viel Text lernen. Das ist für mich das Schwierigste. Deshalb übe ich jeden Morgen leise in der U-Bahn, und die Leute neben mir schauen manchmal komisch.",
+     "Unsere erste Vorstellung ist am Samstag, dem 14. November, um 19 Uhr. Eigentlich wollten wir im Kulturhaus spielen, aber dort wird gerade das Dach repariert. Deshalb bleiben wir in der Schule. Dort gibt es leider nur 90 Plätze, aber eine Karte für dich liegt schon bei mir zu Hause.",
+     "Und jetzt zu meiner Bitte: Für meine Rolle brauche ich einen großen, alten Koffer. In den Geschäften gibt es nur moderne Koffer mit Rollen, und die passen nicht zu unserem Stück, weil es im Jahr 1950 spielt. Du hast doch noch den braunen Koffer von deiner Großmutter. Könntest du mir den für ein paar Wochen geben? Nach der letzten Vorstellung bringe ich ihn dir natürlich zurück.",
+     "Passt es dir, wenn ich nächste Woche an einem Abend nach 18 Uhr vorbeikomme? Nach der ersten Vorstellung feiern wir übrigens alle zusammen in der Pizzeria neben der Schule. Komm doch mit, dann lernst du auch die anderen aus der Gruppe kennen! Ich freue mich schon sehr auf dich."
     ]
    },
    "tasksIntro": "Lesen Sie die Aufgaben 11 bis 15 zu Martas E-Mail. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
@@ -189,62 +189,62 @@
     "no": "0",
     "stem": "Marta …",
     "options": {
-     "a": "hat schon seit Jahren einen Hund.",
-     "b": "hat vor Kurzem einen Hund aus dem Tierheim geholt.",
-     "c": "arbeitet bei einem Tierarzt."
+     "a": "hat schon als Kind Theater gespielt.",
+     "b": "hat vor Kurzem ein neues Hobby angefangen.",
+     "c": "arbeitet in einem Theater."
     },
     "answer": "b"
    },
    "items": [
     {
      "no": "11",
-     "stem": "Marta hat lange keinen Hund gehabt, …",
+     "stem": "Marta hat von der Theatergruppe erfahren, …",
      "options": {
-      "a": "weil sie nie genug Zeit für einen Hund hatte.",
-      "b": "weil der Vermieter keine Hunde erlaubt hat.",
-      "c": "weil es in ihrer alten Wohnung zu eng war."
+      "a": "weil ihr Kollege schon lange dort mitmacht.",
+      "b": "weil sie etwas im Internet gesucht hat.",
+      "c": "weil sie in einem Geschäft etwas gelesen hat."
      },
      "answer": "c"
     },
     {
      "no": "12",
-     "stem": "Als Marta am Anfang zur Arbeit gegangen ist, …",
+     "stem": "Marta findet es nicht einfach, …",
      "options": {
-      "a": "war Bruno allein zu Hause sehr laut.",
-      "b": "ist Sabine jeden Tag mit Bruno spazieren gegangen.",
-      "c": "hat Bruno den ganzen Tag ruhig geschlafen."
+      "a": "sich die Sätze für ihre Rolle zu merken.",
+      "b": "jede Woche am Abend zu proben.",
+      "c": "mit älteren Leuten zusammen zu spielen."
      },
      "answer": "a"
     },
     {
      "no": "13",
-     "stem": "Sabine …",
+     "stem": "Die Gruppe spielt in der Schule, …",
      "options": {
-      "a": "hat selbst auch einen Hund aus dem Tierheim.",
-      "b": "nimmt sich jeden Mittag Zeit für Bruno.",
-      "c": "geht morgens und abends mit Bruno in den Stadtpark."
+      "a": "weil das Kulturhaus im Moment geschlossen ist.",
+      "b": "weil es dort mehr Plätze gibt als im Kulturhaus.",
+      "c": "weil das Kulturhaus der Gruppe zu teuer ist."
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "14",
-     "stem": "Marta kann Bruno nicht nach Dresden mitnehmen, …",
+     "stem": "Marta möchte von Jana wissen, …",
      "options": {
-      "a": "weil er im Hotel nachts nicht ruhig schläft.",
-      "b": "weil ihre Schwester Angst vor großen Hunden hat.",
-      "c": "weil man Tiere nicht mit ins Hotel bringen darf."
+      "a": "wo man moderne Koffer mit Rollen kaufen kann.",
+      "b": "ob Jana im Theater eine Rolle spielen möchte.",
+      "c": "ob sie Janas alten Koffer benutzen darf."
      },
      "answer": "c"
     },
     {
      "no": "15",
-     "stem": "Marta möchte wissen, …",
+     "stem": "Nach der ersten Vorstellung …",
      "options": {
-      "a": "ob Bruno ein paar Tage bei Jana bleiben kann.",
-      "b": "ob Jana mit ihr zur Hochzeit nach Dresden fährt.",
-      "c": "ob Jana Hundefutter für Bruno kaufen kann."
+      "a": "bringt Marta den Koffer zu Jana zurück.",
+      "b": "kann Jana mit der Gruppe essen gehen.",
+      "c": "kommt Marta an einem Abend bei Jana vorbei."
      },
-     "answer": "a"
+     "answer": "b"
     }
    ]
   },
@@ -680,7 +680,7 @@
    "teil3": "Ein Geschenk für Sara kaufen (Samstag, zwei Stunden)"
   }
  },
- "notes": "Aus dem PDF Goethe A2 Modelltest 7 übernommen (pdftotext, pdfplumber, Seitenbilder); Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18, Kommentar aus S. 20–21, Bildbeschreibungen (alt) von Hand. Lesen Teil 4: X auf Aufgabe 16, d bleibt übrig; Hören Teil 2: a, b, d bleiben übrig; Hören Teil 4 Aufgabe 16 = Nein. In den Alt-Texten der Anzeigen sind Versal-Zeilen (KURSPLAN, ANGEBOT, FLOHMARKT AM HAFEN usw.) wie in mt6 in normaler Schreibung wiedergegeben.",
+ "notes": "Aus dem PDF Goethe A2 Modelltest 7 übernommen (Lesen Teil 1 und Teil 3 im Dezember 2026 neu geschrieben) (pdftotext, pdfplumber, Seitenbilder); Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18, Kommentar aus S. 20–21, Bildbeschreibungen (alt) von Hand. Lesen Teil 4: X auf Aufgabe 16, d bleibt übrig; Hören Teil 2: a, b, d bleiben übrig; Hören Teil 4 Aufgabe 16 = Nein. In den Alt-Texten der Anzeigen sind Versal-Zeilen (KURSPLAN, ANGEBOT, FLOHMARKT AM HAFEN usw.) wie in mt6 in normaler Schreibung wiedergegeben.",
  "kommentar": {
   "rows": {
    "L1": [
@@ -688,31 +688,31 @@
      "no": "1",
      "ans": "b",
      "typ": "P",
-     "note": "„Mehr als 30 Jahre lang hat er Fahrgäste mit dem Linienbus durch Celle gefahren“ = schon lange beruflich Bus gefahren; a widerspricht „keine Erfahrung in einer Bücherei“; c greift „drei Jahren“ auf (Wortfalle)."
+     "note": "„Allein schaffe ich die Arbeit mit so vielen Tieren nicht“ = zu viel Arbeit für eine Person; a: Krankenschwester war sie „früher“, vor der Zeit auf dem Hof (falsche Zeit); c steht nicht im Text, das Feld ist „groß“."
     },
     {
      "no": "2",
-     "ans": "c",
+     "ans": "b",
      "typ": "P",
-     "note": "„in zwölf Dörfern, in denen es keine eigene Bücherei gibt“ = Orte ohne eigene Bibliothek; a: nur „Von Dienstag bis Freitag“; b: nur „Am ersten Samstag im Monat“ (falsche Zeit)."
+     "note": "„jeden Tag …, auch am Sonntag“ = auch am Wochenende; a widerspricht „Von April bis Oktober“; c: „Eine Verkäuferin gibt es dort nicht“ (Wortfalle)."
     },
     {
      "no": "3",
-     "ans": "a",
+     "ans": "c",
      "typ": "P",
-     "note": "„bestellt Reimann es in der Stadtbücherei und bringt es … mit“ = Herr Reimann besorgt es; b greift „bestellt“ und „Stadtbücherei“ auf (falsche Person); c: Reimann bringt das Buch, niemand muss es abholen."
+     "note": "„zählen die Preise selbst zusammen und legen das Geld in eine Kasse“ = selbst ausrechnen; a ist nicht nötig, denn „Am Eingang liegen Messer“; b widerspricht den Preisen auf der Tafel (Rose 90 Cent, Tulpe 60 Cent)."
     },
     {
      "no": "4",
-     "ans": "b",
-     "typ": "W",
-     "note": "„Man braucht nur einen Leseausweis. Den stellt Reimann ohne lange Anmeldung direkt im Bus aus“ = Karte vom Fahrer; a widerspricht „kostet überhaupt nichts“; c widerspricht „ohne lange Anmeldung“ (Wortfalle)."
+     "ans": "a",
+     "typ": "P",
+     "note": "„die meisten sind ehrlich“ = sie bezahlen richtig; b greift „Verkäuferin“ auf, die wäre aber „viel teurer“ (Wortfalle); c: „auch mit dem Handy“ heißt nicht „nur“, man kann weiter mit Kleingeld bezahlen."
     },
     {
      "no": "5",
      "ans": "c",
      "typ": "P",
-     "note": "„nicht auf den Dörfern, sondern am Marktplatz in Celle … mit dem Fahrer sprechen“ = den Fahrer in der Stadt treffen; a widerspricht „nicht auf den Dörfern“; b greift „Kurs“ aus Absatz 1 auf."
+     "note": "„sich vorher telefonisch anmelden“ = vorher bei Frau Vogt anrufen; a widerspricht „Der Kurs ist kostenlos“; b greift „Blumen“ auf, aber der Text sagt nicht, dass man Blumen mitbringen soll."
     }
    ],
    "L2": [
@@ -742,7 +742,7 @@
     },
     {
      "no": "10",
-     "ans": "a",
+     "ans": "b",
      "typ": "I",
      "note": "Jacke weg, vielleicht gefunden → Fundbüro im EG; die Umkleidekabinen im 1. Stock sind die Falle (Fundsachen gibt man im EG ab)."
     }
@@ -752,31 +752,31 @@
      "no": "11",
      "ans": "c",
      "typ": "P",
-     "note": "„in meiner früheren Wohnung war dafür nie genug Platz“ = in der alten Wohnung zu eng; a greift „nie genug“ auf (Wortfalle); b greift „Vermieter“ auf, dort geht es aber um eine Beschwerde."
+     "note": "„in der Bäckerei … einen Zettel entdeckt“ = in einem Geschäft etwas gelesen; a: Daniel ist erst mit Marta gekommen (Wortfalle); b steht nicht im Text."
     },
     {
      "no": "12",
      "ans": "a",
      "typ": "P",
-     "note": "„hat Bruno stundenlang gebellt“ = allein zu Hause sehr laut; b: Sabine kommt erst „jetzt“ (falsche Zeit); c widerspricht dem Bellen."
+     "note": "„sehr viel Text lernen … das Schwierigste“ = sich die Sätze merken; b: „jeden Dienstag“ ist kein Problem; c: „wir verstehen uns sehr gut“."
     },
     {
      "no": "13",
-     "ans": "b",
-     "typ": "P",
-     "note": "„täglich in der Mittagspause vorbei und geht eine halbe Stunde mit Bruno spazieren“ = jeden Mittag Zeit für Bruno; c: „Morgens und abends“ geht Marta selbst (falsche Person); a steht nicht im Text."
+     "ans": "a",
+     "typ": "I",
+     "note": "Im Kulturhaus „wird gerade das Dach repariert“ = es ist im Moment geschlossen; b widerspricht „Dort gibt es leider nur 90 Plätze“; c: Der Grund ist die Reparatur des Daches, vom Preis schreibt Marta nichts."
     },
     {
      "no": "14",
      "ans": "c",
      "typ": "P",
-     "note": "„in dem Hotel, in dem alle Hochzeitsgäste übernachten, sind keine Hunde erlaubt“ = Tiere nicht mit ins Hotel bringen; a widerspricht „schläft nachts meistens ruhig“; b steht nicht im Text."
+     "note": "„Könntest du mir den für ein paar Wochen geben?“ = Janas alten Koffer benutzen; a greift „moderne Koffer mit Rollen“ auf, die passen aber nicht zum Stück (Wortfalle); b: „Rolle“ meint Martas Rolle im Theater."
     },
     {
      "no": "15",
-     "ans": "a",
+     "ans": "b",
      "typ": "P",
-     "note": "„Hättest du Lust, ihn von Freitag bis Sonntag zu dir zu nehmen?“ = ein paar Tage bei Jana bleiben; b: Jana soll Bruno nehmen, nicht mitfahren; c: „Hundefutter … bringe ich natürlich mit“."
+     "note": "„feiern wir … alle zusammen in der Pizzeria … Komm doch mit“ = mit der Gruppe essen gehen; a: Den Koffer bringt sie erst „Nach der letzten Vorstellung“ zurück; c: Zu Jana kommt sie „nächste Woche“ (falsche Zeit)."
     }
    ],
    "L4": [

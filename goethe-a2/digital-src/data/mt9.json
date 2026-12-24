@@ -117,11 +117,11 @@
      "no": "6",
      "stem": "Sie haben schon etwas Deutsch gelernt und möchten wissen, welcher Kurs für Sie richtig ist. Sie können nur am Montagnachmittag kommen.",
      "options": {
-      "a": "2. Stock",
-      "b": "3. Stock",
+      "a": "3. Stock",
+      "b": "2. Stock",
       "c": "anderer Stock"
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "7",
@@ -137,11 +137,11 @@
      "no": "8",
      "stem": "Sie arbeiten jeden Tag bis 17 Uhr und möchten danach lernen, wie man Pasta selbst macht.",
      "options": {
-      "a": "1. Stock",
-      "b": "3. Stock",
+      "a": "3. Stock",
+      "b": "1. Stock",
       "c": "anderer Stock"
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "9",
@@ -718,7 +718,7 @@
    "L2": [
     {
      "no": "6",
-     "ans": "b",
+     "ans": "a",
      "typ": "I",
      "note": "welcher Kurs richtig ist → „Einstufungstests für Deutschkurse“ im 3. Stock; „Mo und Mi 14–16 Uhr“ passt zu Montagnachmittag; die „Kursberatung“ im 2. Stock ist nur „Mo–Do 10–12 Uhr“."
     },
@@ -730,7 +730,7 @@
     },
     {
      "no": "8",
-     "ans": "a",
+     "ans": "b",
      "typ": "I",
      "note": "bis 17 Uhr arbeiten, danach Pasta → „Lehrküche (Kochkurse und Backkurse, meist abends)“ im 1. Stock; im 3. Stock gibt es keine Lehrküche."
     },

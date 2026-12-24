@@ -28,11 +28,11 @@
      "no": "1",
      "stem": "Gerd Paulsen hatte Angst vor dem Wasser, weil …",
      "options": {
-      "a": "er nie Zeit für einen Kurs hatte.",
-      "b": "er schon lange nicht mehr im Wasser war.",
-      "c": "ihm als Kind etwas Schlimmes passiert ist."
+      "a": "ihm als Kind etwas Schlimmes passiert ist.",
+      "b": "er als Kind einen strengen Schwimmlehrer hatte.",
+      "c": "sein Bruder einmal fast ertrunken ist."
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "2",
@@ -690,9 +690,9 @@
    "L1": [
     {
      "no": "1",
-     "ans": "c",
+     "ans": "a",
      "typ": "P",
-     "note": "„Als Kind bin ich einmal fast ertrunken“ = etwas Schlimmes passiert; b: Folge, nicht Grund; a: nicht im Text."
+     "note": "„Als Kind bin ich einmal fast ertrunken“ = etwas Schlimmes passiert; b: nicht im Text; c: er selbst, nicht sein Bruder."
     },
     {
      "no": "2",

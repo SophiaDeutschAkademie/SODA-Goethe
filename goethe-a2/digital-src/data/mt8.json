@@ -147,11 +147,11 @@
      "no": "9",
      "stem": "Am Wochenende übernachten Ihre Eltern bei Ihnen im Gästebett. Es fehlt aber noch etwas für den Kopf und etwas zum Zudecken.",
      "options": {
-      "a": "2. Stock",
-      "b": "3. Stock",
+      "a": "3. Stock",
+      "b": "2. Stock",
       "c": "anderer Stock"
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "10",
@@ -241,8 +241,8 @@
      "stem": "Für die Übungsstunde am Sonntag …",
      "options": {
       "a": "übernimmt Sandra die Kosten für das Benzin.",
-      "b": "gibt Sandra Ines 65 Euro für die Stunde.",
-      "c": "fährt Sandra wie früher mit dem Fahrrad."
+      "b": "brauchen die beiden Hilfe von Herrn Brandl.",
+      "c": "treffen sich die beiden vor der Fahrschule."
      },
      "answer": "a"
     }
@@ -736,7 +736,7 @@
     },
     {
      "no": "9",
-     "ans": "b",
+     "ans": "a",
      "typ": "I",
      "note": "nichts „für den Kopf“ und nichts „zum Zudecken“ → „Bettdecken, Kopfkissen, Bettwäsche“ im 3. Stock; die „Fahrradhelme“ im 2. Stock sind die Falle (auch etwas für den Kopf)."
     },
@@ -776,7 +776,7 @@
      "no": "15",
      "ans": "a",
      "typ": "P",
-     "note": "„Das Benzin bezahle ich natürlich“ = Sandra übernimmt die Kosten; b: 65 Euro kostet eine Fahrstunde (Wortfalle); c: Rad fuhr sie nur früher in Köln."
+     "note": "„Das Benzin bezahle ich natürlich“ = Sandra übernimmt die Kosten; b: helfen soll Ines (falsche Person); c: geübt wird „außerhalb der Fahrschule“ (Wortfalle)."
     }
    ],
    "L4": [
