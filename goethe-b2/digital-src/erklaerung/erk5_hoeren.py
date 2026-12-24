@@ -114,7 +114,7 @@ HOEREN2 = {
      "basis": [["Saatkrähen sind in Deutschland streng geschützt, und Nester zu zerstören ist verboten.", "떼까마귀는 독일에서 엄격하게 보호받고, 둥지를 부수는 건 금지예요."]],
      "why": "떼까마귀는 엄격하게 보호받기 때문에 둥지를 부수는(zerstören) 것이 금지입니다. 보기 c의 Krähennester zu beseitigen(까마귀 둥지를 없애다)과 같습니다.",
      "wrong": {"a": "„Das Füttern ist nicht verboten, aber auch nicht sinnvoll“ 먹이 주기는 금지가 아니라 의미가 없을 뿐입니다. 무리만 커지기 때문입니다.",
-               "b": "사진 찍기에 대한 말은 없습니다."}},
+               "b": "발코니에 둔 반려동물 먹이(Haustierfutter auf dem Balkon)는 까마귀가 도시에서 쉽게 찾는 먹이의 예로 나옵니다. 그것이 금지라는 말은 없습니다."}},
     {"no": "16", "ans": "a",
      "stko": "Heller 박사는 도시들에 … 권합니다.",
      "basis": [["Man kann den Vögeln einen Ersatz anbieten, zum Beispiel eine Baumgruppe in einem Park, weit weg von den Wohnhäusern.", "새들에게 대신 살 곳을 마련해 줄 수 있어요. 예를 들면 주택에서 멀리 떨어진 공원의 나무 숲이요."],

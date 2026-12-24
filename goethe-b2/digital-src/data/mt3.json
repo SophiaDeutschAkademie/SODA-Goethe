@@ -103,7 +103,7 @@
     "Nicht überall ist die Freude über die Rückkehr groß. Vor allem Schäferinnen und Schäfer berichten von getöteten Tieren auf ihren Weiden. [11] Wer seine Herde mit hohen Elektrozäunen oder Herdenschutzhunden sichert, bekommt in vielen Bundesländern einen Großteil der Kosten erstattet. Auch für gerissene Tiere gibt es eine Entschädigung, wenn nachgewiesen wird, dass ein Wolf verantwortlich war.",
     "Doch die Maßnahmen haben ihre Grenzen. Auf Deichen an der Küste oder auf steilen Almen lassen sich Zäune kaum aufstellen. [12] Zudem lernen einzelne Wölfe offenbar, selbst hohe Zäune zu überwinden. Hat ein Wolf das einmal geschafft, versucht er es immer wieder.",
     "Die Politik reagiert darauf inzwischen mit neuen Regeln. Tiere, die wiederholt Schutzzäune überwunden haben, sollen schneller abgeschossen werden dürfen. [13] Naturschutzverbände wenden dagegen ein, dass damit das eigentliche Problem nicht gelöst werde. Solange Herden schlecht geschützt seien, würden einfach andere Wölfe nachkommen.",
-    "Und die Menschen? Seit der Rückkehr der Wölfe ist in Deutschland niemand von einem Wolf angegriffen worden. [14] Fachleute raten, Abstand zu halten, laut zu sprechen und die Tiere keinesfalls zu füttern. Durch Füttern verlieren Wölfe nämlich ihre natürliche Scheu.",
+    "Und die Menschen? Angriffe auf sie sind in Deutschland seit der Rückkehr der Wölfe äußerst selten geblieben. [14] Fachleute raten, Abstand zu halten, laut zu sprechen und die Tiere keinesfalls zu füttern. Durch Füttern verlieren Wölfe nämlich ihre natürliche Scheu.",
     "Für viele Förster ist der Wolf sogar ein Verbündeter. Weil er Rehe jagt, können junge Bäume wieder besser wachsen. [15] Ob sich Mensch und Wolf dauerhaft arrangieren, wird sich aber wohl erst in einigen Jahrzehnten zeigen."
    ],
    "source": "aus einer deutschen Zeitschrift",
@@ -113,7 +113,7 @@
    },
    "sentences": {
     "a": "Vielen Landwirten geht das allerdings nicht weit genug.",
-    "b": "Die meisten Bundesländer haben den Wolf deshalb inzwischen zum Abschuss freigegeben.",
+    "b": "Die Zahl der Rudel geht deshalb seit einigen Jahren zurück.",
     "c": "Außerdem sind die Tiere erstaunlich anpassungsfähig und legen weite Strecken zurück.",
     "d": "Wer dennoch einem Wolf begegnet, sollte ruhig bleiben.",
     "e": "Der Staat versucht, die Betroffenen zu unterstützen.",
@@ -857,12 +857,12 @@
    "13": {
     "answer": "a",
     "type": "T",
-    "note": "„das“ = die neuen Abschussregeln; „dagegen“ stellt die Naturschützer den Landwirten gegenüber. b: nur einzelne Tiere."
+    "note": "„das“ = die neuen Abschussregeln; „dagegen“ stellt die Naturschützer den Landwirten gegenüber. b: „jedes Jahr werden es mehr“."
    },
    "14": {
     "answer": "d",
     "type": "T",
-    "note": "„dennoch“ = obwohl niemand angegriffen wurde; f passt nicht zum Rat, Abstand zu halten."
+    "note": "„dennoch“ = obwohl Angriffe sehr selten sind; f passt nicht zum Rat, Abstand zu halten."
    },
    "15": {
     "answer": "h",
