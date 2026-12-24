@@ -1,0 +1,1262 @@
+{
+ "id": 13,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Blog · Janoschs Fundstücke",
+    "date": "Sonntag, 21. März",
+    "title": "Post aus dem Jahr 1962",
+    "paragraphs": [
+     "Weil mein alter Schreibtisch bei jeder Bewegung wackelte, habe ich mir im Januar bei einer Wohnungsauflösung einen anderen besorgt, ein schweres Möbelstück, das bestimmt siebzig Jahre alt ist. Der Verkäufer verlangte sechzig Euro, und ich habe nicht einmal versucht zu verhandeln. Beim Putzen zu Hause fiel mir dann auf, dass eine der Schubladen wesentlich kürzer war als die übrigen.",
+     "Dahinter lagen, sorgfältig mit einer blauen Schnur zusammengebunden, elf Briefe. Geschrieben hatte sie Anfang der Sechzigerjahre ein gewisser Ewald an eine Frau namens Elfriede. Zunächst habe ich mich gefragt, ob mich das überhaupt etwas angeht, doch nach zwei Tagen war meine Neugier größer als mein schlechtes Gewissen. Anfangs konnte ich die altmodische Handschrift kaum lesen. Ewald arbeitete damals auf einem Frachtschiff und erzählte von fremden Häfen, von gefährlichen Stürmen und von seinem Heimweh. Im letzten Brief fragte er Elfriede, ob sie ihn heiraten wolle.",
+     "Wie hatte sie sich wohl entschieden? Der Verkäufer konnte mir nicht weiterhelfen, da er die Möbel selbst von einer Umzugsfirma übernommen hatte. Auf einem der Umschläge war jedoch noch eine Lübecker Adresse zu erkennen, und dorthin schickte ich ohne große Hoffnung eine Postkarte, auf der ich kurz von meinem Fund berichtete.",
+     "Nachtrag",
+     "Drei Wochen später klingelte mein Telefon, und eine Frau Ohlsen erklärte mir, dass die heutigen Mieter ihr meine Postkarte weitergegeben hätten und dass Elfriede ihre Mutter sei. Ich rechnete mit einer traurigen Geschichte, doch stattdessen hörte ich im Hintergrund eine ältere Dame lachen. Elfriede ist inzwischen siebenundachtzig und kerngesund, und ihren Ewald hat sie tatsächlich geheiratet, nur ein halbes Jahr nach jenem letzten Brief.",
+     "Am vergangenen Wochenende habe ich ihr die Briefe persönlich zurückgebracht. Eigentlich wollte ich nach einer Stunde wieder fahren, geblieben bin ich aber bis zum Abendessen, weil sie mir jeden einzelnen Brief mit leuchtenden Augen vorgelesen hat. Den Schreibtisch habe ich ihr natürlich ebenfalls angeboten. Sie hat allerdings dankend abgelehnt, denn in ihrer kleinen Wohnung sei dafür überhaupt kein Platz. Jetzt sitze ich also an genau diesem Schreibtisch und überlege, wem ich wieder einmal einen richtigen Brief schreiben könnte."
+    ],
+    "closing": "Bis zum nächsten Fund, Janosch"
+   },
+   "example": {
+    "no": "0",
+    "text": "Janosch hat einen gebrauchten Schreibtisch gekauft.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Janosch war mit dem Preis sofort einverstanden.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Janosch hat die Briefe nicht gleich nach dem Fund gelesen.",
+     "answer": "R"
+    },
+    {
+     "no": "3",
+     "text": "Der Verkäufer hat Janosch die Adresse der Familie gegeben.",
+     "answer": "F"
+    },
+    {
+     "no": "4",
+     "text": "Eine Verwandte von Elfriede hat sich bei Janosch gemeldet.",
+     "answer": "R"
+    },
+    {
+     "no": "5",
+     "text": "Elfriede hat Ewalds Frage mit Nein beantwortet.",
+     "answer": "F"
+    },
+    {
+     "no": "6",
+     "text": "Der Schreibtisch steht jetzt in Elfriedes Wohnung.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Wie hieß sie noch gleich?",
+     "lead": "Warum wir ausgerechnet neue Namen so schnell vergessen.",
+     "paragraphs": [
+      "Auf einer Feier stellt sich jemand vor, und fünf Minuten später ist der Name bereits aus unserem Kopf verschwunden. Fast jeder kennt diese peinliche Situation, die meistens weder etwas mit Unhöflichkeit noch mit einem schlechten Gedächtnis zu tun hat. Eine Kieler Forschungsgruppe hat nun untersucht, weshalb uns besonders Namen solche Schwierigkeiten bereiten.",
+      "Rund zweihundert Versuchspersonen sahen am Bildschirm Fotos von Unbekannten und erfuhren dazu jeweils den Nachnamen und den Beruf. Eine Stunde später erinnerten sich die meisten problemlos daran, dass der Mann mit dem Bart als Bäcker arbeitet. Hieß der Mann dagegen Bäcker, hatten es fast alle vergessen. „Bei einem Beruf entstehen sofort Bilder im Kopf, beispielsweise von frischen Brötchen, aber ein Name bedeutet zunächst überhaupt nichts“, erklärt Forschungsleiterin Cordula Menzel. Überraschenderweise waren ältere Teilnehmer dabei kaum schlechter als jüngere.",
+      "Komplizierte Lerntechniken hält die Psychologin trotzdem nicht für notwendig. Am wirksamsten war im Versuch eine einfache Methode: Wer den Namen seines Gegenübers sofort wiederholte („Freut mich, Herr Bäcker!“), behielt fast doppelt so viele Namen wie die übrigen Teilnehmer. Auch Nachfragen ist nach Menzels Ansicht erlaubt, denn kaum jemand fühle sich beleidigt, wenn man sich ernsthaft für seinen Namen interessiere."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitschrift",
+     "example": {
+      "no": "0",
+      "stem": "Wer Namen vergisst, …",
+      "options": {
+       "a": "ist meistens unhöflich.",
+       "b": "hat ein schlechtes Gedächtnis.",
+       "c": "muss sich keine Sorgen machen."
+      },
+      "answer": "c"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es darum, …",
+       "options": {
+        "a": "wie man auf Feiern neue Leute kennenlernt.",
+        "b": "welche Nachnamen besonders häufig vorkommen.",
+        "c": "warum Namen schwer zu behalten sind."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "8",
+       "stem": "Die Versuchspersonen konnten sich …",
+       "options": {
+        "a": "Berufe leichter merken als Namen.",
+        "b": "nur mit Fotos gut konzentrieren.",
+        "c": "mit steigendem Alter immer weniger merken."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "9",
+       "stem": "Cordula Menzel empfiehlt, …",
+       "options": {
+        "a": "besondere Techniken für das Gedächtnis zu lernen.",
+        "b": "einen neuen Namen gleich auszusprechen.",
+        "c": "lieber nicht nach dem Namen zu fragen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Vierhundert geschenkte Tage",
+     "lead": "Eine Möbelfabrik hilft einem Vater auf besondere Weise.",
+     "paragraphs": [
+      "Als die kleine Tochter des Lagerarbeiters Mihai Petrescu im vergangenen Frühjahr schwer erkrankte, war sein Urlaub bereits nach wenigen Wochen aufgebraucht. Jeden Abend fuhr er unmittelbar nach der Schicht von Wels ins Spital* nach Linz, doch häufig schlief Anca schon, wenn er ankam. Eine unbezahlte Auszeit konnte sich die Familie nicht leisten.",
+      "Dann hatte seine Kollegin Sieglinde Frey eine ungewöhnliche Idee: Sämtliche Beschäftigten der Möbelfabrik sollten freiwillig einen Teil ihres Urlaubs verschenken. „Gerechnet habe ich mit zwanzig oder dreißig Tagen“, erzählt sie, doch innerhalb einer Woche kamen mehr als vierhundert zusammen. Sogar Angestellte, die Petrescu überhaupt nicht persönlich kannten, beteiligten sich an der Aktion. Die Geschäftsführung war anfangs unsicher, ob so etwas rechtlich möglich ist, stimmte aber schließlich zu.",
+      "Fast ein Jahr lang konnte der Vater bei vollem Gehalt zu Hause bleiben. Seit Februar ist Anca wieder gesund, und Petrescu steht jeden Morgen pünktlich in der Lagerhalle. Verbraucht hat er allerdings längst nicht alle geschenkten Tage, und die übrigen gab er an eine Mitarbeiterin weiter, deren Mutter gegenwärtig rund um die Uhr gepflegt werden muss. Inzwischen haben sich mehrere österreichische Betriebe erkundigt, wie man eine solche Aktion organisiert."
+     ],
+     "footnote": "*Spital = österreichischer Standard für „Krankenhaus“",
+     "source": "aus einer österreichischen Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "ungewöhnliche Hilfe unter Kollegen.",
+        "b": "neue Urlaubsregeln in österreichischen Betrieben.",
+        "c": "die Arbeit in einem Spital."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "11",
+       "stem": "Viele Angestellte haben …",
+       "options": {
+        "a": "für die Familie Geld gesammelt.",
+        "b": "in ihrem Urlaub gearbeitet.",
+        "c": "auf freie Tage verzichtet."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "12",
+       "stem": "Die restlichen Tage hat Herr Petrescu …",
+       "options": {
+        "a": "für eine Reise genutzt.",
+        "b": "jemand anderem geschenkt.",
+        "c": "der Geschäftsführung zurückgegeben."
+       },
+       "answer": "b"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten suchen Angebote für Haus, Wohnung oder Garten.",
+   "example": {
+    "no": "0",
+    "text": "Frau Zöller möchte wissen, wer früher in ihrem alten Haus gewohnt hat.",
+    "answer": "c"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Unter dem Balkon von Frau Tiedemann wohnen seit Kurzem Wespen.",
+     "answer": "g"
+    },
+    {
+     "no": "14",
+     "text": "Herr Lamprecht möchte einen kranken Baum fällen lassen, hat aber kein Fahrzeug für das Holz.",
+     "answer": "e"
+    },
+    {
+     "no": "15",
+     "text": "Joana weiß nicht, welche Möbel in ihr winziges Zimmer passen.",
+     "answer": "i"
+    },
+    {
+     "no": "16",
+     "text": "Tilmanns Hund hat den Teppich schmutzig gemacht, Tilmann ist aber erst nach 18 Uhr zu Hause.",
+     "answer": "d"
+    },
+    {
+     "no": "17",
+     "text": "Herr Suzuki will am Samstag einen neuen Schrank aufbauen lassen.",
+     "answer": "0"
+    },
+    {
+     "no": "18",
+     "text": "Frau Herzog möchte in ihrem Haus bleiben, kommt aber die Treppe nicht mehr hinauf.",
+     "answer": "j"
+    },
+    {
+     "no": "19",
+     "text": "Familie Singh möchte ihren Kindern im Garten einen besonderen Spielplatz schenken.",
+     "answer": "a"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "club",
+     "header": "",
+     "tag": "",
+     "title": "WOLKENNEST",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Abenteuer in drei Metern Höhe! In Ihrer alten Eiche entsteht für kleine Entdecker ein stabiles Häuschen mit Strickleiter, Fenstern und Geländer. Unsere Zimmerleute garantieren, dass der Baum dabei nicht beschädigt wird."
+     ],
+     "footer": "erste Zeichnung kostenlos"
+    },
+    {
+     "letter": "b",
+     "design": "band",
+     "header": "",
+     "tag": "",
+     "title": "Markisen Buchholz",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zu heiß auf der Terrasse? Unser Familienbetrieb liefert und befestigt Sonnenschutz in sämtlichen Größen, selbstverständlich auch an historischen Gebäuden. Auf Wunsch öffnen sich die Markisen automatisch, sobald die Temperaturen steigen."
+     ],
+     "footer": "Kostenvoranschlag gratis"
+    },
+    {
+     "letter": "c",
+     "design": "inst",
+     "header": "",
+     "tag": "",
+     "title": "HISTORISCHER VEREIN",
+     "subtitle": "Hausforschung",
+     "facts": [],
+     "body": [
+      "Wann wurde Ihr Haus errichtet, und welche Familien lebten darin? Anhand alter Stadtpläne, Briefe und Fotografien untersuchen unsere Mitglieder die spannende Vergangenheit Ihres Gebäudes."
+     ],
+     "footer": "Erstgespräch kostenlos · Bericht 120 €"
+    },
+    {
+     "letter": "d",
+     "design": "barhead",
+     "header": "",
+     "tag": "",
+     "title": "Teppichwäscherei Goldmann",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Flecken, Gerüche oder Tierhaare? Unsere Mitarbeiter holen Ihre Teppiche ab, reinigen sie besonders schonend und liefern sie innerhalb einer Woche zurück. Abholtermine vergeben wir montags bis donnerstags auch zwischen 18 und 21 Uhr."
+     ],
+     "footer": "ab 12 € pro Quadratmeter"
+    },
+    {
+     "letter": "e",
+     "design": "dashed",
+     "header": "",
+     "tag": "",
+     "title": "Baumpflege Eckert",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wir schneiden, pflegen und fällen Bäume jeder Größe, selbst in engen Hinterhöfen. Um die Genehmigung der Stadt kümmern wir uns ebenfalls, und das Holz transportieren wir anschließend ab."
+     ],
+     "footer": "Besichtigung kostenlos · Angebot sofort"
+    },
+    {
+     "letter": "f",
+     "design": "logo",
+     "header": "",
+     "tag": "",
+     "title": "Schraubenkönig",
+     "subtitle": "Möbelmontage",
+     "facts": [],
+     "body": [
+      "Keine Geduld für komplizierte Bauanleitungen? Unsere Handwerker montieren Regale, Kleiderschränke und ganze Küchen zum Festpreis. Wir arbeiten montags bis freitags von 8 bis 17 Uhr, Wochenendtermine sind leider nicht möglich."
+     ],
+     "footer": "Schrank ab 49 €"
+    },
+    {
+     "letter": "g",
+     "design": "badge",
+     "header": "",
+     "tag": "24 Stunden",
+     "title": "SUMM UND WEG",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Ungebetene Gäste mit gelb-schwarzen Streifen? Unsere Spezialisten transportieren das komplette Nest vorsichtig in den nächsten Wald, ohne die Tiere zu verletzen. Telefonisch erreichen Sie uns jederzeit, auch sonntags und feiertags!"
+     ],
+     "footer": "werktags 89 € · sonst 129 €"
+    },
+    {
+     "letter": "h",
+     "design": "stamp",
+     "header": "",
+     "tag": "Miete · ab 12 €",
+     "title": "GRÜNER DAUMEN",
+     "subtitle": "Gartengeräte zum Ausleihen",
+     "facts": [],
+     "body": [
+      "Rasenmäher, Heckenscheren, Motorsägen: Wer nur gelegentlich im Garten arbeitet, muss nicht alles selbst besitzen. Eine kostenlose Einweisung in die Bedienung erhalten Sie selbstverständlich direkt vor Ort."
+     ],
+     "footer": "Mo–Sa 8–18 Uhr"
+    },
+    {
+     "letter": "i",
+     "design": "coupon",
+     "header": "",
+     "tag": "",
+     "title": "Platz ist überall",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zu kleine Räume gibt es nicht, nur ungeschickt eingerichtete! Nach einem Hausbesuch zeigt Ihnen unsere Innenarchitektin am Computer, wo Kleiderschrank, Schreibtisch und Bücherregal am besten stehen."
+     ],
+     "footer": "zwei Stunden · 45 €"
+    },
+    {
+     "letter": "j",
+     "design": "speech",
+     "header": "",
+     "tag": "",
+     "title": "Lieber fahren als klettern?",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unsere bequemen Sitze bringen Sie sicher und beinahe geräuschlos in den ersten Stock. Eingebaut werden sie innerhalb von zwei Tagen, sogar in besonders schmalen Treppenhäusern."
+     ],
+     "footer": "Aufwärts GmbH · Beratung kostenlos"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Alkoholverbot in Zügen, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, das Trinken von Alkohol in allen Zügen zu verbieten.",
+   "header": "LESERKOMMENTARE",
+   "site": "Leserforum · Unterwegs",
+   "example": {
+    "no": "0",
+    "name": "Dorit",
+    "byline": "Dorit, 45, Lübeck",
+    "text": "Seit zwölf Jahren arbeite ich als Zugbegleiterin, und an manchen Samstagen habe ich regelrecht Angst, durch die Wagen zu gehen. Betrunkene Fahrgäste beleidigen mich, und neulich hat mir jemand sogar die Dienstmütze vom Kopf gerissen. Eine Stunde lang kann wirklich jeder ohne Bier auskommen, und ein Verbot würde unsere tägliche Arbeit erheblich erleichtern.",
+    "answer": "J"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Leopold",
+     "byline": "Leopold, 71, Salzburg",
+     "text": "Wenn meine Frau und ich nach Wien fahren, trinken wir im Speisewagen gern ein Glas Wein und schauen dabei gemütlich aus dem Fenster. Wem schaden wir damit? Schwierigkeiten machen immer bloß einige wenige Fahrgäste, und gegen die kann das Personal bereits heute vorgehen. Dafür braucht man keine zusätzlichen Vorschriften, sondern einfach genügend Mitarbeiter.",
+     "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Jost",
+     "byline": "Jost, 36, Stuttgart",
+     "text": "Zu jedem Auswärtsspiel unserer Mannschaft reisen wir mit der Bahn, meistens mit ungefähr dreihundert Fans. Selbstverständlich trinken wir unterwegs etwas, und trotzdem ist noch nie etwas Schlimmes passiert. Wenn man uns das verbietet, steigen die meisten eben wieder ins Auto oder trinken vor der Abfahrt doppelt so viel, und damit wäre niemandem geholfen.",
+     "answer": "N"
+    },
+    {
+     "no": "22",
+     "name": "Nour",
+     "byline": "Nour, 28, Dortmund",
+     "text": "Nach der Spätschicht überlege ich mir jeden Abend genau, in welchen Wagen ich einsteige. Eigentlich habe ich überhaupt nichts gegen ein Feierabendbier, aber leider trinken viele nicht bloß eine Flasche, und je später es wird, desto unangenehmer werden die Bemerkungen. Eine klare Regelung für alle Fahrgäste wäre mir deshalb wesentlich lieber.",
+     "answer": "J"
+    },
+    {
+     "no": "23",
+     "name": "Chiara",
+     "byline": "Chiara, 26, Bozen",
+     "text": "Statt sämtliche Fahrgäste zu bestrafen, könnte man einzelne Wagen für Reisende reservieren, die unterwegs ihre Ruhe haben möchten. Für Telefongespräche gibt es solche Bereiche schließlich schon lange. In allen übrigen Wagen dürfte man dann weiterhin sein Bier trinken, und niemand müsste sich über Kontrollen ärgern. Damit könnten wahrscheinlich beide Seiten gut leben.",
+     "answer": "N"
+    },
+    {
+     "no": "24",
+     "name": "Regine",
+     "byline": "Regine, 53, Hannover",
+     "text": "Als in unseren Regionalzügen vor einigen Jahren ein Alkoholverbot eingeführt wurde, habe ich mich fürchterlich darüber aufgeregt. Heute möchte ich die alten Zeiten auf keinen Fall zurückhaben, denn die Wagen sind deutlich sauberer, und selbst am Wochenende kann man ungestört lesen. Was hier funktioniert, sollte in den Fernzügen genauso möglich sein.",
+     "answer": "J"
+    },
+    {
+     "no": "25",
+     "name": "Mathis",
+     "byline": "Mathis, 47, Luzern",
+     "text": "Neulich wollte mein kleiner Sohn wissen, warum der Mann gegenüber so komisch redet und ständig gegen die Tür läuft. Solche Erklärungen möchte ich meinen Kindern auf dem Weg zur Großmutter gern ersparen. Im Flugzeug darf schließlich auch niemand seine mitgebrachten Flaschen öffnen, und trotzdem kommen dort alle Passagiere zufrieden an.",
+     "answer": "J"
+    },
+    {
+     "no": "26",
+     "name": "Viola",
+     "byline": "Viola, 38, Potsdam",
+     "text": "Natürlich ärgere ich mich über betrunkene Fahrgäste genauso wie alle anderen. Als Polizistin weiß ich aber, dass eine Vorschrift nur sinnvoll ist, wenn man sie auch kontrollieren kann. Wer soll denn nachts in jedem Regionalzug überprüfen, was in den Kaffeebechern steckt? Ein Gesetz, an das sich niemand hält, können wir uns wirklich sparen.",
+     "answer": "N"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten Ihr Fahrrad im neuen Fahrradparkhaus abstellen und lesen die Nutzungsordnung.",
+   "doc": {
+    "title": "NUTZUNGSORDNUNG · FAHRRADPARKHAUS AM HAUPTBAHNHOF",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Wann ist geöffnet?",
+      "text": "Das Fahrradparkhaus ist an allen Tagen rund um die Uhr zugänglich. Unser Personal ist montags bis samstags von 6 bis 22 Uhr anwesend; außerhalb dieser Zeiten öffnen Sie die Eingangstür selbstständig mit Ihrem Parkausweis."
+     },
+     {
+      "heading": "Was kostet das Parken?",
+      "text": "Die ersten 24 Stunden sind kostenlos, danach zahlen Sie einen Euro pro Tag. Eine Jahreskarte kostet 90 Euro; Schülerinnen, Schüler und Studierende erhalten gegen Vorlage eines gültigen Ausweises 50 Prozent Ermäßigung."
+     },
+     {
+      "heading": "Wo darf ich mein Fahrrad abstellen?",
+      "text": "Im Erdgeschoss sind die Stellplätze ausschließlich für Inhaber einer Jahreskarte reserviert, alle übrigen Fahrräder gehören in die oberen Stockwerke. Lastenräder und Anhänger parken Sie bitte direkt neben dem Eingang. Schieben Sie Ihr Fahrrad im gesamten Gebäude; Fahren ist aus Sicherheitsgründen verboten."
+     },
+     {
+      "heading": "Darf ich mein Elektrofahrrad aufladen?",
+      "text": "An zwanzig Stellplätzen in der ersten Etage gibt es Steckdosen, deren Benutzung nichts kostet. Entfernen Sie Ihr Fahrrad jedoch, sobald der Akku voll ist, damit auch andere laden können."
+     },
+     {
+      "heading": "Was passiert mit vergessenen Fahrrädern?",
+      "text": "Fahrräder, die länger als vier Wochen unbenutzt dastehen, erhalten einen gelben Hinweiszettel. Meldet sich der Besitzer nicht innerhalb von vierzehn Tagen, übergeben wir das Fahrrad dem städtischen Fundbüro, das es nach einem halben Jahr verkaufen darf."
+     },
+     {
+      "heading": "Wer haftet bei Schäden?",
+      "text": "Das Gebäude wird zwar mit Kameras überwacht, bei Diebstahl oder Beschädigung übernehmen wir trotzdem keine Verantwortung. Schließen Sie Ihr Fahrrad deshalb immer ab und lassen Sie keinerlei Wertsachen in den Fahrradtaschen."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Am Sonntag …",
+     "options": {
+      "a": "kommt man nur mit Ausweis hinein.",
+      "b": "öffnet das Personal auf Anfrage die Tür.",
+      "c": "bleibt das Parkhaus geschlossen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "stem": "Wer sein Fahrrad nur ein paar Stunden abstellt, …",
+     "options": {
+      "a": "bezahlt einen Euro.",
+      "b": "muss nichts bezahlen.",
+      "c": "braucht einen Platz im Erdgeschoss."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "stem": "Elektrofahrräder …",
+     "options": {
+      "a": "dürfen ausschließlich im Erdgeschoss stehen.",
+      "b": "kann man gegen Gebühr aufladen.",
+      "c": "sollen nach dem Laden Platz machen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "30",
+     "stem": "Wenn ein Fahrrad lange nicht benutzt wird, …",
+     "options": {
+      "a": "bekommt der Besitzer zuerst eine Warnung.",
+      "b": "wird es nach vier Wochen verkauft.",
+      "c": "bringt man es in ein oberes Stockwerk des Gebäudes."
+     },
+     "answer": "a"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Ein Kind hat im See ein Schmuckstück gefunden.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Wer seine Kette verloren hat, soll …",
+     "options": {
+      "a": "zum Fundbüro gehen.",
+      "b": "sich beim Sender melden.",
+      "c": "im Waldsee danach suchen."
+     },
+     "answer": "b"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "In der Nacht wird es rund um das Hotel besonders dunkel.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Wer die Sternschnuppen sehen möchte, …",
+       "options": {
+        "a": "kann sich vom Personal wecken lassen.",
+        "b": "soll eine warme Decke mitbringen.",
+        "c": "muss die gesamte Nacht draußen verbringen."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Aurel hat seine Jacke verloren.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Zuzana soll …",
+       "options": {
+        "a": "bis 18 Uhr in die Bücherei gehen.",
+        "b": "am Abend zu Aurel fahren.",
+        "c": "Aurel eine Nachricht schicken."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Wer es eilig hat, darf eine Abkürzung durch den Mais nehmen.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Wer den Ausgang nicht findet, soll …",
+       "options": {
+        "a": "zum Holzturm zurückgehen.",
+        "b": "ein Zeichen geben.",
+        "c": "seine Taschenlampe benutzen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Herrn Quispes Hund fühlt sich in der Pension wohl.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Wenn Herr Quispe es am Sonntag nicht rechtzeitig schafft, …",
+       "options": {
+        "a": "kann der Hund gratis länger bleiben.",
+        "b": "muss er zusätzlich etwas bezahlen.",
+        "c": "bringt ihm Frau Wulf den Hund nach Hause."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Die neue Brücke ist nach der Bürgermeisterin benannt.",
+       "answer": "F"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Wer einen Namen vorschlagen möchte, muss …",
+       "options": {
+        "a": "mindestens achtzehn Jahre alt sein.",
+        "b": "eine E-Mail senden.",
+        "c": "eine Karte schreiben."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie machen einen Tagesausflug auf einem alten Segelschiff. Vor der Abfahrt begrüßt die Kapitänin, Frau Behrendsen, die Gäste.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Frau Behrendsen hat die Containerschiffe verlassen, weil sie …",
+     "options": {
+      "a": "mehr Zeit für ihre Familie wollte.",
+      "b": "besser verdienen wollte.",
+      "c": "lieber in fremde Länder reisen wollte."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "12",
+     "stem": "Die „Albatros“ …",
+     "options": {
+      "a": "wurde früher nur für Ausflüge benutzt.",
+      "b": "hat schon immer der Familie der Kapitänin gehört.",
+      "c": "wurde von jungen Leuten gerettet."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "13",
+     "stem": "Eine Rettungsweste brauchen …",
+     "options": {
+      "a": "alle Personen an Deck.",
+      "b": "die jüngeren Kinder.",
+      "c": "nur die Nichtschwimmer."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Die Gäste können …",
+     "options": {
+      "a": "bei der Arbeit mitmachen.",
+      "b": "das Schiff eine Weile steuern.",
+      "c": "auf der Sandbank spazieren gehen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "stem": "Das Mittagessen …",
+     "options": {
+      "a": "müssen die Gäste selbst mitbringen.",
+      "b": "findet auf einer Insel statt.",
+      "c": "gibt es auf dem Schiff."
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie sind im Waschsalon und hören, wie sich zwei Nachbarn, Shirin und Linus, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Shirin musste für den Abend nichts bezahlen.",
+     "answer": "R"
+    },
+    {
+     "no": "17",
+     "text": "Shirin durfte ihr Handy mit an den Tisch nehmen.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Der Kellner braucht bei der Arbeit eine besondere Brille.",
+     "answer": "F"
+    },
+    {
+     "no": "19",
+     "text": "Shirin hat etwas gegessen, was sie sonst nicht bestellt.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Das Essen hat Shirin nicht geschmeckt.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Shirin hat sich mit fremden Leuten gut unterhalten.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "Shirin möchte das Restaurant noch einmal besuchen.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Schulleiterin Tiziana Ferrari und dem Familienvater Birger Eichhorn über die Frage: „Dürfen Familien schon vor Ferienbeginn verreisen?“",
+   "speakers": {
+    "a": "Moderatorin",
+    "b": "Tiziana Ferrari",
+    "c": "Birger Eichhorn"
+   },
+   "example": {
+    "no": "0",
+    "text": "Immer mehr Familien fahren zu früh in den Urlaub.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Wegen der vielen Fehlenden konnte eine Feier nicht stattfinden.",
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "text": "Manche Familien können sich eine Reise in den Ferien nicht leisten.",
+     "answer": "c"
+    },
+    {
+     "no": "25",
+     "text": "Kinder bekommen so den Eindruck, dass Regeln nicht wichtig sind.",
+     "answer": "b"
+    },
+    {
+     "no": "26",
+     "text": "Beamte kontrollieren, ob Kinder eigentlich in der Schule sein müssten.",
+     "answer": "a"
+    },
+    {
+     "no": "27",
+     "text": "Am Schuljahresende lernen die Schüler kaum noch etwas.",
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "text": "Was eine Klasse zusammen erlebt, vergisst man nicht so schnell.",
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "text": "Eine Lehrerin hat eine Familie auf dem Weg in den Urlaub gesehen.",
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "text": "Schüler sollten ein paar Tage ohne besonderen Grund freibekommen.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben am Wochenende zufällig eine frühere Mitschülerin getroffen, die Sie seit zehn Jahren nicht mehr gesehen hatten. Ein Freund/Eine Freundin von Ihnen kennt sie auch."
+    ],
+    "points": [
+     "Beschreiben Sie: Wo und wie haben Sie sich getroffen?",
+     "Begründen Sie: Warum hatten Sie so lange keinen Kontakt?",
+     "Machen Sie einen Vorschlag für ein Treffen zu dritt."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an eine Freundin, ca. 95 Wörter",
+     "text": "Betreff: Rate mal, wen ich getroffen habe!\n\nLiebe Mei,\n\nam Samstag stand ich auf dem Markt am Käsestand, und plötzlich hat mir jemand auf die Schulter geklopft. Es war Agata aus unserer alten Klasse! Wir sind sofort ins nächste Café gegangen und haben drei Stunden geredet.\n\nNach der Schule ist sie nach Kanada gezogen, und dann habe ich leider ihre neue Adresse verloren. Deshalb hatten wir so lange keinen Kontakt.\n\nJetzt wohnt sie wieder hier! Wollen wir uns am nächsten Freitag um 19 Uhr zu dritt bei mir treffen? Ich koche etwas, und du bringst die alten Fotos mit.\n\nLiebe Grüße\nNico"
+    },
+    "typicalErrors": "Das Treffen wird beschrieben, aber der Grund für die lange Pause fehlt · Vorschlag ohne Zeitpunkt · Sie statt du."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Mit Anzug und Krawatte ins Büro?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Zuschauerforum · Arbeit und Leben",
+     "label": "Gästebuch",
+     "author": "Magnus · 07.05. 20:26 Uhr",
+     "text": "Bei uns in der Bank ist alles vorgeschrieben: dunkler Anzug, weißes Hemd, Krawatte. Dabei telefoniere ich nur und treffe nie Kunden! Meine Chefin meint, dass man in schicker Kleidung besser arbeitet. Ich würde viel lieber Jeans und Pullover tragen, damit fühle ich mich wohler. Wen stört das denn?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Magnus’ Ärger kann ich gut verstehen. Wenn man den ganzen Tag nur telefoniert, braucht man meiner Meinung nach keine Krawatte. Ich kann mich in bequemer Kleidung auch viel besser konzentrieren.\n\nAllerdings kommt es auf die Aufgabe an. Wer Kunden berät, sollte ordentlich angezogen sein, weil das einen guten Eindruck macht. Ich arbeite in einem Hotel, und dort tragen alle die gleiche Jacke. So wissen die Gäste sofort, wen sie fragen können.\n\nVielleicht könnte Magnus seiner Chefin vorschlagen, dass nur Angestellte mit Kundenkontakt einen Anzug tragen müssen. Kaputte Hosen oder Strandschuhe gehören aber trotzdem nicht ins Büro."
+    },
+    "typicalErrors": "Magnus’ Beitrag nur zusammenfassen, statt eine eigene Meinung zu schreiben · keine Beispiele · deutlich unter 80 Wörtern."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Ihre frühere Deutschlehrerin, Frau Thoma, hat Sie eingeladen, am Donnerstag in ihrem neuen Kurs über Ihr Heimatland zu sprechen. Sie haben zugesagt, können an diesem Tag aber nun doch nicht kommen."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Thoma. Entschuldigen Sie sich höflich, erklären Sie, warum Sie nicht kommen können, und machen Sie einen Vorschlag. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Lehrerin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Thoma,\n\nleider kann ich am Donnerstag doch nicht in Ihren Kurs kommen. Meine Kollegin ist krank geworden, und ich muss sie im Geschäft vertreten. Das tut mir sehr leid, denn ich hatte mich schon darauf gefreut. Könnte ich meinen Vortrag vielleicht eine Woche später halten?\n\nMit freundlichen Grüßen\nKalina Dimitrova"
+    },
+    "typicalErrors": "Kein Vorschlag (anderer Termin, Vertretung) · Hallo Frau Thoma oder Liebe Grüße · keine Entschuldigung."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören einen Aufruf im Radio.",
+    "text": "Zum Schluss brauchen wir noch Ihre Unterstützung: Beim Baden im Waldsee hat ein neunjähriges Mädchen am Wochenende eine silberne Halskette entdeckt. Auf der Rückseite des Anhängers stehen ein Vorname und ein Datum aus dem Jahr 1968, das Schmuckstück ist also bestimmt eine wichtige Erinnerung. Falls Sie die Besitzerin kennen oder Ihre eigene Kette vermissen, rufen Sie bitte bei uns im Studio an und verraten Sie uns, welcher Name darauf steht. Das Fundbüro ist diese Woche nämlich leider geschlossen."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Durchsage in einem Hotel.",
+     "text": "Sehr geehrte Gäste, in der kommenden Nacht kann man zwischen zwei und vier Uhr bei klarem Wetter bis zu hundert Sternschnuppen pro Stunde beobachten. Damit es dafür dunkel genug ist, schalten wir in dieser Zeit die gesamte Außenbeleuchtung ab. Liegestühle und Wolldecken finden Sie auf der Wiese hinter dem Hotel. Falls Sie dieses besondere Schauspiel nicht verschlafen möchten, bestellen Sie an der Rezeption rechtzeitig einen Weckruf; das Frühstücksbuffet ist morgen ausnahmsweise bis zwölf Uhr geöffnet."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Zuzana, hier ist Aurel aus dem Tanzkurs. Gestern habe ich nach dem Unterricht offenbar versehentlich deine schwarze Winterjacke mitgenommen. Gemerkt habe ich das erst heute früh, weil in der Jackentasche ein fremder Schlüsselbund steckte. Ich könnte dir beides heute Abend vorbeibringen, allerdings frühestens um acht. Falls du die Schlüssel dringend brauchst, kannst du auch in die Stadtbücherei kommen, wo ich heute bis sechs arbeite. Schreib mir bitte kurz, was dir lieber ist. Das Ganze ist mir furchtbar unangenehm!"
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Maislabyrinth.",
+     "text": "Liebe Besucherinnen und Besucher, in einer Stunde schließen wir unser Maislabyrinth. Falls Sie den Ausgang bis dahin nicht gefunden haben, halten Sie einfach die rote Fahne hoch, die Sie an der Kasse bekommen haben, dann zeigen Ihnen unsere Mitarbeiter vom Holzturm aus den Weg. Laufen Sie bitte auf keinen Fall quer durch die Pflanzen, denn im Herbst soll hier noch geerntet werden. Nächsten Samstag öffnen wir das Labyrinth übrigens zum ersten Mal auch nachts, bringen Sie dafür unbedingt Taschenlampen mit."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Herr Quispe, hier spricht Stine Wulf von der Hundepension Waldblick. Machen Sie sich keine Sorgen, Ihrem Paul geht es hervorragend, er hat sogar schon Freundschaften geschlossen. Ich rufe wegen der Abholung an, denn Sie wollten am Sonntag um 18 Uhr kommen, aber sonntags schließen wir bereits um 15 Uhr. Falls Sie das nicht schaffen, darf er selbstverständlich noch eine Nacht hierbleiben, und das kostet Sie ausnahmsweise nichts. Geben Sie mir bitte telefonisch Bescheid!"
+    },
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Im Mai wird unsere neue Fußgängerbrücke eröffnet, aber einen Namen hat sie noch immer nicht, und das können Sie jetzt ändern! Bis zum Monatsende dürfen alle Einwohnerinnen und Einwohner, auch Kinder, einen Vorschlag einreichen, allerdings nicht per E-Mail, sondern ausschließlich auf einer Postkarte. Eine Jury wählt anschließend die fünf besten Ideen aus, und unsere Hörerinnen und Hörer stimmen darüber ab. Wer den Siegernamen vorgeschlagen hat, geht bei der Eröffnung zusammen mit der Bürgermeisterin als Erster über die Brücke."
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie machen einen Tagesausflug auf einem alten Segelschiff. Vor der Abfahrt begrüßt die Kapitänin, Frau Behrendsen, die Gäste.",
+   "text": "Moin und herzlich willkommen an Bord der „Albatros“! Mein Name ist Swantje Behrendsen, und ich bin seit elf Jahren Kapitänin auf diesem wunderschönen Segelschiff. Vorher bin ich lange auf riesigen Containerschiffen durch die ganze Welt gefahren. Das war zwar wesentlich besser bezahlt, aber meine Kinder habe ich manchmal monatelang nicht gesehen. Heute sitze ich dagegen fast jeden Abend gemeinsam mit ihnen am Küchentisch, und das ist mir wichtiger als jedes Gehalt.\n\nDie „Albatros“ wurde im Jahr 1911 gebaut und transportierte fast fünfzig Jahre lang Holz und Getreide, danach lag sie jahrzehntelang ungenutzt im Hafen und sollte eigentlich verschrottet werden. Verhindert hat das eine Schulklasse aus Flensburg: Gemeinsam mit ihrem Werklehrer haben die Jugendlichen das Schiff sieben Jahre lang jeden Samstag repariert. Zwei von ihnen gehören übrigens bis heute zu meiner Mannschaft, nämlich Haiko am Steuer und Xenia in der Küche.\n\nNun zu den wichtigsten Sicherheitsregeln. An Deck dürfen Sie sich grundsätzlich frei bewegen, nur der Bereich rund um das Steuerrad bleibt bitte leer. Erwachsene müssen keine Rettungsweste tragen, Kinder unter zwölf Jahren dagegen schon, und zwar auch dann, wenn sie ausgezeichnet schwimmen können. Die Westen finden Sie in sämtlichen Größen gleich neben der Treppe. Sobald ich laut „Köpfe runter!“ rufe, bücken Sie sich bitte unverzüglich, denn dann bewegt sich das große Segel auf die gegenüberliegende Seite. Letztes Jahr hat dabei ein unaufmerksamer Fahrgast seine Brille verloren.\n\nWer Lust hat, darf nachher beim Aufziehen der Segel helfen, denn dafür brauchen wir ungefähr acht kräftige Personen, und Erfahrung ist überhaupt nicht notwendig. Gegen elf Uhr erreichen wir eine Sandbank, auf der häufig Seehunde liegen, aber aussteigen dürfen wir dort natürlich nicht, weil die Tiere unter Naturschutz stehen. Versprechen kann ich Ihnen diese Begegnung allerdings nicht, denn Seehunde haben leider keinen festen Fahrplan. Ein Fernglas leihen wir Ihnen selbstverständlich kostenlos aus.\n\nUrsprünglich wollten wir zum Mittagessen auf einer kleinen Insel anlegen, aber dafür ist der Wind heute zu stark. Deshalb decken wir die Tische einfach unter Deck, und Xenia serviert Ihnen ihre berühmte Fischsuppe oder eine vegetarische Gemüsesuppe. Falls Ihnen unterwegs schlecht wird, schauen Sie möglichst lange auf den Horizont und essen Sie ein Stück trockenes Brot, das hilft fast immer. Getränke bekommen Sie den ganzen Tag über in der Küche, bezahlt wird allerdings erst kurz vor der Rückkehr. Gegen siebzehn Uhr sind wir wie geplant wieder im Hafen, und jetzt wünsche ich uns allen eine angenehme Fahrt!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie sind im Waschsalon und hören, wie sich zwei Nachbarn, Shirin und Linus, unterhalten.",
+   "turns": [
+    {
+     "who": "Linus",
+     "text": "Shirin, was ist denn mit deiner weißen Bluse passiert, hast du darin etwa gekocht?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Das ist Tomatensoße, und bemerkt habe ich den Fleck erst auf dem Heimweg! Meine Kolleginnen haben mich nämlich gestern Abend in ein Dunkelrestaurant eingeladen, weil ich endlich meine letzte Prüfung bestanden habe."
+    },
+    {
+     "who": "Linus",
+     "text": "Ein Dunkelrestaurant? Habt ihr dort tatsächlich ohne Licht gegessen?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Ohne jedes Licht, man erkennt nicht einmal die eigene Hand! Deshalb mussten wir am Eingang sogar unsere Handys und Armbanduhren einschließen. Danach haben wir uns wie Kinder beim Eisenbahnspielen hintereinander aufgestellt, und der Kellner hat uns ganz vorsichtig an unseren Tisch geführt."
+    },
+    {
+     "who": "Linus",
+     "text": "Und wie findet sich der Kellner zurecht, trägt er wenigstens eine besondere Brille?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Das habe ich ihn auch gefragt, und da hat er laut gelacht. Er ist nämlich von Geburt an blind, genauso wie die meisten seiner Kollegen! Plötzlich war ich diejenige, die ohne Unterstützung nicht einmal die Toilette gefunden hätte, und über dieses Gefühl denke ich immer noch nach."
+    },
+    {
+     "who": "Linus",
+     "text": "Hat man euch denn vorher verraten, was auf dem Teller liegt?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Nein, man sagt am Eingang nur, was man nicht verträgt, alles andere bleibt bis zum Schluss eine Überraschung. Ich war fest davon überzeugt, dass ich gerade ein Stück Hähnchen esse, und habe das auch noch allen am Tisch erzählt. In Wirklichkeit waren es gebratene Pilze mit Zwiebeln, und die würde ich auf keiner Speisekarte freiwillig auswählen!"
+    },
+    {
+     "who": "Linus",
+     "text": "Du Arme, dann bist du bestimmt hungrig nach Hause gegangen!"
+    },
+    {
+     "who": "Shirin",
+     "text": "Im Gegenteil, ich habe sogar eine zweite Portion verlangt! Wenn man nichts sieht, konzentriert man sich viel stärker auf den Geschmack, und auf einmal mag man sogar etwas, was man seit der Kindheit nie leiden konnte. Vielleicht sollte ich zu Hause auch öfter das Licht ausschalten."
+    },
+    {
+     "who": "Linus",
+     "text": "Und worüber unterhält man sich in dieser Finsternis?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Über alles Mögliche, und zwar viel offener als gewöhnlich. Neben uns saß ein Ehepaar, mit dem wir stundenlang gelacht haben, und ich war sicher, dass die beiden ungefähr in meinem Alter sind. Als wir uns später draußen wiedergetroffen haben, standen da zwei Rentner mit schneeweißen Haaren, und ich habe sie nur an ihren Stimmen erkannt!"
+    },
+    {
+     "who": "Linus",
+     "text": "Hattest du zwischendurch nie das Gefühl, dass du sofort hinausmusst?"
+    },
+    {
+     "who": "Shirin",
+     "text": "Doch, in den ersten zehn Minuten habe ich mich mit beiden Händen am Tisch festgehalten und wollte am liebsten gleich wieder gehen. Dann hat mir der Kellner in aller Ruhe erklärt, wo mein Glas steht und wo das Besteck liegt, und danach war ich vollkommen entspannt. Umgeworfen habe ich das Glas trotzdem, aber gesehen hat das ja niemand."
+    },
+    {
+     "who": "Linus",
+     "text": "Klingt verrückt, aber irgendwie bekomme ich gerade selbst Lust darauf!"
+    },
+    {
+     "who": "Shirin",
+     "text": "Dann komm doch mit, für nächsten Freitag habe ich nämlich schon wieder einen Tisch reserviert, diesmal für meine ganze Familie. Zieh aber auf keinen Fall etwas Weißes an, und jetzt drück mir bitte die Daumen, dass diese Maschine den Fleck herausbekommt!"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit der Schulleiterin Tiziana Ferrari und dem Familienvater Birger Eichhorn über die Frage: „Dürfen Familien schon vor Ferienbeginn verreisen?“",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend und herzlich willkommen bei „Standpunkte“. Zwei Tage vor Beginn der Sommerferien bleiben in vielen Klassenzimmern Stühle leer, weil manche Familien längst am Strand liegen. Von Jahr zu Jahr werden es mehr, denn wer vor dem ersten Ferientag fliegt, bezahlt häufig nur die Hälfte. Sollte die Schule das erlauben, oder muss für alle dieselbe Regel gelten? Darüber diskutiere ich mit Tiziana Ferrari, die in Nürnberg eine Grundschule leitet, und mit Birger Eichhorn, der vier schulpflichtige Kinder hat. Frau Ferrari, was ist eigentlich so schlimm an zwei verpassten Schultagen?"
+    },
+    {
+     "who": "Ferrari",
+     "text": "Bei einem einzelnen Kind vielleicht gar nichts, aber es bleibt ja nie bei einem. Vor drei Jahren fehlten am vorletzten Schultag elf von dreiundzwanzig Kindern einer vierten Klasse, sodass die Lehrerin das geplante Abschiedsfest absagen musste. Wochenlang hatten die Kinder dafür ein Theaterstück geprobt, und die übrigen zwölf saßen weinend in ihren Kostümen da."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Herr Eichhorn, das klingt wirklich traurig. Haben Sie Ihre Kinder trotzdem schon einmal früher aus der Schule genommen?"
+    },
+    {
+     "who": "Eichhorn",
+     "text": "Nein, aber ehrlich gesagt überlege ich mir das jedes Jahr. Für sechs Personen kostet derselbe Flug nach Portugal am ersten Ferienwochenende ungefähr tausend Euro mehr als drei Tage vorher. Andere Familien bezahlen das einfach, wir dagegen mussten schon zweimal auf die Reise verzichten. Gerecht finde ich das nicht, denn Kinder brauchen Erholung, egal, wie viel ihre Eltern verdienen."
+    },
+    {
+     "who": "Ferrari",
+     "text": "Über diese Preise ärgere ich mich genauso, ich bin schließlich selbst Mutter. Trotzdem gilt die Schulpflicht bis zur letzten Stunde. Kinder beobachten sehr genau, was Erwachsene tun, und in diesem Fall lernen sie, dass man sich an Vorschriften nur halten muss, solange sie einem gerade passen. Wie soll ich ihnen danach noch erklären, dass Schwänzen verboten ist?"
+    },
+    {
+     "who": "Moderatorin",
+     "text": "An mehreren bayerischen Flughäfen schaut inzwischen sogar die Polizei genauer hin, wenn kurz vor den Ferien Familien mit Schulkindern am Schalter stehen. Wer dann keine Erlaubnis der Schule vorzeigen kann, muss mit einem hohen Bußgeld rechnen. Herr Eichhorn, finden Sie solche Kontrollen richtig?"
+    },
+    {
+     "who": "Eichhorn",
+     "text": "Überhaupt nicht, die Polizei hat doch bestimmt Wichtigeres zu tun! Außerdem wird in den letzten Tagen kaum noch richtig gearbeitet: Die Noten stehen längst fest, die Bücher sind abgegeben, und meine Kinder erzählen mir jedes Mal, dass sie vormittags zwei Filme hintereinander angeschaut haben. Dafür muss nun wirklich niemand tausend Euro mehr bezahlen."
+    },
+    {
+     "who": "Ferrari",
+     "text": "Das höre ich jeden Sommer, und manchmal ist dieser Vorwurf leider berechtigt. Aber gerade in dieser Zeit machen wir Ausflüge, grillen zusammen oder verabschieden Mitschüler, die in eine andere Stadt ziehen. An solche Erlebnisse denken viele noch nach Jahrzehnten gern zurück, an ihre Mathematiknoten vermutlich nicht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Meine Eltern sind in meiner Schulzeit auch einmal schwach geworden und haben mich drei Tage zu früh mit nach Griechenland genommen. Ausgerechnet am Flughafen trafen wir dann meine Klassenlehrerin, die gerade ihre Tochter verabschiedete! So rot ist mein Vater nie wieder geworden. Herr Eichhorn, welche Lösung schlagen Sie denn vor?"
+    },
+    {
+     "who": "Eichhorn",
+     "text": "Ein gutes Vorbild gibt es bereits: In Zürich bekommt jedes Kind zwei sogenannte Jokertage pro Schuljahr, an denen es fehlen darf, ohne dass die Eltern das begründen müssen. Sie melden die Tage rechtzeitig an, und damit ist die Angelegenheit erledigt. Bei uns werden dagegen völlig gesunde Kinder krankgemeldet, und das finde ich wesentlich schlimmer."
+    },
+    {
+     "who": "Ferrari",
+     "text": "Ganz so einfach ist es leider nicht, denn wahrscheinlich würden die meisten ihre Jokertage unmittelbar vor den Ferien nehmen, und dann wäre das Klassenzimmer erst recht leer. Außerdem vergessen wir gerade die eigentlichen Verantwortlichen: Fluggesellschaften und Hotels verdoppeln ihre Preise, sobald die Schulen schließen, und niemand hindert sie daran."
+    },
+    {
+     "who": "Eichhorn",
+     "text": "Da bin ich vollkommen Ihrer Meinung! Vielleicht könnten wenigstens die Bundesländer ihre Ferien noch besser verteilen, dann wären nicht so viele Familien gleichzeitig unterwegs, und die Preise würden von allein wieder sinken."
+    },
+    {
+     "who": "Ferrari",
+     "text": "Das wäre zumindest ein vernünftiger Anfang. An meiner Schule machen wir inzwischen übrigens etwas anderes: Unser großes Sommerfest findet seit zwei Jahren immer am allerletzten Schultag statt, und jede Klasse bereitet dafür etwas vor. Seitdem fehlt kaum noch jemand, weil die Kinder ihren Eltern zu Hause erklären, dass sie auf keinen Fall früher wegfahren wollen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das ist ja ein geschickter Trick! Würde das auch bei Ihrer Familie funktionieren, Herr Eichhorn?"
+    },
+    {
+     "who": "Eichhorn",
+     "text": "Ganz bestimmt, meine jüngste Tochter würde lieber auf den ganzen Urlaub verzichten als auf ihren Auftritt als Piratin. Die tausend Euro fehlen uns dann allerdings immer noch. Deshalb fahren wir dieses Jahr auf den Bauernhof meiner Schwester, und dort kostet jeder Tag gleich viel, nämlich überhaupt nichts."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ein besseres Schlusswort kann ich mir nicht vorstellen. Herzlichen Dank, Frau Ferrari und Herr Eichhorn, für das lebhafte Gespräch. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich noch einen angenehmen Abend und schöne Ferien, wann auch immer sie beginnen."
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1 verlangt drei verschiedene Sprechhandlungen (beschreiben, begründen, vorschlagen); oft wird nur das Treffen beschrieben und der Grund für die lange Pause vergessen. Schreiben 2: Magnus erzählt nur von seinem Fall und stellt am Ende eine Frage; gute Beiträge antworten darauf und unterscheiden zum Beispiel nach Beruf oder Kundenkontakt. Schreiben 3 prüft das Register: Lehrerin = Sie-Form, Entschuldigung, Erklärung und ein konkreter Vorschlag. Sprechen 1: Der Punkt „Wer hilft mit?“ wird am häufigsten vergessen; außerdem fehlt oft die Reaktion auf die Vorschläge des Partners. Sprechen 2: An Folie 3 (Heimatland) und Folie 4 (Meinung mit Begründung) zeigt sich, ob jemand das Niveau B1 erreicht.",
+  "lesen": {
+   "1": {
+    "type": "P",
+    "note": "„ich habe nicht einmal versucht zu verhandeln“ = er bezahlte sofort den verlangten Preis."
+   },
+   "2": {
+    "type": "Z",
+    "note": "„nach zwei Tagen war meine Neugier größer als mein schlechtes Gewissen“ – vorher zögerte er."
+   },
+   "3": {
+    "type": "S",
+    "note": "„Der Verkäufer konnte mir nicht weiterhelfen“; die Adresse stand auf „einem der Umschläge“."
+   },
+   "4": {
+    "type": "P",
+    "note": "Frau Ohlsen rief an und sagte, „dass Elfriede ihre Mutter sei“ = Tochter."
+   },
+   "5": {
+    "type": "P",
+    "note": "„ihren Ewald hat sie tatsächlich geheiratet“."
+   },
+   "6": {
+    "type": "A",
+    "note": "Janosch hat ihn ihr nur „angeboten“; „Sie hat allerdings dankend abgelehnt“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Feier“ (a) und „Nachnamen“ (b) sind Wortfallen; c gibt die Frage der Forschungsgruppe wieder."
+   },
+   "8": {
+    "type": "P",
+    "note": "„erinnerten sich die meisten problemlos daran, dass der Mann mit dem Bart als Bäcker arbeitet“; Ältere waren „kaum schlechter“ (c, N)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„sofort wiederholte“ = gleich aussprechen; Lerntechniken hält sie „nicht für notwendig“ (a, N); „Nachfragen ist … erlaubt“ (c)."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „österreichische Betriebe“ und „Urlaub“ (b) sowie „Spital“ (c) sind Wortfallen; a fasst die Aktion zusammen."
+   },
+   "11": {
+    "type": "P",
+    "note": "„freiwillig einen Teil ihres Urlaubs verschenken“ = auf freie Tage verzichten; von Geld (a) ist nicht die Rede."
+   },
+   "12": {
+    "type": "P",
+    "note": "„die übrigen gab er an eine Mitarbeiterin weiter“."
+   },
+   "13": {
+    "type": "P",
+    "note": "„Ungebetene Gäste mit gelb-schwarzen Streifen“ = Wespen; „transportieren das komplette Nest vorsichtig in den nächsten Wald“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„das Holz transportieren wir anschließend ab“; bei h bekommt man nur Geräte."
+   },
+   "15": {
+    "type": "P",
+    "note": "„zeigt Ihnen unsere Innenarchitektin am Computer, wo Kleiderschrank, Schreibtisch und Bücherregal am besten stehen“; f baut Möbel nur auf."
+   },
+   "16": {
+    "type": "Z",
+    "note": "„Abholtermine vergeben wir … auch zwischen 18 und 21 Uhr“."
+   },
+   "17": {
+    "type": "Z",
+    "note": "Der Montageservice (f) arbeitet nur „montags bis freitags“; „Wochenendtermine sind leider nicht möglich“."
+   },
+   "18": {
+    "type": "P",
+    "note": "„Unsere bequemen Sitze bringen Sie sicher und beinahe geräuschlos in den ersten Stock“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Abenteuer in drei Metern Höhe“, „für kleine Entdecker ein stabiles Häuschen“ = ein Baumhaus."
+   },
+   "20": {
+    "type": "P",
+    "note": "Alternativvorschlag: „Dafür braucht man keine zusätzlichen Vorschriften, sondern einfach genügend Mitarbeiter“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„damit wäre niemandem geholfen“ – ein Verbot bringt seiner Meinung nach nichts."
+   },
+   "22": {
+    "type": "K",
+    "note": "„Eigentlich habe ich überhaupt nichts gegen ein Feierabendbier“, aber: „Eine klare Regelung für alle Fahrgäste wäre mir deshalb wesentlich lieber“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Alternativvorschlag: nur „einzelne Wagen“ ohne Alkohol; „In allen übrigen Wagen dürfte man dann weiterhin sein Bier trinken“."
+   },
+   "24": {
+    "type": "K",
+    "note": "Meinungswechsel: Zuerst „fürchterlich darüber aufgeregt“, heute: „Was hier funktioniert, sollte in den Fernzügen genauso möglich sein“."
+   },
+   "25": {
+    "type": "P",
+    "note": "Vergleich mit dem Flugzeug: „darf schließlich auch niemand seine mitgebrachten Flaschen öffnen“ – das wünscht er sich auch im Zug."
+   },
+   "26": {
+    "type": "K",
+    "note": "Sie ärgert sich zwar, aber: „Ein Gesetz, an das sich niemand hält, können wir uns wirklich sparen“."
+   },
+   "27": {
+    "type": "Z",
+    "note": "Personal gibt es nur „montags bis samstags“; „außerhalb dieser Zeiten öffnen Sie die Eingangstür selbstständig mit Ihrem Parkausweis“."
+   },
+   "28": {
+    "type": "Z",
+    "note": "„Die ersten 24 Stunden sind kostenlos“; der Euro gilt erst „danach“ (a); das Erdgeschoss ist für Jahreskarten reserviert (c)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„Entfernen Sie Ihr Fahrrad jedoch, sobald der Akku voll ist“; Steckdosen gibt es „in der ersten Etage“ (a); das Laden „nichts kostet“ (b, N)."
+   },
+   "30": {
+    "type": "Z",
+    "note": "Nach vier Wochen gibt es zuerst „einen gelben Hinweiszettel“, erst nach „vierzehn Tagen“ kommt es ins Fundbüro, das es „nach einem halben Jahr“ verkaufen darf (b)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "„schalten wir in dieser Zeit die gesamte Außenbeleuchtung ab“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„bestellen Sie an der Rezeption rechtzeitig einen Weckruf“; „Wolldecken finden Sie auf der Wiese“ (b, S); es lohnt sich nur „zwischen zwei und vier Uhr“ (c, Z)."
+   },
+   "3": {
+    "type": "S",
+    "note": "Er hat „versehentlich deine schwarze Winterjacke mitgenommen“ – also Zuzanas Jacke."
+   },
+   "4": {
+    "type": "B",
+    "note": "„Schreib mir bitte kurz, was dir lieber ist“; in die Bücherei nur, „Falls du die Schlüssel dringend brauchst“ (a); abends käme Aurel zu ihr (b, S)."
+   },
+   "5": {
+    "type": "N",
+    "note": "„Laufen Sie bitte auf keinen Fall quer durch die Pflanzen“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„halten Sie einfach die rote Fahne hoch“ = ein Zeichen geben; „Holzturm“ (a) und „Taschenlampen“ (c) sind Wortfallen."
+   },
+   "7": {
+    "type": "P",
+    "note": "„geht es hervorragend, er hat sogar schon Freundschaften geschlossen“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„darf er selbstverständlich noch eine Nacht hierbleiben, und das kostet Sie ausnahmsweise nichts“ (b: N)."
+   },
+   "9": {
+    "type": "W",
+    "note": "„einen Namen hat sie noch immer nicht“; die „Bürgermeisterin“ geht nur mit über die Brücke."
+   },
+   "10": {
+    "type": "N",
+    "note": "„nicht per E-Mail, sondern ausschließlich auf einer Postkarte“; „auch Kinder“ dürfen mitmachen (a)."
+   },
+   "11": {
+    "type": "P",
+    "note": "„meine Kinder habe ich manchmal monatelang nicht gesehen“; das Gehalt war dort „wesentlich besser“ (b)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„haben die Jugendlichen das Schiff sieben Jahre lang jeden Samstag repariert“; früher transportierte sie „Holz und Getreide“ (a)."
+   },
+   "13": {
+    "type": "Z",
+    "note": "„Kinder unter zwölf Jahren dagegen schon“, und zwar „auch dann, wenn sie ausgezeichnet schwimmen können“ (c)."
+   },
+   "14": {
+    "type": "P",
+    "note": "„darf nachher beim Aufziehen der Segel helfen“; „aussteigen dürfen wir dort natürlich nicht“ (c, N)."
+   },
+   "15": {
+    "type": "A",
+    "note": "„Ursprünglich wollten wir zum Mittagessen auf einer kleinen Insel anlegen“ (b) – jetzt „unter Deck“."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Meine Kolleginnen haben mich nämlich gestern Abend in ein Dunkelrestaurant eingeladen“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„mussten wir am Eingang sogar unsere Handys und Armbanduhren einschließen“."
+   },
+   "18": {
+    "type": "S",
+    "note": "Das vermutet nur Linus; der Kellner „ist nämlich von Geburt an blind“."
+   },
+   "19": {
+    "type": "P",
+    "note": "Pilze „würde ich auf keiner Speisekarte freiwillig auswählen“."
+   },
+   "20": {
+    "type": "A",
+    "note": "Linus erwartet es, aber: „Im Gegenteil, ich habe sogar eine zweite Portion verlangt!“"
+   },
+   "21": {
+    "type": "P",
+    "note": "„Neben uns saß ein Ehepaar, mit dem wir stundenlang gelacht haben“."
+   },
+   "22": {
+    "type": "P",
+    "note": "„für nächsten Freitag habe ich nämlich schon wieder einen Tisch reserviert“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Ferrari: „sodass die Lehrerin das geplante Abschiedsfest absagen musste“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Eichhorn: „wir dagegen mussten schon zweimal auf die Reise verzichten“; Ferrari ärgert sich nur allgemein über die Preise."
+   },
+   "25": {
+    "type": "P",
+    "note": "Ferrari: „dass man sich an Vorschriften nur halten muss, solange sie einem gerade passen“."
+   },
+   "26": {
+    "type": "S",
+    "note": "Nur die Moderatorin berichtet davon: „schaut inzwischen sogar die Polizei genauer hin“; Eichhorn lehnt die Kontrollen lediglich ab."
+   },
+   "27": {
+    "type": "P",
+    "note": "Eichhorn: „wird in den letzten Tagen kaum noch richtig gearbeitet“; Ferrari gibt ihm nur teilweise recht."
+   },
+   "28": {
+    "type": "P",
+    "note": "Ferrari: „An solche Erlebnisse denken viele noch nach Jahrzehnten gern zurück“."
+   },
+   "29": {
+    "type": "S",
+    "note": "Die Moderatorin erzählt aus ihrer Schulzeit: „Ausgerechnet am Flughafen trafen wir dann meine Klassenlehrerin“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Eichhorn: „an denen es fehlen darf, ohne dass die Eltern das begründen müssen“; Ferrari hält das für schwierig."
+   }
+  }
+ }
+}

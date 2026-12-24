@@ -38,6 +38,10 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 번호는 화면, 해설, 작문 연습, PDF의 표지와 정답 쪽, 음원 제목에서 모두 아라비아 숫자로 적습니다(Modelltest 4). 화면의 번호는 `data/mtN.json`의 `id`에서 나옵니다. 새 Modelltest를 올릴 때는 PDF 표지와 Lösungsschlüssel 쪽의 번호도 아라비아 숫자인지 확인합니다. 문법 이름(Konjunktiv II, Partizip II)은 그대로 로마 숫자로 적습니다.
 
+## 작업 중인 Modelltest (2026.12.24)
+
+음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 Goethe B1 11–20회가 그렇습니다. 여는 방법은 `goethe-b1/digital-src/in-arbeit/README.md`에 있습니다.
+
 ## 링크 이름 (2026.12.24)
 
 주소를 복사해 Teams나 카카오톡에 붙이면 나오는 글자(탭 제목)는 SODA-Lehrwerk의 모든 앱과 같은 형식 「이름 | SODA Modelltest」입니다. 규칙은 SODA-Lehrwerk README의 「링크 이름」에 있습니다.

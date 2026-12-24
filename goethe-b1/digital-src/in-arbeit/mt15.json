@@ -1,0 +1,1272 @@
+{
+ "id": 15,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Reisetagebuch · Frauke unterwegs",
+    "date": "August 2026",
+    "title": "Eine Minute und vierundvierzig Sekunden",
+    "paragraphs": [
+     "10. August, irgendwo hinter Lyon",
+     "Kurz nach vier Uhr morgens sind mein Vater und ich in Stuttgart losgefahren, denn bis in die Gegend von Burgos sind es ungefähr fünfzehnhundert Kilometer. Auf diese Reise freut er sich seit siebenundzwanzig Jahren: Im August 1999 standen wir nämlich gemeinsam auf einem Hügel, um eine totale Sonnenfinsternis zu erleben, sahen jedoch ausschließlich dunkle Regenwolken. „Das holen wir nach“, versprach er mir damals, und jetzt sitzt er mit vierundsiebzig Jahren neben mir und hat vorsichtshalber sechs Schutzbrillen eingepackt, falls vier davon verloren gehen.",
+     "12. August, ein Dorf bei Burgos",
+     "Sämtliche Hotels der Umgebung waren bereits seit einem Jahr ausgebucht, deshalb zelten wir auf der Wiese eines Landwirts, zusammen mit mehr als tausend anderen Neugierigen aus halb Europa. Normalerweise wohnen in diesem Dorf bloß neunzig Menschen, doch statt sich über den Lärm zu beschweren, haben sie drei riesige Töpfe Suppe gekocht und uns sogar ihre Badezimmer zur Verfügung gestellt. Gegen Mittag zogen plötzlich Wolken auf, und mein Vater sprach mehrere Stunden lang kein einziges Wort mehr, bis der Himmel am frühen Abend endlich wieder klar wurde.",
+     "Um 20.28 Uhr verschwand die Sonne schließlich vollständig hinter dem Mond. Die Vögel schwiegen, die Temperatur sank um mehrere Grad, und im Dorf schalteten sich automatisch die Straßenlaternen ein. Für diesen Augenblick hatte ich extra eine ziemlich teure Kamera gekauft, benutzt habe ich sie allerdings nicht, weil ich vor Begeisterung nur noch nach oben gestarrt habe. Eine Minute und vierundvierzig Sekunden später jubelte die gesamte Wiese, und wildfremde Menschen umarmten sich.",
+     "13. August, im Stau",
+     "Für die ersten hundert Kilometer haben wir heute fünf Stunden gebraucht, denn offenbar wollen alle Besucher gleichzeitig nach Hause. Meinen Vater stört das überhaupt nicht. Während ich neben ihm ungeduldig vor mich hin schimpfe, sucht er auf seinem Handy bereits nach der nächsten Gelegenheit: Im August 2027 verschwindet die Sonne wieder, diesmal über Andalusien, und dort soll die Dunkelheit an manchen Orten sogar mehr als vier Minuten dauern. Um ein Hotelzimmer, hat er mir eben feierlich versprochen, kümmert er sich dieses Mal schon morgen."
+    ],
+    "closing": "Bis bald, hoffentlich ohne Stau, Frauke"
+   },
+   "example": {
+    "no": "0",
+    "text": "Frauke ist mit ihrem Vater nach Spanien gefahren.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "1999 hatten die beiden kein Glück mit dem Wetter.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Für die Reise hatten sie lange vorher ein Zimmer reserviert.",
+     "answer": "F"
+    },
+    {
+     "no": "3",
+     "text": "Die Dorfbewohner haben sich über die vielen Gäste geärgert.",
+     "answer": "F"
+    },
+    {
+     "no": "4",
+     "text": "Frauke hat die Sonnenfinsternis mit ihrer Kamera aufgenommen.",
+     "answer": "F"
+    },
+    {
+     "no": "5",
+     "text": "Auf der Rückfahrt kommen die beiden nur langsam voran.",
+     "answer": "R"
+    },
+    {
+     "no": "6",
+     "text": "Fraukes Vater möchte so etwas noch einmal erleben.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Klack, klack, kling!",
+     "lead": "Ein Archiv in Kassel sammelt Geräusche, die langsam verschwinden.",
+     "paragraphs": [
+      "Wie klingt eine Schreibmaschine am Ende der Zeile, und wie hört es sich an, wenn jemand die Wählscheibe eines alten Telefons dreht? Viele Jugendliche können solche Fragen nicht mehr beantworten, und genau deshalb hat der Toningenieur Eckart Thalmann in Kassel ein Archiv für verschwindende Geräusche gegründet.",
+      "Begonnen hat er mit der Kaffeemühle seiner verstorbenen Großmutter, deren vertrautes Knirschen er unbedingt bewahren wollte. Inzwischen umfasst die Sammlung über vierhundert Aufnahmen, die man im Internet kostenlos anhören kann. Die meisten Geräte gehören Privatleuten, die Thalmann anrufen und ihn mit seinem Mikrofon zu sich nach Hause einladen. Eine Bedingung stellt er allerdings: Das Gerät muss noch einwandfrei funktionieren, denn künstlich nachgemachte Töne kommen für ihn nicht infrage.",
+      "Das Interesse an dem Archiv ist überraschend groß. Filmfirmen benutzen die Aufnahmen, wenn eine Geschichte in den Sechzigerjahren spielt, und in einem Pflegeheim bei Fulda hören sich demenzkranke Bewohner jede Woche mehrere davon an. Manche fangen dann plötzlich an, von ihrem ersten Arbeitsplatz oder ihrer Kindheit zu erzählen, obwohl sie vorher wochenlang geschwiegen haben. Für Thalmann ist das der schönste Beweis dafür, dass Erinnerungen nicht nur aus Bildern bestehen."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitung",
+     "example": {
+      "no": "0",
+      "stem": "Viele Jugendliche …",
+      "options": {
+       "a": "benutzen wieder alte Schreibmaschinen.",
+       "b": "kennen den Klang alter Geräte nicht.",
+       "c": "arbeiten in dem Archiv mit."
+      },
+      "answer": "b"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "ein Museum für Telefone.",
+        "b": "neue Musik aus Alltagsgeräuschen.",
+        "c": "die Rettung alter Klänge."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "8",
+       "stem": "Eckart Thalmann nimmt ein Gerät nur auf, wenn …",
+       "options": {
+        "a": "es aus Kassel kommt.",
+        "b": "es noch in Ordnung ist.",
+        "c": "man es zu ihm ins Archiv bringt."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "9",
+       "stem": "Im Pflegeheim helfen die Aufnahmen alten Menschen, …",
+       "options": {
+        "a": "sich an früher zu erinnern.",
+        "b": "besser einzuschlafen.",
+        "c": "neue Bekanntschaften zu schließen."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Feierabend im Fluss",
+     "lead": "In Basel schwimmen im Sommer viele Angestellte einfach nach Hause.",
+     "paragraphs": [
+      "Kurz nach siebzehn Uhr packt die Buchhalterin Sandrine Aebischer Bluse, Handy und Schuhe in einen bunten Schwimmsack und lässt sich langsam in den Rhein gleiten. Zwanzig Minuten später ist sie zu Hause, und zwar ohne Stau und überfüllte Trams. Von Juni bis September legt sie ihren Heimweg fast täglich auf diese Weise zurück.",
+      "In Basel ist sie damit keine Ausnahme. An warmen Abenden treiben Hunderte gemütlich an der Altstadt vorbei, und manche Einheimische besuchen überhaupt keine Badi* mehr. Der wasserdichte Schwimmsack, der wie ein Fisch aussieht und in der Stadt erfunden wurde, hält die Kleidung zuverlässig trocken. Als Rettungsring darf man ihn jedoch nicht benutzen, warnt Rettungsschwimmer Luzius Bürgi. „Wer den Rhein nicht kennt, sollte ausserdem niemals allein hineingehen, denn viele unterschätzen die Strömung“, sagt er und empfiehlt Anfängern die kostenlose Begleitung, die sein Verein im Sommer jeden Dienstagabend anbietet.",
+      "Vor fünfzig Jahren wäre ein solcher Heimweg undenkbar gewesen, weil das Wasser durch die chemische Industrie stark verschmutzt war. Heute reisen sogar Verkehrsplaner aus dem Ausland an, um sich das Basler Vorbild anzuschauen. Aebischers Kollegen sind trotzdem geteilter Meinung: Zwei haben sich bereits einen eigenen Schwimmsack gekauft, die übrigen warten lieber auf das nächste Tram."
+     ],
+     "footnote": "*Badi = in der Schweiz üblich für „Schwimmbad“",
+     "source": "aus einer Schweizer Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "einen Schwimmwettbewerb in Basel.",
+        "b": "einen besonderen Weg nach Hause.",
+        "c": "die Reinigung eines Schweizer Flusses."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "11",
+       "stem": "Menschen ohne Erfahrung …",
+       "options": {
+        "a": "sollen sich am Schwimmsack festhalten.",
+        "b": "müssen einen Kurs bezahlen.",
+        "c": "sollen nicht allein schwimmen."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "12",
+       "stem": "Früher schwammen kaum Menschen im Rhein, weil …",
+       "options": {
+        "a": "das Wasser zu schmutzig war.",
+        "b": "zu viele Schiffe unterwegs waren.",
+        "c": "es in der Stadt verboten war."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Kolleginnen und Kollegen suchen Angebote für ihre Firma.",
+   "example": {
+    "no": "0",
+    "text": "Frau Rosner möchte zum Firmenjubiläum allen Kunden eine Kleinigkeit schenken.",
+    "answer": "h"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Herr Nakamura findet, dass der Anrufbeantworter der Firma unfreundlich klingt.",
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "text": "Frau Sperling möchte alte Papiere mit persönlichen Daten sicher loswerden.",
+     "answer": "f"
+    },
+    {
+     "no": "15",
+     "text": "Frau Idowu hätte gern Pflanzen im Büro, kann sich aber nicht darum kümmern.",
+     "answer": "j"
+    },
+    {
+     "no": "16",
+     "text": "Herr Wieczorek möchte, dass jeder die Autos seiner Firma auf der Straße erkennt.",
+     "answer": "i"
+    },
+    {
+     "no": "17",
+     "text": "Frau Trautwein sucht für eine zweitägige Besprechung einen ruhigen Ort mit Übernachtung.",
+     "answer": "g"
+    },
+    {
+     "no": "18",
+     "text": "Herr Kubat sucht jemanden, der sich samstags um die Anrufe der Kunden kümmert.",
+     "answer": "0"
+    },
+    {
+     "no": "19",
+     "text": "Herr Eickhoff möchte, dass sich alte und neue Beschäftigte besser kennenlernen.",
+     "answer": "d"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "chalk",
+     "header": "",
+     "tag": "",
+     "title": "Bohnenglück",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Müde Mitarbeiter? Wir stellen Ihnen kostenlos einen modernen Kaffeeautomaten in die Büroküche, füllen wöchentlich frische Bohnen nach und übernehmen selbstverständlich auch die Reinigung. Sie bezahlen lediglich die getrunkenen Tassen."
+     ],
+     "footer": "0,60 € pro Tasse"
+    },
+    {
+     "letter": "b",
+     "design": "logo",
+     "header": "",
+     "tag": "",
+     "title": "Goldene Stimme",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Der erste Eindruck entsteht häufig am Telefon. Eine ausgebildete Sprecherin nimmt deshalb Begrüßungen und Wartetexte für Ihre Telefonanlage auf, gern auch mit passender Hintergrundmusik. Hörproben finden Sie auf unserer Internetseite."
+     ],
+     "footer": "ab 85 € pro Aufnahme"
+    },
+    {
+     "letter": "c",
+     "design": "greyband",
+     "header": "",
+     "tag": "",
+     "title": "AM APPARAT",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Bei Ihnen klingelt ständig das Telefon? Unsere freundlichen Angestellten beantworten die Fragen Ihrer Kundschaft, notieren Nachrichten und vereinbaren Termine, und zwar montags bis freitags von 7 bis 20 Uhr. Am Wochenende ist unser Büro geschlossen."
+     ],
+     "footer": "erste Woche gratis"
+    },
+    {
+     "letter": "d",
+     "design": "bignum",
+     "header": "",
+     "tag": "3 Stunden",
+     "title": "Spielend zum Team",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Auf der Bühne lernt man, einander zuzuhören! Unsere Schauspieler besuchen Sie direkt im Unternehmen und erfinden gemeinsam mit langjährigen Angestellten und Neulingen kleine, lustige Szenen. Talent ist nicht nötig."
+     ],
+     "footer": "bis 25 Personen · 590 €"
+    },
+    {
+     "letter": "e",
+     "design": "corp",
+     "header": "",
+     "tag": "",
+     "title": "Raumwerk Hauptbahnhof",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Moderne Besprechungsräume für vier bis vierzig Personen mieten Sie bei uns stundenweise, und zwar mitten in der Innenstadt. Projektor, Kaffee und schnelles Internet sind inbegriffen. Geöffnet haben wir täglich bis 20 Uhr."
+     ],
+     "footer": "ab 30 € pro Stunde"
+    },
+    {
+     "letter": "f",
+     "design": "stamp",
+     "header": "",
+     "tag": "",
+     "title": "SCHNIPSEL & CO",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Vertrauliche Unterlagen gehören nicht ins Altpapier! Wir holen Akten, Rechnungen und Bewerbungen in verschlossenen Behältern bei Ihnen ab, zerkleinern sämtliche Dokumente und bestätigen Ihnen die Vernichtung schriftlich."
+     ],
+     "footer": "Abholung ab 49 €"
+    },
+    {
+     "letter": "g",
+     "design": "hotel",
+     "deco": {
+      "stars": 3
+     },
+     "header": "",
+     "tag": "",
+     "title": "Tagungshaus Eichgrund",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Fernab vom Großstadtlärm konzentriert arbeiten: Drei helle Seminarräume, zweiundzwanzig gemütliche Einzelzimmer und eine regionale Küche erwarten Sie mitten im Wald. Abends sitzen dann alle gemeinsam am Kaminfeuer."
+     ],
+     "footer": "Vollpension 98 €"
+    },
+    {
+     "letter": "h",
+     "design": "postcard",
+     "header": "",
+     "tag": "ab 50 Stück",
+     "title": "Bleibende Erinnerung",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Kugelschreiber, Regenschirme oder Stofftaschen: Wir drucken Ihr Firmenlogo auf über tausend nützliche Artikel, an denen Ihre Geschäftspartner garantiert lange Freude haben. Ein Muster schicken wir Ihnen gratis zu."
+     ],
+     "footer": "Lieferzeit: zwei Wochen"
+    },
+    {
+     "letter": "i",
+     "design": "route",
+     "header": "",
+     "tag": "",
+     "title": "Folien Stelzer",
+     "subtitle": "",
+     "facts": [
+      "Entwurf – Druck – Montage"
+     ],
+     "body": [
+      "Weiße Lieferwagen sehen alle gleich aus! Wir bekleben Ihre Fahrzeuge innerhalb eines Tages mit Firmennamen, Telefonnummer und Internetadresse und verwandeln sie dadurch in rollende Werbung."
+     ],
+     "footer": "Festpreis nach Besichtigung"
+    },
+    {
+     "letter": "j",
+     "design": "pinned",
+     "header": "",
+     "tag": "",
+     "title": "Grüne Oase",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Vertrocknete Zimmerpflanzen machen keinen guten Eindruck! Bei uns mieten Sie Palmen und Gummibäume, die unsere Gärtner alle vierzehn Tage gießen, düngen und bei Bedarf austauschen."
+     ],
+     "footer": "Monatsmiete ab 12 € pro Pflanze"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Reservierungsverbot am Hotelpool, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über Hotels, in denen man die Liegen am Schwimmbecken nicht mehr mit Handtüchern reservieren darf.",
+   "header": "LESERMEINUNGEN",
+   "site": "Leserforum · Reise und Erholung",
+   "example": {
+    "no": "0",
+    "name": "Alma",
+    "byline": "Alma, 61, Rostock",
+    "text": "Auf Mallorca bin ich einmal um sieben Uhr morgens schwimmen gegangen. Obwohl weit und breit kein Mensch zu sehen war, lagen auf sämtlichen Liegen bereits bunte Handtücher, und deren Besitzer erschienen erst gegen elf Uhr gut gelaunt am Schwimmbecken. Dass einige Hotels solche Handtücher jetzt endlich einsammeln, halte ich für eine hervorragende Idee.",
+    "answer": "J"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Reinhild",
+     "byline": "Reinhild, 57, Innsbruck",
+     "text": "In unserem Familienhotel gilt diese Regel seit zwei Jahren, und seitdem streitet sich am Schwimmbecken niemand mehr. Wer länger als eine halbe Stunde verschwindet, findet sein Handtuch anschließend ordentlich zusammengelegt an der Rezeption wieder. Anfangs haben sich einzelne Gäste lautstark beschwert, inzwischen bedanken sich die meisten sogar dafür.",
+     "answer": "J"
+    },
+    {
+     "no": "21",
+     "name": "Titus",
+     "byline": "Titus, 34, Kempten",
+     "text": "Mit drei kleinen Kindern braucht man im Urlaub einen festen Platz im Schatten, an dem Spielzeug, Sonnencreme und Getränke liegen bleiben können. Wenn unsere Liege nach jedem Toilettenbesuch besetzt wäre, könnten wir gleich zu Hause bleiben. Von einem Hotel erwarte ich Erholung und keine zusätzlichen Vorschriften.",
+     "answer": "N"
+    },
+    {
+     "no": "22",
+     "name": "Ewa",
+     "byline": "Ewa, 43, Dresden",
+     "text": "Eigentlich sind die Hotels selbst daran schuld, denn für dreihundert Gäste stehen häufig nur achtzig Liegen bereit. Statt Handtücher einzusammeln und Erwachsene wie Schulkinder zu behandeln, sollten die Besitzer lieber genügend Liegen kaufen. Dann bräuchte frühmorgens niemand mehr um die Wette zu laufen, und alle könnten gemütlich ausschlafen.",
+     "answer": "N"
+    },
+    {
+     "no": "23",
+     "name": "Jasper",
+     "byline": "Jasper, 26, Köln",
+     "text": "Früher habe ich vor dem Frühstück selbst heimlich unsere Handtücher verteilt und mich dabei ziemlich schlau gefühlt. Vergangenen Sommer musste sich dann eine hochschwangere Frau neben unsere leeren Liegen auf den heißen Steinboden setzen. Dafür habe ich mich furchtbar geschämt, und deshalb freue ich mich heute über jedes Hotel, das dieses Theater beendet.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Gundula",
+     "byline": "Gundula, 49, Hannover",
+     "text": "Natürlich klingt es übertrieben, wenn Angestellte mit der Stoppuhr um das Schwimmbecken spazieren. Ohne klare Regeln gewinnen aber immer diejenigen, die am frühesten aufstehen und am wenigsten Rücksicht nehmen. Im Restaurant lege ich schließlich auch nicht schon beim Frühstück meine Jacke auf den Stuhl, damit er bis zum Abendessen frei bleibt.",
+     "answer": "J"
+    },
+    {
+     "no": "25",
+     "name": "Severin",
+     "byline": "Severin, 68, Bern",
+     "text": "Wer soll das denn kontrollieren? Die Angestellten arbeiten bei fünfunddreißig Grad ohnehin schon genug und müssten sich dann zusätzlich mit verärgerten Urlaubern herumstreiten. Meine Frau und ich nehmen einfach eine Decke mit und suchen uns eine schattige Wiese hinter dem Hotel. Dort reserviert niemand etwas, und wesentlich ruhiger ist es außerdem.",
+     "answer": "N"
+    },
+    {
+     "no": "26",
+     "name": "Benno",
+     "byline": "Benno, 72, Rosenheim",
+     "text": "Schön ist es wirklich nicht, wenn zwanzig leere Liegen unter Handtüchern verschwinden, und geärgert habe ich mich darüber auch schon oft. Meistens hilft jedoch ein freundliches Gespräch: Ich frage einfach die Nachbarn, ob sie ihre Liege gerade brauchen, und dabei sind bereits zwei Freundschaften entstanden. Ein Verbot ist dafür vollkommen überflüssig.",
+     "answer": "N"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten im Gemeinschaftsraum Ihres Wohnhauses Ihren Geburtstag feiern und lesen die Nutzungsordnung.",
+   "doc": {
+    "title": "NUTZUNGSORDNUNG · GEMEINSCHAFTSRAUM WESTERWEG 8",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Benutzung",
+      "text": "Der Gemeinschaftsraum im Erdgeschoss steht ausschließlich den Bewohnerinnen und Bewohnern des Hauses zur Verfügung. Gäste sind selbstverständlich willkommen, solange die Person, die den Raum reserviert hat, während der gesamten Veranstaltung anwesend ist."
+     },
+     {
+      "heading": "Reservierung",
+      "text": "Tragen Sie den gewünschten Termin spätestens eine Woche vorher in den Kalender neben der Kellertür ein. Pro Haushalt sind jährlich höchstens vier Reservierungen möglich, über Feiertage wie Silvester entscheidet das Los."
+     },
+     {
+      "heading": "Kosten",
+      "text": "Die Benutzung ist grundsätzlich kostenlos. Bei privaten Veranstaltungen geben Sie dem Hausmeister jedoch 50 Euro, die Sie nach der Rückgabe des Schlüssels vollständig wiederbekommen, falls nichts fehlt oder beschädigt ist."
+     },
+     {
+      "heading": "Ausstattung",
+      "text": "Tische, Stühle und Geschirr für dreißig Personen sind vorhanden, eine Musikanlage dagegen nicht. Getränke und Lebensmittel bringen Sie bitte selbst mit und nehmen Sie die Reste anschließend wieder mit nach Hause."
+     },
+     {
+      "heading": "Lautstärke",
+      "text": "Ab 22 Uhr muss die Musik so leise sein, dass man sie im Treppenhaus nicht mehr hört. Informieren Sie die Nachbarschaft bitte rechtzeitig durch einen Zettel im Eingangsbereich."
+     },
+     {
+      "heading": "Sicherheit",
+      "text": "Rauchen und Grillen sind im gesamten Gebäude verboten. Kerzen dürfen Sie anzünden, jedoch niemals unbeaufsichtigt lassen. Der Notausgang zum Garten muss während der gesamten Veranstaltung frei bleiben."
+     },
+     {
+      "heading": "Reinigung",
+      "text": "Räumen Sie bitte bis zum folgenden Mittag auf, wischen Sie den Fußboden und entsorgen Sie sämtliche Abfälle. Andernfalls beauftragen wir auf Ihre Kosten eine Reinigungsfirma."
+     },
+     {
+      "heading": "Schäden",
+      "text": "Beschädigte Gegenstände melden Sie bitte sofort dem Hausmeister, auch wenn der Schaden unbedeutend erscheint."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Wer eine Feier organisiert, …",
+     "options": {
+      "a": "muss die ganze Zeit dabei sein.",
+      "b": "darf keine Gäste einladen.",
+      "c": "muss den Termin eine Woche später bestätigen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "stem": "Die 50 Euro …",
+     "options": {
+      "a": "sind die Miete für einen Abend.",
+      "b": "muss man bei jeder Reservierung bezahlen.",
+      "c": "bekommt man normalerweise zurück."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "stem": "Nach 22 Uhr …",
+     "options": {
+      "a": "müssen alle Gäste nach Hause gehen.",
+      "b": "muss es leiser werden.",
+      "c": "darf keine Musik mehr laufen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "stem": "Wer nach der Feier nicht putzt, …",
+     "options": {
+      "a": "darf den Raum nicht mehr reservieren.",
+      "b": "bekommt eine Warnung.",
+      "c": "muss dafür Geld bezahlen."
+     },
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Am nächsten Tag findet kein Unterricht statt.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Eltern, die arbeiten müssen, …",
+     "options": {
+      "a": "sollen mit dem Bus fahren.",
+      "b": "müssen ihr Kind vorher telefonisch anmelden.",
+      "c": "können ihr Kind in die Schule bringen."
+     },
+     "answer": "c"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Das Flugzeug landet heute in einer anderen Stadt.",
+       "answer": "R"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Nach der Landung sollen die Passagiere zuerst …",
+       "options": {
+        "a": "zum Bus gehen.",
+        "b": "sich beim Personal melden.",
+        "c": "ihre Koffer abholen."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Der Leserbrief ist schon in der Zeitung erschienen.",
+       "answer": "F"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Herr Watanabe soll …",
+       "options": {
+        "a": "einen neuen Leserbrief schreiben.",
+        "b": "den geänderten Text prüfen.",
+        "c": "am Samstag in die Redaktion kommen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Der Sender sucht Kinder, die schon Theater gespielt haben.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Kinder, die mitmachen möchten, sollen …",
+       "options": {
+        "a": "sich beim Lesen aufnehmen lassen.",
+        "b": "am Sonntag ins Studio kommen.",
+        "c": "sich selbst eine Geschichte ausdenken."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Smilla ist bereits auf dem Weg in den Urlaub.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Merit soll …",
+       "options": {
+        "a": "Smillas Schwester den Schlüssel geben.",
+        "b": "zuerst zu Frau Ullrich gehen.",
+        "c": "sich um die Pflanzen kümmern."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Im Moment funktioniert keiner der Aufzüge.",
+       "answer": "F"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Wer auf den Aufzug wartet, …",
+       "options": {
+        "a": "bekommt etwas zu trinken.",
+        "b": "bekommt sein Eintrittsgeld zurück.",
+        "c": "soll sich im Café auf eine Liste schreiben."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besuchen mit einer Gruppe eine riesige Modelleisenbahn. Am Eingang begrüßt Sie Frau Steinke.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Die Modelleisenbahn ist umgezogen, weil …",
+     "options": {
+      "a": "die Miete für den Keller zu hoch war.",
+      "b": "der Vater sich von seiner Frau getrennt hat.",
+      "c": "sie zu Hause zu viel Platz brauchte."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "12",
+     "stem": "Der Bürgermeister …",
+     "options": {
+      "a": "war mit seiner Figur einverstanden.",
+      "b": "hat sich über seine Figur ziemlich geärgert.",
+      "c": "hat viele Figuren selbst bemalt."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "stem": "Die Besucher dürfen …",
+     "options": {
+      "a": "die kleinen Züge vorsichtig anfassen.",
+      "b": "einige Modelle selbst starten.",
+      "c": "auch im Dunkeln herumlaufen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "stem": "Der Flughafen …",
+     "options": {
+      "a": "wurde im Frühjahr eröffnet.",
+      "b": "ist wegen der hohen Kosten geschlossen.",
+      "c": "wird erst später eröffnet."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "stem": "Im Café …",
+     "options": {
+      "a": "kommt das Essen mit der Eisenbahn.",
+      "b": "holt man sein Essen in der Küche ab.",
+      "c": "bedient der Vater von Frau Steinke die Gäste."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie stehen in einer Bäckerei in der Schlange und hören, wie sich zwei Nachbarn, Frau Albayrak und Herr Lohmann, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Herr Lohmann hat sich selbst um die Arbeit beworben.",
+     "answer": "F"
+    },
+    {
+     "no": "17",
+     "text": "Vor seinem ersten Einsatz musste Herr Lohmann einen Kurs besuchen.",
+     "answer": "R"
+    },
+    {
+     "no": "18",
+     "text": "Das junge Paar war freundlich zu Herrn Lohmann.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Ein Kind hat Herrn Lohmann an seinen Schuhen erkannt.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Von dem verdienten Geld möchte sich Herr Lohmann etwas kaufen.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Frau Lohmann hat ihren Mann an Heiligabend begleitet.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "Nächstes Jahr feiert Herr Lohmann Heiligabend wieder zu Hause.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit dem Kleingärtner Ingo Haverland und der Stadtplanerin Sigrid Teichmann über die Frage: „Neue Wohnungen statt Kleingärten?“",
+   "speakers": {
+    "a": "Moderatorin",
+    "b": "Ingo Haverland",
+    "c": "Sigrid Teichmann"
+   },
+   "example": {
+    "no": "0",
+    "text": "In Deutschland gibt es sehr viele Kleingärten.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Im Garten lernen Kinder, woher ihr Essen kommt.",
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "text": "Manche Familien leben in viel zu kleinen Wohnungen.",
+     "answer": "c"
+    },
+    {
+     "no": "25",
+     "text": "In einer anderen Stadt darf auf solchen Flächen nur selten gebaut werden.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Nicht alle Gärten werden noch gepflegt.",
+     "answer": "c"
+    },
+    {
+     "no": "27",
+     "text": "Im Verein treffen sich Menschen mit verschiedener Herkunft.",
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "text": "Die Gartenbesitzer würden an einem anderen Ort Ersatz bekommen.",
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "text": "Jemand hat seinen Garten wegen der Entfernung aufgegeben.",
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "text": "Man sollte zuerst aus leeren Büros Wohnungen machen.",
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben am Samstag an einem Kochwettbewerb in Ihrem Stadtteil teilgenommen. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
+    ],
+    "points": [
+     "Beschreiben Sie: Wie war der Wettbewerb?",
+     "Begründen Sie: Warum haben Sie gerade dieses Gericht gekocht?",
+     "Machen Sie einen Vorschlag, wann Sie zusammen kochen können."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an eine Freundin, ca. 95 Wörter",
+     "text": "Betreff: Dritter Platz!\n\nLiebe Ulla,\n\nam Samstag habe ich im Bürgerhaus bei einem Kochwettbewerb mitgemacht. Wir waren acht Teilnehmer, und jeder hatte nur eine Stunde Zeit. Der Reis ist mir zuerst angebrannt, aber am Ende bin ich trotzdem Dritte geworden!\n\nIch habe gefüllte Paprika gekocht, weil meine Großmutter dieses Gericht immer an Festtagen gemacht hat. Außerdem kennt man es hier kaum, und die Jury war neugierig.\n\nHast du Lust, das Rezept einmal mit mir auszuprobieren? Komm doch am Sonntag gegen zwölf zu mir. Ich kaufe ein, und du bringst einen Salat mit.\n\nLiebe Grüße\nDana"
+    },
+    "typicalErrors": "Nur der Ablauf wird erzählt, das Gericht aber nicht begründet · Vorschlag ohne Tag und Uhrzeit · Sie statt du."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Freunden Geld leihen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Zuschauerforum · Geld und Alltag",
+     "label": "Gästebuch",
+     "author": "Kaja · 23.10. 21:05 Uhr",
+     "text": "Vor einem Jahr habe ich einer guten Freundin achthundert Euro geliehen, weil ihr Auto kaputt war. Bis heute habe ich nur die Hälfte zurückbekommen. Wenn sie dann von ihrem Urlaub erzählt, ärgere ich mich, sage aber nichts. Geld macht Freundschaften kaputt, davon bin ich inzwischen überzeugt. Oder sehe ich das falsch?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich verstehe gut, dass Kaja sich ärgert. Achthundert Euro sind viel Geld, und ihre Freundin sollte es endlich zurückgeben.\n\nTrotzdem finde ich es richtig, Freunden in einer schwierigen Situation zu helfen. Als ich neu in Deutschland war, hat mir ein Kollege Geld für die erste Miete geliehen. Wir haben genau aufgeschrieben, wie viel ich jeden Monat zurückzahle. Nach einem halben Jahr war alles erledigt, und wir sind noch heute Freunde.\n\nMeiner Ansicht nach braucht man also klare Regeln. Kaja sollte offen mit ihrer Freundin sprechen, denn vielleicht hat sie das Geld einfach vergessen."
+    },
+    "typicalErrors": "Kajas Geschichte nacherzählen, statt eine eigene Meinung zu schreiben · kein eigenes Beispiel · Umgangssprache wie in einer Nachricht."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Sie wollten einer Freundin eine private E-Mail schicken. Aus Versehen haben Sie diese E-Mail aber an Ihre Chefin, Frau Pfister, gesendet."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an Frau Pfister. Entschuldigen Sie sich höflich, erklären Sie, wie das passiert ist, und bitten Sie sie, die E-Mail zu löschen. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Chefin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Pfister,\n\neben haben Sie eine private E-Mail von mir bekommen. Sie war eigentlich für meine Freundin bestimmt, die mit Vornamen auch Petra heißt. Leider habe ich beim Schreiben nicht auf die Adresse geachtet. Das ist mir sehr peinlich, und ich bitte Sie um Entschuldigung. Könnten Sie die Nachricht bitte ungelesen löschen?\n\nMit freundlichen Grüßen\nPriya Sharma"
+    },
+    "typicalErrors": "Die Erklärung oder die Bitte fehlt · „Löschen Sie das sofort!“ statt „Könnten Sie bitte …“ · Hallo Frau Pfister oder Liebe Grüße."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Meldung im Radio.",
+    "text": "Und nun eine dringende Warnung: Heute Nacht wird es durch gefrierenden Regen in der gesamten Region spiegelglatt. Alle Schulen bleiben deshalb morgen geschlossen. Für Eltern, die trotzdem arbeiten müssen, organisieren die Grundschulen ab halb acht eine Betreuung, eine Anmeldung ist dafür nicht notwendig. Lassen Sie Ihr Auto möglichst stehen und verzichten Sie bitte auch auf das Fahrrad. Ob die Busse fahren, erfahren Sie morgen ab fünf Uhr bei uns im Programm."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Durchsage im Flugzeug.",
+     "text": "Verehrte Fluggäste, in Dresden ist der Nebel inzwischen leider so dicht, dass dort kein Flugzeug mehr landen darf. In ungefähr zwanzig Minuten erreichen wir stattdessen den Flughafen Leipzig. Dort stehen zwei Busse bereit, die Sie kostenlos nach Dresden bringen. Holen Sie bitte zuerst Ihr Gepäck ab und gehen Sie dann zum Ausgang B. Keine Sorge, die Busse warten auf alle Passagiere. Wer lieber in Leipzig bleiben möchte, sagt vor Ort bitte unserem Personal Bescheid."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Herr Watanabe, hier spricht Jolanda Grabner von der Lokalredaktion des „Elbtal-Kuriers“. Ihr Leserbrief über die fehlenden Bänke im Stadtpark hat uns sehr gut gefallen, und wir möchten ihn am Samstag drucken. Leider war er für unsere Seite etwas zu lang, deshalb habe ich zwei Sätze gestrichen und Ihnen die neue Fassung gerade per E-Mail geschickt. Schreiben Sie mir bitte bis morgen Mittag, ob Sie damit einverstanden sind. Ohne Ihre Zustimmung dürfen wir den Brief nämlich nicht veröffentlichen."
+    },
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Für unser neues Hörspiel suchen wir noch eine ganz besondere Stimme, nämlich die eines frechen kleinen Drachen. Mitmachen können alle Kinder von acht bis zwölf Jahren, die gern vorlesen. Erfahrungen mit Theater oder Mikrofonen sind nicht notwendig. Nehmen Sie einfach mit dem Handy auf, wie Ihr Kind eine Minute lang aus seinem Lieblingsbuch vorliest, und schicken Sie uns die Aufnahme bis Sonntag. Die zehn besten Kinder laden wir anschließend zu uns ins Studio ein."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Merit, hier ist Smilla von gegenüber. Wir sitzen schon im Zug nach Italien, und mir ist gerade eingefallen, dass ich das Fenster im Arbeitszimmer nicht geschlossen habe. Und heute Abend soll es ein schweres Gewitter geben! Unseren Ersatzschlüssel hat wie immer Frau Ullrich aus dem zweiten Stock, sie weiß schon Bescheid. Könntest du ihn bitte bei ihr abholen und das Fenster schnell zumachen? Um die Pflanzen musst du dich diesmal nicht kümmern, das übernimmt meine Schwester."
+    },
+    {
+     "scene": "Sie hören eine Durchsage auf einem Fernsehturm.",
+     "text": "Sehr geehrte Besucherinnen und Besucher, wegen einer technischen Störung fährt im Moment nur einer unserer beiden Aufzüge. Auf die Fahrt nach unten warten Sie deshalb ungefähr vierzig Minuten. Wer gut zu Fuß ist, kann auch die Treppe nehmen, bis zum Ausgang sind es aber 986 Stufen. Damit Ihnen das Warten leichter fällt, bekommen Sie in unserem Turmcafé einen Kaffee oder Saft geschenkt. Zeigen Sie dort einfach Ihre Eintrittskarte. Familien mit Kinderwagen dürfen natürlich zuerst nach unten fahren."
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besuchen mit einer Gruppe eine riesige Modelleisenbahn. Am Eingang begrüßt Sie Frau Steinke.",
+   "text": "Herzlich willkommen in der „Miniaturwelt“, der größten Modelleisenbahn unserer Region! Mein Name ist Imke Steinke, und ich bin sozusagen zwischen Lokomotiven aufgewachsen. Angefangen hat alles 1988 im Keller meines Vaters. Als nach zwölf Jahren nicht einmal mehr die Waschmaschine hineinpasste, stellte ihn meine Mutter vor die Wahl: entweder die Eisenbahn oder sie. Daraufhin mietete er kurz entschlossen diese ehemalige Fabrikhalle, und glücklich verheiratet sind die beiden bis heute.\n\nAuf sechshundert Quadratmetern fahren inzwischen hundertneunzig Züge durch vier verschiedene Landschaften, vom Hamburger Hafen bis zu den Schweizer Alpen. Dazwischen leben ungefähr vierzigtausend winzige Figuren, und jede einzelne haben wir mit der Hand bemalt. Schauen Sie genau hin: Irgendwo klaut gerade jemand ein Fahrrad, ein Briefträger rennt vor einem Dackel davon, und auf einem Balkon sitzt sogar unser Bürgermeister in der Badewanne. Um Erlaubnis gebeten hatten wir ihn natürlich vorher, und gelacht hat er selbst am lautesten.\n\nAlle fünfzehn Minuten wird es bei uns Nacht. Dann gehen langsam die Deckenlampen aus, und in den kleinen Häusern beginnen dreißigtausend Lichter zu leuchten. Bleiben Sie in diesem Moment bitte einfach stehen, damit im Dunkeln niemand stolpert. Kinder drücken übrigens besonders gern auf die grünen Knöpfe am Rand, und genau dafür sind diese Knöpfe auch gedacht: Damit setzen Sie Feuerwehr, Karussell oder Seilbahn selbst in Bewegung. Die Züge und Häuser dürfen Sie dagegen nicht berühren, auch wenn es Ihnen schwerfällt.\n\nUnser neuestes und teuerstes Modell, der Flughafen, ist leider noch nicht fertig. Eigentlich wollten wir ihn schon im Frühjahr eröffnen, aber dann hat eine Mäusefamilie die wichtigsten Kabel durchgebissen. Durch das große Fenster unserer Werkstatt können Sie den Technikern trotzdem bei der Arbeit zuschauen, und Fragen beantworten sie ausgesprochen gern. Klopfen Sie bitte nur nicht an die Scheibe, denn manche Teile sind kleiner als ein Reiskorn, und wer vor Schreck eines fallen lässt, sucht es eine halbe Stunde lang.\n\nZum Schluss noch etwas Praktisches: Ihre Eintrittskarte gilt den ganzen Tag, Sie können also zwischendurch hinausgehen und später wiederkommen. In unserem Café finden Sie zwar eine Speisekarte, aber keinen Kellner, denn Ihre Bestellung bringt Ihnen ein Güterzug direkt an den Tisch. Nehmen Sie den Teller bitte schnell herunter, sonst fährt er wieder zurück in die Küche! Und falls Sie zu Hause noch alte Lokomotiven besitzen: Mein Vater sitzt jeden Nachmittag in der Werkstatt und repariert sie Ihnen für wenig Geld. So, und jetzt folgen Sie mir bitte, in Hamburg geht nämlich gleich die Sonne auf!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie stehen in einer Bäckerei in der Schlange und hören, wie sich zwei Nachbarn, Frau Albayrak und Herr Lohmann, unterhalten.",
+   "turns": [
+    {
+     "who": "Albayrak",
+     "text": "Herr Lohmann, meine Tochter behauptet, dass Sie letzte Woche an Heiligabend als Weihnachtsmann gearbeitet haben!"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Ja, Frau Albayrak, und zwar bei elf Familien hintereinander! Meine Enkelin hat im Herbst eine Anzeige entdeckt, in der eine Agentur dringend ältere Herren mit echtem Bart suchte. Hinter meinem Rücken hat sie ein Foto von mir hingeschickt, und zwei Tage später klingelte bei mir das Telefon."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Muss man dafür denn irgendetwas Besonderes können?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Und ob! An einem Samstag im November saßen zwanzig Weihnachtsmänner in einem Seminarraum und lernten, mit tiefer Stimme zu sprechen und ängstliche Kinder zu beruhigen. Die wichtigste Regel lautet übrigens: Niemals ein lebendiges Haustier versprechen! Zum Schluss mussten wir sogar eine kleine Prüfung bestehen."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Und dann hat an Heiligabend alles geklappt?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Schön wär’s! Gleich bei der ersten Adresse habe ich mich im Stockwerk geirrt und stand plötzlich im Wohnzimmer eines jungen Paares, das weder Kinder noch einen Tannenbaum hatte. Statt mich hinauszuwerfen, haben mir die beiden ein Glas Orangensaft angeboten und darauf bestanden, dass ich ihnen etwas vorsinge."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Die armen Kinder ein Stockwerk höher mussten bestimmt lange auf Sie warten!"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Höchstens zehn Minuten, und dafür habe ich mich mit dem schlechten Wetter am Nordpol entschuldigt. Schwieriger war es bei einem sechsjährigen Jungen, der mich lange betrachtet und dann laut verkündet hat: Das ist Herr Lohmann, der hat genau dieselben Stiefel! Die Familie wohnt bei uns im Nachbarhaus, aber an meine Stiefel hatte ich vorher gar nicht gedacht."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Ach du meine Güte, und was haben Sie ihm geantwortet?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Dass der Weihnachtsmann seine Stiefel bei demselben Schuhmacher kauft wie Herr Lohmann. Hundertprozentig überzeugt war er nicht, aber sein Gedicht hat er trotzdem fehlerfrei aufgesagt."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Elf Besuche an einem einzigen Abend, das klingt anstrengend! Verdient man damit wenigstens ordentlich?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Ungefähr vierzig Euro pro Familie, aber behalten habe ich davon nichts. Eine alleinerziehende Mutter hat mir nämlich leise an der Tür erzählt, wie lange sie für diesen Besuch sparen musste. Ihr Geld habe ich unauffällig auf dem Küchentisch liegen lassen, und den Rest bekommt die Kinderstation unseres Krankenhauses."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Das finde ich großartig! Und Ihre Frau, war sie denn nicht traurig, dass Sie an Heiligabend unterwegs waren?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Anfangs war sie wirklich nicht begeistert. Dann hat sie sich aber ein Engelskostüm genäht und mich den ganzen Abend gefahren, weil ich mit dem dicken Mantel und dem riesigen Sack gar nicht hinter das Lenkrad gepasst hätte. Gegen neun Uhr haben wir im Auto kalte Würstchen gegessen und so viel gelacht wie seit Jahren nicht mehr."
+    },
+    {
+     "who": "Albayrak",
+     "text": "Dann feiern Sie nächstes Jahr bestimmt wieder gemütlich auf dem Sofa, oder?"
+    },
+    {
+     "who": "Lohmann",
+     "text": "Auf keinen Fall, ich habe uns beide schon wieder angemeldet! Den Bart lasse ich bis dahin einfach wachsen. Aber jetzt sprechen wir lieber schnell über das Wetter, Frau Albayrak, der Junge aus dem Nachbarhaus steht nämlich genau hinter Ihnen!"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Die Moderatorin der Radiosendung „Standpunkte“ diskutiert mit dem Kleingärtner Ingo Haverland und der Stadtplanerin Sigrid Teichmann über die Frage: „Neue Wohnungen statt Kleingärten?“",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Guten Abend, liebe Hörerinnen und Hörer, und herzlich willkommen bei „Standpunkte“. Rund achthundertsiebzigtausend Kleingärten gibt es in Deutschland, also kleine Grundstücke, auf denen Familien Tomaten pflanzen, grillen oder einfach in der Sonne liegen. Viele davon befinden sich in Großstädten, und ausgerechnet dort fehlt der Platz für neue Häuser. Sollte man also Wohnungen bauen, wo heute noch Apfelbäume stehen? Darüber diskutiere ich mit dem Rentner Ingo Haverland, der seit einunddreißig Jahren einen Kleingarten hat, und mit der Stadtplanerin Sigrid Teichmann. Herr Haverland, was bedeutet Ihnen Ihr Garten?"
+    },
+    {
+     "who": "Haverland",
+     "text": "Er ist mein halbes Leben, denn unsere Wohnung liegt im vierten Stock und hat nicht einmal einen Balkon. Meine Enkelkinder haben in unserem Garten laufen gelernt, und dank ihm wissen sie, dass Erdbeeren nicht im Supermarkt wachsen. Ein Ferienhaus können wir uns von unserer Rente nicht leisten, die dreihundert Euro im Jahr für unser kleines Paradies dagegen schon."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Frau Teichmann, das klingt tatsächlich nach einem kleinen Paradies. Möchten Sie es Herrn Haverland trotzdem wegnehmen?"
+    },
+    {
+     "who": "Teichmann",
+     "text": "Gern bestimmt nicht, denn meine Großeltern hatten selbst einen solchen Garten. Aber jede Woche sitzen verzweifelte Eltern in meinem Büro, die mit drei Kindern in zwei Zimmern leben und seit Jahren vergeblich eine bezahlbare Wohnung suchen. Auf dem Gelände von Herrn Haverlands Verein könnten wir vierhundert neue Wohnungen bauen, und zwar mit Spielplatz, Kindergarten und einer Straßenbahnhaltestelle direkt vor dem Eingang. Eine bessere Fläche haben wir in der ganzen Stadt nicht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "In Berlin hat man sich anders entschieden: Dort schützt seit Februar 2026 ein eigenes Gesetz die meisten Kleingärten, und gebaut werden darf auf diesen Flächen nur noch in seltenen Ausnahmefällen. Wer dort einen freien Garten sucht, muss trotzdem häufig jahrelang warten. Wäre das nicht auch eine Lösung für Ihre Stadt?"
+    },
+    {
+     "who": "Teichmann",
+     "text": "Davon halte ich wenig, denn ein solches Gesetz hilft vor allem denjenigen, die schon etwas besitzen, während Wohnungssuchende leider keinen Verein haben, der für sie kämpft. Außerdem habe ich mir die Anlage im letzten Herbst genau angesehen: Ungefähr jeder fünfte Garten sieht verlassen aus, die Hütten stehen leer, und das Unkraut wächst bis zum Dach."
+    },
+    {
+     "who": "Haverland",
+     "text": "Im Herbst sieht doch jeder Garten so aus, und außerdem haben wir in den letzten beiden Jahren zweiundfünfzig neue Mitglieder bekommen! Die meisten davon sind junge Familien aus elf verschiedenen Ländern, und bei unserem Sommerfest gibt es deshalb nicht bloß Kartoffelsalat, sondern auch Börek und vietnamesische Suppe. Wo sonst kommen in unserer Stadt so unterschiedliche Menschen miteinander ins Gespräch? Und Gemüse, das wir selbst nicht brauchen, verschenken wir jeden Freitag an die Nachbarschaft."
+    },
+    {
+     "who": "Teichmann",
+     "text": "Das finde ich wunderbar, und deshalb wollen wir auch niemanden einfach vertreiben. Wer seinen Garten aufgeben müsste, bekäme von uns einen neuen am Stadtrand, einschließlich Wasseranschluss und Geld für eine neue Hütte. Auch beim Umpflanzen von Bäumen und Sträuchern würden wir selbstverständlich helfen. Der Weg dorthin wäre mit dem Bus allerdings etwa zwanzig Minuten länger."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Zwanzig Minuten können ziemlich lang sein! Bei uns im Haus wohnt eine ältere Dame, die nach einem solchen Umzug genau dreimal in ihrem neuen Garten war und ihn dann enttäuscht aufgegeben hat. Früher hatte sie fast jeden Sommerabend zwischen ihren Rosen verbracht. Könnten Sie sich einen solchen Neuanfang vorstellen, Herr Haverland?"
+    },
+    {
+     "who": "Haverland",
+     "text": "Ehrlich gesagt nicht, denn mit sechsundsiebzig pflanzt man keinen Apfelbaum mehr, der erst in zehn Jahren richtig viele Äpfel trägt. Außerdem ärgert mich, dass niemand über die leeren Bürogebäude in der Innenstadt spricht. Allein am Bahnhof stehen drei Hochhäuser, in denen seit Jahren kein Mensch mehr arbeitet. Bauen Sie doch zuerst diese um, bevor Sie bei uns mit dem Bagger vor dem Tor stehen!"
+    },
+    {
+     "who": "Teichmann",
+     "text": "Das prüfen wir bereits, aber häufig ist ein solcher Umbau sogar teurer als ein Neubau. Vielleicht gibt es trotzdem einen Mittelweg: Wir bebauen ausschließlich den Teil an der lauten Hauptstraße, und alle übrigen Gärten bleiben mindestens dreißig Jahre lang bestehen. Dafür öffnet der Verein seine Wege auch für Spaziergänger aus der Umgebung."
+    },
+    {
+     "who": "Haverland",
+     "text": "Darüber müsste ich zuerst mit den anderen Mitgliedern sprechen, aber es klingt schon wesentlich freundlicher als der Brief, den wir im März von Ihnen bekommen haben. Und unsere Gartentore waren tagsüber übrigens noch nie abgeschlossen!"
+    },
+    {
+     "who": "Teichmann",
+     "text": "Den Brief würde ich inzwischen auch anders formulieren, das gebe ich gern zu. Darf ich am Samstag vorbeikommen und mir alles noch einmal zeigen lassen?"
+    },
+    {
+     "who": "Haverland",
+     "text": "Jederzeit, bringen Sie aber einen Eimer mit! Momentan sind nämlich die Kirschen reif, und allein schaffen wir die gar nicht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Dann hat sich dieser Abend ja schon gelohnt! Herzlichen Dank, Herr Haverland und Frau Teichmann, für das offene Gespräch. Wer selbst noch einen Garten sucht, findet die Adressen der einzelnen Vereine auf unserer Internetseite. Ich wünsche Ihnen allen einen angenehmen Abend, ob auf dem Balkon oder unter einem Apfelbaum."
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Beim zweiten Punkt reicht „weil es gut schmeckt“ nicht; gute Texte nennen einen persönlichen Grund (Familie, Heimat, wenig Zeit). Schreiben 2: Kaja zieht aus einem einzigen Fall einen allgemeinen Schluss; genau dort können gute Beiträge ansetzen, zustimmen oder widersprechen. Schreiben 3 verlangt nach Entschuldigung und Erklärung eine höfliche Bitte: Konjunktiv II („Könnten Sie …“) wird erwartet, ein Scherz über den Inhalt der privaten E-Mail passt nicht zum Register. Sprechen 1: Die Punkte hängen zusammen (Autos, Gepäck, Zahl der Betten); wer nur Vorschläge aufzählt, ohne auf den Partner zu reagieren, verliert Punkte. Sprechen 2: Bei beiden Themen gehört zu Folie 4 ein klarer Vergleich mit „dagegen“, „während“ oder „allerdings“.",
+  "lesen": {
+   "1": {
+    "type": "P",
+    "note": "„sahen jedoch ausschließlich dunkle Regenwolken“."
+   },
+   "2": {
+    "type": "P",
+    "note": "Alle Hotels waren „ausgebucht“, „deshalb zelten wir auf der Wiese eines Landwirts“."
+   },
+   "3": {
+    "type": "N",
+    "note": "„statt sich über den Lärm zu beschweren“, haben sie Suppe gekocht."
+   },
+   "4": {
+    "type": "A",
+    "note": "Sie hatte die Kamera „extra“ gekauft, aber: „benutzt habe ich sie allerdings nicht“."
+   },
+   "5": {
+    "type": "Z",
+    "note": "„Für die ersten hundert Kilometer haben wir heute fünf Stunden gebraucht“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„sucht er auf seinem Handy bereits nach der nächsten Gelegenheit“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Telefon“ (a) und „Geräusche“ (b) sind Wortfallen; c: Er hat „ein Archiv für verschwindende Geräusche gegründet“."
+   },
+   "8": {
+    "type": "B",
+    "note": "„Das Gerät muss noch einwandfrei funktionieren“; Thalmann fährt zu den Besitzern „nach Hause“ (c, S)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„von ihrem ersten Arbeitsplatz oder ihrer Kindheit zu erzählen“ = sich an früher erinnern."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Schwimmsack“ (a) und „verschmutzt“ (c) sind Wortfallen; b: Sandrine Aebischer „legt … ihren Heimweg“ im Wasser zurück."
+   },
+   "11": {
+    "type": "P",
+    "note": "„Wer den Rhein nicht kennt, sollte ausserdem niemals allein hineingehen“; der Sack ist kein „Rettungsring“ (a, N), die Begleitung kostet nichts (b, N)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„weil das Wasser durch die chemische Industrie stark verschmutzt war“."
+   },
+   "13": {
+    "type": "P",
+    "note": "„Eine ausgebildete Sprecherin nimmt deshalb Begrüßungen und Wartetexte für Ihre Telefonanlage auf“."
+   },
+   "14": {
+    "type": "P",
+    "note": "„zerkleinern sämtliche Dokumente und bestätigen Ihnen die Vernichtung schriftlich“."
+   },
+   "15": {
+    "type": "P",
+    "note": "„die unsere Gärtner alle vierzehn Tage gießen, düngen und bei Bedarf austauschen“."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Wir bekleben Ihre Fahrzeuge … mit Firmennamen, Telefonnummer und Internetadresse“; h bedruckt nur Werbegeschenke."
+   },
+   "17": {
+    "type": "P",
+    "note": "„Fernab vom Großstadtlärm“, „zweiundzwanzig gemütliche Einzelzimmer“; die Räume am Bahnhof (e) mietet man nur „stundenweise“."
+   },
+   "18": {
+    "type": "Z",
+    "note": "Der Telefonservice (c) arbeitet nur „montags bis freitags“; „Am Wochenende ist unser Büro geschlossen“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„erfinden gemeinsam mit langjährigen Angestellten und Neulingen kleine, lustige Szenen“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„seitdem streitet sich am Schwimmbecken niemand mehr“; „inzwischen bedanken sich die meisten sogar dafür“."
+   },
+   "21": {
+    "type": "P",
+    "note": "„Von einem Hotel erwarte ich Erholung und keine zusätzlichen Vorschriften“."
+   },
+   "22": {
+    "type": "P",
+    "note": "Alternativvorschlag: Die Hotels „sollten … lieber genügend Liegen kaufen“."
+   },
+   "23": {
+    "type": "K",
+    "note": "Meinungswechsel: „Früher“ hat er selbst reserviert, „heute“ freut er sich „über jedes Hotel, das dieses Theater beendet“."
+   },
+   "24": {
+    "type": "K",
+    "note": "„Natürlich klingt es übertrieben“, aber ohne Regeln gewinnen „immer diejenigen, die am frühesten aufstehen“."
+   },
+   "25": {
+    "type": "P",
+    "note": "Die Angestellten „müssten sich dann zusätzlich mit verärgerten Urlaubern herumstreiten“."
+   },
+   "26": {
+    "type": "K",
+    "note": "„Schön ist es wirklich nicht“, aber: „Ein Verbot ist dafür vollkommen überflüssig“."
+   },
+   "27": {
+    "type": "B",
+    "note": "„solange die Person, die den Raum reserviert hat, während der gesamten Veranstaltung anwesend ist“; „Gäste sind selbstverständlich willkommen“ (b, N)."
+   },
+   "28": {
+    "type": "P",
+    "note": "„nach der Rückgabe des Schlüssels vollständig wiederbekommen“; Miete gibt es nicht (a, N), nur „Bei privaten Veranstaltungen“ (b)."
+   },
+   "29": {
+    "type": "N",
+    "note": "„muss die Musik so leise sein, dass man sie im Treppenhaus nicht mehr hört“ – ganz verboten ist sie nicht (c)."
+   },
+   "30": {
+    "type": "P",
+    "note": "„beauftragen wir auf Ihre Kosten eine Reinigungsfirma“ = Man muss dafür bezahlen."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "P",
+    "note": "In Dresden darf „kein Flugzeug mehr landen“, „stattdessen“ geht es nach Leipzig."
+   },
+   "2": {
+    "type": "Z",
+    "note": "„Holen Sie bitte zuerst Ihr Gepäck ab“; zu den Bussen geht man erst „dann“ (a); das Personal ist nur für die wichtig, die „in Leipzig bleiben“ (b)."
+   },
+   "3": {
+    "type": "A",
+    "note": "„wir möchten ihn am Samstag drucken“ – das ist erst geplant."
+   },
+   "4": {
+    "type": "P",
+    "note": "Er bekommt „die neue Fassung“ und soll schreiben, ob er „damit einverstanden“ ist; gekürzt hat Frau Grabner selbst (a, S)."
+   },
+   "5": {
+    "type": "N",
+    "note": "„Erfahrungen mit Theater oder Mikrofonen sind nicht notwendig“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Nehmen Sie einfach mit dem Handy auf, wie Ihr Kind eine Minute lang aus seinem Lieblingsbuch vorliest“; ins Studio kommen nur „Die zehn besten Kinder“ (b, B)."
+   },
+   "7": {
+    "type": "P",
+    "note": "„Wir sitzen schon im Zug nach Italien“."
+   },
+   "8": {
+    "type": "P",
+    "note": "Dort ist der „Ersatzschlüssel“; „Um die Pflanzen musst du dich diesmal nicht kümmern“ (c, N)."
+   },
+   "9": {
+    "type": "Z",
+    "note": "Einer „unserer beiden Aufzüge“ fährt noch."
+   },
+   "10": {
+    "type": "P",
+    "note": "„einen Kaffee oder Saft geschenkt“ = etwas zu trinken; „Eintrittskarte“ (b) und „Turmcafé“ (c) sind Wortfallen."
+   },
+   "11": {
+    "type": "P",
+    "note": "„nicht einmal mehr die Waschmaschine“ passte in den Keller; die Eltern sind „glücklich verheiratet“ (b, N)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„Um Erlaubnis gebeten hatten wir ihn natürlich vorher, und gelacht hat er selbst am lautesten“."
+   },
+   "13": {
+    "type": "P",
+    "note": "Mit den Knöpfen setzt man manches „selbst in Bewegung“; Züge darf man „nicht berühren“ (a, N)."
+   },
+   "14": {
+    "type": "A",
+    "note": "„Eigentlich wollten wir ihn schon im Frühjahr eröffnen“ (a) – er ist „leider noch nicht fertig“."
+   },
+   "15": {
+    "type": "P",
+    "note": "„Ihre Bestellung bringt Ihnen ein Güterzug direkt an den Tisch“; „Küche“ (b) und „Vater“ (c) sind Wortfallen."
+   },
+   "16": {
+    "type": "S",
+    "note": "Seine Enkelin hat „Hinter meinem Rücken“ „ein Foto von mir hingeschickt“."
+   },
+   "17": {
+    "type": "P",
+    "note": "„An einem Samstag im November saßen zwanzig Weihnachtsmänner in einem Seminarraum und lernten“."
+   },
+   "18": {
+    "type": "P",
+    "note": "„Statt mich hinauszuwerfen, haben mir die beiden ein Glas Orangensaft angeboten“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Das ist Herr Lohmann, der hat genau dieselben Stiefel!“"
+   },
+   "20": {
+    "type": "N",
+    "note": "„behalten habe ich davon nichts“; den Rest bekommt „die Kinderstation unseres Krankenhauses“."
+   },
+   "21": {
+    "type": "P",
+    "note": "Sie hat ihn „den ganzen Abend gefahren“."
+   },
+   "22": {
+    "type": "S",
+    "note": "Das vermutet nur Frau Albayrak; „Auf keinen Fall, ich habe uns beide schon wieder angemeldet!“"
+   },
+   "23": {
+    "type": "P",
+    "note": "Haverland: „dank ihm wissen sie, dass Erdbeeren nicht im Supermarkt wachsen“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Teichmann: „die mit drei Kindern in zwei Zimmern leben“; Haverland vermisst nur einen Balkon."
+   },
+   "25": {
+    "type": "S",
+    "note": "Die Moderatorin berichtet von Berlin: „nur noch in seltenen Ausnahmefällen“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Teichmann: „Ungefähr jeder fünfte Garten sieht verlassen aus“; Haverland widerspricht."
+   },
+   "27": {
+    "type": "P",
+    "note": "Haverland: „junge Familien aus elf verschiedenen Ländern“."
+   },
+   "28": {
+    "type": "P",
+    "note": "Teichmann: „bekäme von uns einen neuen am Stadtrand“."
+   },
+   "29": {
+    "type": "S",
+    "note": "Die Moderatorin erzählt von der Dame, die „genau dreimal in ihrem neuen Garten war“; Haverland hat seinen noch."
+   },
+   "30": {
+    "type": "P",
+    "note": "Haverland: „Bauen Sie doch zuerst diese um“; Teichmann findet das „häufig“ zu teuer."
+   }
+  }
+ }
+}

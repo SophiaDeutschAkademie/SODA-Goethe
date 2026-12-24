@@ -1,0 +1,1270 @@
+{
+ "id": 12,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "Blog · Zwischen Gipfel und Geschirr",
+    "date": "Samstag, 18. September",
+    "title": "Zehn Wochen über den Wolken",
+    "paragraphs": [
+     "Einen ganzen Sommer lang habe ich mein Büro in Augsburg gegen eine Berghütte auf 2100 Metern Höhe getauscht. Als ich meiner Vorgesetzten im Frühjahr erklärte, dass ich dort zehn Wochen lang Geschirr spülen und Betten beziehen möchte, hielt sie das zunächst für einen Scherz. Genehmigt hat sie mir den unbezahlten Urlaub schließlich doch, allerdings unter der Bedingung, dass ich vorher eine Vertretung einarbeite.",
+     "Auf die Stelle war ich im letzten Herbst durch einen Zettel aufmerksam geworden, den ich nach einer anstrengenden Wanderung an der Hüttentür entdeckte. Die Wirtsleute suchten Aushilfen, „gern auch ohne Erfahrung“, und das beruhigte mich sehr, denn in der Gastronomie hatte ich noch nie gearbeitet. Dass man dort um halb fünf aufstehen muss, weil die ersten Bergsteiger vor Sonnenaufgang frühstücken wollen, stand natürlich nicht auf dem Zettel.",
+     "Die erste Woche war furchtbar, denn mir taten ununterbrochen die Füße weh, ich verwechselte ständig die Bestellungen, und nachts teilte ich mir mit fünf fremden Menschen ein winziges Personalzimmer. Am sechsten Tag hatte ich meinen Rucksack bereits gepackt. Doch dann regnete es von morgens bis abends, es kamen kaum Gäste, und wir spielten bis spät in die Nacht in der warmen Küche Karten. Am nächsten Morgen räumte ich meine Kleidung wieder in den Schrank.",
+     "Mit der Zeit lernte ich, wie kostbar dort oben alles ist. Lebensmittel liefert einmal wöchentlich ein Hubschrauber, und warmes Wasser gibt es nur, solange die Sonne scheint. Duschen durften wir deshalb lediglich jeden dritten Tag, und zwar höchstens drei Minuten, was mir erstaunlicherweise bald überhaupt nichts mehr ausmachte. Vermisst habe ich eigentlich nur frischen Salat und meine Katze, um die sich währenddessen mein Nachbar kümmerte.",
+     "Seit einer Woche sitze ich nun wieder an meinem gewohnten Schreibtisch. Meine Kollegen erkundigen sich neugierig, ob ich mich gut erholt habe, und darüber muss ich lachen, denn so müde war ich schon lange nicht mehr. Trotzdem habe ich den Wirtsleuten beim Abschied versprochen, nächsten Sommer wiederzukommen. Wie ich das meiner Vorgesetzten beibringen soll, weiß ich allerdings noch nicht."
+    ],
+    "closing": "Eure Marlies"
+   },
+   "example": {
+    "no": "0",
+    "text": "Marlies hat einige Wochen in den Bergen gearbeitet.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Die Chefin war mit Marlies’ Plan sofort einverstanden.",
+     "answer": "F"
+    },
+    {
+     "no": "2",
+     "text": "Für die Arbeit auf der Hütte brauchte man keine Vorkenntnisse.",
+     "answer": "R"
+    },
+    {
+     "no": "3",
+     "text": "In der ersten Woche wollte Marlies die Arbeit aufgeben.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "An das seltene Duschen hat sich Marlies schnell gewöhnt.",
+     "answer": "R"
+    },
+    {
+     "no": "5",
+     "text": "Marlies fühlt sich nach dem Sommer gut erholt.",
+     "answer": "F"
+    },
+    {
+     "no": "6",
+     "text": "Marlies hat mit ihrer Chefin schon über den nächsten Sommer gesprochen.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Sechs Cent pro Minute",
+     "lead": "In einem Café bezahlt man für die Zeit und nicht für den Kaffee.",
+     "paragraphs": [
+      "Wer das Café „Uhrwerk“ in Rostock betritt, bekommt zunächst keine Speisekarte, sondern einen alten Wecker in die Hand gedrückt. Bezahlt wird hier nämlich ausschließlich für die Zeit, und zwar sechs Cent pro Minute. Kaffee, Tee, Kekse und sogar Gesellschaftsspiele stehen allen Gästen unbegrenzt zur Verfügung, und wer möchte, darf auch sein eigenes Mittagessen mitbringen.",
+      "Auf diese ungewöhnliche Idee kam die Besitzerin Thekla Rickert während ihres Studiums. „In normalen Cafés hatte ich nach zwei Stunden immer ein schlechtes Gewissen, weil ich mir bloß einen einzigen Tee leisten konnte“, erzählt sie. Heute sitzen bei ihr vormittags hauptsächlich Studierende mit ihren Laptops, nachmittags treffen sich Rentner zum Kartenspielen. Telefonieren ist nur im Treppenhaus erlaubt, damit sich niemand gestört fühlt.",
+      "Zahlreiche Bekannte hatten sie anfangs gewarnt, dass die Gäste stundenlang bleiben und literweise Kaffee trinken würden. Tatsächlich bleiben die meisten jedoch kaum länger als anderthalb Stunden, denn der Wecker erinnert sie ständig an die Zeit. Wer trotzdem einmal alles um sich herum vergisst, braucht keine Angst vor einer hohen Rechnung zu haben: Mehr als fünfzehn Euro verlangt Rickert pro Tag von niemandem."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitung",
+     "example": {
+      "no": "0",
+      "stem": "Im Café „Uhrwerk“ …",
+      "options": {
+       "a": "kostet der Kaffee nichts extra.",
+       "b": "kann man alte Wecker kaufen.",
+       "c": "darf man kein Essen mitbringen."
+      },
+      "answer": "a"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "ein Lokal mit besonderen Preisen.",
+        "b": "günstige Cafés für Studierende.",
+        "c": "Tipps gegen Stress und Zeitdruck im Alltag."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "8",
+       "stem": "Die Idee entstand, weil Thekla Rickert …",
+       "options": {
+        "a": "gern mit anderen Karten spielte.",
+        "b": "im Studium einen Nebenjob suchte.",
+        "c": "früher wenig Geld hatte."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "9",
+       "stem": "Die meisten Gäste …",
+       "options": {
+        "a": "bleiben nicht besonders lange.",
+        "b": "trinken deutlich mehr Kaffee als zu Hause.",
+        "c": "bezahlen mehr als fünfzehn Euro."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Waschtag per App",
+     "lead": "Eine junge Firma will den Nachbarschaftsstreit im Keller beenden.",
+     "paragraphs": [
+      "In vielen Schweizer Mietshäusern hängt an der Kellertür ein handgeschriebener Zettel, auf dem steht, wer an welchem Tag die gemeinsame Waschmaschine benutzen darf. Häufig kommt man bloss alle zwei Wochen an die Reihe, und über kaum etwas streiten Nachbarn heftiger. Eine junge Firma aus Winterthur möchte das ändern: Mit ihrer App reserviert man die Waschküche stundenweise auf dem Mobiltelefon.",
+      "Wer seinen Waschtermin doch nicht braucht, gibt ihn mit einem Klick wieder frei, und die übrigen Hausbewohner erhalten unverzüglich eine Nachricht. Bezahlt wird ebenfalls digital, und zwar ausschliesslich der tatsächlich verbrauchte Strom. „Früher bekam ich ständig wütende Briefe, weil jemand seine Wäsche im Tumbler* vergessen hatte“, erzählt Hausverwalterin Regula Straub, die das System seit einem Jahr in mehreren Gebäuden testet. „Inzwischen ist die Stimmung im Treppenhaus deutlich angenehmer geworden.“",
+      "Trotzdem sind nicht alle begeistert, denn einige ältere Mieterinnen und Mieter besitzen kein Smartphone. Für sie hat die Hausverwalterin unmittelbar neben der Waschmaschine einen Bildschirm installieren lassen, auf dem sie ihre Termine eintragen können. Eine alte Regelung gilt allerdings weiterhin: Sonntags bleibt die Waschküche geschlossen, weil sich die meisten Bewohner an ihrem freien Tag Ruhe wünschen."
+     ],
+     "footnote": "*Tumbler = Schweizer Standard für „Wäschetrockner“",
+     "source": "aus einer Schweizer Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "eine sparsame neue Waschmaschine für Mietshäuser.",
+        "b": "eine moderne Lösung für ein altes Problem.",
+        "c": "Regeln für die Sonntagsruhe."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "11",
+       "stem": "Wer die App benutzt, …",
+       "options": {
+        "a": "erfährt sofort von freien Terminen.",
+        "b": "bezahlt jeden Monat denselben Betrag.",
+        "c": "kommt nur alle zwei Wochen dran."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "12",
+       "stem": "Mieter ohne Smartphone …",
+       "options": {
+        "a": "dürfen ausnahmsweise am Sonntag waschen.",
+        "b": "rufen die Hausverwalterin an.",
+        "c": "reservieren direkt in der Waschküche."
+       },
+       "answer": "c"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten möchten etwas für ihre Gesundheit tun.",
+   "example": {
+    "no": "0",
+    "text": "Kolja raucht seit zehn Jahren und möchte endlich damit aufhören.",
+    "answer": "h"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Frau Burmeister möchte sich vor der Arbeit gemeinsam mit anderen bewegen, aber nicht draußen.",
+     "answer": "g"
+    },
+    {
+     "no": "14",
+     "text": "Olga möchte mit dem Joggen anfangen, hat aber nur am Wochenende Zeit.",
+     "answer": "0"
+    },
+    {
+     "no": "15",
+     "text": "Wanda hat oft Kopfschmerzen und möchte wissen, was sie im Alltag ändern kann.",
+     "answer": "j"
+    },
+    {
+     "no": "16",
+     "text": "Egon, 67, möchte sich bewegen und dabei neue Leute kennenlernen, mag aber keinen Sport.",
+     "answer": "d"
+    },
+    {
+     "no": "17",
+     "text": "Dilan ist beruflich viel unterwegs und möchte abends im Hotel Übungen machen.",
+     "answer": "f"
+    },
+    {
+     "no": "18",
+     "text": "Familie Olschewski möchte gesünder essen und sucht jemanden, der sie zu Hause berät.",
+     "answer": "b"
+    },
+    {
+     "no": "19",
+     "text": "Rudi arbeitet bis 19 Uhr und möchte sich danach in Ruhe entspannen.",
+     "answer": "i"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "greyband",
+     "header": "",
+     "tag": "",
+     "title": "TRAININGSZENTRUM SCHUBERT",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Keine Ausreden mehr! Unter Anleitung erfahrener Trainerinnen kräftigen Sie an modernen Geräten Oberarme, Beine und Schultern. Geöffnet haben wir montags bis freitags ab 17 Uhr, das Probetraining ist kostenlos."
+     ],
+     "footer": "Kostenlose Parkplätze vorhanden"
+    },
+    {
+     "letter": "b",
+     "design": "dropcap",
+     "header": "",
+     "tag": "",
+     "title": "Ernährungsberatung Mei Neubauer",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In Ihrer eigenen Küche zeige ich Ihnen, wie Sie mit einfachen Zutaten abwechslungsreich kochen. Gemeinsam überprüfen wir Ihre Vorräte und schreiben einen persönlichen Wochenplan für die ganze Familie."
+     ],
+     "footer": "zwei Stunden · 95 €"
+    },
+    {
+     "letter": "c",
+     "design": "club",
+     "header": "",
+     "tag": "",
+     "title": "LAUFTREFF STADTWALD",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Allein fehlt Ihnen die Motivation? Bei uns laufen Anfänger und Fortgeschrittene in getrennten Gruppen, jeweils dienstags und donnerstags um 18.30 Uhr. Treffpunkt ist der Parkplatz am alten Forsthaus."
+     ],
+     "footer": "Teilnahme kostenlos"
+    },
+    {
+     "letter": "d",
+     "design": "postcard",
+     "header": "",
+     "tag": "ab 60 Jahren",
+     "title": "Tanztee im Bürgerhaus",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Walzer, Foxtrott und die schönsten Schlager: Jeden Mittwochnachmittag spielt unsere Kapelle für Sie. Tanzkenntnisse sind nicht erforderlich, und neue Kontakte knüpfen Sie bei Kaffee und Kuchen ganz nebenbei."
+     ],
+     "footer": "Eintritt 6 €"
+    },
+    {
+     "letter": "e",
+     "design": "hotel",
+     "deco": {
+      "stars": 4
+     },
+     "header": "",
+     "tag": "",
+     "title": "Kurhotel Abendroth",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Entspannende Kräuterbäder, finnische Sauna und beheiztes Schwimmbad: Unser Wellnessbereich steht Hotelgästen täglich von 10 bis 22 Uhr zur Verfügung. Besucher ohne Zimmerreservierung haben leider keinen Zutritt."
+     ],
+     "footer": "Zimmer ab 110 €"
+    },
+    {
+     "letter": "f",
+     "design": "browser",
+     "deco": {
+      "url": "bewegt-bleiben",
+      "button": "Jetzt kostenlos testen"
+     },
+     "header": "",
+     "tag": "",
+     "title": "Dein Training per Video",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zwanzigminütige Übungsprogramme für Bauch, Beine und Rücken, und zwar rund um die Uhr. Sie brauchen dafür lediglich eine Internetverbindung und zwei Quadratmeter Platz, egal, wo Sie sich gerade befinden."
+     ],
+     "footer": "9,90 € monatlich"
+    },
+    {
+     "letter": "g",
+     "design": "timetable",
+     "header": "",
+     "tag": "",
+     "title": "WASSERGYMNASTIK",
+     "subtitle": "",
+     "facts": [
+      "Montag bis Freitag, 6.15 bis 7 Uhr"
+     ],
+     "body": [
+      "Stärken Sie Ihre Muskulatur schonend im warmen Wasser! Unsere Kursleiterin zeigt Ihnen Übungen, die auch für Untrainierte geeignet sind. Umkleidekabinen und Duschen sind ab 6 Uhr geöffnet."
+     ],
+     "footer": "Hallenbad Nord · Zehnerkarte 60 €"
+    },
+    {
+     "letter": "h",
+     "design": "bignum",
+     "header": "",
+     "tag": "21 Tage",
+     "title": "Rauchfrei ins neue Leben",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In drei Wochen begleiten wir Sie Schritt für Schritt bei Ihrem Abschied von der Zigarette. Regelmäßige Gruppentreffen und persönliche Telefongespräche helfen Ihnen auch in schwierigen Momenten."
+     ],
+     "footer": "Viele Krankenkassen übernehmen die Kosten"
+    },
+    {
+     "letter": "i",
+     "design": "rounded",
+     "header": "",
+     "tag": "",
+     "title": "WEISSE HÖHLE",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unsere künstliche Höhle besteht aus fünfzehn Tonnen Meersalz. Zugedeckt mit Wolldecken genießen Sie dort absolute Stille, und zwar werktags bis 21.30 Uhr, samstags bis 16 Uhr."
+     ],
+     "footer": "60 Minuten · 14 €"
+    },
+    {
+     "letter": "j",
+     "design": "chalk",
+     "header": "",
+     "tag": "",
+     "title": "Klopf, klopf, klopf …",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Drückt und klopft es häufig hinter Ihrer Stirn? Nervenärztin Dr. Ortrud Witt erklärt in ihrem Vortrag, welche Gewohnheiten solche Beschwerden verstärken, und beantwortet anschließend Ihre persönlichen Fragen."
+     ],
+     "footer": "Donnerstag, 19 Uhr · Stadtbibliothek"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verkaufsverbot von Energydrinks an Jugendliche, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass Geschäfte keine Energydrinks mehr an Jugendliche unter 18 Jahren verkaufen dürfen.",
+   "header": "LESERKOMMENTARE",
+   "site": "Leserforum · Besser essen",
+   "example": {
+    "no": "0",
+    "name": "Quentin",
+    "byline": "Quentin, 16, Chemnitz",
+    "text": "Ich trinke höchstens zwei Dosen im Monat, meistens vor einem anstrengenden Fußballturnier. Wenn man mir das verbietet, kauft sie eben mein achtzehnjähriger Bruder. Verbotene Sachen werden für Jugendliche doch gerade dadurch erst richtig interessant. Statt uns etwas wegzunehmen, sollten uns die Erwachsenen lieber vernünftig erklären, was in diesen Getränken eigentlich enthalten ist.",
+    "answer": "N"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Mechthild",
+     "byline": "Mechthild, 48, Göttingen",
+     "text": "In meinem Unterricht sitzen morgens Zwölfjährige, die statt eines Frühstücks eine ganze Dose getrunken haben. Zuerst sind sie furchtbar unruhig, und zwei Stunden später schlafen sie beinahe ein. Mit Gesprächen haben wir an unserer Schule überhaupt nichts erreicht, und solange die Kinder das Zeug an jeder Supermarktkasse bekommen, wird sich daran auch nichts ändern.",
+     "answer": "J"
+    },
+    {
+     "no": "21",
+     "name": "Henning",
+     "byline": "Henning, 39, Flensburg",
+     "text": "Ich betreibe einen Kiosk direkt neben einer Berufsschule. Natürlich verdiene ich an solchen Getränken, und ein Verbot würde mich ziemlich viel Umsatz kosten. Trotzdem wäre ich darüber erleichtert, denn dann müsste ich nicht mehr jeden Tag selbst entscheiden, ob ich einer Dreizehnjährigen bereits die dritte Dose verkaufe.",
+     "answer": "J"
+    },
+    {
+     "no": "22",
+     "name": "Rahel",
+     "byline": "Rahel, 42, Basel",
+     "text": "Früher war ich ausdrücklich für ein solches Verbot. Dann habe ich gelesen, dass eine große Tasse Filterkaffee mindestens genauso viel Koffein enthält wie eine kleine Dose. Müssten wir dann nicht auch Kaffee, Cola und schwarzen Tee aus den Regalen nehmen? Für die Ernährung ihrer Kinder sind immer noch die Familien verantwortlich und nicht der Staat.",
+     "answer": "N"
+    },
+    {
+     "no": "23",
+     "name": "Ilyas",
+     "byline": "Ilyas, 24, Duisburg",
+     "text": "Mit fünfzehn habe ich täglich drei bis vier Dosen getrunken, um nachts länger am Computer spielen zu können. Irgendwann bekam ich so starkes Herzklopfen, dass ich ins Krankenhaus musste. Gebremst hat mich damals niemand, weder der Verkäufer noch meine Eltern. Eine klare Altersgrenze hätte mir diese unangenehme Erfahrung wahrscheinlich erspart.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Gunda",
+     "byline": "Gunda, 57, Linz",
+     "text": "In Polen, wo es seit einigen Jahren eine Altersgrenze gibt, führt meine Schwester ein Lebensmittelgeschäft und berichtet, dass sich die Jugendlichen stattdessen einfach Eiskaffee mit reichlich Zucker kaufen. Gesünder leben sie dadurch bestimmt nicht. Viel sinnvoller wäre es, in den Schulen kostenloses Trinkwasser anzubieten und endlich richtigen Kochunterricht einzuführen.",
+     "answer": "N"
+    },
+    {
+     "no": "25",
+     "name": "Baran",
+     "byline": "Baran, 33, Mainz",
+     "text": "Alkohol und Zigaretten bekommt man nur mit Ausweis, und darüber beschwert sich an der Kasse niemand. Bei Energydrinks soll das plötzlich zu kompliziert sein? Auf den Dosen steht sogar ausdrücklich, dass sie für Kinder nicht empfohlen werden. Dann sollte man sie ihnen logischerweise auch nicht verkaufen, das verstehen sogar meine eigenen Söhne.",
+     "answer": "J"
+    },
+    {
+     "no": "26",
+     "name": "Edda",
+     "byline": "Edda, 29, Innsbruck",
+     "text": "Als Ernährungsberaterin halte ich diese Getränke für völlig überflüssig und trinke selbst keine. Trotzdem glaube ich nicht, dass uns zusätzliche Vorschriften weiterhelfen. Viele Eltern wissen einfach zu wenig darüber, und genau das muss sich ändern. Ein gut informierter Vater erreicht zu Hause wesentlich mehr als jede Kassiererin, die nach dem Ausweis fragt.",
+     "answer": "N"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten auf einem Feld selbst Blumen pflücken und lesen die Hinweise der Gärtnerei.",
+   "doc": {
+    "title": "BLUMEN ZUM SELBSTPFLÜCKEN · GÄRTNEREI LANDWEHR",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Öffnungszeiten",
+      "text": "Unser Blumenfeld ist von April bis Oktober täglich geöffnet, und zwar von Sonnenaufgang bis Sonnenuntergang. Ein rotes Schild am Eingang bedeutet, dass sich die meisten Blüten noch nicht geöffnet haben; betreten Sie das Gelände in diesem Fall bitte nicht."
+     },
+     {
+      "heading": "Schneiden und Mitnehmen",
+      "text": "Messer und Gartenscheren liegen am Eingang bereit; bringen Sie diese anschließend unbedingt dorthin zurück. Schneiden Sie die Blumen möglichst weit unten ab und reißen Sie niemals komplette Pflanzen aus dem Boden. Was Sie abgeschnitten haben, müssen Sie auch mitnehmen und bezahlen, selbst wenn es Ihnen hinterher nicht mehr gefällt."
+     },
+     {
+      "heading": "Bezahlung",
+      "text": "Was die einzelnen Sorten kosten, erfahren Sie auf der Preistafel. Weil auf dem Blumenfeld kein Verkaufspersonal arbeitet, berechnen Sie den Gesamtbetrag bitte selbstständig und werfen Sie das Geld in die Kasse. Wechselgeld gibt es leider nicht; ohne passendes Kleingeld benutzen Sie einfach Ihr Smartphone und den Code neben der Preistafel."
+     },
+     {
+      "heading": "Kinder und Hunde",
+      "text": "Kinder sind herzlich willkommen, dürfen die Messer jedoch ausschließlich unter Aufsicht benutzen. Hunde warten aus hygienischen Gründen bitte außerhalb des Blumenfeldes."
+     },
+     {
+      "heading": "Parken",
+      "text": "Stellen Sie Ihr Fahrzeug bitte auf dem gekennzeichneten Parkplatz gegenüber ab. Der Feldweg muss jederzeit frei bleiben, weil ihn die Landwirte mit ihren Maschinen benutzen."
+     },
+     {
+      "heading": "Größere Mengen",
+      "text": "Benötigen Sie mehr als hundert Schnittblumen, beispielsweise für eine Hochzeitsfeier, melden Sie sich bitte spätestens drei Tage vorher telefonisch. Sie erhalten dann zwanzig Prozent Ermäßigung, und auf Wunsch übernehmen unsere Gärtnerinnen und Gärtner gegen einen geringen Aufpreis auch das Pflücken."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Das rote Schild bedeutet, dass …",
+     "options": {
+      "a": "das Feld nur abends geöffnet ist.",
+      "b": "Hunde draußen warten müssen.",
+      "c": "noch zu wenig Blumen blühen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "stem": "Abgeschnittene Blumen …",
+     "options": {
+      "a": "darf man nicht zurücklassen.",
+      "b": "kann man gegen schönere umtauschen.",
+      "c": "soll man am Eingang abgeben."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "stem": "Wer kein Kleingeld dabeihat, …",
+     "options": {
+      "a": "bekommt vom Personal Wechselgeld.",
+      "b": "kann mit dem Handy bezahlen.",
+      "c": "zahlt später in der Gärtnerei."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "stem": "Für große Feste …",
+     "options": {
+      "a": "kann man die Blumen pflücken lassen.",
+      "b": "muss man drei Tage vorher bezahlen.",
+      "c": "sind die Blumen zwanzig Prozent teurer."
+     },
+     "answer": "a"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Tessa und Jörn treffen sich heute in der Kletterhalle.",
+     "answer": "F"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Jörn soll …",
+     "options": {
+      "a": "seine Schuhe nicht vergessen.",
+      "b": "am Donnerstag Zeit haben.",
+      "c": "eine Pizza bestellen."
+     },
+     "answer": "a"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Die Stadtwerke suchen kaputte Kühlschränke.",
+       "answer": "F"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Wer gewinnen möchte, soll …",
+       "options": {
+        "a": "beim Radio anrufen.",
+        "b": "sein Gerät ins Museum bringen.",
+        "c": "ein Foto senden."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Das bestellte Medikament ist im Moment nicht erhältlich.",
+       "answer": "R"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Frau Kehl soll …",
+       "options": {
+        "a": "ihre Ärztin um ein Rezept bitten.",
+        "b": "in die Apotheke kommen.",
+        "c": "das Medikament vor dem Essen nehmen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Die U-Bahn hält heute an allen Stationen.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Wer zum Opernplatz möchte, …",
+       "options": {
+        "a": "läuft das letzte Stück.",
+        "b": "steigt in einen Ersatzbus um.",
+        "c": "muss bis morgen Mittag warten."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Marius hat etwas in Livs Wohnung vergessen.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Marius soll …",
+       "options": {
+        "a": "bis neun Uhr auf Liv warten.",
+        "b": "etwas Ausgeliehenes zurückgeben.",
+        "c": "mit dem Hund der Nachbarin spazieren gehen."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Heute ist die Schule früher aus als sonst.",
+       "answer": "R"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Wer auf den Schulbus warten muss, …",
+       "options": {
+        "a": "soll im Gebäude bleiben.",
+        "b": "kann sich von den Eltern abholen lassen.",
+        "c": "nimmt an einer Arbeitsgemeinschaft teil."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie besuchen ein altes Bergwerk. Vor dem Eingang begrüßt Frau Landmann vom Bergwerksverein die Gruppe.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Frau Landmann …",
+     "options": {
+      "a": "hat früher selbst im Bergwerk gearbeitet.",
+      "b": "macht die Führungen in ihrer Freizeit.",
+      "c": "kennt das Bergwerk seit ihrer Ausbildung."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "stem": "Im Bergwerk …",
+     "options": {
+      "a": "darf man fotografieren.",
+      "b": "ist es im Winter besonders kalt.",
+      "c": "kann man überall telefonieren."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "stem": "Die Gruppe sieht den See nicht, weil …",
+     "options": {
+      "a": "die Strecke dafür zu weit ist.",
+      "b": "dort gerade gebaut wird.",
+      "c": "der Weg überschwemmt ist."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "14",
+     "stem": "Das Bergwerk wurde geschlossen, weil …",
+     "options": {
+      "a": "es kein Silber mehr gab.",
+      "b": "die Arbeit viel zu gefährlich war.",
+      "c": "man zu wenig damit verdiente."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "stem": "Nach der Führung …",
+     "options": {
+      "a": "bekommen alle etwas zu essen.",
+      "b": "kann man umsonst Silbersteine mitnehmen.",
+      "c": "werden die Pferdeställe besichtigt."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie warten beim Friseur und hören, wie sich zwei Bekannte, Frau Lüttke und Herr Kellermann, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Die Idee zu dem Treffen hatte Herr Kellermann selbst.",
+     "answer": "F"
+    },
+    {
+     "no": "17",
+     "text": "Das Fest fand wie geplant im Gasthaus statt.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Um das Essen haben sich die Gäste selbst gekümmert.",
+     "answer": "R"
+    },
+    {
+     "no": "19",
+     "text": "Trotz verschiedener Sprachen konnten sich die Verwandten verständigen.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Herr Kellermann hat seine Rede vorgelesen.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Herr Kellermann hat etwas Neues über seinen Vater erfahren.",
+     "answer": "R"
+    },
+    {
+     "no": "22",
+     "text": "Für das nächste Treffen muss Herr Kellermann weit reisen.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Umweltberaterin Ragna Schlüter und dem Unternehmer Volker Pohlmann über die Frage: „Soll man Werbeprospekte im Briefkasten verbieten?“",
+   "speakers": {
+    "a": "Moderator",
+    "b": "Ragna Schlüter",
+    "c": "Volker Pohlmann"
+   },
+   "example": {
+    "no": "0",
+    "text": "In Deutschland wird sehr viel Werbung auf Papier gedruckt.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Viele Prospekte werden ungelesen weggeworfen.",
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "text": "Ohne gedruckte Werbung wurden weniger Waren verkauft.",
+     "answer": "c"
+    },
+    {
+     "no": "25",
+     "text": "Man könnte die Werbung nur noch im Laden anbieten.",
+     "answer": "b"
+    },
+    {
+     "no": "26",
+     "text": "Auch mit einem Aufkleber bekommt man regelmäßig Werbung.",
+     "answer": "a"
+    },
+    {
+     "no": "27",
+     "text": "In einer anderen Stadt erhält man Prospekte nur auf eigenen Wunsch.",
+     "answer": "a"
+    },
+    {
+     "no": "28",
+     "text": "Das Verteilen ist für manche Leute ein wichtiger Nebenverdienst.",
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "text": "Wer Prospekte austrägt, könnte eine sinnvollere Arbeit machen.",
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "text": "Ein Verbot würde vor allem kleinen Läden schaden.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben drei Monate lang ein Praktikum in einem anderen Land gemacht. Seit gestern sind Sie wieder zu Hause. Ein Freund/Eine Freundin von Ihnen möchte wissen, wie es war."
+    ],
+    "points": [
+     "Beschreiben Sie: Wie war Ihre Arbeit?",
+     "Begründen Sie: Warum haben Sie sich für dieses Land entschieden?",
+     "Machen Sie einen Vorschlag für ein Treffen."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an eine Freundin, ca. 90 Wörter",
+     "text": "Betreff: Ich bin wieder da!\n\nLiebe Alina,\n\nseit gestern bin ich aus Dänemark zurück! Ich habe dort drei Monate in einem kleinen Hotel am Meer gearbeitet. Meistens stand ich an der Rezeption, manchmal habe ich auch in der Küche geholfen. Die Kollegen waren sehr nett, nur das Wetter war oft schlecht.\n\nFür Dänemark habe ich mich entschieden, weil ich später im Tourismus arbeiten möchte und weil dort fast alle gut Englisch sprechen.\n\nWollen wir uns am Samstag um 15 Uhr im Café am Markt treffen? Dann zeige ich dir meine Fotos.\n\nViele Grüße\nSilvan"
+    },
+    "typicalErrors": "Die Arbeit wird beschrieben, aber der Grund fehlt · Vorschlag ohne Zeitpunkt · Sie statt du."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Radio eine Diskussionssendung zum Thema „Musik beim Lernen und Arbeiten“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Hörerforum · Radio am Abend",
+     "label": "Gästebuch",
+     "author": "Philine · 09.10. 18:32 Uhr",
+     "text": "Ohne Kopfhörer kann ich überhaupt nicht arbeiten. Mit Musik bin ich viel schneller, und die Gespräche der anderen stören mich nicht. Mein Chef hat uns das Musikhören im Büro aber gerade verboten. Er meint, dass wir dann nicht mehr miteinander reden. Ich finde das ziemlich altmodisch. Was denkt ihr?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich kann Philine gut verstehen. Bei einfachen Aufgaben höre ich auch gern Musik, weil die Zeit dann schneller vergeht. Wenn ich zum Beispiel Rechnungen sortiere, stört mich das überhaupt nicht.\n\nAnders ist es, wenn ich einen schwierigen Text lesen oder etwas auswendig lernen muss. Dann brauche ich absolute Ruhe, sonst verstehe ich nichts. Auch der Chef hat nicht ganz unrecht: Wer den ganzen Tag Kopfhörer trägt, spricht kaum noch mit den Kollegen.\n\nMeiner Meinung nach wäre ein Kompromiss am besten. Man könnte zum Beispiel nur am Nachmittag Musik erlauben. So wären alle zufrieden."
+    },
+    "typicalErrors": "Philines Beitrag nur zusammenfassen, statt eine eigene Meinung zu schreiben · keine Beispiele · deutlich unter 80 Wörtern."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Am Montag beginnt Ihre Arbeit in einer neuen Firma. Die Personalabteilung braucht bis morgen alle Unterlagen, aber ein Dokument fehlt Ihnen noch."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an die Leiterin der Personalabteilung, Frau Eberhardt. Entschuldigen Sie sich höflich, erklären Sie, warum das Dokument fehlt, und machen Sie einen Vorschlag. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "Formelle E-Mail, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Eberhardt,\n\nleider kann ich Ihnen bis morgen nicht alle Unterlagen schicken. Meine Krankenkasse hat mir die Bescheinigung noch nicht zugesandt. Bitte entschuldigen Sie die Verspätung! Ich habe dort heute angerufen und bekomme das Dokument am Freitag. Darf ich es am Montag persönlich mitbringen?\n\nMit freundlichen Grüßen\nKwame Osman"
+    },
+    "typicalErrors": "Kein Vorschlag (Montag mitbringen, per E-Mail schicken) · Hallo Frau Eberhardt oder Liebe Grüße · keine Entschuldigung."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Nachricht auf der Mailbox.",
+    "text": "Hallo Jörn, hier ist Tessa. Unser Treffen heute Abend müssen wir leider verschieben, denn die Kletterhalle ist wegen eines Wettkampfs geschlossen. Hättest du stattdessen morgen Zeit? Ich kann ab 18 Uhr, und hinterher könnten wir noch gemeinsam eine Pizza essen. Falls dir das nicht passt, schlag einfach einen anderen Tag vor, nur nicht den Donnerstag, da habe ich Chorprobe. Und bring diesmal unbedingt deine eigenen Kletterschuhe mit, im Verleih gibt es deine Größe nämlich nicht mehr. Bis bald!"
+   },
+   "texts": [
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Brummt in Ihrem Keller noch der Kühlschrank Ihrer Großeltern? Dann hören Sie gut zu, denn die Stadtwerke suchen das älteste Gerät der Stadt, das tatsächlich noch funktioniert. Wer gewinnt, bekommt einen nagelneuen Kühlschrank, der wesentlich weniger Strom verbraucht, und das alte Modell wird anschließend im Technikmuseum ausgestellt. Fotografieren Sie einfach das Schild mit dem Baujahr auf der Rückseite, und schicken Sie uns das Bild bis Sonntagabend per E-Mail. Telefonisch kann man leider nicht teilnehmen."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Frau Kehl, hier spricht Marga Dietz von der Löwen-Apotheke. Das Medikament, das Sie gestern bestellt haben, kann der Hersteller zurzeit leider nicht liefern. Es gibt aber ein anderes mit demselben Wirkstoff, und Ihre Ärztin hat uns dafür bereits ein neues Rezept geschickt. Sie müssen sich also um nichts kümmern und können das Ersatzmedikament morgen ab zehn Uhr bei uns abholen. Nehmen Sie die Tabletten bitte zweimal täglich, und zwar immer nach den Mahlzeiten. Gute Besserung und auf Wiederhören!"
+    },
+    {
+     "scene": "Sie hören eine Durchsage in der U-Bahn.",
+     "text": "Sehr geehrte Fahrgäste, wegen eines Wasserschadens kann diese U-Bahn heute nicht an der Haltestelle Opernplatz halten. Fahrgäste mit diesem Ziel steigen bitte bereits am Stadtpark aus und gehen von dort ungefähr sieben Minuten zu Fuß. Hinweisschilder zeigen Ihnen den Weg, Ersatzbusse stehen leider nicht zur Verfügung. Die Reparaturarbeiten dauern voraussichtlich bis morgen Mittag. Alle übrigen Haltestellen werden wie gewohnt bedient. Wir bitten um Ihr Verständnis und wünschen Ihnen trotzdem eine angenehme Weiterfahrt."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Marius, hier ist Liv, du hast gestern Abend deine Lesebrille bei mir liegen lassen. Weil ich ausgerechnet heute bis neun Uhr arbeiten muss, habe ich sie meiner Nachbarin Frau Zeller im Erdgeschoss gegeben, die fast den ganzen Nachmittag zu Hause ist. Klingel einfach bei ihr, nur zwischen zwei und drei geht sie mit ihrem Hund spazieren! Bring bitte gleich meine Kuchenform mit, die seit Ostern bei dir steht, denn ich brauche sie am Wochenende für eine Geburtstagstorte. Mach’s gut!"
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einer Schule.",
+     "text": "Liebe Schülerinnen und Schüler, wegen der Lehrerkonferenz endet der Unterricht heute für alle bereits nach der vierten Stunde, und auch die Arbeitsgemeinschaften am Nachmittag fallen aus. Die Schulbusse fahren allerdings erst um halb zwei, früher konnten wir sie nicht bestellen. Falls ihr so lange warten müsst, steht bitte nicht draußen in der Kälte herum, sondern geht in die Schulbibliothek, wo ihr kostenlosen Tee bekommt. Die Eltern der Fünftklässler haben wir telefonisch informiert. Kommt gut nach Hause!"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie besuchen ein altes Bergwerk. Vor dem Eingang begrüßt Frau Landmann vom Bergwerksverein die Gruppe.",
+   "text": "Glück auf und herzlich willkommen im Besucherbergwerk Silberberg! So haben sich die Bergleute hier jahrhundertelang begrüßt. Ich heiße Traute Landmann, bin Krankenschwester von Beruf und begleite seit neun Jahren ehrenamtlich Besuchergruppen durch das Bergwerk. Mein Vater und mein Großvater haben noch selbst unter der Erde gearbeitet, und ihre abenteuerlichen Geschichten sind der Grund, weshalb ich heute hier stehe. Fragen Sie mich also ruhig, wenn Sie etwas wissen möchten, denn mit diesen Gängen bin ich praktisch aufgewachsen.\n\nBevor wir hineingehen, bekommen Sie von mir einen Schutzhelm und eine wasserdichte Jacke. Den Helm behalten Sie bitte während der gesamten Führung auf, denn manche Gänge sind bloß einen Meter sechzig hoch. Unten herrschen übrigens das ganze Jahr über zehn Grad, egal, ob draußen Schnee liegt oder die Sonne brennt. Größere Rucksäcke lassen Sie bitte hier oben. Ihre Handys dürfen Sie dagegen gern mitnehmen und unterwegs so viele Erinnerungsfotos machen, wie Sie möchten. Telefonieren können Sie allerdings nicht, denn Empfang gibt es dort unten keinen.\n\nDie ersten zehn Minuten fahren wir mit der kleinen Grubenbahn, danach geht es ungefähr anderthalb Kilometer zu Fuß weiter. Normalerweise zeigen wir unseren Gästen auch den unterirdischen See, aber nach den starken Regenfällen der vergangenen Woche steht der Weg dorthin leider vollständig unter Wasser. Stattdessen besichtigen wir heute die ehemaligen Pferdeställe. Die Tiere mussten früher schwere Wagen ziehen, und manche von ihnen haben jahrelang kein Tageslicht gesehen. Für viele Besucher ist das der eindrucksvollste Teil der gesamten Führung.\n\nAbgebaut wurde hier vor allem Silber, und zwar über sechshundert Jahre lang. Die Arbeit war so anstrengend, dass ein Bergmann an einem zwölfstündigen Arbeitstag häufig nicht mehr als zwei Zentimeter vorankam. Im Jahr 1962 wurde das Bergwerk dann geschlossen. Silber wäre zwar noch genug vorhanden gewesen, aber der Silberpreis war so stark gesunken, dass sich der Betrieb einfach nicht mehr lohnte. Anschließend blieb der Eingang zwanzig Jahre lang verschlossen, bis unser Verein die wichtigsten Gänge wieder zugänglich gemacht hat. Inzwischen besuchen uns jedes Jahr ungefähr zwanzigtausend Personen.\n\nFalls sich unterwegs jemand unwohl fühlt, geben Sie mir bitte sofort ein Zeichen, dann bringt Sie ein Kollege auf dem kürzesten Weg nach draußen. Nach ungefähr zwei Stunden sind wir wieder hier oben, und dann wartet im früheren Umkleideraum eine heiße Kartoffelsuppe auf Sie, die im Eintrittspreis enthalten ist. Für alle, die kein Fleisch essen, gibt es sie selbstverständlich auch ohne Würstchen. Im selben Raum können Sie außerdem kleine Silbersteine als Andenken kaufen. So, Helme auf, es geht los!"
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie warten beim Friseur und hören, wie sich zwei Bekannte, Frau Lüttke und Herr Kellermann, unterhalten.",
+   "turns": [
+    {
+     "who": "Lüttke",
+     "text": "Herr Kellermann, Sie strahlen ja richtig! Waren Sie etwa im Urlaub?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Ganz im Gegenteil, Frau Lüttke! Wir hatten über Pfingsten ein riesiges Familientreffen, vierundachtzig Verwandte aus sieben verschiedenen Ländern. Seitdem habe ich zwar kaum geschlafen, aber ich bin so glücklich wie schon lange nicht mehr."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Du liebe Zeit, vierundachtzig Personen! Wie sind Sie denn überhaupt auf diese Idee gekommen?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Dahinter steckt eigentlich meine Enkelin. Sie sollte für den Geschichtsunterricht etwas über unsere Familie herausfinden und hat dabei entdeckt, dass ein Bruder meines Großvaters vor hundert Jahren nach Brasilien ausgewandert ist. Dort leben inzwischen mehr Kellermanns als bei uns im gesamten Dorf! „Opa, die müssen wir unbedingt einladen“, hat sie gesagt, und damit fing alles an."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Aber Sie haben doch bestimmt nicht alle bei sich zu Hause untergebracht?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Nein, übernachtet haben die meisten in der Jugendherberge. Feiern wollten wir ursprünglich im Gasthaus, aber als immer mehr Anmeldungen kamen, war der Saal plötzlich viel zu klein. Da hat uns der Bauer von nebenan seine Scheune angeboten, und die haben wir dann eine ganze Woche lang geputzt und mit Blumen geschmückt. Gemütlicher hätte es gar nicht sein können!"
+    },
+    {
+     "who": "Lüttke",
+     "text": "Und das Essen für so viele Leute war vermutlich furchtbar teuer?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Überraschenderweise nicht, denn jede Familie hat etwas Typisches aus ihrer Heimat zubereitet. Neben unserem Kartoffelsalat stand ein brasilianischer Bohneneintopf, dahinter eine norwegische Fischsuppe, und am Ende ist überhaupt nichts übrig geblieben. Ich selbst musste mich nur um die Getränke kümmern."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Wie haben Sie sich denn mit den Brasilianern unterhalten? Portugiesisch sprechen Sie doch sicher nicht."
+    },
+    {
+     "who": "Kellermann",
+     "text": "Kein einziges Wort! Die Jüngeren haben übersetzt, und für den Rest haben Hände und Fotoalben völlig ausgereicht. Meine Schwester hat sich sogar zwei Stunden lang mit einer Cousine aus São Paulo unterhalten, obwohl keine von beiden die Sprache der anderen versteht, und inzwischen telefonieren sie jede Woche."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Herrlich, und Sie haben wahrscheinlich eine große Rede gehalten?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Die hatte ich wochenlang vorbereitet, drei volle Seiten! Aber als ich dann vorne stand und in diese vielen fröhlichen Gesichter geschaut habe, konnte ich vor Aufregung kein Wort sagen. Zum Glück hat in diesem Moment jemand angefangen, Gitarre zu spielen, und da haben einfach alle zusammen gesungen."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Das war bestimmt schöner als jede Rede. Gab es denn auch Überraschungen?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Allerdings, denn eine Cousine hatte ein altes Fotoalbum aus Brasilien mitgebracht. Auf einem der Bilder war ein junger Mann mit einem Fußball zu sehen, und das war mein eigener Vater! Er hatte die Verwandtschaft dort als Student besucht und uns niemals etwas davon erzählt."
+    },
+    {
+     "who": "Lüttke",
+     "text": "Unglaublich, was für eine Geschichte! Werden Sie so ein Treffen denn wiederholen?"
+    },
+    {
+     "who": "Kellermann",
+     "text": "Selbstverständlich, und zwar in zwei Jahren in Brasilien, die Vorbereitungen haben sogar schon begonnen. Eigentlich habe ich furchtbare Angst vor dem Fliegen, aber meine Enkelin hat mir versprochen, dass sie unterwegs die ganze Zeit meine Hand hält."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Umweltberaterin Ragna Schlüter und dem Unternehmer Volker Pohlmann über die Frage: „Soll man Werbeprospekte im Briefkasten verbieten?“",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend und herzlich willkommen bei „Standpunkte“. Achtundzwanzig Milliarden Werbeprospekte werden nach Schätzungen von Umweltschützern jedes Jahr in Deutschland gedruckt. Die meisten davon landen in unseren Briefkästen, ob wir sie haben wollen oder nicht. Sollte man das verbieten? Darüber diskutiere ich mit Ragna Schlüter, die für einen Umweltverband Haushalte berät, und mit Volker Pohlmann, dem Besitzer von drei Möbelhäusern in Niedersachsen. Frau Schlüter, was stört Sie an den bunten Blättern?"
+    },
+    {
+     "who": "Schlüter",
+     "text": "Vor allem, dass die meisten davon direkt im Müll landen, ohne dass sie überhaupt jemand gelesen hat. Bei uns im Treppenhaus liegen jeden Samstag stapelweise Prospekte, und am Montagmorgen trägt der Hausmeister sie zum Altpapier. Wir haben das einmal in fünfzig Haushalten untersucht: Von zehn Prospekten wurden durchschnittlich nur zwei überhaupt aufgeschlagen. Und dafür werden Unmengen an Holz, Wasser und Energie verbraucht!"
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Pohlmann, Sie kennen solche Zahlen natürlich, lassen aber trotzdem jede Woche dreißigtausend Prospekte verteilen. Warum verzichten Sie nicht einfach darauf?"
+    },
+    {
+     "who": "Pohlmann",
+     "text": "Weil es ohne sie leider nicht funktioniert. Vor zwei Jahren haben wir versuchsweise vier Wochen lang darauf verzichtet, und in dieser Zeit ist unser Umsatz deutlich gesunken. Gerade unsere älteren Kunden setzen sich mit dem Prospekt gemütlich an den Küchentisch, vergleichen die Preise und kommen dann ins Geschäft. Außerdem bleibt so ein Prospekt mehrere Tage liegen, während eine Anzeige im Internet nach zwei Sekunden wieder verschwunden ist."
+    },
+    {
+     "who": "Schlüter",
+     "text": "Dieses Argument höre ich ständig, aber meine Mutter ist achtundsiebzig und sucht ihre Angebote längst auf dem Tablet, und zwar mit großem Vergnügen. Außerdem könnten Sie die Prospekte einfach in Ihren Geschäften auslegen, Herr Pohlmann. Wer sich dafür interessiert, nimmt beim Einkaufen einen mit, und alle anderen werden nicht mehr belästigt."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ich muss gestehen, dass an meinem eigenen Briefkasten seit Jahren ein Aufkleber mit der Bitte „Keine Werbung“ klebt. Trotzdem finde ich darin fast jede Woche mindestens zwei Prospekte, und zwar meistens von Möbelhäusern. Hält sich denn überhaupt niemand daran, Herr Pohlmann?"
+    },
+    {
+     "who": "Pohlmann",
+     "text": "Normalerweise schon, und wenn es einmal nicht klappt, sollte man sich unbedingt beschweren. Eigentlich beweist dieser Aufkleber doch, dass wir überhaupt kein Verbot brauchen. Wer keine Werbung möchte, kann das mit einem kleinen Stück Papier ganz einfach verhindern. Das funktioniert seit Jahrzehnten, und zwar ohne neue Gesetze."
+    },
+    {
+     "who": "Schlüter",
+     "text": "Aber warum muss eigentlich derjenige etwas tun, der seine Ruhe haben möchte? Umgekehrt wäre es doch viel logischer: Die Unternehmen sollten zuerst um Erlaubnis bitten, bevor sie fremden Leuten jede Woche kiloweise Papier vor die Wohnungstür legen. Mich hat jedenfalls noch nie jemand gefragt."
+    },
+    {
+     "who": "Moderator",
+     "text": "In Amsterdam macht man das bereits seit 2018 so. Dort bekommt man Prospekte ausschließlich dann, wenn man sich einen Aufkleber mit einem deutlichen Ja an den Briefkasten klebt. Seitdem ist die Altpapiermenge in der Stadt spürbar zurückgegangen. Wäre das vielleicht ein Vorbild, Herr Pohlmann?"
+    },
+    {
+     "who": "Pohlmann",
+     "text": "Was in einer Großstadt klappt, muss auf dem Land noch lange nicht funktionieren. Bei uns tragen übrigens hauptsächlich Schüler und Rentnerinnen die Prospekte aus, und für viele von ihnen ist das ein wichtiges Zusatzeinkommen. Allein in unserem Landkreis wären von einem Verbot ungefähr achtzig Personen betroffen, und so schnell finden die nichts anderes."
+    },
+    {
+     "who": "Schlüter",
+     "text": "Die Sorge um diese Menschen nehme ich ernst. Aber dieselben Leute könnten zum Beispiel Einkäufe zu alten oder kranken Nachbarn bringen, anstatt Papier zu verteilen, das niemand bestellt hat. Das wäre wesentlich nützlicher, und wahrscheinlich hätten sie dabei sogar mehr Freude."
+    },
+    {
+     "who": "Pohlmann",
+     "text": "Das klingt wunderbar, nur bezahlen möchte es am Ende niemand. Mir macht noch etwas anderes Sorgen: Die großen Onlinehändler können sich teure Fernsehwerbung leisten, die kleine Bäckerei an der Ecke dagegen nicht. Woher sollen die Leute denn erfahren, dass es dort eine neue Brotsorte gibt? Ein solches Verbot würde also ausgerechnet die Falschen treffen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wir haben jetzt viele Argumente für und gegen ein Verbot gehört. Gibt es denn irgendetwas, worauf Sie sich heute Abend einigen könnten?"
+    },
+    {
+     "who": "Schlüter",
+     "text": "Vielleicht auf einen Versuch in einer mittelgroßen Stadt. Ein Jahr lang bekommen dort nur diejenigen Werbung, die das ausdrücklich wünschen, und anschließend vergleichen wir gemeinsam die Ergebnisse. Ich bin mir ziemlich sicher, dass die meisten Menschen überhaupt nichts vermissen werden, ganz im Gegenteil."
+    },
+    {
+     "who": "Pohlmann",
+     "text": "Darüber kann man mit mir durchaus reden, vorausgesetzt, dass die Stadt die kleinen Geschäfte in dieser Zeit unterstützt. Ganz unbeweglich sind wir Unternehmer ja auch nicht: Unsere eigenen Prospekte sind heute nur noch halb so dick wie vor fünf Jahren, und gedruckt werden sie auf Altpapier."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das ist doch ein versöhnlicher Abschluss. Vielen Dank, Frau Schlüter und Herr Pohlmann. Und Sie, liebe Hörerinnen und Hörer, sagen uns Ihre Meinung am besten gleich telefonisch oder über unsere App, denn dort können Sie noch eine ganze Woche lang abstimmen. Einen schönen Abend noch!"
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1 verlangt drei verschiedene Sprechhandlungen (beschreiben, begründen, vorschlagen); oft wird nur die Arbeit beschrieben und der Grund für das Land vergessen. Schreiben 2: Philines Beitrag nennt beide Seiten (schneller arbeiten – nicht mehr miteinander reden), damit eine eigene Position nötig wird. Schreiben 3 prüft das Register: Personalabteilung = Sie-Form, Entschuldigung, Erklärung und ein konkreter Vorschlag. Sprechen 1: Der Punkt „Drucken: wo und wer bezahlt?“ wird am häufigsten vergessen. Sprechen 2: An Folie 3 (Heimatland) und Folie 4 (Meinung mit Begründung) zeigt sich, ob jemand das Niveau B1 erreicht.",
+  "lesen": {
+   "1": {
+    "type": "A",
+    "note": "„hielt sie das zunächst für einen Scherz“; genehmigt hat sie den Urlaub erst „schließlich doch“ und nur „unter der Bedingung, dass ich vorher eine Vertretung einarbeite“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„gern auch ohne Erfahrung“ = ohne Vorkenntnisse."
+   },
+   "3": {
+    "type": "P",
+    "note": "„Am sechsten Tag hatte ich meinen Rucksack bereits gepackt“ – erst danach blieb sie doch."
+   },
+   "4": {
+    "type": "P",
+    "note": "„bald überhaupt nichts mehr ausmachte“ = sich schnell gewöhnen."
+   },
+   "5": {
+    "type": "S",
+    "note": "Das vermuten nur die Kollegen; „so müde war ich schon lange nicht mehr“."
+   },
+   "6": {
+    "type": "A",
+    "note": "Versprochen hat sie es nur den Wirtsleuten; „Wie ich das meiner Vorgesetzten beibringen soll, weiß ich allerdings noch nicht“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Cafés“ und „Studierende“ (b) sind Wortfallen; a fasst zusammen: „Bezahlt wird hier nämlich ausschließlich für die Zeit“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„weil ich mir bloß einen einzigen Tee leisten konnte“ = sie hatte wenig Geld; zum „Kartenspielen“ (a) kommen heute die Rentner."
+   },
+   "9": {
+    "type": "P",
+    "note": "„kaum länger als anderthalb Stunden“ = nicht besonders lange; viel Kaffee (b) hatten nur die Bekannten befürchtet; „fünfzehn Euro“ sind die Obergrenze (c, Z)."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Waschmaschine“ und „Mietshäusern“ (a) sowie „Sonntags“ (c) sind Wortfallen; b fasst zusammen: App statt „Zettel“, weniger Streit."
+   },
+   "11": {
+    "type": "P",
+    "note": "„die übrigen Hausbewohner erhalten unverzüglich eine Nachricht“; bezahlt wird nur der verbrauchte Strom (b); „alle zwei Wochen“ (c) galt früher (Z)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„unmittelbar neben der Waschmaschine einen Bildschirm …, auf dem sie ihre Termine eintragen können“; am Sonntag ist für alle geschlossen (a)."
+   },
+   "13": {
+    "type": "Z",
+    "note": "„Montag bis Freitag, 6.15 bis 7 Uhr“ = vor der Arbeit, mit „Kursleiterin“; das Trainingszentrum (a) öffnet erst „ab 17 Uhr“, bei f trainiert man allein."
+   },
+   "14": {
+    "type": "Z",
+    "note": "Der Lauftreff (c) findet nur „dienstags und donnerstags“ statt."
+   },
+   "15": {
+    "type": "P",
+    "note": "„Drückt und klopft es häufig hinter Ihrer Stirn?“; „welche Gewohnheiten solche Beschwerden verstärken“."
+   },
+   "16": {
+    "type": "P",
+    "note": "„neue Kontakte knüpfen Sie … ganz nebenbei“; Tanznachmittag ab 60."
+   },
+   "17": {
+    "type": "P",
+    "note": "„rund um die Uhr“, „egal, wo Sie sich gerade befinden“ – also auch abends im Hotel."
+   },
+   "18": {
+    "type": "P",
+    "note": "„In Ihrer eigenen Küche“."
+   },
+   "19": {
+    "type": "Z",
+    "note": "„absolute Stille“, „werktags bis 21.30 Uhr“; das Hotel (e) lässt nur eigene Gäste hinein („haben leider keinen Zutritt“)."
+   },
+   "20": {
+    "type": "P",
+    "note": "„solange die Kinder das Zeug an jeder Supermarktkasse bekommen, wird sich daran auch nichts ändern“ – der Verkauf muss also aufhören; „Gesprächen“ haben nichts gebracht."
+   },
+   "21": {
+    "type": "K",
+    "note": "Er verliert „ziemlich viel Umsatz“, aber: „Trotzdem wäre ich darüber erleichtert“."
+   },
+   "22": {
+    "type": "K",
+    "note": "Meinungswechsel: „Früher war ich ausdrücklich für ein solches Verbot. Dann …“; verantwortlich seien „die Familien … und nicht der Staat“."
+   },
+   "23": {
+    "type": "P",
+    "note": "„Eine klare Altersgrenze hätte mir diese unangenehme Erfahrung wahrscheinlich erspart“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Alternativvorschlag: „Viel sinnvoller wäre es, in den Schulen kostenloses Trinkwasser anzubieten“."
+   },
+   "25": {
+    "type": "P",
+    "note": "„Dann sollte man sie ihnen logischerweise auch nicht verkaufen“; dass die Kontrolle „zu kompliziert“ ist, behaupten andere (S)."
+   },
+   "26": {
+    "type": "K",
+    "note": "Sie hält die Getränke für „überflüssig“, aber: „Trotzdem glaube ich nicht, dass uns zusätzliche Vorschriften weiterhelfen“."
+   },
+   "27": {
+    "type": "P",
+    "note": "„dass sich die meisten Blüten noch nicht geöffnet haben“; das Feld selbst ist „täglich geöffnet“ (a, W); die Hunde haben mit dem Schild nichts zu tun (b)."
+   },
+   "28": {
+    "type": "N",
+    "note": "„müssen Sie auch mitnehmen und bezahlen, selbst wenn es Ihnen hinterher nicht mehr gefällt“ (b); am Eingang gibt man nur Messer und Scheren zurück (c)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„benutzen Sie einfach Ihr Smartphone“; dort arbeitet „kein Verkaufspersonal“ (a)."
+   },
+   "30": {
+    "type": "P",
+    "note": "„auf Wunsch übernehmen unsere Gärtnerinnen und Gärtner … auch das Pflücken“; drei Tage vorher muss man sich nur melden (b, Z); es gibt „zwanzig Prozent Ermäßigung“ (c)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "N",
+    "note": "„das tatsächlich noch funktioniert“ = das Gerät darf nicht kaputt sein."
+   },
+   "2": {
+    "type": "P",
+    "note": "„Fotografieren Sie …“, „schicken Sie uns das Bild“; „Telefonisch kann man leider nicht teilnehmen“ (a); ins Museum kommt nur das Gerät des Gewinners (b)."
+   },
+   "3": {
+    "type": "P",
+    "note": "„kann der Hersteller zurzeit leider nicht liefern“."
+   },
+   "4": {
+    "type": "S",
+    "note": "„morgen ab zehn Uhr bei uns abholen“; das Rezept hat die Ärztin schon geschickt (a); „immer nach den Mahlzeiten“ (c)."
+   },
+   "5": {
+    "type": "N",
+    "note": "„kann diese U-Bahn heute nicht an der Haltestelle Opernplatz halten“."
+   },
+   "6": {
+    "type": "P",
+    "note": "„gehen von dort ungefähr sieben Minuten zu Fuß“; „Ersatzbusse stehen leider nicht zur Verfügung“ (b, N)."
+   },
+   "7": {
+    "type": "P",
+    "note": "„deine Lesebrille bei mir liegen lassen“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„Bring bitte gleich meine Kuchenform mit, die seit Ostern bei dir steht“; den Hund führt die Nachbarin selbst aus (c, S)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„endet der Unterricht heute für alle bereits nach der vierten Stunde“."
+   },
+   "10": {
+    "type": "P",
+    "note": "„nicht draußen in der Kälte herum, sondern geht in die Schulbibliothek“; „auch die Arbeitsgemeinschaften … fallen aus“ (c)."
+   },
+   "11": {
+    "type": "P",
+    "note": "„ehrenamtlich“, „Krankenschwester von Beruf“; im Bergwerk arbeiteten Vater und Großvater (a, S)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„so viele Erinnerungsfotos machen, wie Sie möchten“; „das ganze Jahr über zehn Grad“ (b); „Empfang gibt es dort unten keinen“ (c)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„steht der Weg dorthin leider vollständig unter Wasser“ = überschwemmt."
+   },
+   "14": {
+    "type": "A",
+    "note": "„Silber wäre zwar noch genug vorhanden gewesen, aber der Silberpreis war so stark gesunken“."
+   },
+   "15": {
+    "type": "P",
+    "note": "„eine heiße Kartoffelsuppe …, die im Eintrittspreis enthalten ist“; die Steine muss man „kaufen“ (b); die Ställe sieht man während der Führung (c)."
+   },
+   "16": {
+    "type": "S",
+    "note": "„Dahinter steckt eigentlich meine Enkelin“."
+   },
+   "17": {
+    "type": "A",
+    "note": "„Feiern wollten wir ursprünglich im Gasthaus“, aber der Saal war „viel zu klein“; gefeiert wurde in der Scheune."
+   },
+   "18": {
+    "type": "P",
+    "note": "„jede Familie hat etwas Typisches aus ihrer Heimat zubereitet“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Die Jüngeren haben übersetzt, und für den Rest haben Hände und Fotoalben völlig ausgereicht“."
+   },
+   "20": {
+    "type": "A",
+    "note": "Er hatte sie „wochenlang vorbereitet“, konnte dann aber „vor Aufregung kein Wort sagen“."
+   },
+   "21": {
+    "type": "P",
+    "note": "Der Vater war als Student in Brasilien und hat „uns niemals etwas davon erzählt“."
+   },
+   "22": {
+    "type": "P",
+    "note": "„in zwei Jahren in Brasilien“; die Angst vor dem Fliegen hält ihn nicht davon ab (K)."
+   },
+   "23": {
+    "type": "P",
+    "note": "Schlüter: „direkt im Müll landen, ohne dass sie überhaupt jemand gelesen hat“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Pohlmann: „in dieser Zeit ist unser Umsatz deutlich gesunken“."
+   },
+   "25": {
+    "type": "P",
+    "note": "Schlüter: „könnten Sie die Prospekte einfach in Ihren Geschäften auslegen“."
+   },
+   "26": {
+    "type": "S",
+    "note": "Der Moderator erzählt von sich: „Trotzdem finde ich darin fast jede Woche mindestens zwei Prospekte“; für Pohlmann funktioniert der Aufkleber „Normalerweise schon“."
+   },
+   "27": {
+    "type": "S",
+    "note": "Nur der Moderator berichtet von Amsterdam: „ausschließlich dann, wenn man sich einen Aufkleber mit einem deutlichen Ja an den Briefkasten klebt“."
+   },
+   "28": {
+    "type": "P",
+    "note": "Pohlmann: „für viele von ihnen ist das ein wichtiges Zusatzeinkommen“."
+   },
+   "29": {
+    "type": "K",
+    "note": "Schlüter nimmt die Sorge ernst, aber: „dieselben Leute könnten zum Beispiel Einkäufe zu alten oder kranken Nachbarn bringen“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Pohlmann: „die kleine Bäckerei an der Ecke dagegen nicht“; „Ein solches Verbot würde also ausgerechnet die Falschen treffen“."
+   }
+  }
+ }
+}

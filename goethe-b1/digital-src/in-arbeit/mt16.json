@@ -1,0 +1,1269 @@
+{
+ "id": 16,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "blog": {
+    "site": "E-Mail · Elvira an Ariane",
+    "date": "Montag, 14. Juni",
+    "title": "Leider nicht reich geworden",
+    "paragraphs": [
+     "Liebe Ariane,",
+     "du wolltest wissen, weshalb ich auf dem Foto bis zu den Knien in einem eiskalten Bach stehe und trotzdem so zufrieden lächle. Schuld daran ist eigentlich Vinzenz, denn zum fünfzigsten Geburtstag hatte ich ihm einen Goldwaschkurs in der Schweiz geschenkt, weil er seit seiner Kindheit von Schatzsuchern und Abenteuern träumt. Drei Tage vor der Abreise hat er sich jedoch beim Fußballspielen den Fuß gebrochen. Einen späteren Termin hätten wir kostenlos bekommen, aber davon wollte er überhaupt nichts hören und schickte stattdessen einfach mich auf Schatzsuche.",
+     "Also bin ich allein ins Napfgebiet gefahren, eine hügelige Gegend zwischen Bern und Luzern. Unser Kursleiter, Herr Odermatt, trägt unter der Woche Briefe aus und steht seit zweiundzwanzig Jahren fast jedes Wochenende mit seiner Schüssel im Wasser. Reich werde man dabei nicht, warnte er uns gleich zur Begrüßung, nass dagegen garantiert. Das Prinzip klingt einfach, denn man füllt die Schüssel mit Sand und bewegt sie so lange vorsichtig im Kreis, bis das Wasser alles Leichte weggespült hat und nur das schwere Gold übrig bleibt.",
+     "Zwei Stunden lang fand ich ausschließlich Steine, mein Rücken schmerzte wie nach einem Umzug, und den übrigen acht Teilnehmern ging es genauso. Dann schrie plötzlich ein zwölfjähriger Junge so laut, dass auf der Wiese nebenan die Kühe erschrocken davonliefen, denn in seiner Schüssel glänzte ein winziger Punkt, kaum größer als ein Sandkorn. Danach wollte niemand mehr Mittagspause machen, und eine pensionierte Richterin verpasste vor Begeisterung sogar ihren Zug.",
+     "Am Abend lagen fünf Goldstückchen in meinem Glasröhrchen, die nach Herrn Odermatts Berechnung ungefähr zwei Franken wert sind, während der Kurs hundertzwanzig gekostet hatte. Trotzdem hat sich noch nie ein Ausflug so gelohnt! Das Röhrchen steht jetzt neben unserem Fernseher, und Vinzenz zeigt es jedem Besucher so stolz, als hätte er selbst stundenlang im Bach gestanden. Im September, wenn sein Fuß wieder gesund ist, fahren wir gemeinsam hin. Habt ihr beide nicht Lust, uns zu begleiten? Gummistiefel und Schüsseln bekommt man dort geliehen, bloß eine Portion Geduld muss jeder selbst mitbringen."
+    ],
+    "closing": "Viele Grüße von uns beiden, Elvira"
+   },
+   "example": {
+    "no": "0",
+    "text": "Auf dem Foto sieht man Elvira im Wasser.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "1",
+     "text": "Eigentlich sollte jemand anders an dem Kurs teilnehmen.",
+     "answer": "R"
+    },
+    {
+     "no": "2",
+     "text": "Vinzenz wollte den Kurs lieber auf später verschieben.",
+     "answer": "F"
+    },
+    {
+     "no": "3",
+     "text": "Herr Odermatt hat noch einen anderen Beruf.",
+     "answer": "R"
+    },
+    {
+     "no": "4",
+     "text": "Am Anfang hatte in der Gruppe niemand Erfolg.",
+     "answer": "R"
+    },
+    {
+     "no": "5",
+     "text": "Vinzenz hat inzwischen selbst Gold gefunden.",
+     "answer": "F"
+    },
+    {
+     "no": "6",
+     "text": "Elvira möchte bald wieder an den Bach fahren.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "texts": [
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Rot über den Wolken",
+     "lead": "Warum so viele Menschen im Flugzeug Tomatensaft bestellen.",
+     "paragraphs": [
+      "Kaum ist das Flugzeug gestartet, bestellen erstaunlich viele Passagiere ein Getränk, das sie zu Hause niemals kaufen würden. Rund anderthalb Millionen Liter Tomatensaft schenkt allein die Lufthansa jedes Jahr aus. „Sobald der Erste danach fragt, möchte ihn plötzlich die halbe Reihe probieren“, erzählt die Flugbegleiterin Romina Schaller, die selbst nur Mineralwasser trinkt.",
+      "Damit allein lässt sich die Sache jedoch nicht erklären. Eine Forschungsgruppe des Fraunhofer-Instituts setzte deshalb Testpersonen in einen alten Airbus, der in der Nähe von München in einer riesigen Röhre steht. Dort ist es auf Wunsch genauso laut und trocken wie während eines Fluges, und auch der Luftdruck ist so niedrig wie hoch über den Wolken. Das Ergebnis war eindeutig: Bei normalem Druck beschrieben die meisten den Saft als muffig, in der künstlichen Höhe dagegen als fruchtig und angenehm süß.",
+      "Verantwortlich dafür ist unsere Nase, die bei niedrigem Druck schlechter arbeitet, sodass Speisen ungefähr so schmecken, als hätte man Schnupfen. Weil man vor allem Salz und Zucker schwächer wahrnimmt, würzen viele Fluggesellschaften ihre Menüs inzwischen deutlich stärker als ein gewöhnliches Restaurant. Wer sich den Saft nach der Landung begeistert in den Einkaufswagen legt, wird dagegen häufig enttäuscht, denn in der eigenen Küche schmeckt er wieder genauso langweilig wie früher."
+     ],
+     "footnote": "",
+     "source": "aus einer deutschen Zeitung",
+     "example": {
+      "no": "0",
+      "stem": "Viele Passagiere trinken Tomatensaft …",
+      "options": {
+       "a": "nur auf Reisen mit dem Flugzeug.",
+       "b": "statt Mineralwasser.",
+       "c": "am liebsten schon vor dem Start."
+      },
+      "answer": "a"
+     },
+     "items": [
+      {
+       "no": "7",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "neue Getränke an Bord.",
+        "b": "unseren Geschmack beim Fliegen.",
+        "c": "gesundes Essen auf langen Reisen."
+       },
+       "answer": "b"
+      },
+      {
+       "no": "8",
+       "stem": "Für den Versuch …",
+       "options": {
+        "a": "flog eine Gruppe mehrmals nach München.",
+        "b": "mussten alle Schnupfen haben.",
+        "c": "blieb das Flugzeug auf dem Boden."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "9",
+       "stem": "Viele Fluggesellschaften kochen heute …",
+       "options": {
+        "a": "mit weniger Salz und Zucker.",
+        "b": "mit mehr Gewürzen.",
+        "c": "nach Rezepten bekannter Restaurants."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "instruction": "Lesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "title": "Schnee, der niemals schmilzt",
+     "lead": "Ein Wiener wollte Ärzten helfen und erfand dabei ein Souvenir.",
+     "paragraphs": [
+      "Eigentlich suchte Erwin Perzy um das Jahr 1900 nach einer helleren Lampe für Operationssäle, denn elektrisches Licht war damals noch ziemlich schwach. Der Wiener Handwerker füllte deshalb eine Glaskugel mit Wasser und gab verschiedene Materialien hinein, die das Licht verstärken sollten, zuletzt gewöhnlichen Grieß aus der Küche. Heller wurde die Lampe dadurch nicht, aber der Grieß sank so langsam zu Boden, dass man automatisch an Schneefall denken musste.",
+      "Aus dem misslungenen Versuch entstand ein Familienbetrieb, den inzwischen die vierte Generation in Wien-Hernals weiterführt. Rund zweihunderttausend Schneekugeln verlassen jährlich die Werkstatt, und zusammengesetzt wird jede einzelne noch immer mit der Hand. Während in der allerersten ein Modell der Kirche von Mariazell stand, verkaufen sich heute Schneemänner, Pinguine und das Riesenrad besonders gut.",
+      "Nur eine Frage beantwortet die Familie grundsätzlich nicht, nämlich woraus der heutige Schnee besteht. Grieß ist es längst nicht mehr, das genaue Rezept bleibt jedoch streng geheim, und verraten wird lediglich, dass das Wasser in den Kugeln aus den österreichischen Bergen stammt. Im angeschlossenen Museum hat heuer* auch die Lehrerin Therese Eichinger aus Krems vergeblich danach gefragt. „Geärgert hat mich das nicht, ein bisschen Zauber muss schließlich übrig bleiben“, sagt sie und stellt ihre neue Kugel vorsichtig auf den Kopf."
+     ],
+     "footnote": "*heuer = österreichischer Standard für „in diesem Jahr“",
+     "source": "aus einer österreichischen Zeitung",
+     "example": null,
+     "items": [
+      {
+       "no": "10",
+       "stem": "In diesem Text geht es um …",
+       "options": {
+        "a": "ein Andenken und seine Geschichte.",
+        "b": "neue Lampen für moderne Krankenhäuser.",
+        "c": "den ersten Schnee in Wien."
+       },
+       "answer": "a"
+      },
+      {
+       "no": "11",
+       "stem": "Erwin Perzy …",
+       "options": {
+        "a": "wollte ein Spielzeug für Kinder basteln.",
+        "b": "arbeitete selbst als Arzt.",
+        "c": "hatte zuerst etwas anderes vor."
+       },
+       "answer": "c"
+      },
+      {
+       "no": "12",
+       "stem": "Die Familie …",
+       "options": {
+        "a": "verrät nicht, was in der Kugel schneit.",
+        "b": "benutzt noch heute echten Grieß.",
+        "c": "hat das Museum in diesem Jahr geschlossen."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreiben Sie 0.",
+   "context": "Einige Ihrer Bekannten suchen Angebote für den späten Abend oder die Nacht.",
+   "example": {
+    "no": "0",
+    "text": "Frau Haberland hat Angst, wenn sie nachts allein nach Hause geht.",
+    "answer": "g"
+   },
+   "items": [
+    {
+     "no": "13",
+     "text": "Herr Bittner möchte auf einer Feier Wein trinken, sein Auto aber nicht dort stehen lassen.",
+     "answer": "a"
+    },
+    {
+     "no": "14",
+     "text": "Karla fährt nachts Taxi und möchte nach der Arbeit mit Kollegen ausgehen.",
+     "answer": "f"
+    },
+    {
+     "no": "15",
+     "text": "Herr Radke ist Ingenieur und möchte nachts in Ruhe an seinem Roman schreiben.",
+     "answer": "0"
+    },
+    {
+     "no": "16",
+     "text": "Celinas Baby schläft nachts kaum, und sie würde gern mit anderen Müttern sprechen.",
+     "answer": "c"
+    },
+    {
+     "no": "17",
+     "text": "Dominik braucht dringend Geld, möchte sich dafür aber nicht besonders anstrengen.",
+     "answer": "d"
+    },
+    {
+     "no": "18",
+     "text": "Familie Schramm verreist am Mittwoch um vier Uhr morgens und möchte frische Brötchen mitnehmen.",
+     "answer": "j"
+    },
+    {
+     "no": "19",
+     "text": "Fabio wird neun Jahre alt und wünscht sich ein Abenteuer mit seinen Freunden.",
+     "answer": "b"
+    }
+   ],
+   "ads": [
+    {
+     "letter": "a",
+     "design": "route",
+     "header": "",
+     "tag": "",
+     "title": "Sicher heim",
+     "subtitle": "",
+     "facts": [
+      "Restaurant – Garage – Bett"
+     ],
+     "body": [
+      "Nach einer fröhlichen Feier bringen wir nicht nur Sie nach Hause, sondern auch Ihren Wagen! Zwei erfahrene Fahrer holen Sie ab, einer davon setzt sich ans Steuer Ihres eigenen Fahrzeugs."
+     ],
+     "footer": "ab 45 €"
+    },
+    {
+     "letter": "b",
+     "design": "ticket",
+     "deco": {
+      "stub": "20 Uhr"
+     },
+     "header": "",
+     "tag": "",
+     "title": "UNTER HAIEN",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Kinder zwischen sieben und zwölf Jahren übernachten bei uns direkt vor dem riesigen Haifischbecken. Schlafsäcke bringen sie mit, Abendessen, Frühstück und spannende Geschichten sind im Preis inbegriffen."
+     ],
+     "footer": "Aquarium Bremerhaven · 49 €"
+    },
+    {
+     "letter": "c",
+     "design": "chalk",
+     "header": "",
+     "tag": "",
+     "title": "Café Augenring",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Ihr Kleines will einfach nicht einschlafen? Zwischen Mitternacht und sechs Uhr treffen sich bei uns übermüdete Eltern, trinken gemeinsam Kräutertee und geben einander Ratschläge. Krabbeldecken und Spielzeug sind vorhanden."
+     ],
+     "footer": "Eintritt frei"
+    },
+    {
+     "letter": "d",
+     "design": "stamp",
+     "header": "",
+     "tag": "",
+     "title": "TESTSCHLÄFER GESUCHT",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Für eine wissenschaftliche Untersuchung übernachten Freiwillige zweimal wöchentlich auf unterschiedlichen Matratzen und füllen morgens einen kurzen Fragebogen aus. Schnarchen ist ausdrücklich erlaubt!"
+     ],
+     "footer": "80 € pro Nacht"
+    },
+    {
+     "letter": "e",
+     "design": "hotel",
+     "deco": {
+      "stars": 3
+     },
+     "header": "",
+     "tag": "",
+     "title": "Hotel Schlafwagen",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "In vier liebevoll restaurierten Eisenbahnwagen verbringen Paare eine romantische Nacht wie Reisende vor hundert Jahren, aber ohne das laute Rattern. Das Frühstück serviert Ihnen der Schaffner direkt ans Bett."
+     ],
+     "footer": "Doppelabteil 119 €"
+    },
+    {
+     "letter": "f",
+     "design": "rounded",
+     "header": "",
+     "tag": "",
+     "title": "Zur letzten Schicht",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Andere frühstücken, bei uns beginnt der Feierabend! Für alle, die nachts gearbeitet haben, servieren wir ab fünf Uhr morgens kühle Getränke, herzhafte Suppen und unterhaltsame Livemusik."
+     ],
+     "footer": "Kneipe am Güterbahnhof"
+    },
+    {
+     "letter": "g",
+     "design": "speech",
+     "header": "",
+     "tag": "",
+     "title": "Begleitung am Ohr",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Dunkle Straßen sind weniger unheimlich, wenn man nicht allein ist. Unsere freiwilligen Helfer unterhalten sich telefonisch mit Ihnen, bis Sie sicher vor Ihrer Haustür stehen, und alarmieren im Notfall sofort die Polizei."
+     ],
+     "footer": "täglich 20–3 Uhr"
+    },
+    {
+     "letter": "h",
+     "design": "dashed",
+     "header": "",
+     "tag": "",
+     "title": "Wenn der Uhu ruft",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Einmal im Monat begleitet unser Förster Erwachsene mit Fackeln durch den nächtlichen Wald und erzählt dabei geheimnisvolle Geschichten. Für Kinder ist dieser Spaziergang ausdrücklich nicht geeignet."
+     ],
+     "footer": "feste Schuhe notwendig · 9 €"
+    },
+    {
+     "letter": "i",
+     "design": "sign",
+     "header": "",
+     "tag": "",
+     "title": "LICHT BIS DREI",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zu Hause ist es zu laut? In unserem Lesesaal herrscht bis drei Uhr morgens absolute Ruhe, und gegen die Müdigkeit hilft kostenloser Kaffee. Zutritt erhalten Sie allerdings ausschließlich mit einem gültigen Studierendenausweis."
+     ],
+     "footer": "Universitätsbibliothek · montags bis samstags"
+    },
+    {
+     "letter": "j",
+     "design": "barhead",
+     "header": "",
+     "tag": "",
+     "title": "Backstube Hirsch",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Während die Stadt noch schläft, verkaufen wir an unserer Hintertür bereits ofenwarme Brötchen, Brezeln und belegte Brote, und zwar werktags ab zwei Uhr. Klopfen Sie einfach kräftig!"
+     ],
+     "footer": "Hafenstraße 3 · nur Barzahlung"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot fliegender Luftballons, Ja oder Nein?",
+   "context": "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über den Vorschlag, dass man bei Festen keine Luftballons mehr in den Himmel steigen lassen darf.",
+   "header": "LESERKOMMENTARE",
+   "site": "Leserforum · Feste und Feiern",
+   "example": {
+    "no": "0",
+    "name": "Hedwig",
+    "byline": "Hedwig, 66, Husum",
+    "text": "Ich wohne an der Nordsee und sammle am Strand regelmäßig bunte Gummireste ein, die der Wind von irgendeiner Hochzeit zu uns getragen hat. Im letzten Herbst haben wir einen toten Seevogel gefunden, um dessen Füße sich eine Ballonschnur gewickelt hatte. Wenn die Leute nicht freiwillig darauf verzichten, brauchen wir eben eine Vorschrift.",
+    "answer": "J"
+   },
+   "items": [
+    {
+     "no": "20",
+     "name": "Curt",
+     "byline": "Curt, 44, Gotha",
+     "text": "Bei ihrer Einschulung hat meine Tochter einen Ballon mit einer Postkarte losgeschickt, und drei Wochen später kam tatsächlich eine Antwort von einem Mädchen aus Tschechien. Seitdem schreiben sich die beiden jeden Monat einen Brief. So ein Erlebnis kann kein Videospiel ersetzen. Wer Plastikmüll vermeiden will, sollte lieber bei den Verpackungen im Supermarkt anfangen.",
+     "answer": "N"
+    },
+    {
+     "no": "21",
+     "name": "Denise",
+     "byline": "Denise, 29, Neuss",
+     "text": "Zugegeben, es sah wunderschön aus, als auf unserer Hochzeit fünfzig weiße Herzen über der Kirche verschwanden. Am nächsten Morgen rief allerdings ein Landwirt an, auf dessen Weide die meisten davon gelandet waren, und wir verbrachten unseren ersten Tag als Ehepaar mit Aufräumen. Heute würde ich eine solche Regel sofort unterschreiben.",
+     "answer": "J"
+    },
+    {
+     "no": "22",
+     "name": "Ismail",
+     "byline": "Ismail, 38, Hanau",
+     "text": "In meinem Geschäft für Partydekoration verkaufe ich seit Jahren ausschließlich Ballons aus Naturkautschuk, und statt Plastikschnüren verwenden wir Baumwolle. Die Hersteller haben also längst reagiert. Der Staat könnte doch einfach vorschreiben, welches Material erlaubt ist und welches nicht. Damit wäre der Natur geholfen, und die Kinder hätten weiterhin ihren Spaß.",
+     "answer": "N"
+    },
+    {
+     "no": "23",
+     "name": "Sybille",
+     "byline": "Sybille, 52, Soest",
+     "text": "Mein Mann arbeitet am Flughafen und hat mir erzählt, dass man es dort schon heute melden muss, wenn man viele Ballons auf einmal steigen lässt. Daran hält sich jedoch kaum jemand, weil die wenigsten diese Vorschrift kennen. Ein einfaches Nein, das überall und ohne Ausnahme gilt, würde dagegen jeder verstehen, und niemand müsste mehr Formulare ausfüllen.",
+     "answer": "J"
+    },
+    {
+     "no": "24",
+     "name": "Malin",
+     "byline": "Malin, 33, Straubing",
+     "text": "Als Erzieherin kenne ich die Tränen, wenn der schöne rote Ballon nach zehn Sekunden für immer verschwunden ist. Bei unserem letzten Sommerfest haben wir stattdessen riesige Seifenblasen gemacht, und die Kleinen waren zwei Stunden lang beschäftigt. Seitdem frage ich mich wirklich, warum das andere überhaupt noch erlaubt ist.",
+     "answer": "J"
+    },
+    {
+     "no": "25",
+     "name": "Gerald",
+     "byline": "Gerald, 71, Landshut",
+     "text": "Natürlich gehört Müll nicht in die Natur, und an der Küste mag das wirklich ein ernstes Problem sein. In unserem Dorf steigen aber höchstens zweimal im Jahr ein paar Dutzend Ballons auf, meistens beim Schulfest. Dafür braucht man kein neues Gesetz, sondern Eltern, die ihren Kindern erklären, was anschließend damit passiert.",
+     "answer": "N"
+    },
+    {
+     "no": "26",
+     "name": "Josef",
+     "byline": "Josef, 63, Villach",
+     "text": "Unsere Gemeinde hat das vor zwei Jahren eingeführt, und seither muss die Polizei auf Kinderfesten kontrollieren, ob irgendwo ein Ballon davonfliegt. Das ist doch lächerlich! Gleichzeitig wirft die halbe Stadt ihre Zigaretten auf den Gehsteig, ohne dass es jemanden stört. Mit solchen Vorschriften macht sich die Politik bloß unbeliebt.",
+     "answer": "N"
+    }
+   ]
+  },
+  "t5": {
+   "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "context": "Sie möchten mit Freunden zum ersten Mal ein Autokino besuchen und lesen die Hinweise des Betreibers.",
+   "doc": {
+    "title": "HINWEISE FÜR UNSERE GÄSTE · AUTOKINO AM ALTEN FLUGPLATZ",
+    "intro": "",
+    "sections": [
+     {
+      "heading": "Einlass",
+      "text": "Die Tore öffnen eine Stunde vor Filmbeginn. Verspätete Gäste werden ausschließlich in die hinterste Reihe eingelassen und schalten bitte die Scheinwerfer aus, damit niemand während der Vorstellung gestört wird."
+     },
+     {
+      "heading": "Eintrittskarten",
+      "text": "Karten erhalten Sie nur auf unserer Internetseite, eine Abendkasse gibt es nicht. Bezahlt wird pro Person und nicht pro Fahrzeug, Kinder unter sechs Jahren sind kostenlos dabei."
+     },
+     {
+      "heading": "Stellplätze",
+      "text": "Unser Personal weist Ihnen einen Platz zu. Geländewagen, Kleinbusse und andere hohe Fahrzeuge stehen grundsätzlich am Rand, damit sämtliche Zuschauer die Leinwand erkennen können."
+     },
+     {
+      "heading": "Ton",
+      "text": "Den Filmton empfangen Sie über Ihr Autoradio, die richtige Frequenz steht auf Ihrer Eintrittskarte. Für Fahrzeuge ohne Radio verleihen wir am Kiosk kleine Lautsprecher, und zwar gegen zehn Euro Pfand."
+     },
+     {
+      "heading": "Motor und Heizung",
+      "text": "Während der gesamten Vorstellung bleibt der Motor ausgeschaltet, auch bei Minustemperaturen. Kuschelige Decken verteilen wir dafür kostenlos am Eingang. Falls Ihr Wagen anschließend nicht anspringt, hilft Ihnen selbstverständlich unser Personal."
+     },
+     {
+      "heading": "Essen und Trinken",
+      "text": "Mitgebrachte Speisen sind erlaubt, offenes Feuer und Grillgeräte dagegen streng verboten. Popcorn und heiße Getränke bestellen Sie bequem per Handy, geliefert wird innerhalb weniger Minuten direkt an Ihre Autotür."
+     },
+     {
+      "heading": "Wetter",
+      "text": "Gespielt wird auch bei Regen und Schneefall. Lediglich bei dichtem Nebel müssen wir Vorstellungen absagen, das Eintrittsgeld überweisen wir Ihnen in diesem Fall automatisch zurück."
+     },
+     {
+      "heading": "Abfahrt",
+      "text": "Verlassen Sie das Gelände bitte langsam, reihenweise und erst nach Aufforderung. Sämtliche Abfälle gehören in die Behälter neben der Ausfahrt."
+     }
+    ],
+    "footer": ""
+   },
+   "example": null,
+   "items": [
+    {
+     "no": "27",
+     "stem": "Wer zu spät kommt, …",
+     "options": {
+      "a": "darf nicht mehr hineinfahren.",
+      "b": "muss einen höheren Preis bezahlen.",
+      "c": "bekommt einen Platz ganz hinten."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "stem": "Gäste ohne Autoradio …",
+     "options": {
+      "a": "können ein Gerät ausleihen.",
+      "b": "müssen am Rand stehen.",
+      "c": "hören den Film über ihr Handy."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "stem": "Wenn es im Auto kalt wird, …",
+     "options": {
+      "a": "darf man kurz den Motor starten.",
+      "b": "kann man eine Decke bekommen.",
+      "c": "bekommt man das Eintrittsgeld zurück."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "stem": "Der Film wird nicht gezeigt, wenn …",
+     "options": {
+      "a": "es stark regnet oder schneit.",
+      "b": "man kaum etwas sehen kann.",
+      "c": "zu wenige Karten verkauft wurden."
+     },
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+   "readNote": "Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": [
+    {
+     "no": "01",
+     "type": "rf",
+     "text": "Hier kann man jeden Tag eine andere Geschichte hören.",
+     "answer": "R"
+    },
+    {
+     "no": "02",
+     "type": "abc",
+     "stem": "Wer die Zwei drückt, …",
+     "options": {
+      "a": "kann das Märchen noch einmal hören.",
+      "b": "spricht mit einer Mitarbeiterin.",
+      "c": "hört eine andere Sprache."
+     },
+     "answer": "c"
+    }
+   ],
+   "texts": [
+    {
+     "label": "Text 1",
+     "items": [
+      {
+       "no": "1",
+       "type": "rf",
+       "text": "Edgar wartet schon am richtigen Ort auf seine Freunde.",
+       "answer": "F"
+      },
+      {
+       "no": "2",
+       "type": "abc",
+       "stem": "Ivo soll …",
+       "options": {
+        "a": "ein Schlagzeug für Edgar besorgen.",
+        "b": "ohne Edgar anfangen.",
+        "c": "mit dem Veranstalter reden."
+       },
+       "answer": "c"
+      }
+     ]
+    },
+    {
+     "label": "Text 2",
+     "items": [
+      {
+       "no": "3",
+       "type": "rf",
+       "text": "Während der Vorstellung kann man den Saal nicht verlassen.",
+       "answer": "R"
+      },
+      {
+       "no": "4",
+       "type": "abc",
+       "stem": "Wer sich nicht wohlfühlt, soll …",
+       "options": {
+        "a": "kurz nicht hinsehen.",
+        "b": "das Personal rufen.",
+        "c": "das Licht einschalten."
+       },
+       "answer": "a"
+      }
+     ]
+    },
+    {
+     "label": "Text 3",
+     "items": [
+      {
+       "no": "5",
+       "type": "rf",
+       "text": "Das Rennen findet zum ersten Mal statt.",
+       "answer": "F"
+      },
+      {
+       "no": "6",
+       "type": "abc",
+       "stem": "Kinder, die mitfahren möchten, …",
+       "options": {
+        "a": "müssen ihr Fahrzeug allein bauen.",
+        "b": "brauchen einen eigenen Helm.",
+        "c": "melden sich erst beim Rennen an."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 4",
+     "items": [
+      {
+       "no": "7",
+       "type": "rf",
+       "text": "Der Wettbewerb ist in einer Stunde zu Ende.",
+       "answer": "R"
+      },
+      {
+       "no": "8",
+       "type": "abc",
+       "stem": "Wer das fehlende Teil findet, soll …",
+       "options": {
+        "a": "es zu Tisch vierzehn bringen.",
+        "b": "sich nur kurz melden.",
+        "c": "es nach dem Wettbewerb abgeben."
+       },
+       "answer": "b"
+      }
+     ]
+    },
+    {
+     "label": "Text 5",
+     "items": [
+      {
+       "no": "9",
+       "type": "rf",
+       "text": "Herr Hilgers kommt später als geplant.",
+       "answer": "R"
+      },
+      {
+       "no": "10",
+       "type": "abc",
+       "stem": "Frau Tietz soll …",
+       "options": {
+        "a": "ihre Pflanzen wegstellen.",
+        "b": "eine Leiter bereitstellen.",
+        "c": "das Schlafzimmer putzen."
+       },
+       "answer": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie nehmen an der Besichtigung eines Windrads teil. Vor dem Eingang begrüßt Sie die Technikerin, Frau Rehbein.",
+   "items": [
+    {
+     "no": "11",
+     "stem": "Frau Rehbein …",
+     "options": {
+      "a": "wollte schon immer Technikerin werden.",
+      "b": "hatte früher einen anderen Beruf.",
+      "c": "arbeitet zusammen mit ihrer Mutter."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "stem": "Das Windrad steht still, weil …",
+     "options": {
+      "a": "Besucher hineingehen möchten.",
+      "b": "ein Flügel repariert werden muss.",
+      "c": "der Wind gerade zu schwach ist."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "stem": "Beim Transport der Flügel …",
+     "options": {
+      "a": "wurde nachts die Kirche beschädigt.",
+      "b": "mussten die Bewohner in ihren Häusern bleiben.",
+      "c": "gab es in einer Kurve zu wenig Platz."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "14",
+     "stem": "Die Besucher dürfen …",
+     "options": {
+      "a": "mit dem Aufzug fahren.",
+      "b": "ein Stück hinaufklettern.",
+      "c": "auf dem Turm fotografieren."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "15",
+     "stem": "Mit einem Teil der Einnahmen …",
+     "options": {
+      "a": "konnte man das Freibad retten.",
+      "b": "bezahlt die Gemeinde diese Führungen.",
+      "c": "soll im Dorf ein neues Café entstehen."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+   "readNote": "Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Sie sitzen in der Straßenbahn und hören, wie sich zwei Bekannte, Karoline und Marcel, unterhalten.",
+   "items": [
+    {
+     "no": "16",
+     "text": "Die Tochter von Herrn Fink konnte sich nicht um den Papagei kümmern.",
+     "answer": "R"
+    },
+    {
+     "no": "17",
+     "text": "Karoline hatte schon Erfahrung mit Haustieren.",
+     "answer": "F"
+    },
+    {
+     "no": "18",
+     "text": "Der Papagei hat Karolines Handy versteckt.",
+     "answer": "F"
+    },
+    {
+     "no": "19",
+     "text": "Karolines Kollegen fanden den Satz des Papageis lustig.",
+     "answer": "R"
+    },
+    {
+     "no": "20",
+     "text": "Herr Fink kann schon wieder allein die Treppe hinaufgehen.",
+     "answer": "F"
+    },
+    {
+     "no": "21",
+     "text": "Karoline freut sich über die Ruhe in ihrer Wohnung.",
+     "answer": "F"
+    },
+    {
+     "no": "22",
+     "text": "Karoline besucht Herrn Fink jetzt regelmäßig.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was?",
+   "readNote": "Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "context": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Restaurantbesitzerin Josefine Hauser und dem Rentner Rudolf Klose über die Frage: „Sollen Gäste für Reste auf dem Teller bezahlen?“",
+   "speakers": {
+    "a": "Moderator",
+    "b": "Josefine Hauser",
+    "c": "Rudolf Klose"
+   },
+   "example": {
+    "no": "0",
+    "text": "In Deutschland wird sehr viel Essen weggeworfen.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "23",
+     "text": "Früher landeten auch teure Lebensmittel im Abfall.",
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "text": "Über die Gebühr wurde man nicht rechtzeitig informiert.",
+     "answer": "c"
+    },
+    {
+     "no": "25",
+     "text": "In einem Restaurant gilt die Gebühr auch für Getränke.",
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "text": "Oft bekommt man im Restaurant mehr, als man essen kann.",
+     "answer": "c"
+    },
+    {
+     "no": "27",
+     "text": "Wer wenig Hunger hat, kann eine kleinere Menge bestellen.",
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "text": "Manchen Menschen ist es peinlich, Reste mitzunehmen.",
+     "answer": "a"
+    },
+    {
+     "no": "29",
+     "text": "Das eingenommene Geld hilft anderen Menschen.",
+     "answer": "b"
+    },
+    {
+     "no": "30",
+     "text": "Wer alles aufisst, sollte etwas dafür bekommen.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "Das Modul Schreiben besteht aus drei Teilen. In den Aufgaben 1 und 3 schreiben Sie E-Mails, in Aufgabe 2 schreiben Sie einen Diskussionsbeitrag. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf den Antwortbogen.",
+  "tasks": [
+   {
+    "no": 1,
+    "minutes": 20,
+    "words": 80,
+    "situation": [
+     "Sie haben letzte Woche Ihr Auto verkauft. Ein Freund/Eine Freundin von Ihnen hat davon gehört und möchte mehr darüber wissen."
+    ],
+    "points": [
+     "Beschreiben Sie: Wie haben Sie einen Käufer/eine Käuferin gefunden?",
+     "Begründen Sie: Warum wollten Sie kein Auto mehr haben?",
+     "Machen Sie einen Vorschlag für ein Treffen."
+    ],
+    "post": null,
+    "instruction": "Schreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+    "model": {
+     "label": "E-Mail an einen Freund, ca. 95 Wörter",
+     "text": "Betreff: Endlich ohne Auto!\n\nLieber Nathan,\n\nja, es stimmt: Seit letzter Woche habe ich kein Auto mehr! Ich hatte ein paar Fotos ins Internet gestellt, und schon nach einer Stunde kam der erste Anruf. Am Ende hat es eine junge Köchin gekauft, die nachts keinen Bus mehr bekommt.\n\nIch habe das Auto kaum noch gebraucht, weil meine neue Firma ganz in der Nähe liegt. Außerdem waren die Versicherung und der Parkplatz ziemlich teuer.\n\nVon dem Geld habe ich mir ein gutes Fahrrad gekauft. Hast du am Samstag Lust auf eine kleine Tour? Ich könnte um zehn bei dir sein.\n\nViele Grüße\nMarina"
+    },
+    "typicalErrors": "Nur das Auto wird beschrieben, der Verkauf aber nicht · Grund ohne „weil“ oder „denn“ · Vorschlag ohne Tag und Uhrzeit."
+   },
+   {
+    "no": 2,
+    "minutes": 25,
+    "words": 80,
+    "situation": [
+     "Sie haben im Radio eine Diskussionssendung zum Thema „Geld sammeln für Geschenke im Büro“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:"
+    ],
+    "points": [],
+    "post": {
+     "site": "Hörerforum · Arbeit und Alltag",
+     "label": "Gästebuch",
+     "author": "Patrick · 09.11. 20:17 Uhr",
+     "text": "In unserer Abteilung geht fast jede Woche ein Umschlag herum: Geburtstag, Hochzeit, Baby, Abschied. Natürlich freue ich mich für die anderen, aber manche kenne ich kaum. Letzten Monat habe ich vierzig Euro ausgegeben! Wer nichts gibt, gilt sofort als geizig. Solche Geschenke sollten doch freiwillig sein. Wie ist das bei Ihnen?"
+    },
+    "instruction": "Schreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+    "model": {
+     "label": "Diskussionsbeitrag, ca. 95 Wörter",
+     "text": "Ich kann Patrick gut verstehen. Vierzig Euro in einem Monat sind viel, vor allem für Auszubildende.\n\nTrotzdem finde ich es schön, wenn Kollegen aneinander denken. Als mein Sohn geboren wurde, habe ich von meinem Team einen Kinderwagen bekommen, den ich mir damals nicht leisten konnte. Das werde ich nie vergessen.\n\nIn meiner Firma gibt es deshalb eine einfache Lösung: Jeder zahlt im Januar zehn Euro in eine gemeinsame Kasse. Wer nicht mitmachen möchte, muss niemandem erklären, warum. So gibt es keinen Streit, und man weiß vorher, wie viel es kostet. Patrick sollte das seinen Kollegen einmal vorschlagen."
+    },
+    "typicalErrors": "Patricks Meinung nur mit anderen Worten wiederholen · kein eigenes Beispiel · Anrede und Gruß wie in einer E-Mail."
+   },
+   {
+    "no": 3,
+    "minutes": 15,
+    "words": 40,
+    "situation": [
+     "Sie haben am Wochenende in einem kleinen Hotel übernachtet. Zu Hause finden Sie in Ihrer Jacke den Zimmerschlüssel."
+    ],
+    "points": [],
+    "post": null,
+    "instruction": "Schreiben Sie an die Besitzerin des Hotels, Frau Kirchner. Entschuldigen Sie sich höflich, erklären Sie, wie das passiert ist, und fragen Sie, wie Sie den Schlüssel zurückgeben sollen. Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+    "model": {
+     "label": "E-Mail an die Hotelbesitzerin, ca. 50 Wörter",
+     "text": "Sehr geehrte Frau Kirchner,\n\ngestern bin ich aus Zimmer 12 abgereist. Eben habe ich in meiner Jacke den Schlüssel gefunden, und das tut mir sehr leid. Ich musste so schnell zum Bahnhof, dass ich nicht mehr daran gedacht habe. Soll ich ihn mit der Post schicken, oder brauchen Sie ihn sofort? Dann bringe ich ihn morgen vorbei.\n\nMit freundlichen Grüßen\nSinan Yalçın"
+    },
+    "typicalErrors": "Die Frage am Ende fehlt · lange Beschreibung des Wochenendes statt einer kurzen Erklärung · Liebe Frau Kirchner oder Viele Grüße."
+   }
+  ]
+ },
+ "notes": "",
+ "hoertexte": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+   "example": {
+    "scene": "Sie hören eine Ansage am Telefon.",
+    "text": "Herzlich willkommen beim Märchentelefon der Stadtbücherei Unna! Jeden Abend ab achtzehn Uhr hören Kinder unter dieser Nummer eine neue Geschichte. Heute erfahren Sie, warum der kleine Bär einfach nicht einschlafen wollte. Das Märchen dauert ungefähr acht Minuten, und der Anruf kostet genauso viel wie jedes andere Telefongespräch. Falls Ihr Kind lieber eine türkische oder arabische Geschichte hören möchte, drücken Sie bitte jetzt die Zwei."
+   },
+   "texts": [
+    {
+     "scene": "Sie hören eine Nachricht auf der Mailbox.",
+     "text": "Hallo Ivo, hier ist Edgar. Du wirst es nicht glauben, aber mein Navigationsgerät hat mich nach Halle in Westfalen geschickt, obwohl unser Konzert heute Abend in Halle an der Saale stattfindet! Vor einundzwanzig Uhr schaffe ich es jetzt keinesfalls mehr, frag deshalb bitte unbedingt den Veranstalter, ob vielleicht die andere Band zuerst spielen könnte. Mein Schlagzeug habe ich selbstverständlich dabei, ihr braucht also keines auszuleihen. Und beginnt auf keinen Fall ohne mich!"
+    },
+    {
+     "scene": "Sie hören eine Durchsage in einem Planetarium.",
+     "text": "Liebe Gäste, in wenigen Minuten beginnt unsere Reise zum Saturn. Sobald es dunkel ist, bleiben die Türen geschlossen, denn schon ein wenig Licht würde sämtliche Sterne an der Decke verschwinden lassen. Wer vorher noch zur Toilette muss, sollte das bitte sofort erledigen. Schalten Sie bitte außerdem Ihre Handys und leuchtende Armbanduhren aus. Falls Ihnen während der Vorstellung schwindlig wird, schließen Sie einfach für einen Augenblick die Augen. Und nun lehnen Sie sich gemütlich zurück!"
+    },
+    {
+     "scene": "Sie hören einen Aufruf im Radio.",
+     "text": "Und jetzt noch ein Aufruf für alle begeisterten Bastler! Am ersten Sonntag im Mai rollen zum zehnten Mal bunte Seifenkisten den Mühlenberg hinunter. Mitfahren dürfen Kinder ab acht Jahren, und beim Bauen helfen natürlich auch die Eltern. Erlaubt sind sämtliche Fahrzeuge, die zwar eine Bremse, aber keinen Motor besitzen. Denken Sie bitte unbedingt an einen passenden Helm, denn vor Ort verleihen wir keine. Anmelden können Sie sich auf unserer Internetseite. Gewinnen kann übrigens nicht nur die schnellste, sondern auch die schönste Kiste!"
+    },
+    {
+     "scene": "Sie hören eine Durchsage bei einem Puzzle-Wettbewerb.",
+     "text": "Achtung, liebe Puzzlefreunde, ab jetzt bleiben Ihnen noch genau sechzig Minuten! An Tisch vierzehn fehlt leider ein wichtiges Teil vom blauen Himmel, schauen Sie deshalb bitte alle kurz unter Ihre Stühle und in Ihre Taschen. Wer es entdeckt, hebt einfach die Hand, und wir holen es sofort ab. Aufstehen dürfen Sie während des Wettbewerbs nämlich nur in Notfällen. Getränke verteilen wir erst nach der Siegerehrung, denn im vergangenen Jahr hat ein umgekipptes Glas Orangensaft gleich drei Puzzles zerstört."
+    },
+    {
+     "scene": "Sie hören eine Nachricht auf dem Anrufbeantworter.",
+     "text": "Guten Tag, Frau Tietz, hier spricht Gero Hilgers, Ihr Fensterputzer. Wegen des angekündigten Sturms kann ich morgen leider nicht auf die Leiter steigen, deshalb verschieben wir unseren Termin am besten auf Donnerstag um neun. Räumen Sie bitte vorher sämtliche Blumentöpfe von den Fensterbänken, damit nichts kaputtgeht. Leiter und Eimer bringe ich natürlich wieder selbst mit. Und sperren Sie Ihre neugierige Katze bitte währenddessen ins Schlafzimmer, denn beim letzten Mal ist sie mitten in mein Putzwasser gesprungen!"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie nehmen an der Besichtigung eines Windrads teil. Vor dem Eingang begrüßt Sie die Technikerin, Frau Rehbein.",
+   "text": "Guten Tag und herzlich willkommen am Fuß unseres größten Windrads! Mein Name ist Kristina Rehbein, und ich kümmere mich um vierzehn solcher Anlagen in der näheren Umgebung. Gelernt habe ich ursprünglich Dachdeckerin, aber selbst die höchsten Dächer waren mir irgendwann nicht mehr hoch genug. Deshalb habe ich mit dreißig noch eine zweite Ausbildung als Technikerin begonnen. Meine Mutter kann mir bis heute nicht bei der Arbeit zuschauen, sie schaut jedes Mal erschrocken weg, sobald ich anfange zu klettern.\n\nVielleicht wundern Sie sich, dass sich die Flügel nicht bewegen, obwohl es heute ziemlich windig ist. Kaputt ist hier glücklicherweise nichts! Wir haben die Anlage extra für Ihren Besuch angehalten, denn solange sie Strom erzeugt, darf aus Sicherheitsgründen niemand den Turm betreten. Bei schwerem Sturm schaltet sie sich übrigens ganz von selbst ab, und im Winter ebenfalls, sobald sich auf den Flügeln Eis bildet, das sonst auf Spaziergänger fallen könnte.\n\nVon hier unten bis zur höchsten Flügelspitze sind es zweihundertdreißig Meter, damit überragt unser Windrad sogar den Kölner Dom deutlich. Jeder einzelne Flügel ist achtzig Meter lang. Vor vier Jahren wurden sie nachts auf riesigen Lastwagen mitten durch unser Dorf transportiert, und weil die Kurve vor der Kirche zu eng war, mussten wir für zwei Tage die Bushaltestelle abbauen. Das halbe Dorf stand damals im Schlafanzug am Straßenrand und fotografierte. Heute versorgt die Anlage ungefähr viertausend Haushalte mit Strom.\n\nGleich gehen wir gemeinsam hinein. Den Aufzug, eine enge Kabine für zwei Personen, dürfen leider nur ausgebildete Techniker benutzen. Sie haben aber die Gelegenheit, die ersten acht Meter der Leiter hinaufzusteigen, selbstverständlich mit Helm und Sicherungsseil. Feste Schuhe sind dafür Voraussetzung, in Sandalen lassen wir aus Erfahrung niemanden mehr klettern. Wem das zu aufregend ist, der setzt in unserem Container eine spezielle Brille auf und genießt den Ausblick von ganz oben, ohne den Boden zu verlassen. Schwindlig wird dabei erfahrungsgemäß trotzdem jedem Dritten!\n\nZum Schluss noch etwas Persönliches: Begeistert waren im Dorf anfangs längst nicht alle, manche haben sogar wochenlang vor dem Rathaus demonstriert. Inzwischen bekommt die Gemeinde aber jedes Jahr einen Teil der Einnahmen, und davon wurde unser Freibad renoviert, das eigentlich schon für immer schließen sollte. Genau dorthin lade ich Sie nach der Führung ein, denn im Café wartet auf jeden von Ihnen ein frischer Windbeutel mit Sahne. Den Namen habe ich mir wirklich nicht ausgedacht! So, und jetzt setzen Sie bitte alle Ihre Helme auf."
+  },
+  "t3": {
+   "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Sie sitzen in der Straßenbahn und hören, wie sich zwei Bekannte, Karoline und Marcel, unterhalten.",
+   "turns": [
+    {
+     "who": "Marcel",
+     "text": "Karoline, du siehst ja richtig ausgeschlafen aus, warst du etwa im Urlaub?"
+    },
+    {
+     "who": "Karoline",
+     "text": "Von wegen Urlaub! Drei Wochen lang hat bei mir ein Papagei gewohnt, und erst seit Anfang des Monats darf ich morgens endlich wieder bis sieben Uhr schlafen. Er gehört meinem Nachbarn Herrn Fink, einem früheren Schiffskoch, der dringend an der Hüfte operiert werden musste. Seine Tochter reagiert allergisch auf Federn, deshalb hat er ausgerechnet mich gefragt."
+    },
+    {
+     "who": "Marcel",
+     "text": "Kanntest du dich denn vorher überhaupt mit Vögeln aus?"
+    },
+    {
+     "who": "Karoline",
+     "text": "Kein bisschen, ich hatte früher noch nicht einmal einen Goldfisch! Herr Fink hat mir aber sieben Seiten Anweisungen geschrieben, zum Beispiel welches Obst der Vogel am liebsten frisst, wann er schlafen geht und warum man ihn niemals allein in der Küche lassen darf. Seine Telefonnummer im Krankenhaus stand ganz oben, und angerufen habe ich dort bestimmt zwanzigmal."
+    },
+    {
+     "who": "Marcel",
+     "text": "Und kann dieser Papagei tatsächlich sprechen?"
+    },
+    {
+     "who": "Karoline",
+     "text": "Ununterbrochen, er hört gar nicht mehr damit auf! Am schlimmsten war, dass er schon nach zwei Tagen das Klingeln meines Handys perfekt nachmachen konnte. Ständig bin ich aufgeregt durch die Wohnung gerannt und habe das Telefon gesucht, während der Vogel zufrieden oben auf dem Schrank saß und mir dabei zuschaute."
+    },
+    {
+     "who": "Marcel",
+     "text": "Zum Glück bist du tagsüber meistens im Büro!"
+    },
+    {
+     "who": "Karoline",
+     "text": "Freitags eben nicht, da arbeite ich immer zu Hause. Gleich in der ersten Woche hatten wir eine Videokonferenz, und unser Abteilungsleiter erklärte gerade furchtbar ausführlich die neuen Verkaufszahlen. Plötzlich rief hinter mir jemand laut und deutlich: „Alles Quatsch, über Bord mit ihm!“"
+    },
+    {
+     "who": "Marcel",
+     "text": "Oh nein, da dachte er bestimmt, dass du das gesagt hast!"
+    },
+    {
+     "who": "Karoline",
+     "text": "Zuerst schon, jedenfalls herrschte ein paar Sekunden lang entsetztes Schweigen. Dann habe ich die Kamera zum Schrank gedreht, und alle haben so gelacht, dass wir die Besprechung unterbrechen mussten. Seitdem erkundigt sich der Chef jeden Freitag, ob mein persönlicher Berater heute auch wieder teilnimmt."
+    },
+    {
+     "who": "Marcel",
+     "text": "Herrlich! Und jetzt ist dein Nachbar also wieder gesund?"
+    },
+    {
+     "who": "Karoline",
+     "text": "Er ist jedenfalls wieder zu Hause, die Treppe schafft er allerdings noch nicht ohne Unterstützung. Als ich ihm den Vogel zurückgebracht habe, hat der vor Freude ein altes Seemannslied gepfiffen. Eine Woche später stand Herr Fink dann ziemlich verwirrt vor meiner Wohnungstür, denn der Papagei ruft jetzt jeden Morgen mit meiner Stimme: „Nur noch fünf Minuten!“"
+    },
+    {
+     "who": "Marcel",
+     "text": "Dann hat er bei dir also auch etwas gelernt! Möchtest du dir jetzt vielleicht selbst einen anschaffen?"
+    },
+    {
+     "who": "Karoline",
+     "text": "Nein, das wäre nicht vernünftig, denn solche Tiere werden sechzig Jahre alt und langweilen sich furchtbar, wenn sie den halben Tag allein sind. Ohne ihn ist es in meiner Wohnung allerdings viel zu ruhig geworden, das hätte ich niemals erwartet. Deshalb trinke ich jetzt jeden Sonntag bei Herrn Fink Kaffee, und zum Abschied ruft der Papagei jedes Mal: „Komm bald wieder, Schätzchen!“"
+    },
+    {
+     "who": "Marcel",
+     "text": "Das würde ich zu gern einmal mit eigenen Ohren hören."
+    },
+    {
+     "who": "Karoline",
+     "text": "Dann begleite mich am Sonntag doch einfach! Aber erzähl ihm bloß keine Geheimnisse, er vergisst nämlich überhaupt nichts."
+    }
+   ]
+  },
+  "t4": {
+   "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+   "scene": "Der Moderator der Radiosendung „Standpunkte“ diskutiert mit der Restaurantbesitzerin Josefine Hauser und dem Rentner Rudolf Klose über die Frage: „Sollen Gäste für Reste auf dem Teller bezahlen?“",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend, liebe Hörerinnen und Hörer, und herzlich willkommen bei „Standpunkte“. Rund elf Millionen Tonnen Lebensmittel landen in Deutschland jährlich im Müll, ungefähr ein Sechstel davon in Restaurants, Hotels und Kantinen. Einige Lokale verlangen deshalb inzwischen eine Gebühr von Gästen, die ihren Teller nicht leer essen. Ist das vernünftig oder einfach nur eine Frechheit? Darüber diskutiere ich mit Josefine Hauser, die in Fürth ein Restaurant mit einem großen Buffet führt, und mit dem Rentner Rudolf Klose, der sich über eine solche Rechnung furchtbar geärgert hat. Frau Hauser, wie funktioniert die Regel bei Ihnen?"
+    },
+    {
+     "who": "Hauser",
+     "text": "Für neunzehn Euro dürfen sich unsere Gäste am Buffet bedienen, so oft sie möchten. Wer am Ende jedoch mehr als hundert Gramm zurückgehen lässt, bezahlt drei Euro zusätzlich. Vorher haben wir jeden Abend zwei volle Säcke weggeworfen, darunter hochwertiges Fleisch und teuren Fisch, den niemand auch nur probiert hatte. Vor meinen Köchen, die dafür um sechs Uhr morgens aufstehen, konnte ich das irgendwann nicht mehr verantworten."
+    },
+    {
+     "who": "Moderator",
+     "text": "Herr Klose, hundert Gramm entsprechen ungefähr einer mittelgroßen Kartoffel. Weshalb haben Sie sich trotzdem so aufgeregt?"
+    },
+    {
+     "who": "Klose",
+     "text": "Weil ich mich gefühlt habe wie ein kleines Kind, das seinen Spinat nicht aufisst! Meine Enkelin hatte sich in einem anderen Restaurant versehentlich zu viel genommen, und plötzlich standen fünf Euro zusätzlich auf unserer Rechnung. Von einer solchen Regel hatte uns vorher niemand etwas erzählt, der Hinweis hing nämlich winzig klein gedruckt neben der Toilette."
+    },
+    {
+     "who": "Hauser",
+     "text": "Darüber hätte ich mich an Ihrer Stelle genauso geärgert. Bei uns steht die Regel auf jedem Tisch, unsere Kellner erklären sie außerdem schon bei der Begrüßung, und für Kinder gilt sie natürlich nicht. Seitdem werfen wir nur noch halb so viele Lebensmittel weg, und beschwert hat sich in diesem Jahr erst ein einziger Gast."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein Erfurter Restaurant geht sogar noch weiter. Dort kostet jeder Teller, der nicht leer gegessen wird, fünf Euro, und selbst für stehen gelassene Getränke bezahlt man zwei Euro zusätzlich. Anfangs gab es heftige Kritik, inzwischen sollen viele Gäste damit einverstanden sein. Sie überzeugt das wahrscheinlich trotzdem nicht, Herr Klose?"
+    },
+    {
+     "who": "Klose",
+     "text": "Nein, denn meistens liegt das Problem ganz woanders, nämlich bei den riesigen Portionen, die besonders ältere Menschen niemals schaffen. Bestelle ich einen Kinderteller, lacht der Kellner oder behauptet, das sei leider nicht möglich. Wer mir ein Schnitzel serviert, das auf beiden Seiten über den Teller hängt, darf sich anschließend nicht wundern, wenn die Hälfte liegen bleibt."
+    },
+    {
+     "who": "Hauser",
+     "text": "Bei uns kann Ihnen das nicht passieren, denn jedes Gericht von der Speisekarte bekommt man auch als halbe Portion, und zwar für ein Drittel weniger Geld. Die Gebühr verlangen wir ausschließlich am Buffet, wo jeder selbst entscheidet, wie viel er sich nimmt. Wer trotzdem etwas übrig hat, darf es selbstverständlich mit nach Hause nehmen, die Schachteln dafür kosten nichts."
+    },
+    {
+     "who": "Moderator",
+     "text": "Danach wollte ich gerade fragen! Ich selbst traue mich nämlich selten, um eine solche Schachtel zu bitten, weil ich dabei jedes Mal rot werde. Meine Frau hat damit überhaupt kein Problem, und am nächsten Mittag beobachte ich dann neidisch, wie sie sich ihre Lasagne aufwärmt. Nehmen Sie Ihre Reste mit, Herr Klose?"
+    },
+    {
+     "who": "Klose",
+     "text": "Natürlich, und zwar immer, bei uns zu Hause wurde früher niemals etwas weggeworfen. Aber gerade deshalb stört mich diese Gebühr, denn wohlhabende Gäste bezahlen einfach ihre drei Euro und glauben, damit sei die Angelegenheit erledigt. Mein Nachbar macht das genau so und ist auch noch stolz darauf. Respekt vor Lebensmitteln lernt man schließlich am Familientisch und nicht durch eine Strafe!"
+    },
+    {
+     "who": "Hauser",
+     "text": "Schön wäre es, nur sehe ich leider keine Familientische, sondern bloß die vollen Teller. Das Geld behalten wir übrigens nicht, das habe ich meinen Mitarbeitern versprochen. Es geht am Monatsende an die Tafel, die in unserer Stadt Menschen mit geringem Einkommen unterstützt. Manche Gäste legen inzwischen sogar freiwillig etwas Kleingeld dazu, obwohl ihr Teller leer ist."
+    },
+    {
+     "who": "Klose",
+     "text": "Das wusste ich nicht, und das ändert tatsächlich einiges. Aber warum drehen Sie die Sache nicht einfach um und belohnen diejenigen, die nichts übrig lassen? Für einen kostenlosen Espresso würde sogar mein Nachbar seinen Teller leer essen! Meine Enkelin nimmt sich seit jenem Abend übrigens grundsätzlich nur noch kleine Portionen, gelernt hat sie das aber durch unser Gespräch auf der Heimfahrt und nicht durch die fünf Euro."
+    },
+    {
+     "who": "Hauser",
+     "text": "Ihre Idee gefällt mir ausgezeichnet, denn ein Espresso kostet mich bloß ein paar Cent. Im kommenden Sommer probieren wir das mindestens einen Monat lang aus. Voraussetzung ist allerdings, dass Sie unser erster Testesser werden, Herr Klose!"
+    },
+    {
+     "who": "Moderator",
+     "text": "Dann verabreden Sie beide sich am besten unmittelbar nach unserer Sendung! Und wie machen Sie es, liebe Hörerinnen und Hörer? Schicken Sie uns Ihre besten Rezepte für übrig gebliebenes Essen, wir veröffentlichen sie auf unserer Internetseite. Frau Hauser, Herr Klose, herzlichen Dank für das unterhaltsame Gespräch. Ihnen allen wünsche ich einen angenehmen Abend und guten Appetit, falls Sie noch nicht gegessen haben!"
+    }
+   ]
+  }
+ },
+ "kommentar": {
+  "intro": "",
+  "schreibenSprechen": "Schreiben 1: Der erste Punkt fragt nach dem Verkauf und nicht nach dem Auto; Farbe, Alter und Preis allein reichen nicht. Schreiben 2: Patrick kritisiert zwei Dinge, die Kosten und den Druck der Kollegen; gute Beiträge gehen auf beides ein. Schreiben 3 verlangt neben Entschuldigung und Erklärung eine echte Frage: „Soll ich …?“ oder „Wie kann ich …?“. Sprechen 1: Der letzte Punkt lässt sich nur lösen, wenn man auf die eigenen Vorschläge von vorher zurückkommt (Orte, Tag); wer die vier Punkte einzeln abhakt, verliert Punkte bei der Interaktion. Sprechen 2: Beide Themen verlangen eine klare eigene Meinung auf Folie 4; ein bloßes „Beides ist gut“ ohne Begründung genügt nicht.",
+  "lesen": {
+   "1": {
+    "type": "P",
+    "note": "Der Kurs war ein Geburtstagsgeschenk für Vinzenz: „hatte ich ihm einen Goldwaschkurs in der Schweiz geschenkt“."
+   },
+   "2": {
+    "type": "A",
+    "note": "„Einen späteren Termin hätten wir kostenlos bekommen, aber davon wollte er überhaupt nichts hören“."
+   },
+   "3": {
+    "type": "P",
+    "note": "Er „trägt unter der Woche Briefe aus“, Gold wäscht er am Wochenende."
+   },
+   "4": {
+    "type": "P",
+    "note": "„Zwei Stunden lang fand ich ausschließlich Steine“, „den übrigen acht Teilnehmern ging es genauso“."
+   },
+   "5": {
+    "type": "A",
+    "note": "„als hätte er selbst stundenlang im Bach gestanden“ – er war noch gar nicht dort."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Im September, wenn sein Fuß wieder gesund ist, fahren wir gemeinsam hin“."
+   },
+   "7": {
+    "type": "W",
+    "note": "Globalfrage; „Getränk“ (a) und „Speisen“ (c) sind Wortfallen; b: Im Flugzeug schmeckt der Saft „fruchtig und angenehm süß“, sonst „muffig“."
+   },
+   "8": {
+    "type": "P",
+    "note": "Der alte Airbus „in einer riesigen Röhre steht“; „München“ (a) und „Schnupfen“ (b) sind Wortfallen."
+   },
+   "9": {
+    "type": "P",
+    "note": "„würzen viele Fluggesellschaften ihre Menüs inzwischen deutlich stärker“."
+   },
+   "10": {
+    "type": "W",
+    "note": "Globalfrage; „Lampe für Operationssäle“ (b) und „Schneefall“ (c) sind Wortfallen; a: Aus einem „misslungenen Versuch“ wurde ein Souvenir."
+   },
+   "11": {
+    "type": "A",
+    "note": "„Eigentlich suchte Erwin Perzy … nach einer helleren Lampe“; er war „Handwerker“ (b, W)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„das genaue Rezept bleibt jedoch streng geheim“; „Grieß ist es längst nicht mehr“ (b, Z)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„bringen wir nicht nur Sie nach Hause, sondern auch Ihren Wagen!“"
+   },
+   "14": {
+    "type": "P",
+    "note": "„Für alle, die nachts gearbeitet haben, servieren wir ab fünf Uhr morgens kühle Getränke“."
+   },
+   "15": {
+    "type": "B",
+    "note": "In den Lesesaal (i) kommt man „ausschließlich mit einem gültigen Studierendenausweis“."
+   },
+   "16": {
+    "type": "P",
+    "note": "Nachts treffen sich „übermüdete Eltern“ und „geben einander Ratschläge“."
+   },
+   "17": {
+    "type": "P",
+    "note": "Freiwillige „übernachten“ „auf unterschiedlichen Matratzen“ und bekommen dafür „80 € pro Nacht“."
+   },
+   "18": {
+    "type": "P",
+    "note": "„bereits ofenwarme Brötchen, Brezeln und belegte Brote, und zwar werktags ab zwei Uhr“."
+   },
+   "19": {
+    "type": "P",
+    "note": "„Kinder zwischen sieben und zwölf Jahren übernachten bei uns direkt vor dem riesigen Haifischbecken“."
+   },
+   "20": {
+    "type": "P",
+    "note": "„So ein Erlebnis kann kein Videospiel ersetzen“; Müll soll man „lieber bei den Verpackungen im Supermarkt“ vermeiden."
+   },
+   "21": {
+    "type": "K",
+    "note": "„Zugegeben, es sah wunderschön aus“, aber: „Heute würde ich eine solche Regel sofort unterschreiben“."
+   },
+   "22": {
+    "type": "P",
+    "note": "Alternativvorschlag: vorschreiben, „welches Material erlaubt ist“, dann „hätten“ die Kinder „weiterhin ihren Spaß“."
+   },
+   "23": {
+    "type": "P",
+    "note": "„Ein einfaches Nein, das überall und ohne Ausnahme gilt, würde dagegen jeder verstehen“."
+   },
+   "24": {
+    "type": "P",
+    "note": "„Seitdem frage ich mich wirklich, warum das andere überhaupt noch erlaubt ist“ = Es sollte verboten sein."
+   },
+   "25": {
+    "type": "K",
+    "note": "„Natürlich gehört Müll nicht in die Natur“, aber: „Dafür braucht man kein neues Gesetz“."
+   },
+   "26": {
+    "type": "P",
+    "note": "„Das ist doch lächerlich!“; „Mit solchen Vorschriften macht sich die Politik bloß unbeliebt“."
+   },
+   "27": {
+    "type": "P",
+    "note": "„ausschließlich in die hinterste Reihe eingelassen“ – hinein darf man also noch (a, N)."
+   },
+   "28": {
+    "type": "P",
+    "note": "„verleihen wir am Kiosk kleine Lautsprecher“; am Rand stehen nur „hohe Fahrzeuge“ (b, W)."
+   },
+   "29": {
+    "type": "P",
+    "note": "„Kuschelige Decken verteilen wir dafür kostenlos am Eingang“; der Motor bleibt „auch bei Minustemperaturen“ aus (a, N), und Geld zurück gibt es nur „bei dichtem Nebel“ (c, W)."
+   },
+   "30": {
+    "type": "P",
+    "note": "„Lediglich bei dichtem Nebel müssen wir Vorstellungen absagen“; „auch bei Regen und Schneefall“ wird gespielt (a, N)."
+   }
+  },
+  "hoeren": {
+   "1": {
+    "type": "W",
+    "note": "Das Navigationsgerät hat ihn „nach Halle in Westfalen geschickt“, das Konzert ist aber „in Halle an der Saale“."
+   },
+   "2": {
+    "type": "P",
+    "note": "„frag deshalb bitte unbedingt den Veranstalter“; „ihr braucht also keines auszuleihen“ (a, N), „beginnt auf keinen Fall ohne mich!“ (b, N)."
+   },
+   "3": {
+    "type": "P",
+    "note": "„Sobald es dunkel ist, bleiben die Türen geschlossen“."
+   },
+   "4": {
+    "type": "P",
+    "note": "„schließen Sie einfach für einen Augenblick die Augen“; „Licht“ (c) ist eine Wortfalle."
+   },
+   "5": {
+    "type": "Z",
+    "note": "Es findet „zum zehnten Mal“ statt; „ersten“ gehört zum Datum."
+   },
+   "6": {
+    "type": "P",
+    "note": "„Denken Sie bitte unbedingt an einen passenden Helm, denn vor Ort verleihen wir keine“; beim Bauen helfen „auch die Eltern“ (a, N)."
+   },
+   "7": {
+    "type": "Z",
+    "note": "„ab jetzt bleiben Ihnen noch genau sechzig Minuten“."
+   },
+   "8": {
+    "type": "P",
+    "note": "„hebt einfach die Hand, und wir holen es sofort ab“; aufstehen darf man „nur in Notfällen“ (a, N)."
+   },
+   "9": {
+    "type": "P",
+    "note": "„verschieben wir unseren Termin am besten auf Donnerstag um neun“, geplant war „morgen“."
+   },
+   "10": {
+    "type": "P",
+    "note": "„Räumen Sie bitte vorher sämtliche Blumentöpfe von den Fensterbänken“; „Leiter und Eimer bringe ich natürlich wieder selbst mit“ (b, N), „Schlafzimmer“ (c) ist eine Wortfalle."
+   },
+   "11": {
+    "type": "P",
+    "note": "„Gelernt habe ich ursprünglich Dachdeckerin“; die Mutter kann „bis heute nicht bei der Arbeit zuschauen“ (c, W)."
+   },
+   "12": {
+    "type": "P",
+    "note": "„Wir haben die Anlage extra für Ihren Besuch angehalten“; „Kaputt ist hier glücklicherweise nichts!“ (b, N), und es ist „ziemlich windig“ (c, N)."
+   },
+   "13": {
+    "type": "P",
+    "note": "„weil die Kurve vor der Kirche zu eng war“; das halbe Dorf stand „am Straßenrand“ (b, N)."
+   },
+   "14": {
+    "type": "P",
+    "note": "„die ersten acht Meter der Leiter hinaufzusteigen“; den Aufzug „dürfen leider nur ausgebildete Techniker benutzen“ (a, N)."
+   },
+   "15": {
+    "type": "P",
+    "note": "„davon wurde unser Freibad renoviert, das eigentlich schon für immer schließen sollte“."
+   },
+   "16": {
+    "type": "P",
+    "note": "„Seine Tochter reagiert allergisch auf Federn“."
+   },
+   "17": {
+    "type": "N",
+    "note": "„Kein bisschen, ich hatte früher noch nicht einmal einen Goldfisch!“"
+   },
+   "18": {
+    "type": "W",
+    "note": "Er konnte „das Klingeln meines Handys perfekt nachmachen“, deshalb suchte sie es ständig."
+   },
+   "19": {
+    "type": "P",
+    "note": "„alle haben so gelacht, dass wir die Besprechung unterbrechen mussten“."
+   },
+   "20": {
+    "type": "N",
+    "note": "„die Treppe schafft er allerdings noch nicht ohne Unterstützung“."
+   },
+   "21": {
+    "type": "W",
+    "note": "„Ohne ihn ist es in meiner Wohnung allerdings viel zu ruhig geworden“ – der Papagei fehlt ihr."
+   },
+   "22": {
+    "type": "P",
+    "note": "„Deshalb trinke ich jetzt jeden Sonntag bei Herrn Fink Kaffee“."
+   },
+   "23": {
+    "type": "P",
+    "note": "Hauser: „darunter hochwertiges Fleisch und teuren Fisch, den niemand auch nur probiert hatte“."
+   },
+   "24": {
+    "type": "P",
+    "note": "Klose: „Von einer solchen Regel hatte uns vorher niemand etwas erzählt“; bei Hauser „steht die Regel auf jedem Tisch“."
+   },
+   "25": {
+    "type": "S",
+    "note": "Der Moderator berichtet von Erfurt: „selbst für stehen gelassene Getränke bezahlt man zwei Euro zusätzlich“."
+   },
+   "26": {
+    "type": "P",
+    "note": "Klose: „bei den riesigen Portionen, die besonders ältere Menschen niemals schaffen“."
+   },
+   "27": {
+    "type": "P",
+    "note": "Hauser: „jedes Gericht von der Speisekarte bekommt man auch als halbe Portion“; Klose bekommt keinen Kinderteller."
+   },
+   "28": {
+    "type": "S",
+    "note": "Der Moderator: „weil ich dabei jedes Mal rot werde“; Klose nimmt seine Reste „immer“ mit."
+   },
+   "29": {
+    "type": "P",
+    "note": "Hauser: „Es geht am Monatsende an die Tafel“."
+   },
+   "30": {
+    "type": "P",
+    "note": "Klose: „belohnen diejenigen, die nichts übrig lassen“; Hauser übernimmt nur seine Idee."
+   }
+  }
+ }
+}
