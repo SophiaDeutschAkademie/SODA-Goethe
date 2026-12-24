@@ -40,7 +40,7 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 ## 작업 중인 Modelltest (2026.12.24)
 
-음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 Goethe B1 11–20회와 Goethe B2 8–11회가 그렇습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
+음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 Goethe B1 11–20회와 Goethe B2 8–12회가 그렇습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
 
 ## 링크 이름 (2026.12.24)
 
