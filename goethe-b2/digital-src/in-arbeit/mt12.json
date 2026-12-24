@@ -1,0 +1,1503 @@
+{
+  "id": 12,
+  "lesen": {
+    "t1": {
+      "instruction": "Sie lesen in einem Forum, wie Menschen über Urlaub am immer gleichen Ort denken. Auf welche der vier Personen treffen die einzelnen Aussagen zu? Die Personen können mehrmals gewählt werden.",
+      "forum": {
+        "title": "Jedes Jahr derselbe Urlaubsort – macht ihr das auch?",
+        "posts": [
+          {
+            "letter": "a",
+            "name": "Elke",
+            "time": "07.04. · 10:12 Uhr",
+            "paragraphs": [
+              "Seit siebenundzwanzig Jahren verbringen wir die ersten beiden Augustwochen auf Langeoog, immer in derselben Ferienwohnung mit Blick auf die Pferdeweide. Manche Bekannte finden das schrecklich langweilig, für mich beginnt die Erholung dagegen schon auf der Fähre. Ich muss weder Reiseführer lesen noch Unterkünfte vergleichen, und der Bäcker legt unsere Brötchen zurück, ohne dass wir etwas sagen müssen. Am Türrahmen in der Küche hat mein Mann jeden Sommer mit Bleistift festgehalten, wie groß die Kinder geworden sind, und inzwischen steht dort auch der Name unseres ersten Enkels. Nur ein einziges Mal haben wir uns zu einer Reise nach Mallorca überreden lassen. Das Hotel war komfortabel und das Wetter wesentlich besser als an der Nordsee, aber schon nach fünf Tagen wussten wir nichts mehr mit uns anzufangen. Bevor wir abreisen, reservieren wir übrigens jedes Mal gleich die Ferienwohnung für den nächsten Sommer."
+            ]
+          },
+          {
+            "letter": "b",
+            "name": "Levent",
+            "time": "07.04. · 21:40 Uhr",
+            "paragraphs": [
+              "Meine halbe Kindheit habe ich auf der Rückbank eines überladenen Autos verbracht. Jeden Sommer fuhren wir drei Tage lang quer durch Europa in das Dorf meiner Großeltern an der türkischen Schwarzmeerküste, während meine Mitschüler von Dänemark und Frankreich erzählten. Nach unserer Meinung hat uns Kinder niemand gefragt, und mit fünfzehn habe ich mir vorgenommen, nie wieder zweimal am selben Strand zu liegen. Daran habe ich mich fast zwanzig Jahre lang gehalten und in dieser Zeit neunzehn Länder besucht. Im letzten Frühjahr hat mir ein Onkel ein Foto von den Haselnusssträuchern hinter dem alten Haus geschickt, und plötzlich war alles wieder da. Damals kamen mir diese Wochen wie eine Strafe vor, heute weiß ich, dass ich nirgendwo sonst so frei herumlaufen durfte. Im August zeige ich meiner siebenjährigen Tochter das Dorf, allerdings nehmen wir diesmal das Flugzeug."
+            ]
+          },
+          {
+            "letter": "c",
+            "name": "Jutta",
+            "time": "08.04. · 15:26 Uhr",
+            "paragraphs": [
+              "Ich betrachte die Frage von der anderen Seite, denn mir gehört eine kleine Pension im Bayerischen Wald. Zwei Drittel meiner Gäste waren schon mindestens fünfmal hier, und ohne sie könnte ich im November gleich schließen. Ein Ehepaar aus Bremen kommt seit vierunddreißig Jahren, bringt mir selbst gemachte Marmelade mit und springt abends beim Kartenspielen ein, wenn jemand fehlt. Einfach ist es mit so treuen Gästen aber nicht immer. Als ich vor zwei Jahren die dunklen Möbel im Frühstücksraum durch helle ersetzt habe, gab es fast einen Aufstand, und eine Dame hat mich ernsthaft gebeten, wenigstens ihren Stammplatz wieder so einzurichten wie früher. Neue Gäste loben dagegen gerade diesen Raum. Ich selbst verreise übrigens höchstens alle drei Jahre und möchte dann möglichst weit weg, am liebsten ans Meer. Wälder sehe ich schließlich jeden Morgen aus dem Küchenfenster."
+            ]
+          },
+          {
+            "letter": "d",
+            "name": "Kai",
+            "time": "09.04. · 23:03 Uhr",
+            "paragraphs": [
+              "Auf der Welt gibt es fast zweihundert Länder, und ich bin schon achtunddreißig. Zweimal an denselben See zu fahren kann ich mir also einfach nicht leisten. In meinem Flur hängt eine riesige Karte, auf der ich jedes besuchte Land mit einer Nadel markiere, und spätestens im Januar beginne ich mit der Planung für den Sommer. Abends Reiseberichte zu lesen und Zugverbindungen zu vergleichen macht mir beinahe so viel Spaß wie die Reise selbst. Erholsam sind solche Reisen freilich nicht. Nach drei Wochen mit elf verschiedenen Unterkünften sitze ich montags mit dunklen Ringen unter den Augen im Büro, während mein Kollege vom immer gleichen Campingplatz zurückkommt und aussieht, als hätte er die ganze Zeit geschlafen. Manchmal beneide ich ihn ein wenig. Soll er allerdings von seinem Urlaub erzählen, ist er nach zwei Sätzen fertig, während ich mit meinem einen ganzen Abend füllen könnte."
+            ]
+          }
+        ]
+      },
+      "example": {
+        "no": "0",
+        "text": "Wer bucht schon am letzten Urlaubstag für das nächste Jahr?",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "1",
+          "text": "Für wen sind treue Urlauber wirtschaftlich wichtig?",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "text": "Wem macht bereits die Vorbereitung einer Reise Freude?",
+          "answer": "d"
+        },
+        {
+          "no": "3",
+          "text": "Wer konnte früher nicht über das Reiseziel mitbestimmen?",
+          "answer": "b"
+        },
+        {
+          "no": "4",
+          "text": "Wer wurde für eine Veränderung kritisiert?",
+          "answer": "c"
+        },
+        {
+          "no": "5",
+          "text": "Wer kehrt aus dem Urlaub erschöpft zurück?",
+          "answer": "d"
+        },
+        {
+          "no": "6",
+          "text": "Wem ist das Leben zu kurz für Wiederholungen?",
+          "answer": "d"
+        },
+        {
+          "no": "7",
+          "text": "Wer hat sich an einem neuen Urlaubsort gelangweilt?",
+          "answer": "a"
+        },
+        {
+          "no": "8",
+          "text": "Wessen Familie hat am Urlaubsort Spuren hinterlassen?",
+          "answer": "a"
+        },
+        {
+          "no": "9",
+          "text": "Wer denkt über frühere Reisen heute anders als damals?",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie lesen in einer Zeitschrift einen Artikel über die „essbare Stadt“ Andernach. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+      "title": "Pflücken erlaubt",
+      "lead": "In Andernach am Rhein wachsen Tomaten und Kräuter, wo früher nur Rasen war. Ernten darf dort jeder, doch nicht alle trauen sich.",
+      "paragraphs": [
+        "Frühmorgens, wenn die Geschäfte noch geschlossen sind, geht Marlies Thomsen mit einer Schere durch den alten Schlossgraben von Andernach und schneidet Petersilie für ihr Frühstück. [0] Zwischen der Stadtmauer und der Einkaufsstraße wachsen hier nämlich Kräuter, Möhren und Beeren, die niemandem allein gehören, sondern allen dreißigtausend Einwohnern.",
+        "Begonnen hat alles im Frühjahr 2010, als die Stadt statt Blumen etwa hundert verschiedene Tomatensorten pflanzen ließ. [10] Wer jahrzehntelang nur „Betreten verboten“ gelesen hatte, traute seinen Augen nicht. In den Jahren danach standen mal Bohnen, mal Kartoffeln und mal Kürbisse im Mittelpunkt.",
+        "Im Stadtrat war die Idee anfangs umstritten, und auch viele Anwohner blieben misstrauisch. [11] Eingetreten ist davon fast nichts, wohl auch weil kaum jemand mit Absicht zerstört, was ihm selbst gehört. Heute kann sich niemand mehr vorstellen, dass im Schlossgraben früher nur Gras gewachsen ist.",
+        "Überrascht waren viele auch darüber, dass die Stadt mit den neuen Pflanzen sogar Geld spart. [12] Kräuter, Beerensträucher und Obstbäume bleiben dagegen viele Jahre lang stehen und kosten deshalb nur einen kleinen Teil von dem, was die Stadt sonst für Blumen ausgeben müsste.",
+        "Um die Beete kümmern sich Menschen, die lange keine Arbeit gefunden haben und nun von erfahrenen Gärtnern angeleitet werden. [13] Leute, die früher achtlos an ihnen vorbeigegangen wären, bleiben stehen, fragen nach einem Rezept oder geben ungebeten Ratschläge zum Gießen.",
+        "Die größte Überraschung brachte allerdings eine Umfrage, an der einige Jahre später fast vierhundert Einwohner teilnahmen. [14] Auch Marlies Thomsen hört von ihren Nachbarn immer wieder, die Erdbeeren seien doch bestimmt für arme Leute gedacht, und außerdem könne man beim Pflücken beobachtet werden. Genutzt wird der Schlossgraben trotzdem, vor allem zum Spazierengehen und Ausruhen.",
+        "Andere Orte lassen sich davon nicht abschrecken. [15] Rund hundertfünfzig Gruppen kommen jedes Jahr nach Andernach, um sich den Schlossgraben zeigen zu lassen, und manche fahren mit einer vollen Tasche nach Hause. Marlies Thomsen freut sich darüber, denn nichts ist ihrer Meinung nach trauriger als eine Tomate, die verfault, weil alle zu höflich waren."
+      ],
+      "source": "aus einer deutschen Zeitschrift",
+      "example": {
+        "no": "0",
+        "text": "Verboten ist das keineswegs."
+      },
+      "sentences": {
+        "a": "Im Schlossgraben erleben sie, dass ihre Leistung geschätzt wird.",
+        "b": "Deshalb darf inzwischen nur noch am Wochenende geerntet werden.",
+        "c": "Auf den neuen Schildern stand plötzlich „Pflücken erlaubt“.",
+        "d": "Sieben von zehn hatten in den Beeten noch nie etwas geerntet.",
+        "e": "In Dutzenden von Gemeinden gibt es mittlerweile ähnliche Beete.",
+        "f": "Diese Regel gilt allerdings nur für die Bewohner der Altstadt.",
+        "g": "Befürchtet wurden zertretene Beete und Berge von Abfall.",
+        "h": "Blumenbeete müssen nämlich mehrmals im Jahr neu bepflanzt werden."
+      },
+      "unused": [
+        "b",
+        "f"
+      ],
+      "items": [
+        {
+          "no": "10",
+          "answer": "c"
+        },
+        {
+          "no": "11",
+          "answer": "g"
+        },
+        {
+          "no": "12",
+          "answer": "h"
+        },
+        {
+          "no": "13",
+          "answer": "a"
+        },
+        {
+          "no": "14",
+          "answer": "d"
+        },
+        {
+          "no": "15",
+          "answer": "e"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie lesen in einer Zeitung einen Artikel über Heimweh. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+      "tasksIntro": "Lesen Sie die Aufgaben 16 bis 21 zum Artikel „Wenn das Zuhause fehlt“. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "title": "Wenn das Zuhause fehlt",
+      "lead": "Es trifft Kinder im Ferienlager ebenso wie Erwachsene nach einem Umzug. Früher galt Heimweh sogar als lebensgefährlich. Ein Psychologe erklärt, was uns in der Fremde wirklich fehlt.",
+      "paragraphs": [
+        "Anfang Oktober ist das Wartezimmer von Benedikt Ritter jedes Jahr überfüllt. Der Psychologe berät Studierende, die zum ersten Mal weit entfernt von ihrer Familie leben und über Schlaflosigkeit, Bauchschmerzen oder Konzentrationsprobleme klagen. Erst nach einer Weile fällt zögernd das Wort Heimweh, das den meisten sichtlich peinlich ist.",
+        "Dabei sind sie in guter Gesellschaft. Schon 1688 beschrieb der Arzt Johannes Hofer das Heimweh als gefährliche Krankheit, unter der vor allem Schweizer Soldaten in fremden Ländern litten. Ein Kollege gab dem ungewohnten Luftdruck des Flachlands die Schuld, andere den heimatlichen Volksliedern. Als wirksamstes Medikament galt die Heimreise. Ein Berner Student, der in Basel schwer erkrankt war, soll sich schon unterwegs vollständig erholt haben.",
+        "Heute betrachtet man Heimweh als normale Reaktion auf eine fremde Umgebung. Vermisst werde dabei seltener der Ort als die Selbstverständlichkeit des Alltags, erklärt Ritter. Zu Hause wisse man, welcher Bus zum Krankenhaus fahre und wen man nachts anrufen könne, während am neuen Wohnort jede Kleinigkeit Aufmerksamkeit verlange. Eine portugiesische Studentin habe bei ihm geweint, weil sie im Supermarkt eine halbe Stunde lang vergeblich Hefe gesucht habe.",
+        "Wie verbreitet Heimweh ist, zeigt eine Untersuchung aus einem amerikanischen Ferienlager. Mehr als achtzig Prozent der befragten Jungen hatten dort an mindestens einem Tag Heimweh, doch nur wenige litten ernsthaft darunter. Geholfen haben ihnen vor allem Beschäftigung und vertrauliche Gespräche. Versprechen Eltern dagegen, ihr Kind jederzeit abzuholen, wartet es vom ersten Abend an darauf, dass sie ihr Wort halten.",
+        "Erwachsenen empfiehlt Ritter, die Verbindung zur Familie nicht abzubrechen, sie aber zu begrenzen. Wer jeden Abend zwei Stunden mit den Eltern telefoniere, wohne eigentlich immer noch bei ihnen. Ähnliches gelte für Berufstätige, die nach einem Umzug jedes Wochenende in die alte Heimat zurückfahren. Sie verpassten ausgerechnet jene Tage, an denen in der neuen Stadt Freundschaften entstünden.",
+        "Weniger bekannt ist, dass auch die Rückkehr wehtun kann. Wer nach einem Auslandsjahr heimkommt, stellt oft enttäuscht fest, dass die Freunde andere Gesprächsthemen haben und das eigene Zimmer als Abstellraum dient. Viele vermissen dann plötzlich die Stadt, aus der sie anfangs am liebsten geflohen wären. Ritter hält das für ein gutes Zeichen, denn offenbar könne man an mehreren Orten zu Hause sein.",
+        "Auch der Psychologe selbst ist vor Heimweh nicht geschützt. Er stammt von der Nordseeküste, lebt seit neunzehn Jahren in Süddeutschland und besitzt für schwierige Tage eine besondere Aufnahme, auf der zwanzig Minuten lang nur Wind und Möwen zu hören sind. Seine Studierenden lachen meistens, wenn er ihnen davon erzählt, holen dann aber ihre Telefone heraus und spielen ihm vor, was sie selbst heimlich gespeichert haben."
+      ],
+      "source": "aus einer deutschen Tageszeitung",
+      "example": {
+        "no": "0",
+        "stem": "Die meisten Studierenden, die Ritter berät, …",
+        "options": {
+          "a": "geben ihr Heimweh ungern zu.",
+          "b": "möchten ihr Studium abbrechen.",
+          "c": "leiden an einer ernsten Krankheit."
+        },
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "16",
+          "stem": "Der Student aus Bern wurde gesund, …",
+          "options": {
+            "a": "weil er Volkslieder hörte.",
+            "b": "noch bevor er zu Hause war.",
+            "c": "als ihn ein Arzt behandelte."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "17",
+          "stem": "Laut Ritter vermissen die Studierenden vor allem …",
+          "options": {
+            "a": "die Lebensmittel ihrer Heimat.",
+            "b": "den Ort ihrer Kindheit.",
+            "c": "das Gefühl, sich auszukennen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "18",
+          "stem": "Gegen Heimweh hilft es Kindern nicht, wenn sie …",
+          "options": {
+            "a": "den Tag über viel unternehmen.",
+            "b": "mit jemandem offen darüber sprechen.",
+            "c": "auf eine Abholung hoffen können."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "19",
+          "stem": "Wer jedes Wochenende in die alte Heimat fährt, …",
+          "options": {
+            "a": "findet schwerer neue Freunde.",
+            "b": "telefoniert seltener mit den Eltern.",
+            "c": "fühlt sich im Beruf oft erschöpft."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "20",
+          "stem": "Ritter freut sich, wenn Rückkehrer …",
+          "options": {
+            "a": "ihr altes Zimmer wieder benutzen können.",
+            "b": "sich nach dem Ausland zurücksehnen.",
+            "c": "ihre alten Freunde wiedersehen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "21",
+          "stem": "Wenn Ritter selbst Heimweh hat, …",
+          "options": {
+            "a": "hört er Lieder aus seiner Kindheit.",
+            "b": "helfen ihm Geräusche von der Küste.",
+            "c": "fährt er für einige Tage an die Nordsee."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie lesen in einer Zeitschrift Meinungsäußerungen zur Frage, ob Firmen Hunde im Büro erlauben sollten. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Die Äußerung a ist das Beispiel und kann nicht noch einmal verwendet werden.",
+      "title": "Vier Pfoten im Büro?",
+      "example": {
+        "no": "0",
+        "text": "Damit gewinnt man neue Mitarbeiter",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "22",
+          "text": "Ohne feste Absprachen endet das im Streit",
+          "answer": "d"
+        },
+        {
+          "no": "23",
+          "text": "„Der tut nichts“ hilft niemandem, der sich fürchtet",
+          "answer": "h"
+        },
+        {
+          "no": "24",
+          "text": "Davon profitieren auch Kollegen ohne eigenes Tier",
+          "answer": "f"
+        },
+        {
+          "no": "25",
+          "text": "Dem Hund selbst tut man damit keinen Gefallen",
+          "answer": "e"
+        },
+        {
+          "no": "26",
+          "text": "Längst nicht jeder Beruf lässt diese Freiheit zu",
+          "answer": "g"
+        },
+        {
+          "no": "27",
+          "text": "Ein offenes Fenster löst mein Problem nicht",
+          "answer": "b"
+        }
+      ],
+      "texts": [
+        {
+          "letter": "a",
+          "text": "Seit unsere Firma Hunde erlaubt, bewerben sich auf jede freie Stelle doppelt so viele Interessenten wie früher. Im Vorstellungsgespräch sprechen die meisten zuerst über ihren Hund und dann erst über das Gehalt. Günstiger kann ein Arbeitgeber eigentlich nicht für sich werben.",
+          "byline": "Ingo, Zwickau"
+        },
+        {
+          "letter": "b",
+          "text": "Sobald der Hund meiner Kollegin das Büro betritt, beginnen meine Augen zu tränen, und ohne Medikamente bekomme ich nach einer Stunde kaum noch Luft. Meine Vorgesetzte hat daraufhin vorgeschlagen, häufiger zu lüften. Die Tierhaare auf dem Teppichboden beeindruckt das leider überhaupt nicht.",
+          "byline": "Natalie, Coburg"
+        },
+        {
+          "letter": "c",
+          "text": "Mein Dackel schläft meistens unter dem Schreibtisch und schnarcht dabei so laut, dass mich neulich ein Kunde am Telefon fragte, ob er mich geweckt habe. Seitdem erkundigt er sich bei jedem Anruf zuerst nach dem Hund und bestellt anschließend auffallend gut gelaunt.",
+          "byline": "Walter, Celle"
+        },
+        {
+          "letter": "d",
+          "text": "Bei uns sind höchstens zwei Hunde pro Etage zugelassen, in der Küche haben sie nichts zu suchen, und vor der endgültigen Erlaubnis steht ein Probetag. Seit diese Vereinbarungen schriftlich festgelegt sind, hat sich niemand mehr beschwert, während wir vorher fast täglich diskutierten.",
+          "byline": "Sandra, Reutlingen"
+        },
+        {
+          "letter": "e",
+          "text": "Als Tierarzt behandle ich immer mehr Hunde, die mit ihrem Arbeitstag überfordert sind, weil ständig Telefone klingeln, Fremde sich über sie beugen und zum Schlafen nur ein harter Platz neben dem Drucker bleibt. Acht Stunden bei einer Hundesitterin wären für die meisten wesentlich angenehmer.",
+          "byline": "Hannes, Landshut"
+        },
+        {
+          "letter": "f",
+          "text": "Ich besitze gar keinen Hund, aber seit unser Buchhalter einen mitbringt, begleite ich die beiden mittags in den Park, statt wie früher am Schreibtisch weiterzuarbeiten. Nachmittags kann ich mich jetzt deutlich besser konzentrieren, und meine Rückenschmerzen sind nach wenigen Wochen vollständig verschwunden.",
+          "byline": "Corinna, Husum"
+        },
+        {
+          "letter": "g",
+          "text": "Solche Diskussionen führen hauptsächlich Leute, die am Schreibtisch arbeiten. Ich koche in einem Krankenhaus, meine Frau fährt Straßenbahn, und unser Hund muss selbstverständlich zu Hause bleiben. Statt Büroangestellte zu bevorzugen, sollte man lieber bezahlbare Betreuungsplätze für die Hunde aller Beschäftigten einrichten.",
+          "byline": "Dennis, Worms"
+        },
+        {
+          "letter": "h",
+          "text": "Mit sechs Jahren bin ich von einem Schäferhund gebissen worden, und seither mache ich um jeden Hund einen großen Bogen. In einem engen Büro ist das unmöglich. Meine Kollegen versichern mir zwar ständig, ihre Hunde seien vollkommen harmlos, aber mein Herz klopft trotzdem.",
+          "byline": "Yvonne, Stade"
+        }
+      ],
+      "unused": [
+        "c"
+      ]
+    },
+    "t5": {
+      "instruction": "Sie möchten ein Paket verschicken und lesen die Versandbedingungen. Welche der Überschriften aus dem Inhaltsverzeichnis passen zu den Paragrafen? Vier Überschriften werden nicht gebraucht.",
+      "title": "Versandbedingungen",
+      "subtitle": "Paketdienst „Blauer Bote“ · Stand 1. April",
+      "headings": {
+        "a": "Größe und Gewicht",
+        "b": "Preise und Bezahlung",
+        "c": "Verbotene Inhalte",
+        "d": "Abwesenheit des Empfängers",
+        "e": "Verpackung und Beschriftung",
+        "f": "Sendungen ins Ausland",
+        "g": "Sendungsverfolgung",
+        "h": "Verlust und Beschädigung"
+      },
+      "unused": [
+        "a",
+        "b",
+        "f",
+        "g"
+      ],
+      "example": {
+        "no": "0",
+        "label": "§ 0",
+        "paragraphs": [
+          "Vom Versand ausgeschlossen sind leicht brennbare Flüssigkeiten, lebende Tiere, Bargeld sowie Ausweise. Entdeckt der Paketdienst nachträglich einen solchen Inhalt, hält er die Sendung an; sämtliche Kosten, die dadurch entstehen, trägt der Absender. Ausnahmen müssen vorher schriftlich vereinbart werden."
+        ],
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "28",
+          "label": "§ 28",
+          "paragraphs": [
+            "Der Absender verwendet einen stabilen Karton, dessen Größe dem Inhalt entspricht, und schützt zerbrechliche Gegenstände mit ausreichendem Füllmaterial. Alte Aufkleber sind vollständig zu entfernen; die Anschrift des Empfängers muss gut lesbar auf der größten Seite des Pakets stehen."
+          ],
+          "answer": "e"
+        },
+        {
+          "no": "29",
+          "label": "§ 29",
+          "paragraphs": [
+            "Ist an der angegebenen Adresse niemand anzutreffen, wird die Sendung einem Nachbarn übergeben oder in der nächstgelegenen Filiale hinterlegt. Dort liegt sie sieben Werktage kostenlos bereit; wird sie innerhalb dieser Frist nicht abgeholt, erhält der Absender sie unaufgefordert zurück."
+          ],
+          "answer": "d"
+        },
+        {
+          "no": "30",
+          "label": "§ 30",
+          "paragraphs": [
+            "Kommt eine Sendung nicht oder in mangelhaftem Zustand an, ersetzt der Paketdienst den nachgewiesenen Wert bis höchstens fünfhundert Euro. Sichtbare Mängel sind gleich bei der Übergabe mitzuteilen; für Gegenstände, die unzureichend verpackt waren, besteht kein Anspruch auf eine Entschädigung."
+          ],
+          "answer": "h"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": [
+        {
+          "no": "01",
+          "type": "rf",
+          "text": "Die Frau hat es mit ihrem Auftrag eilig.",
+          "answer": "R"
+        },
+        {
+          "no": "02",
+          "type": "abc",
+          "stem": "Die Frau bekommt ihre Arbeit …",
+          "options": {
+            "a": "erst am nächsten Morgen.",
+            "b": "in einem anderen Geschäft.",
+            "c": "kurz nach sechzehn Uhr."
+          },
+          "answer": "b"
+        }
+      ],
+      "texts": [
+        {
+          "label": "Text 1",
+          "items": [
+            {
+              "no": "1",
+              "type": "rf",
+              "text": "Die Bahn hat einen Sitzplatz versehentlich doppelt vergeben.",
+              "answer": "F"
+            },
+            {
+              "no": "2",
+              "type": "abc",
+              "stem": "Der Mann will jetzt …",
+              "options": {
+                "a": "beim nächsten Halt aussteigen.",
+                "b": "sich einen anderen Platz suchen.",
+                "c": "mit dem Personal sprechen."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 2",
+          "items": [
+            {
+              "no": "3",
+              "type": "rf",
+              "text": "Die Sprecherin informiert über das Thema einer neuen Folge.",
+              "answer": "R"
+            },
+            {
+              "no": "4",
+              "type": "abc",
+              "stem": "Wer in der nächsten Folge mitmachen möchte, soll …",
+              "options": {
+                "a": "bis Freitag anrufen.",
+                "b": "seine Geschichte aufschreiben.",
+                "c": "einen Tonbeitrag schicken."
+              },
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "label": "Text 3",
+          "items": [
+            {
+              "no": "5",
+              "type": "rf",
+              "text": "Die beiden sprechen über einen Fehler im Werbematerial.",
+              "answer": "R"
+            },
+            {
+              "no": "6",
+              "type": "abc",
+              "stem": "Am Wochenende wollen die beiden …",
+              "options": {
+                "a": "neue Prospekte drucken lassen.",
+                "b": "das falsche Wort verdecken.",
+                "c": "den Stand auf der Messe aufbauen."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 4",
+          "items": [
+            {
+              "no": "7",
+              "type": "rf",
+              "text": "Der Mann erinnert sich an seine eigene Hochzeit.",
+              "answer": "F"
+            },
+            {
+              "no": "8",
+              "type": "abc",
+              "stem": "Für seine Reden sucht der Mann vor allem …",
+              "options": {
+                "a": "besonders romantische Momente.",
+                "b": "kleine gemeinsame Pannen.",
+                "c": "Erinnerungen der Eltern."
+              },
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "label": "Text 5",
+          "items": [
+            {
+              "no": "9",
+              "type": "rf",
+              "text": "Der Mann möchte mit dem Töpfern wieder aufhören.",
+              "answer": "F"
+            },
+            {
+              "no": "10",
+              "type": "abc",
+              "stem": "Dem Mann hat im Kurs besonders gefallen, dass er …",
+              "options": {
+                "a": "gut abschalten konnte.",
+                "b": "ein Geschenk herstellen konnte.",
+                "c": "sein Talent entdeckt hat."
+              },
+              "answer": "a"
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "context": "In der Sendung „Kultur im Gespräch“ spricht der Moderator mit der Kostümbildnerin Henriette Bergmann über ihre Arbeit beim Film.",
+      "items": [
+        {
+          "no": "11",
+          "stem": "Womit beginnt Frau Bergmann ihre Arbeit an einem Film?",
+          "options": {
+            "a": "Mit dem Leben der Figuren.",
+            "b": "Mit der Wahl der Stoffe.",
+            "c": "Mit der Berechnung der Kosten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "12",
+          "stem": "Warum lässt Frau Bergmann die meisten Kostüme neu nähen?",
+          "options": {
+            "a": "Sie braucht sie in mehrfacher Ausführung.",
+            "b": "Gebrauchte Kleidung lässt sich schwer reinigen.",
+            "c": "Sie sollen möglichst sauber aussehen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "13",
+          "stem": "Frau Bergmann zeigt manchmal absichtlich etwas Falsches, weil …",
+          "options": {
+            "a": "in Museen Beispiele fehlen.",
+            "b": "das Publikum es so erwartet.",
+            "c": "leuchtende Stoffe zu teuer sind."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "14",
+          "stem": "Die Schauspielerin wollte zu kleine Schuhe, …",
+          "options": {
+            "a": "um ihre Rolle besser zu spielen.",
+            "b": "weil sie ihr besonders gut gefielen.",
+            "c": "weil die Figur arm sein sollte."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "15",
+          "stem": "Auf welches Kostüm ist Frau Bergmann besonders stolz?",
+          "options": {
+            "a": "Auf eines, das eine Königin getragen hat.",
+            "b": "Auf eines, das in Kritiken gelobt wurde.",
+            "c": "Auf eines, das niemandem auffiel."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "16",
+          "stem": "Was macht Frau Bergmann Sorgen?",
+          "options": {
+            "a": "Die Bilder aus dem Computer.",
+            "b": "Der Verkauf ihrer alten Kostüme.",
+            "c": "Der wachsende Zeitdruck."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Familienbetriebe“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "speakers": {
+        "a": "Moderatorin",
+        "b": "Herr Hauser, Berater",
+        "c": "Frau Stadler, Winzerin"
+      },
+      "example": {
+        "no": "0",
+        "text": "Mit meinem Vater könnte ich nicht zusammenarbeiten.",
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "17",
+          "text": "Zur Übernahme des Betriebs hat mich niemand gezwungen.",
+          "answer": "c"
+        },
+        {
+          "no": "18",
+          "text": "Arbeit und Privatleben lassen sich kaum trennen.",
+          "answer": "c"
+        },
+        {
+          "no": "19",
+          "text": "Viele Chefs planen ihren Abschied zu spät.",
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "text": "Erben müssen sich mehr beweisen als andere.",
+          "answer": "a"
+        },
+        {
+          "no": "21",
+          "text": "Eine fremde Führungskraft kann ein Vorteil sein.",
+          "answer": "b"
+        },
+        {
+          "no": "22",
+          "text": "In Familiengeschäften kaufe ich besonders gern ein.",
+          "answer": "a"
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Der erste Eindruck“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "23",
+          "stem": "Frau Lindemann vermutet, dass die Zuhörer …",
+          "options": {
+            "a": "sie schon beurteilt haben.",
+            "b": "ihr Thema schon kennen.",
+            "c": "viele Fragen stellen möchten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "24",
+          "stem": "Wer die Gesichter länger sah, …",
+          "options": {
+            "a": "urteilte kaum anders.",
+            "b": "fand sie sympathischer.",
+            "c": "erkannte sie wieder."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "25",
+          "stem": "Wer eine Brille trägt, …",
+          "options": {
+            "a": "erhält öfter eine zweite Chance.",
+            "b": "profitiert davon nur kurz.",
+            "c": "wirkt im Gespräch klüger."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "stem": "Die Sieben-Prozent-Regel …",
+          "options": {
+            "a": "wurde inzwischen mehrfach bestätigt.",
+            "b": "stammt aus einem Ratgeber.",
+            "c": "wird häufig falsch verstanden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "27",
+          "stem": "Ein schlechter Eindruck bestätigt sich, weil man …",
+          "options": {
+            "a": "den anderen genauer beobachtet.",
+            "b": "sich selbst anders verhält.",
+            "c": "keine Antwort bekommt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "stem": "Nach einem Bewerbungsgespräch sollen alle …",
+          "options": {
+            "a": "sofort miteinander diskutieren.",
+            "b": "den Bewerber noch einmal einladen.",
+            "c": "ihr Urteil zuerst notieren."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "stem": "Einen guten Eindruck macht, wer …",
+          "options": {
+            "a": "Interesse am anderen zeigt.",
+            "b": "passende Gesten geübt hat.",
+            "c": "offen von seinen Erfolgen erzählt."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "stem": "Nach Gesprächen mit Fremden …",
+          "options": {
+            "a": "beurteilt man andere zu streng.",
+            "b": "bleiben viele in Kontakt.",
+            "c": "ist man mit sich zu streng."
+          },
+          "answer": "c"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Das Modul Schreiben hat zwei Teile. In Teil 1 schreiben Sie einen Forumsbeitrag. In Teil 2 schreiben Sie eine Nachricht. Sie können mit jeder Aufgabe beginnen. Schreiben Sie Ihre Texte auf die Antwortbogen. Wörterbücher und Mobiltelefone sind nicht erlaubt.",
+    "tasks": [
+      {
+        "no": 1,
+        "minutes": 50,
+        "words": 150,
+        "situation": [
+          "Sie schreiben einen Forumsbeitrag zum Thema „Nachhilfeunterricht“."
+        ],
+        "points": [
+          "Äußern Sie Ihre Meinung zu bezahlter Nachhilfe.",
+          "Nennen Sie Gründe, warum viele Eltern für Nachhilfe bezahlen.",
+          "Nennen Sie andere Möglichkeiten, Schülerinnen und Schülern zu helfen.",
+          "Nennen Sie Vorteile dieser anderen Möglichkeiten."
+        ],
+        "instruction": "Denken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+        "model": {
+          "label": "Forumsbeitrag, ca. 160 Wörter",
+          "text": "Hallo zusammen,\n\nmein jüngerer Bruder geht zweimal in der Woche zur Nachhilfe, deshalb beschäftigt mich dieses Thema schon länger.\n\nBezahlte Nachhilfe finde ich sinnvoll, wenn jemand lange krank war oder die Schule gewechselt hat. Als Dauerlösung halte ich sie jedoch für problematisch, weil sie Familien benachteiligt, die wenig Geld haben.\n\nDass trotzdem so viele Eltern dafür bezahlen, hat mehrere Gründe. Die Klassen sind groß, und den Lehrkräften fehlt die Zeit, alles noch einmal zu erklären. Außerdem wünschen sich viele Eltern gute Noten für ihr Kind, können ihm in Mathematik ab der zehnten Klasse aber nicht mehr selbst helfen.\n\nDabei gibt es andere Möglichkeiten. Ältere Schüler können jüngere unterrichten, manche Schulen bieten nachmittags eine Hausaufgabenbetreuung an, und im Internet findet man gute Erklärvideos.\n\nTeuer ist davon nichts. Wer mit einem älteren Schüler lernt, traut sich außerdem eher, eine Frage zum dritten Mal zu stellen, und auch der Ältere wiederholt dabei den Stoff.\n\nMein Vorschlag wäre deshalb: erst Mitschüler fragen, dann bezahlen. Was meint ihr dazu?"
+        },
+        "typicalErrors": "Punkt 3 verfehlt (andere Nachhilfeinstitute statt anderer Hilfen) · keine eigene Meinung · zu kurz."
+      },
+      {
+        "no": 2,
+        "minutes": 25,
+        "words": 100,
+        "situation": [
+          "Sie arbeiten im Kundenservice eines Stromanbieters. Ihr Vorgesetzter, Herr Kessler, hat Ihnen angeboten, ab Januar das Team zu leiten. Sie möchten diese Aufgabe zurzeit aber nicht übernehmen. Schreiben Sie eine Nachricht an Herrn Kessler."
+        ],
+        "points": [
+          "Bedanken Sie sich für das Angebot.",
+          "Erklären Sie, warum Sie es zurzeit nicht annehmen können.",
+          "Machen Sie einen Vorschlag, wie das Team trotzdem gut geleitet werden kann.",
+          "Zeigen Sie Verständnis für die Situation Ihres Vorgesetzten."
+        ],
+        "instruction": "Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+        "model": {
+          "label": "Nachricht an den Vorgesetzten, ca. 120 Wörter",
+          "text": "Betreff: Ihr Angebot zur Teamleitung\n\nSehr geehrter Herr Kessler,\n\nherzlichen Dank, dass Sie mir die Teamleitung ab Januar zutrauen. Darüber habe ich mich sehr gefreut.\n\nLeider kann ich Ihr Angebot zurzeit nicht annehmen: Bis zum Sommer mache ich eine Weiterbildung zur Energieberaterin und habe an drei Abenden in der Woche Unterricht. Beides zusammen könnte ich nicht so gut erledigen, wie Sie es zu Recht erwarten.\n\nMir ist bewusst, dass Sie schnell eine Lösung brauchen, weil Frau Albers uns schon im Dezember verlässt.\n\nDeshalb schlage ich vor, die Leitung bis zum Sommer aufzuteilen. Frau Zander könnte die Dienstpläne schreiben, und ich würde mich um neue Kolleginnen und Kollegen kümmern. Danach könnten wir gern noch einmal über Ihr Angebot sprechen.\n\nMit freundlichen Grüßen\nMarina Stoll"
+        },
+        "typicalErrors": "Absage ohne Begründung · Dank vergessen · kein Vorschlag · Hallo Herr Kessler oder LG."
+      }
+    ]
+  },
+  "index": {
+    "hoeren": {
+      "t1": "Fünf kurze Texte",
+      "t2": "Interview mit einer Kostümbildnerin: Arbeit beim Film",
+      "t3": "Radiogespräch: Familienbetriebe",
+      "t4": "Vortrag: Der erste Eindruck"
+    },
+    "schreiben": [
+      "Forumsbeitrag: Nachhilfeunterricht",
+      "Nachricht an den Vorgesetzten"
+    ],
+    "sprechen": {
+      "vortrag": [
+        "Gut durch den Winter",
+        "Die Wohnung gestalten",
+        "Zeit unterwegs nutzen",
+        "Treffpunkte in der Stadt"
+      ],
+      "diskussion": "Sollte es in Supermärkten nur noch Selbstbedienungskassen geben?"
+    }
+  },
+  "notes": "Aus den Inhaltsdaten von Goethe B2 Modelltest 12 erzeugt und mit dem Text des PDFs abgeglichen; Antworten aus dem Lösungsschlüssel (S. 17), Musterlösungen von S. 18.",
+  "kommentar": {
+    "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Durchführungsbestimmungen zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Der Schwierigkeitsgrad entsteht nicht durch längere Texte, sondern durch freiere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
+    "fallen": {
+      "P": "Paraphrase – die Lösung steht nicht wörtlich im Text (soll sich schon unterwegs vollständig erholt haben → noch bevor er zu Hause war; laden Sie die Aufnahme bis Freitag … hoch → einen Tonbeitrag schicken).",
+      "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option (die Volkslieder kommen vor, galten aber als Ursache und nicht als Heilmittel).",
+      "A": "Erwartung vs. Ergebnis – Im Gegenteil, mein Vater hat mir abgeraten; Eher nicht, denn aus meiner Vase ist zuerst eine Schüssel geworden; unterschätzten die meisten.",
+      "K": "Konzession – Die Fotos schon, aber …; Auf dem Papier schon, aber …; Das Drucken ist kein Problem, aber …: Erst der zweite Teil zählt.",
+      "I": "Implikation – die Aussage muss erschlossen werden (Wann Feierabend ist, weiß bei uns niemand → Arbeit und Privatleben lassen sich kaum trennen).",
+      "N": "Negation/Einschränkung – nur, kaum, erst, weder … noch, nicht einmal, keine einzige, jedenfalls nicht … sondern.",
+      "S": "Sprecher/Quelle – wer sagt es? Die Moderatorin spricht über ihren eigenen Vater und urteilt selbst über Erben und kleine Geschäfte; das klingt wie eine Frage an die Gäste, ist aber ihre Meinung.",
+      "T": "Textgrammatik – Lesen 2: Verweiswörter (davon, an ihnen, ihre Leistung), Konnektoren (nämlich, dagegen, auch) und fehlende Bezugswörter entscheiden."
+    },
+    "lesen": {
+      "1": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ohne sie könnte ich im November gleich schließen“ – gemeint sind die Stammgäste."
+      },
+      "2": {
+        "answer": "d",
+        "type": "P",
+        "note": "„macht mir beinahe so viel Spaß wie die Reise selbst“."
+      },
+      "3": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Nach unserer Meinung hat uns Kinder niemand gefragt“."
+      },
+      "4": {
+        "answer": "c",
+        "type": "P",
+        "note": "„gab es fast einen Aufstand“ – wegen der hellen Möbel."
+      },
+      "5": {
+        "answer": "d",
+        "type": "P",
+        "note": "„mit dunklen Ringen unter den Augen im Büro“."
+      },
+      "6": {
+        "answer": "d",
+        "type": "I",
+        "note": "„kann ich mir also einfach nicht leisten“: Ihm fehlt die Zeit, nicht das Geld."
+      },
+      "7": {
+        "answer": "a",
+        "type": "P",
+        "note": "„wussten wir nichts mehr mit uns anzufangen“ – auf Mallorca, nicht auf Langeoog."
+      },
+      "8": {
+        "answer": "a",
+        "type": "I",
+        "note": "„mit Bleistift festgehalten, wie groß die Kinder geworden sind“."
+      },
+      "9": {
+        "answer": "b",
+        "type": "P",
+        "note": "„Damals kamen mir diese Wochen wie eine Strafe vor, heute weiß ich“."
+      },
+      "10": {
+        "answer": "c",
+        "type": "T",
+        "note": "„gelesen hatte“ im Folgesatz setzt die Schilder voraus; h gehört zu den Kosten."
+      },
+      "11": {
+        "answer": "g",
+        "type": "T",
+        "note": "„davon“ im Folgesatz = zertretene Beete und Abfall; „misstrauisch“ führt darauf hin."
+      },
+      "12": {
+        "answer": "h",
+        "type": "T",
+        "note": "„nämlich“ begründet, warum die Stadt spart; „dagegen“ stellt Kräuter und Obstbäume gegenüber."
+      },
+      "13": {
+        "answer": "a",
+        "type": "T",
+        "note": "„sie“ = die Menschen, die die Beete pflegen; „an ihnen“ schließt daran an."
+      },
+      "14": {
+        "answer": "d",
+        "type": "T",
+        "note": "„Sieben von zehn“ ist das Ergebnis der Umfrage; „Auch Marlies Thomsen“ knüpft daran an."
+      },
+      "15": {
+        "answer": "e",
+        "type": "T",
+        "note": "„ähnliche Beete“ belegt, dass andere Orte sich nicht abschrecken lassen."
+      },
+      "16": {
+        "answer": "b",
+        "type": "P",
+        "note": "„soll sich schon unterwegs vollständig erholt haben“; a: Volkslieder galten als Ursache."
+      },
+      "17": {
+        "answer": "c",
+        "type": "P",
+        "note": "„die Selbstverständlichkeit des Alltags“; b: Der Ort wird „seltener“ vermisst."
+      },
+      "18": {
+        "answer": "c",
+        "type": "I",
+        "note": "„wartet es vom ersten Abend an darauf“; a, b: „Beschäftigung und vertrauliche Gespräche“ halfen."
+      },
+      "19": {
+        "answer": "a",
+        "type": "P",
+        "note": "„jene Tage, an denen in der neuen Stadt Freundschaften entstünden“."
+      },
+      "20": {
+        "answer": "b",
+        "type": "P",
+        "note": "„vermissen dann plötzlich die Stadt“ ist für Ritter „ein gutes Zeichen“; a: Das Zimmer ist inzwischen Abstellraum."
+      },
+      "21": {
+        "answer": "b",
+        "type": "P",
+        "note": "„zwanzig Minuten lang nur Wind und Möwen“; a: Lieder sind auf der Aufnahme nicht zu hören."
+      },
+      "22": {
+        "answer": "d",
+        "type": "P",
+        "note": "„Seit diese Vereinbarungen schriftlich festgelegt sind, hat sich niemand mehr beschwert“."
+      },
+      "23": {
+        "answer": "h",
+        "type": "P",
+        "note": "„ihre Hunde seien vollkommen harmlos, aber mein Herz klopft trotzdem“."
+      },
+      "24": {
+        "answer": "f",
+        "type": "P",
+        "note": "„Ich besitze gar keinen Hund“, aber: „Nachmittags kann ich mich jetzt deutlich besser konzentrieren“."
+      },
+      "25": {
+        "answer": "e",
+        "type": "P",
+        "note": "„die mit ihrem Arbeitstag überfordert sind“; „ein harter Platz neben dem Drucker“."
+      },
+      "26": {
+        "answer": "g",
+        "type": "I",
+        "note": "„Ich koche in einem Krankenhaus, meine Frau fährt Straßenbahn“."
+      },
+      "27": {
+        "answer": "b",
+        "type": "P",
+        "note": "„häufiger zu lüften“ hilft nicht gegen die Tierhaare; h hat Angst, aber keine Allergie."
+      },
+      "28": {
+        "answer": "e",
+        "type": "W",
+        "note": "„einen stabilen Karton“, „Alte Aufkleber“; „Größe“ verleitet zu a, „Empfängers“ zu d."
+      },
+      "29": {
+        "answer": "d",
+        "type": "W",
+        "note": "„niemand anzutreffen“, „einem Nachbarn übergeben“; „kostenlos“ verleitet zu b."
+      },
+      "30": {
+        "answer": "h",
+        "type": "W",
+        "note": "„nicht oder in mangelhaftem Zustand“; „unzureichend verpackt“ verleitet zu e, „Euro“ zu b."
+      }
+    },
+    "hoeren": {
+      "1": {
+        "answer": "F",
+        "type": "W",
+        "note": "Der Mann hat einen Platz „für den Vierzehnten“, also für den nächsten Tag."
+      },
+      "2": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ich suche lieber gleich die Zugbegleiterin“; b: Von einem anderen Platz spricht niemand."
+      },
+      "3": {
+        "answer": "R",
+        "type": "P",
+        "note": "„noch ein kurzer Blick auf die nächste Folge“."
+      },
+      "4": {
+        "answer": "c",
+        "type": "P",
+        "note": "„laden Sie die Aufnahme bis Freitag auf unserer Internetseite hoch“; b wird nicht gesendet."
+      },
+      "5": {
+        "answer": "R",
+        "type": "P",
+        "note": "Auf dem Prospekt steht „Ruhe und Enttäuschung“, gemeint war aber „Entspannung“."
+      },
+      "6": {
+        "answer": "b",
+        "type": "P",
+        "note": "„kleben sie am Wochenende selbst darüber“; a: Dafür fehlen „mindestens zehn Tage“."
+      },
+      "7": {
+        "answer": "F",
+        "type": "W",
+        "note": "Er hält beruflich „auf Hochzeiten die Rede“ und erzählt nicht von seiner eigenen."
+      },
+      "8": {
+        "answer": "b",
+        "type": "P",
+        "note": "„deshalb interessieren mich eher die kleinen Katastrophen“; a: „klingen meistens alle gleich“."
+      },
+      "9": {
+        "answer": "F",
+        "type": "P",
+        "note": "„Trotzdem habe ich mich schon für den nächsten Kurs angemeldet“."
+      },
+      "10": {
+        "answer": "a",
+        "type": "P",
+        "note": "„zwei Stunden lang nicht an die Arbeit gedacht“; b: Den Aschenbecher behält er selbst."
+      },
+      "11": {
+        "answer": "a",
+        "type": "P",
+        "note": "„Für jede Figur überlege ich mir zuerst, wie viel Geld sie verdient“; b: „Jedenfalls nicht mit Stoffen“; c: Gemeint ist das Geld der Figur."
+      },
+      "12": {
+        "answer": "a",
+        "type": "P",
+        "note": "„weil wir von fast jedem Kostüm mehrere Exemplare benötigen“; c: Am Ende sollen sie alt wirken."
+      },
+      "13": {
+        "answer": "b",
+        "type": "P",
+        "note": "„weil sie ausschließlich graue Kleidung erwarten“; a: In den Museen findet sie die Wahrheit."
+      },
+      "14": {
+        "answer": "a",
+        "type": "I",
+        "note": "„die Zuschauer das an jedem Schritt erkennen sollten“ – gemeint ist das Unglück der Figur."
+      },
+      "15": {
+        "answer": "c",
+        "type": "P",
+        "note": "„den keine einzige Filmkritik erwähnt hat“; a: Vom Kleid einer Königin spricht der Moderator."
+      },
+      "16": {
+        "answer": "c",
+        "type": "P",
+        "note": "„dass ich heute oft nur acht Wochen Vorbereitungszeit bekomme“; a: Dazu sagt sie „Eigentlich nicht“."
+      },
+      "17": {
+        "answer": "c",
+        "type": "P",
+        "note": "Stadler: „Im Gegenteil, mein Vater hat mir abgeraten“; zurück wollte sie von selbst."
+      },
+      "18": {
+        "answer": "c",
+        "type": "I",
+        "note": "Stadler: „Wann Feierabend ist, weiß bei uns niemand“; auch sonntags geht es um den Betrieb."
+      },
+      "19": {
+        "answer": "b",
+        "type": "P",
+        "note": "Hauser: „das Gespräch über ihre Nachfolge jahrelang vor sich herschieben“."
+      },
+      "20": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „doppelt so viel leisten müssen, bis man sie ernst nimmt“."
+      },
+      "21": {
+        "answer": "b",
+        "type": "P",
+        "note": "Hauser: „einen Chef von außerhalb einstellen, und das ist oft sogar ein Glücksfall“."
+      },
+      "22": {
+        "answer": "a",
+        "type": "S",
+        "note": "Moderatorin: „zahle ich gern etwas mehr als bei einer großen Kette“."
+      },
+      "23": {
+        "answer": "a",
+        "type": "P",
+        "note": "„haben Sie sich vermutlich schon eine Meinung über mich gebildet“."
+      },
+      "24": {
+        "answer": "a",
+        "type": "P",
+        "note": "„kam trotzdem fast zu denselben Ergebnissen“."
+      },
+      "25": {
+        "answer": "b",
+        "type": "P",
+        "note": "„ist dieser Vorteil schon wieder vollständig verschwunden“; c behauptet das Gegenteil."
+      },
+      "26": {
+        "answer": "c",
+        "type": "P",
+        "note": "„mehrmals über dieses Missverständnis beschwert“; b: Ratgeber verbreiten die Zahl nur."
+      },
+      "27": {
+        "answer": "b",
+        "type": "I",
+        "note": "„begrüßt sie automatisch kühler, erhält eine ebenso kühle Antwort“; c: Eine Antwort bekommt man."
+      },
+      "28": {
+        "answer": "c",
+        "type": "P",
+        "note": "„ihre Einschätzung auf, bevor darüber diskutiert wird“; a wäre die falsche Reihenfolge."
+      },
+      "29": {
+        "answer": "a",
+        "type": "P",
+        "note": "„die sich mehrfach nach Einzelheiten erkundigen“; von b und c rät sie ausdrücklich ab."
+      },
+      "30": {
+        "answer": "c",
+        "type": "I",
+        "note": "„unterschätzten die meisten, wie sympathisch der andere sie gefunden hatte“."
+      }
+    },
+    "teile": {
+      "lesen1": "a 2 ×, b 2 ×, c 2 ×, d 3 ×",
+      "lesen2": "b und f bleiben übrig",
+      "lesen3": "",
+      "lesen4": "c bleibt ohne Überschrift",
+      "lesen5": "a, b, f, g nicht gebraucht",
+      "hoeren1": "jeder Text nur einmal",
+      "hoeren2": "zweimal",
+      "hoeren3": "einmal · a 2 ×, b 2 ×, c 2 ×",
+      "hoeren4": "zweimal · a 3 ×, b 2 ×, c 3 ×"
+    },
+    "anhang": [
+      "Textlängen im Vergleich · Wörter",
+      "Teil                                hier Modellsatz           andere",
+      "Lesen 1, je Beitrag             136–142    127–156           138–160",
+      "Lesen 2, ohne Lückensätze           319         310          330–360",
+      "Lesen 3, Artikel                    419         406          480–490",
+      "Lesen 4, je Äußerung              41–44      33–44             55–70",
+      "Lesen 5, § 0 und § 28–30            154         153          205–250",
+      "Hören 1, je Text                  82–94      74–97            82–117",
+      "Hören 2, Interview                  458         443              437",
+      "Hören 3, Gespräch                   537         517              544",
+      "Hören 4, Vortrag                    413         415              580",
+      "Lesen 3, Aufgaben                   131         118                –",
+      "Hören 4, Aufgaben                   135         121                –",
+      "Sprecheranteile · Anteil an den Wörtern, Redebeiträge",
+      "Hören 1        Wie im Modellsatz: zwei Dialoge mit mehreren kur-",
+      "zen Beiträgen (Text 1, 3), zwei kurze Fragen mit lan-",
+      "ger Antwort (Text 4, 5), ein Monolog (Text 2). Die",
+      "Richtig/Falsch-Aufgabe fragt wie im Original nach",
+      "Thema oder Anliegen, die zweite Aufgabe nach einer",
+      "Einzelheit.",
+      "Hören 2        Moderator 34 % (8) · Gast 66 % (8). Modellsatz",
+      "35 : 65 (8 : 8), Vergleichssatz 22 : 78 (9 : 9). Alle",
+      "Items beziehen sich auf den Gast.",
+      "Hören 3        Moderatorin 47 % (12) · Hauser 32 % (6) · Stadler 21",
+      "% (5). Modellsatz 47 : 32 : 19 (12 : 6 : 5), Vergleichs-",
+      "satz 44 : 29 : 26 (10 : 6 : 5). Die Moderatorin vertritt",
+      "eigene Meinungen und ist zweimal die Lösung; die",
+      "Namen fallen regelmäßig, und die Aufgaben vertei-",
+      "len sich über das ganze Gespräch.",
+      "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
+      "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
+      "ben a 8 × · b 8 × · c 9 ×."
+    ]
+  },
+  "hoertexte": {
+    "t1": {
+      "instruction": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt das Beispiel. Dazu haben Sie 15 Sekunden Zeit.",
+      "example": {
+        "scene": "Gespräch im Copyshop",
+        "turns": [
+          {
+            "who": "Kundin",
+            "text": "Guten Tag, ich müsste meine Abschlussarbeit dreimal drucken und binden lassen, am besten sofort, weil ich sie bis sechzehn Uhr abgeben muss."
+          },
+          {
+            "who": "Mitarbeiter",
+            "text": "Das Drucken ist kein Problem, aber unsere Bindemaschine funktioniert seit heute Morgen leider nicht mehr."
+          },
+          {
+            "who": "Kundin",
+            "text": "Das darf doch nicht wahr sein! Und was mache ich jetzt?"
+          },
+          {
+            "who": "Mitarbeiter",
+            "text": "Ich schicke Ihre Datei an unsere zweite Filiale direkt neben der Universität, dort können Sie die fertigen Exemplare in einer Stunde mitnehmen."
+          },
+          {
+            "who": "Kundin",
+            "text": "Sie sind meine Rettung, dann mache ich mich sofort auf den Weg."
+          }
+        ]
+      },
+      "texts": [
+        {
+          "scene": "Gespräch im Zug",
+          "turns": [
+            {
+              "who": "Frau",
+              "text": "Entschuldigung, ich habe eine Platzreservierung für Wagen sieben, Nummer zweiundvierzig, und dort sitzen Sie gerade."
+            },
+            {
+              "who": "Mann",
+              "text": "Das ist merkwürdig, auf meinem Handy steht nämlich genau dieselbe Nummer."
+            },
+            {
+              "who": "Frau",
+              "text": "Hat die Bahn den Platz etwa zweimal verkauft? Dürfte ich das kurz sehen?"
+            },
+            {
+              "who": "Mann",
+              "text": "Selbstverständlich, Abfahrt um neun Uhr zwölf, Wagen sieben, Platz zweiundvierzig."
+            },
+            {
+              "who": "Frau",
+              "text": "Alles richtig, nur gilt Ihre Reservierung für den Vierzehnten, und heute ist erst der Dreizehnte."
+            },
+            {
+              "who": "Mann",
+              "text": "Ach du Schreck, dann bin ich einen Tag zu früh unterwegs! Setzen Sie sich, ich suche lieber gleich die Zugbegleiterin, bevor sie mich findet."
+            }
+          ]
+        },
+        {
+          "scene": "Ankündigung in einem Podcast",
+          "turns": [
+            {
+              "who": "Sprecherin",
+              "text": "Bevor wir uns für heute verabschieden, noch ein kurzer Blick auf die nächste Folge, in der sich alles um peinliche Verwechslungen dreht. Eine Hörerin erzählt zum Beispiel, wie sie zwei Stunden lang auf der Geburtstagsfeier völlig fremder Leute getanzt hat. Ist Ihnen etwas Ähnliches passiert? Dann nehmen Sie Ihre Geschichte mit dem Handy auf, höchstens drei Minuten lang, und laden Sie die Aufnahme bis Freitag auf unserer Internetseite hoch. Geschriebene Nachrichten lesen wir ebenfalls gern, senden können wir sie allerdings nicht. Die schönsten Geschichten hören Sie dann in vierzehn Tagen."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Kollegen",
+          "turns": [
+            {
+              "who": "Kollege",
+              "text": "Sind das die neuen Prospekte für unser Hotel? Die Fotos sehen ja großartig aus."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Die Fotos schon, aber lies einmal die Überschrift auf der Rückseite."
+            },
+            {
+              "who": "Kollege",
+              "text": "„Bei uns erwarten Sie Ruhe und Enttäuschung“ – oh nein, und davon haben wir fünftausend Stück drucken lassen?"
+            },
+            {
+              "who": "Kollegin",
+              "text": "Ja, und am Montag beginnt die Reisemesse, für neue Prospekte braucht die Druckerei aber mindestens zehn Tage."
+            },
+            {
+              "who": "Kollege",
+              "text": "Dann bestellen wir kleine Aufkleber mit dem Wort „Entspannung“ und kleben sie am Wochenende selbst darüber."
+            },
+            {
+              "who": "Kollegin",
+              "text": "Fünftausend Stück? Dann bringe ich Pizza mit, und du überredest die Auszubildenden, uns zu helfen."
+            }
+          ]
+        },
+        {
+          "scene": "Interview im Radio",
+          "turns": [
+            {
+              "who": "Reporterin",
+              "text": "Herr Wiegand, Sie halten auf Hochzeiten die Rede für das Brautpaar. Woher wissen Sie eigentlich, was Sie über zwei fremde Menschen erzählen sollen?"
+            },
+            {
+              "who": "Wiegand",
+              "text": "Ich treffe jedes Paar vorher mindestens zweimal und frage so lange nach, bis ich etwas höre, was nicht einmal die Eltern wissen. Romantische Momente klingen meistens alle gleich, deshalb interessieren mich eher die kleinen Katastrophen, zum Beispiel ein Zelt, das nachts im Regen zusammenbricht. Mir selbst ist bisher erst eine passiert, als ich den Bräutigam mit dem falschen Namen angesprochen habe, und ausgerechnet dieses Paar schickt mir jedes Jahr eine Karte."
+            }
+          ]
+        },
+        {
+          "scene": "Gespräch unter Freunden",
+          "turns": [
+            {
+              "who": "Freundin",
+              "text": "Na, wie war dein Töpferkurs? Bekommen wir jetzt alle Vasen zum Geburtstag?"
+            },
+            {
+              "who": "Mann",
+              "text": "Eher nicht, denn aus meiner Vase ist zuerst eine Schüssel geworden und am Ende ein Aschenbecher, obwohl bei mir niemand raucht. Die Kursleiterin hat freundlich genickt und gemeint, jeder habe eben seinen eigenen Stil. Trotzdem habe ich mich schon für den nächsten Kurs angemeldet, denn mit nassen Händen kann man unmöglich zum Handy greifen, und so habe ich zum ersten Mal seit Monaten zwei Stunden lang nicht an die Arbeit gedacht. Den Aschenbecher benutze ich jetzt für meine Schlüssel."
+            }
+          ]
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören im Radio ein Interview mit einer Persönlichkeit aus der Kultur. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 11 bis 16. Dazu haben Sie 90 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Herzlich willkommen bei „Kultur im Gespräch“. Wer einen historischen Film sieht, achtet auf die Schauspieler, auf die Landschaften und vielleicht auf die Musik, aber nur selten auf die Kleidung, was die Kostümbildnerin Henriette Bergmann nach über dreißig Kinofilmen nicht mehr überrascht. Frau Bergmann, womit beginnt eigentlich Ihre Arbeit?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Jedenfalls nicht mit Stoffen, wie die meisten vermuten, sondern mit dem Drehbuch. Für jede Figur überlege ich mir zuerst, wie viel Geld sie verdient, wer ihre Wäsche wäscht und welches Geheimnis sie verbergen möchte, weil ich erst danach entscheiden kann, ob an ihrer Jacke ein Knopf fehlen darf."
+        },
+        {
+          "who": "Moderator",
+          "text": "Viele Kostüme wirken, als hätte sie tatsächlich jemand jahrelang getragen – verwenden Sie dafür gebrauchte Kleidung?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Meistens lasse ich alles neu nähen, weil wir von fast jedem Kostüm mehrere Exemplare benötigen. Fällt der Hauptdarsteller in den Schlamm, muss er nach einer kurzen Pause noch einmal sauber hineinfallen können. Nach dem Nähen bearbeiten wir die neuen Kleidungsstücke so lange mit Schleifpapier, Tee und Schuhcreme, bis sie zwanzig Jahre älter aussehen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wie genau müssen Sie sich bei einem historischen Film an die Wirklichkeit halten?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Ich recherchiere zwar gründlich in Museen und Archiven, entscheide mich danach aber manchmal bewusst gegen die Wahrheit. Im Mittelalter liebten die Menschen nämlich leuchtende Farben, und an Festtagen trugen sogar Bauern Rot und Gelb. Zeigt man das im Kino, beschweren sich die Zuschauer, weil sie ausschließlich graue Kleidung erwarten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dürfen die Schauspielerinnen und Schauspieler mitentscheiden, welche Kleidungsstücke sie vor der Kamera tragen?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Selbstverständlich, und häufig profitiere ich sogar von ihren Vorschlägen. Eine Schauspielerin hat mich einmal um zu kleine Schuhe gebeten, weil sich ihre Figur im eigenen Leben nicht wohlfühlte und die Zuschauer das an jedem Schritt erkennen sollten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gibt es unter den vielen Kostümen eines, auf das Sie besonders stolz sind, vielleicht das Kleid einer Königin?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "So ein Kleid beeindruckt von allein. Stolz bin ich eher auf den grauen Mantel eines Briefträgers, den keine einzige Filmkritik erwähnt hat, denn ein gutes Kostüm soll man für echte Kleidung halten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und was geschieht mit den Hunderten von Kostümen, sobald die Dreharbeiten abgeschlossen sind?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Das meiste kaufen große Kostümverleihe und verändern es für andere Produktionen. Ein Offiziersmantel aus meinem zweiten Film ist mir seitdem viermal wiederbegegnet, jedes Mal mit neuen Knöpfen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Inzwischen entstehen ganze Landschaften und sogar Menschenmengen am Computer – befürchten Sie, dass Ihr Beruf dadurch irgendwann überflüssig wird?"
+        },
+        {
+          "who": "Bergmann",
+          "text": "Eigentlich nicht, denn auch eine Figur aus dem Computer braucht jemanden, der weiß, wie schwer ein nasser Mantel herunterhängt. Beunruhigend finde ich etwas anderes, nämlich dass ich heute oft nur acht Wochen Vorbereitungszeit bekomme, während es früher ein halbes Jahr war. Darunter leidet die Genauigkeit."
+        },
+        {
+          "who": "Moderator",
+          "text": "Beim nächsten Kinobesuch werde ich jedenfalls genauer auf die Knöpfe achten. Frau Bergmann, herzlichen Dank für das Gespräch."
+        },
+        {
+          "who": "Bergmann",
+          "text": "Vielen Dank, und schauen Sie ruhig auch einmal auf die Schuhe."
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören im Radio ein Gespräch mit mehreren Personen. Die Personen sprechen über das Thema „Familienbetriebe“. Sie hören den Text einmal. Wählen Sie bei jeder Aufgabe: Wer sagt das? Lesen Sie jetzt die Aufgaben 17 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Willkommen zu unserer Gesprächsrunde über Familienbetriebe. Mein Vater hatte eine Druckerei, und nach zwei Ferienwochen in seinem Büro war uns beiden klar, dass wir uns nur beim Abendessen vertragen. Bei mir sind Herr Hauser, der solche Betriebe berät, und Frau Stadler, die ein Weingut übernommen hat. Frau Stadler, haben Ihre Eltern Sie dazu gedrängt?"
+        },
+        {
+          "who": "Stadler",
+          "text": "Im Gegenteil, mein Vater hat mir abgeraten. Nach vier Jahren in einer Hamburger Werbeagentur habe ich aber gemerkt, dass ich ständig nachsehe, wann zu Hause die Weinlese beginnt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das klingt beinahe romantisch. Herr Hauser, wie bedeutend sind Familienbetriebe heute noch?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Rund neun von zehn Unternehmen in Deutschland gehören einer Familie, vom Friseursalon bis zum Weltkonzern. In schwierigen Zeiten entlassen sie seltener Mitarbeiter, weil man sich am nächsten Tag beim Bäcker wieder begegnet."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Stadler, wie sieht Ihr Arbeitstag mit den Eltern aus?"
+        },
+        {
+          "who": "Stadler",
+          "text": "Meine Mutter ruft mich nachts um elf wegen der Buchhaltung an, und beim Sonntagsbraten streiten wir über Flaschenetiketten. Wann Feierabend ist, weiß bei uns niemand."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Hauser, welchen Fehler machen solche Familien am häufigsten?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Dass die Älteren das Gespräch über ihre Nachfolge jahrelang vor sich herschieben. Dann wird der Chef plötzlich krank, und die Familie muss in wenigen Wochen regeln, wofür man eigentlich fünf Jahre braucht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Stadler, hat Ihr Vater die Verantwortung tatsächlich abgegeben?"
+        },
+        {
+          "who": "Stadler",
+          "text": "Auf dem Papier schon, aber er kommt weiterhin jeden Morgen um sechs, probiert heimlich den Wein und kritisiert mich. Leider hat er meistens recht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Eines finde ich allerdings ungerecht. Wer den Betrieb der Eltern übernimmt, hört ständig, er habe alles geschenkt bekommen. Ich bin überzeugt, dass gerade diese Leute doppelt so viel leisten müssen, bis man sie ernst nimmt. Herr Hauser, streiten Geschwister in solchen Betrieben besonders oft?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Sie streiten meistens leiser, dafür aber länger. Deshalb empfehle ich, gleich am Anfang schriftlich festzulegen, wer wofür zuständig ist, wie viel jeder verdient und wer im Zweifel entscheidet."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Stadler, haben Sie auf dem Weingut auch etwas Neues eingeführt?"
+        },
+        {
+          "who": "Stadler",
+          "text": "Einen Wein ohne Alkohol. Mein Großvater hat daraufhin drei Wochen nicht mit mir gesprochen, inzwischen verkaufen wir davon mehr als vom Riesling."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Hauser, was passiert, wenn keines der Kinder den Betrieb haben möchte?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Dann sollte man einen Chef von außerhalb einstellen, und das ist oft sogar ein Glücksfall. Wer nicht zur Familie gehört, kann nämlich offen aussprechen, was sich beim Abendessen niemand zu sagen traut."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Aber wie sagt man seinen Eltern, dass man lieber Lehrer werden möchte, Herr Hauser?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Früh und deutlich. Die meisten Eltern verkraften eine ehrliche Absage besser als einen unglücklichen Nachfolger, der nach zwei Jahren doch wieder aufgibt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Meine Winterschuhe kaufe ich seit zwanzig Jahren in einem Geschäft, in dem drei Generationen gleichzeitig bedienen. Dort kennt man meine Schuhgröße und sogar mein kaputtes Knie, und deshalb zahle ich gern etwas mehr als bei einer großen Kette. Frau Stadler, spielt die Familie für Ihre Kunden eine Rolle?"
+        },
+        {
+          "who": "Stadler",
+          "text": "Eine große, besonders bei der Weinprobe, wenn mein Vater und ich uns vor allen Gästen widersprechen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herr Hauser, was raten Sie Zuhörern, die gerade vor dieser Entscheidung stehen?"
+        },
+        {
+          "who": "Hauser",
+          "text": "Arbeiten Sie vorher einige Jahre woanders. Wer schon einmal einen fremden Chef hatte, beurteilt die eigenen Eltern viel gerechter und bringt außerdem neue Ideen mit."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Frau Stadler, Herr Hauser, vielen Dank für dieses Gespräch. Heute Abend rufe ich meinen Vater an."
+        }
+      ]
+    },
+    "t4": {
+      "instruction": "Sie hören einen kurzen Vortrag. Die Rednerin spricht über das Thema „Der erste Eindruck“. Sie hören den Text zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie jetzt die Aufgaben 23 bis 30. Dazu haben Sie 90 Sekunden Zeit.",
+      "paragraphs": [
+        "Guten Abend, meine Damen und Herren. Mein Name ist Beate Lindemann, ich bin Psychologin, und während ich mich Ihnen vorstelle, haben Sie sich vermutlich schon eine Meinung über mich gebildet. Das nehme ich Ihnen nicht übel, denn verhindern lässt es sich nicht. Heute Abend möchte ich Ihnen erklären, wie der erste Eindruck entsteht, weshalb er uns häufig täuscht und was man dagegen unternehmen kann.",
+        "Wie schnell wir urteilen, zeigt ein amerikanisches Experiment, bei dem die Teilnehmer fremde Gesichter nur eine Zehntelsekunde lang sehen durften und danach sagen sollten, wie sympathisch und wie vertrauenswürdig ihnen diese Personen vorkamen. Eine zweite Gruppe durfte sich beliebig viel Zeit nehmen und kam trotzdem fast zu denselben Ergebnissen, nur war sie sich ihrer Sache danach sicherer.",
+        "Besonders leicht lassen wir uns von Äußerlichkeiten beeinflussen. Menschen mit Brille zum Beispiel halten wir auf den ersten Blick für intelligenter als andere. Unterhalten wir uns jedoch nur fünf Minuten lang mit ihnen, ist dieser Vorteil schon wieder vollständig verschwunden.",
+        "Vielleicht haben Sie in einem Ratgeber gelesen, dass der Inhalt unserer Worte nur sieben Prozent der Wirkung ausmacht, während alles Übrige von Stimme und Körpersprache abhängt. Diese berühmte Zahl stammt aus den Sechzigerjahren, und zwar aus Versuchen mit einzelnen Wörtern, in denen es ausschließlich um Gefühle ging. Der Forscher selbst hat sich später mehrmals über dieses Missverständnis beschwert.",
+        "Problematisch ist übrigens weniger das schnelle Urteil als das, was danach geschieht. Wer eine neue Kollegin für arrogant hält, begrüßt sie automatisch kühler, erhält eine ebenso kühle Antwort und fühlt sich bestätigt. Häufig verursachen wir also selbst, was wir zu beobachten glauben.",
+        "Was kann man dagegen unternehmen? Geben Sie anderen eine zweite Gelegenheit, am besten in einer völlig anderen Umgebung. In Unternehmen, die ich berate, schreiben nach einem Bewerbungsgespräch außerdem alle Beteiligten ihre Einschätzung auf, bevor darüber diskutiert wird, damit sich nicht einfach die lauteste Meinung durchsetzt.",
+        "Und wenn Sie selbst einen guten Eindruck hinterlassen möchten? Vergessen Sie einstudierte Handbewegungen, sprechen Sie weniger über Ihre Erfolge, und stellen Sie Ihrem Gegenüber stattdessen Fragen. Untersuchungen haben gezeigt, dass Gesprächspartner, die sich mehrfach nach Einzelheiten erkundigen, deutlich sympathischer wirken als solche, die kaum nachfragen.",
+        "Zum Schluss noch eine gute Nachricht für alle, die nach jeder Begegnung lange grübeln. Als man Unbekannte nach einem gemeinsamen Gespräch getrennt voneinander befragte, unterschätzten die meisten, wie sympathisch der andere sie gefunden hatte. Falls Sie sich also auf dem Heimweg fragen, was Ihre Sitznachbarin über Sie denkt, dann ist es wahrscheinlich etwas Besseres, als Sie vermuten. Vielen Dank für Ihre Aufmerksamkeit."
+      ]
+    }
+  },
+  "sprechen": {
+    "vortrag": [
+      {
+        "kandidat": "A",
+        "thema": 1,
+        "title": "Gut durch den Winter",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, gut durch den Winter zu kommen (z. B. Spieleabende).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "A",
+        "thema": 2,
+        "title": "Die Wohnung gestalten",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, die eigene Wohnung zu gestalten (z. B. mit Pflanzen).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie eine Möglichkeit genauer."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 1,
+        "title": "Zeit unterwegs nutzen",
+        "points": [
+          "Beschreiben Sie mehrere Möglichkeiten, die Zeit in Bus und Bahn zu nutzen (z. B. Hörbücher).",
+          "Beschreiben Sie eine Möglichkeit genauer.",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+        ]
+      },
+      {
+        "kandidat": "B",
+        "thema": 2,
+        "title": "Treffpunkte in der Stadt",
+        "points": [
+          "Beschreiben Sie mehrere Orte, an denen man sich in der Stadt treffen kann (z. B. Parks).",
+          "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+          "Beschreiben Sie einen dieser Orte genauer."
+        ]
+      }
+    ],
+    "diskussion": {
+      "frage": "Sollte es in Supermärkten nur noch Selbstbedienungskassen geben?",
+      "stichpunkte": [
+        "Spart man damit wirklich Zeit?",
+        "Wer braucht an der Kasse Hilfe?",
+        "Was wird aus dem Personal?",
+        "Wer kontrolliert die Einkäufe?"
+      ]
+    }
+  }
+}
