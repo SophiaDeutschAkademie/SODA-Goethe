@@ -239,6 +239,7 @@ def main():
            f"else if(/^{nre}$/.test(h))p='m'+h;else if(/^d{nre}$/.test(h))p=h;"
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"
            f'<title>Goethe {LEVEL} 모의고사 | SODA Modelltest</title>\n'
+           '<link rel="stylesheet" href="../assets/schrift/deutsch.css">\n'
            '<style>/* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */'
            f'@font-face{{font-family:"Pretendard SODA";src:url(data:font/woff;base64,{font}) format("woff");font-weight:45 930;font-style:normal;font-display:swap}}</style>\n'
            f'<style>\n{css}</style>\n</head>\n<body>\n')
@@ -249,6 +250,7 @@ def main():
     <p class="eyebrow">Prüfungsvorbereitung</p>
     <h1 lang="de">Goethe {LEVEL}</h1>
     <p class="lead">Modelltest {rng} · Papier und digital</p>
+    <p class="desc">Goethe-Zertifikat {LEVEL} 시험 형식 그대로 종이나 디지털 화면으로 풀어 보는 모의고사입니다.</p>
     <div class="rule" aria-hidden="true"></div>
     <a class="start" href="#mode" id="start" style="text-decoration:none">시작하기 {ARROW_R}</a>
   </div>

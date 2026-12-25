@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex,nofollow">
 <title>Goethe B2 디지털 시험 | SODA Modelltest</title>
+<link rel="stylesheet" href="../assets/schrift/deutsch.css">
 <style>
 /* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */
 @font-face{font-family:"Pretendard SODA";src:url(data:font/woff;base64,__UI_FONT__) format("woff");font-weight:45 930;font-style:normal;font-display:swap}
@@ -15,7 +16,7 @@
   --acc:#1d6a56;--acc-2:#165443;--acc-w:#e3f0eb;--acc-line:#93c4b2;
   --warn:#a8322a;--warn-w:#fbecea;--mark:#ffe680;
   --fs:16px;
-  --font:"Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --font:"SODA Deutsch","Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -365,15 +366,51 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   #prev .tx{display:none}
   #prev{padding:0 11px}
   .sheet{padding:22px 18px}
-  .sheet h1{font-size:23px}
+  .sheet h1{font-size:23px;letter-spacing:-.01em}
   .abar{padding:8px 12px;gap:10px}
   .abar .sx{display:none}
   .vol input{width:44px}
   .ovw{flex:0 1 auto}
+  /* Ergebnisliste: Aufgabe oben, darunter Antwort und Lösung nebeneinander */
+  table.rv,table.rv tbody{display:block}
+  table.rv thead{display:none}
+  table.rv tr{display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,1fr) auto;column-gap:8px;padding:9px 0;border-bottom:1px solid var(--line-2)}
+  table.rv td{display:block;border:0;padding:0;overflow-wrap:break-word;hyphens:auto}
+  table.rv td.n{width:auto;grid-row:1 / span 2;padding-left:4px}
+  table.rv td.rvq{grid-column:2 / 4;padding-bottom:5px}
+  table.rv td.g{grid-column:2;grid-row:2}
+  table.rv td:nth-child(4){grid-column:3;grid-row:2}
+  table.rv td.g::before,table.rv td:nth-child(4)::before{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}
+  table.rv td.g::before{content:"Ihre Antwort"}
+  table.rv td:nth-child(4)::before{content:"Lösung"}
+  table.rv td.m,table.rv td.m.r{width:auto;min-width:26px;grid-column:4;grid-row:1 / span 2;align-self:center}
+  table.rv tr.tp{display:block;padding:0;border:0}
+  table.rv tr.tp td{padding:7px 8px}
 }
 @media (max-width:400px){
   .top .logo{display:none}
   .top .id{padding-left:0;border-left:0}
+  .tab{padding:0 9px}
+  .nav{gap:6px}
+  .foot .btn,#prev{padding:0 8px}
+}
+/* 짝 맞추기 표(Hören): 좁은 화면에서는 이름이 긴 c 칸이 화면 밖으로 나가 고를 수 없으므로, 문장 아래에 a · b · c 를 이름과 함께 한 줄씩 놓습니다 */
+@media (max-width:760px){
+  .grid,.grid tbody{display:block}
+  .grid thead{display:none}
+  .grid tr{display:grid;grid-template-columns:34px minmax(0,1fr);border-bottom:1px solid var(--line-2)}
+  .grid td{border:0;padding:0 0 6px}
+  .grid td.no{width:auto;grid-row:1/5;padding:12px 0 0}
+  .grid td:nth-child(2){padding:12px 0 8px}
+  .grid td.c{width:auto;grid-column:2;text-align:left}
+  .grid td.c:last-child{padding-bottom:14px}
+  .cell{display:flex;width:auto;height:auto;min-height:40px;justify-content:flex-start;gap:10px;padding:8px 12px;border:1px solid var(--line-2);border-radius:6px;background:var(--panel);line-height:1.45}
+  .cell .rb{flex:none;order:0}
+  .cell::before{content:attr(data-k);order:1;font-weight:700;color:var(--ink-2);min-width:12px}
+  .cell::after{content:attr(data-sp);order:2}
+  .cell.on{background:var(--acc-w);border-color:var(--acc-line)}
+  tr.ex .cell,tr.ex .cell.on{background:transparent}
+  tr.ex .cell.on{border-color:var(--line)}
 }
 @media print{.top,.tabs,.foot,.abar{display:none}}
 </style>
@@ -611,7 +648,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
       var r = '<tr class="' + (isEx ? 'ex' : '') + '" id="q-' + esc(it.no) + '"><td class="no">' + esc(it.no) + '</td><td>' + (isEx ? '<span class="bsp">Beispiel</span>' : '') + esc(it.text) + '</td>';
       ['a', 'b', 'c'].forEach(function (k) {
         var on = isEx && it.answer === k;
-        r += '<td class="c"><label class="cell' + (on ? ' on' : '') + '"><input type="radio" name="a' + esc(it.no) + '" value="' + k + '"' + (on ? ' checked' : '') +
+        r += '<td class="c"><label class="cell' + (on ? ' on' : '') + '" data-k="' + k + '" data-sp="' + esc(sp[k]) + '"><input type="radio" name="a' + esc(it.no) + '" value="' + k + '"' + (on ? ' checked' : '') +
           (isEx ? ' disabled' : ' data-no="' + esc(it.no) + '"') + ' aria-label="' + esc(it.no + ': ' + sp[k]) + '"><span class="rb"></span></label></td>';
       });
       return r + '</tr>';
