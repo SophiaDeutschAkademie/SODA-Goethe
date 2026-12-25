@@ -27,7 +27,7 @@ section{padding-top:56px}
 h2{font-size:clamp(26px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;font-weight:700;margin-bottom:18px}
 h2 small{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre-ink);font-weight:700;margin-bottom:8px}
 h3{font-size:20px;font-weight:700;margin:34px 0 12px}
-h3 small{font-size:14px;font-weight:500;color:var(--ink-3);margin-left:6px}
+h3 small{font-size:14px;font-weight:500;color:var(--ink-3);margin-left:6px;white-space:nowrap}
 h5{font-size:13px;font-weight:700;color:var(--ink-3);letter-spacing:.04em;margin-bottom:8px}
 h6{font-size:13px;font-weight:700;color:var(--ink-3);margin:2px 0 6px}
 .intro{color:var(--ink-2);margin-bottom:14px}
@@ -145,6 +145,7 @@ body.hide .words li.u{font-weight:400}
   body:has(#soda-toc-btn) .navin{margin-right:104px}
   .brand{padding-right:96px}
   .brand b{font-size:16px}
+  h3 small{margin-left:0}
   #soda-toc-btn{width:38px;padding:0;justify-content:center;font-size:0;gap:0}
   #soda-toc-btn svg{width:18px;height:18px}
   .navin a,.navin button{padding:8px 11px;font-size:13.5px}

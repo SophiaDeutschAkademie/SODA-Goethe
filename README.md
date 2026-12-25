@@ -7,7 +7,7 @@ Goethe-Zertifikat A2, B1, B2 모의고사(Modelltest)입니다. 페이퍼 시험
 | 폴더 | 내용 |
 |---|---|
 | `goethe-a2/` | Goethe-Zertifikat A2, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A1 답안을 A2 표현으로 고쳐 쓰기) |
-| `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 20개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), Modelltest 1–10 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
+| `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 20개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
 | `goethe-b2/` | Goethe-Zertifikat B2, Modelltest 7개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`) |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |

@@ -1,6 +1,6 @@
 # erklaerung (Goethe-Zertifikat B1)
 
-Modelltest별 해설 페이지(`Goethe B1 Modelltest N 해설.html`)의 원본입니다.
+Modelltest별 해설 페이지(`Goethe B1 Modelltest N 해설.html`)의 원본입니다. Modelltest 1–20이 있습니다.
 
 | 파일 | 내용 |
 |---|---|
@@ -8,7 +8,7 @@ Modelltest별 해설 페이지(`Goethe B1 Modelltest N 해설.html`)의 원본�
 | `erkN_hoeren.py` | Modelltest N의 Hören 1–30 해설, Schreiben(Aufgabe 1–3), Sprechen(Teil 1–3) |
 | `gemeinsam.py` | 모든 회차가 함께 쓰는 글: 함정 유형 여덟 가지, 쓰기 채점 기준, 말하기의 고정된 과제와 공통 요령·표현 |
 | `FORMAT.md` | 해설 데이터 형식과 쓰는 규칙 |
-| `build.py` | 위 데이터와 `../data/mtN.json`을 합쳐 HTML 한 파일을 만듭니다. 핸드폰의 답 칸보다 긴 낱말은 `TRENNUNG`에 줄을 바꿀 자리(합성어 경계)를 적습니다 |
+| `build.py` | 위 데이터와 `../data/mtN.json`을 합쳐 HTML 한 파일을 만듭니다. 핸드폰의 답 칸보다 긴 낱말은 `TRENNUNG`에 줄을 바꿀 자리(합성어 경계)를 적습니다. 괄호 뒤의 조사가 다음 줄 첫머리로 떨어지지 않게 하는 글자(U+2060)도 여기서 넣습니다. 원본 데이터에는 적지 않습니다 |
 | `check.py` | 해설 글 속 인용, 어조, 말하기 과제의 독일어를 살펴보는 점검 도구 |
 | `add-buttons.py` | `../../index.html`의 각 Modelltest 페이지에 「해설」 버튼(Lösungsschlüssel 앞)을 넣습니다 |
 | `style.css` | 해설 페이지 스타일(Goethe A2·telc 해설과 같은 틀) |
@@ -18,7 +18,7 @@ Modelltest별 해설 페이지(`Goethe B1 Modelltest N 해설.html`)의 원본�
 앱 폴더(`goethe-b1/`)에서 실행합니다. Pretendard 원본(`PretendardVariable.ttf`, https://github.com/orioncactus/pretendard)이 필요합니다. 페이지에 쓰인 글자만 골라 파일 안에 넣습니다.
 
 ```
-for n in 1 2 3 4 5 6 7 8 9 10; do python3 -I digital-src/erklaerung/build.py . $n PretendardVariable.ttf "Goethe B1 Modelltest $n 해설.html" web; done
+for n in $(seq 1 20); do python3 -I digital-src/erklaerung/build.py . $n PretendardVariable.ttf "Goethe B1 Modelltest $n 해설.html" web; done
 python3 -I digital-src/erklaerung/check.py .
 python3 digital-src/erklaerung/add-buttons.py
 ```
