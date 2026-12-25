@@ -15,7 +15,7 @@
 | `guide-data.json`, `build-guide.py` | 쓰기 시험 대비 가이드(`../schreiben-guide.html`)의 글과 모범 답안 20편, 이를 HTML로 만드는 스크립트. 모범 답안의 단어 수가 범위 안인지 빌드할 때 검사합니다 |
 | `sprechen-data.json`, `build-sprechen.py` | 말하기 시험 대비 가이드(`../sprechen-guide.html`)의 글, Teil 1 발표 10편, Teil 2 토론 10편, 이를 HTML로 만드는 스크립트. 발표 단어 수를 빌드할 때 검사합니다 |
 | `index-style.css` | `index.html`의 스타일 |
-| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 8–12회)의 PDF와 `mtN.json`. `build-index.py`가 목록에 「작업 중」으로만 넣고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
+| `in-arbeit/` | 음원을 기다리는 Modelltest의 PDF와 `mtN.json`(지금은 없음). `build-index.py`가 목록에 「작업 중」으로만 넣고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
 | `validate.py` | `data/mtN.json` 형식 검사 |
 | `logo-small.png`, `logo-index.png` | 시험 화면, 목록 페이지의 로고 |
 | `fonts/pretendard-soda.woff`, `fonts/pretendard-index.woff` | Pretendard 중 시험 화면, 목록 페이지에 쓰는 글자만 담은 파일(SIL OFL 1.1, `fonts/Pretendard-OFL.txt`) |
