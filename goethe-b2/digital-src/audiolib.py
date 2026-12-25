@@ -1,7 +1,7 @@
 """듣기 음원의 주소와 길이.
 
-1–7회 음원(MP3)은 이 앱 폴더(goethe-b2/)에 있습니다. 8회부터는 SODA-Goethe-AUDIO 저장소의 goethe-b2/ 폴더에 있습니다(GitHub Pages 1 GB 한도).
-8회부터의 길이는 audio.json에 적어 둡니다. 음원 저장소를 이 저장소 옆(../../../soda-goethe-audio)이나 환경 변수 SODA_GOETHE_AUDIO에 두고
+음원(MP3)은 이 저장소가 아니라 SODA-Goethe-AUDIO 저장소의 goethe-b2/ 폴더에 있습니다(GitHub Pages 1 GB 한도).
+길이는 audio.json에 적어 둡니다. 음원 저장소를 이 저장소 옆(../../../soda-goethe-audio)이나 환경 변수 SODA_GOETHE_AUDIO에 두고
 빌드하면 ffprobe로 다시 재서 audio.json을 고칩니다.
 """
 import json
@@ -11,7 +11,6 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIRST = 8   # 이 회차부터 음원 저장소에 있습니다
 URL = "https://sophiadeutschakademie.github.io/SODA-Goethe-AUDIO/goethe-b2/"
 JSON = os.path.join(HERE, "audio.json")
 TEILE = (1, 2, 3, 4)
@@ -22,7 +21,7 @@ def name(n, k):
 
 
 def src(n, k):
-    return (URL if n >= FIRST else "") + quote(name(n, k))
+    return URL + quote(name(n, k))
 
 
 def probe(path):
@@ -40,14 +39,8 @@ def folder():
     return ""
 
 
-def durations(n, repo):
-    """Teil 1–4의 길이(초). repo: 이 앱 폴더"""
-    if n < FIRST:
-        paths = [os.path.join(repo, name(n, k)) for k in TEILE]
-        for p in paths:
-            if not os.path.exists(p):
-                sys.exit(f"Audio fehlt: {p}")
-        return [probe(p) for p in paths]
+def durations(n):
+    """Teil 1–4의 길이(초)."""
     known = json.load(open(JSON, encoding="utf-8")) if os.path.exists(JSON) else {}
     d = folder()
     if d and all(os.path.exists(os.path.join(d, name(n, k))) for k in TEILE):

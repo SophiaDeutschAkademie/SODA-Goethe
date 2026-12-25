@@ -2,7 +2,7 @@
 
 Goethe-Zertifikat A2, B1, B2 모의고사(Modelltest)입니다. 페이퍼 시험(PDF, 듣기 MP3)과 디지털 시험 화면을 함께 제공합니다. Sophia Deutsch Akademie의 SODA Lehrwerk 목차에서 열립니다.
 
-용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. telc 모의고사는 `SODA-TELC` 저장소에 있습니다. 같은 이유로 새로 만드는 듣기 음원은 `SODA-Goethe-AUDIO` 저장소에 있습니다(Goethe B1은 11회부터, B2는 8회부터).
+용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. telc 모의고사는 `SODA-TELC` 저장소에 있습니다. 같은 이유로 새로 만드는 듣기 음원은 `SODA-Goethe-AUDIO` 저장소에 있습니다(Goethe B1은 11회부터). Goethe B2는 앞 회차 음원도 옮겨서 모든 회차가 그 저장소에 있습니다(2026.12.25).
 
 | 폴더 | 내용 |
 |---|---|
@@ -28,7 +28,7 @@ Settings → Pages → Build and deployment에서 Source를 `Deploy from a branc
 ```
 index.html       표지, 응시 방식, 페이퍼 목록, 디지털 목록, Modelltest별 페이지
 digital.html     디지털 시험 화면
-<시험> Modelltest N.pdf, N.k.mp3   문제지와 듣기 음원
+<시험> Modelltest N.pdf, N.k.mp3   문제지와 듣기 음원(MP3는 Goethe A2와 B1 1–10회만. 나머지는 SODA-Goethe-AUDIO)
 digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌드 스크립트)
 ```
 

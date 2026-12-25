@@ -4,7 +4,7 @@
 python3 digital-src/build-index.py        # 저장소 루트의 index.html을 다시 씁니다
 
 필요한 것: 앱 폴더의 `Goethe B2 Modelltest N.pdf`, digital-src/data/mtN.json(`index` 블록: Hören 주제, Schreiben 제목, Sprechen 주제), ffprobe(음원 길이)
-음원 `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`는 1–7회는 앱 폴더, 8회부터는 SODA-Goethe-AUDIO 저장소에서 읽습니다(audiolib.py).
+음원 `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`는 SODA-Goethe-AUDIO 저장소에서 읽습니다(audiolib.py).
 음원을 기다리는 Modelltest는 digital-src/in-arbeit/mtN.json에 둡니다. 두 목록에 「작업 중」으로만 나오고 열리지 않습니다.
 """
 import argparse
@@ -71,7 +71,7 @@ class Test:
         self.d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
         self.nr = str(self.d["id"])
         self.pdf = quote(f"Goethe {LEVEL} Modelltest {n}.pdf")
-        self.dur = audiolib.durations(n, repo)
+        self.dur = audiolib.durations(n)
         if not os.path.exists(os.path.join(repo, f"Goethe {LEVEL} Modelltest {n}.pdf")):
             sys.exit(f"PDF fehlt: Modelltest {n}")
 

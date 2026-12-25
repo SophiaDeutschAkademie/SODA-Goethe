@@ -22,7 +22,7 @@ import audiolib  # noqa: E402
 def main():
     neu = sorted(map(int, sys.argv[1:]))
     for n in neu:   # 먼저 확인하고, 다 있으면 옮깁니다
-        audiolib.durations(n, APP)
+        audiolib.durations(n)
         for a, b in ((f"digital-src/in-arbeit/Goethe B2 Modelltest {n}.pdf", f"Goethe B2 Modelltest {n}.pdf"), (f"digital-src/in-arbeit/mt{n}.json", f"digital-src/data/mt{n}.json")):
             if not any(os.path.exists(os.path.join(APP, p)) for p in (a, b)):
                 sys.exit(f"없음: {a}")
