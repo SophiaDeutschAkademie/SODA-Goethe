@@ -1,6 +1,6 @@
 # in-arbeit
 
-음원을 기다리는 Modelltest입니다. 지금은 11–20회가 있습니다(2026.12.24에 올림). 목록 페이지의 두 목록에는 「작업 중」으로 보이고, 눌러도 열리지 않습니다.
+음원을 기다리는 Modelltest를 두는 곳입니다. 지금은 비어 있습니다. 11–20회는 음원이 나와서 2026.12.25에 열었습니다. 여기 있는 회차는 목록 페이지의 두 목록에 「작업 중」으로 보이고, 눌러도 열리지 않습니다.
 
 | 파일 | 내용 |
 |---|---|
@@ -11,14 +11,19 @@
 
 ## 여는 방법 (음원이 준비된 N회)
 
-1. 음원 `Goethe B1 Modelltest N.1.mp3` ~ `N.4.mp3`를 앱 폴더(`goethe-b1/`)에 넣습니다.
-2. `git mv`로 PDF는 앱 폴더에, `mtN.json`은 `../data/`에 옮깁니다.
-3. 앱 폴더에서 `validate.py`, `build-digital.py`를 실행합니다. 글꼴에 없는 글자가 있다는 안내가 나오면 `make-font.py`를 먼저 실행합니다.
-4. `index.html`에서 다음을 고칩니다.
-   - 두 목록의 `<div class="tocl soon" …>` 줄을 다른 회차처럼 `<a class="tocl" href="#N">`(디지털 목록은 `#dN`)로 바꾸고, 「작업 중」 자리에 화살표를 넣습니다.
-   - `#mN`, `#dN` 페이지를 10회와 같은 형식으로 추가합니다. 「해설」 버튼은 빼고 넣습니다. 11–20회에는 아직 해설 페이지가 없습니다. 나중에 해설을 만들면 `../erklaerung/add-buttons.py`가 버튼을 넣습니다.
-   - 주소를 읽는 스크립트 두 곳의 번호 범위 `([1-9]|10)`과, 스타일에서 `#m10`, `#d10`이 든 선택자 목록에 새 번호를 넣습니다.
-   - 표지의 「Modelltest 1–10」을 고칩니다.
-5. 저장소 README와 SODA-Lehrwerk 목차의 개수를 고칩니다.
+음원은 이 저장소에 넣지 않습니다. GitHub Pages 한도(1 GB) 때문에 11회부터는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b1/`에 있습니다. 한 회의 음원은 약 31 MB입니다. 음원을 만드는 방법은 `../audio-src/README.md`에 있습니다.
 
-한 회의 음원은 약 42 MB입니다. 지금 저장소가 약 0.96 GB라서 음원을 모두 넣으면 GitHub Pages 한도(1 GB)를 넘습니다. 음원을 올리기 전에 자리를 먼저 정해야 합니다.
+1. `SODA-Goethe-AUDIO`를 이 저장소 옆에 내려받고(또는 환경 변수 `SODA_GOETHE_AUDIO`에 폴더를 적고) `goethe-b1/`에 `Goethe B1 Modelltest N.1.mp3` ~ `N.4.mp3`를 넣어 먼저 올립니다.
+2. `../open-test.py`의 `SEITEN`에 N회의 제목을 적습니다.
+3. 앱 폴더에서 다음을 실행합니다. `open-test.py`가 PDF와 `mtN.json`을 옮기고, 두 목록의 「작업 중」 줄을 링크로 바꾸고, `#mN` · `#dN` 페이지와 번호 범위, 표지를 고칩니다. 음원 길이는 `../audio.json`에 적힙니다.
+
+```
+python3 digital-src/open-test.py N
+python3 digital-src/validate.py digital-src/data/mt*.json
+python3 digital-src/build-digital.py
+python3 ../tools/seo.py
+```
+
+글꼴에 없는 글자가 있다는 안내가 나오면 `make-font.py`를 실행하고 `build-digital.py`를 다시 실행합니다. 「해설」 버튼과 「말하기 실전 연습」 줄은 넣지 않습니다. 나중에 해설을 만들면 `../erklaerung/add-buttons.py`가 버튼을 넣습니다.
+
+4. 저장소 README, 시작 페이지(`../../../index.html`)와 SODA-Lehrwerk 목차의 개수를 고치고, SODA-Lehrwerk에 공지를 올립니다.

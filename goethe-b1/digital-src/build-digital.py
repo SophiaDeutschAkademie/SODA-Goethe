@@ -16,14 +16,11 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import audiolib  # noqa: E402  (음원 주소와 길이: 1–10회는 이 앱 폴더, 11회부터는 SODA-Goethe-AUDIO 저장소)
+
 PAGES = {"loesung": 17, "muster": 18, "kommentar": 20, "hoertexte": 22}  # PDF-Seiten (Lösungsschlüssel, Musterlösungen, Kommentar, Hörtexte)
 PAGES_OVERRIDE = {}  # z. B. {6: {"loesung": 18, "muster": 19, "kommentar": 21, "hoertexte": 23}}
-
-
-def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    return round(float(out), 2)
 
 
 def check_glyphs(font_path, text):
@@ -63,14 +60,7 @@ def main():
         d = strip_notes(json.load(open(p, encoding="utf-8")))
         for k in ("hoertexte", "kommentar"):  # nur für die PDF-Seiten; nicht in die Digital-Prüfung einbetten
             d.pop(k, None)
-        audio = []
-        for k in range(1, 5):
-            fn = f"Goethe B1 Modelltest {n}.{k}.mp3"
-            fp = os.path.join(a.repo, fn)
-            if not os.path.exists(fp):
-                sys.exit(f"Audio fehlt: {fp}")
-            audio.append({"src": quote(fn), "dur": duration(fp)})
-        d["audio"] = audio
+        d["audio"] = [{"src": audiolib.src(n, k), "dur": dur} for k, dur in zip(audiolib.TEILE, audiolib.durations(n, a.repo))]
         d["pdf"] = quote(f"Goethe B1 Modelltest {n}.pdf")
         d["pages"] = PAGES_OVERRIDE.get(n, PAGES)
         tests[str(n)] = d
