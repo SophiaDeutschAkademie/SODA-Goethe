@@ -38,7 +38,14 @@ spec = importlib.util.spec_from_file_location("sodatheme", os.path.join(APP, "..
 st = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(st)
 
-e = html.escape
+# 닫는 괄호·따옴표에 붙은 조사나 어미, 낱말 사이의 가운뎃점이 다음 줄 첫머리로 떨어지지 않게 하고, E-Mail도 나누지 않는다(U+2060)
+KLEBE = re.compile("(?<=[)’~…])(?=[가-힣])|(?<=[가-힣])(?=·)|(?<=E-)(?=Mail)")
+
+
+def e(s):
+    return KLEBE.sub("\u2060", html.escape(s))
+
+
 WORD = {"R": "Richtig", "F": "Falsch", "J": "Ja", "N": "Nein"}
 
 
@@ -157,7 +164,9 @@ def vocab(v):
 
 
 # 핸드폰에서 칸보다 긴 낱말은 합성어 경계에서만 줄을 바꾼다
-TRENNUNG = {"WOHNUNGSGENOSSENSCHAFT": "WOHNUNGS&shy;GENOSSENSCHAFT"}
+TRENNUNG = {"WOHNUNGSGENOSSENSCHAFT": "WOHNUNGS&shy;GENOSSENSCHAFT",
+            "NACHBARSCHAFTSPORTAL": "NACHBARSCHAFTS&shy;PORTAL",
+            "GEMEINSCHAFTSRAUM": "GEMEINSCHAFTS&shy;RAUM"}
 
 
 def trenn(s):
@@ -234,14 +243,14 @@ blog_html = (f'<p class="meta" lang="de">{e(" · ".join(x for x in (blog.get("si
              f'<p class="ttl" lang="de">{e(blog["title"])}</p>'
              + "".join(f'<p lang="de">{e(x)}</p>' for x in blog["paragraphs"])
              + (f'<p lang="de">{e(blog["closing"])}</p>' if blog.get("closing") else ""))
-p = [section("l1", "Lesen", f'Teil 1 · 블로그 <span lang="de">„{e(blog["title"])}“</span>', LESEN1.get("intro"), LESEN1["tip"]),
+p = [section("l1", "Lesen", f'Teil 1 · {e(LESEN1.get("art", "블로그"))} <span lang="de">„{e(blog["title"])}“</span>', LESEN1.get("intro"), LESEN1["tip"]),
      full("본문 전체 보기", blog_html)]
 for it, q in zip(LESEN1["items"], t1["items"]):
     head = f'<p class="pick">{de(q["text"])}</p><p class="tr">{e(it["stko"])}</p>'
     p.append(card(it["no"], jn(it["ans"]), head, ft("lesen", it["no"]) + quotes(it["basis"]) + why(it["why"]) + vocab(it.get("vocab"))))
 SEC_L1 = "".join(p) + "</section>"
 
-p = [section("l2", "Lesen", "Teil 2 · 신문 기사 두 편", LESEN2.get("intro"), LESEN2["tip"])]
+p = [section("l2", "Lesen", "Teil 2 · " + LESEN2.get("art", "신문 기사 두 편"), LESEN2.get("intro"), LESEN2["tip"])]
 for tx, mine in zip(L["t2"]["texts"], LESEN2["texts"]):
     nos = [i["no"] for i in tx["items"]]
     body = (f'<p class="ttl" lang="de">{e(tx["title"])}</p><p lang="de"><b>{e(tx["lead"])}</b></p>'
@@ -314,10 +323,10 @@ for it, q in zip(LESEN4["items"], t4["items"]):
 SEC_L4 = "".join(p) + "</section>"
 
 t5 = L["t5"]
-doc_html = (f'<p class="ttl" lang="de">{e(doc["title"])}</p>' + (f'<p lang="de">{e(doc["intro"])}</p>' if doc.get("intro") else "")
+doc_html = (f'<p class="ttl" lang="de">{trenn(doc["title"])}</p>' + (f'<p lang="de">{e(doc["intro"])}</p>' if doc.get("intro") else "")
             + "".join(f'<p lang="de">{("<b>" + e(s["heading"]) + "</b> ") if s["heading"] else ""}{e(s["text"])}</p>' for s in doc["sections"])
             + (f'<p lang="de">{e(doc["footer"])}</p>' if doc.get("footer") else ""))
-p = [section("l5", "Lesen", f'Teil 5 · 규정 <span lang="de">{e(doc["title"])}</span>', LESEN5.get("intro"), LESEN5["tip"]), ctx(t5.get("context")),
+p = [section("l5", "Lesen", f'Teil 5 · 규정 <span lang="de">{trenn(doc["title"])}</span>', LESEN5.get("intro"), LESEN5["tip"]), ctx(t5.get("context")),
      full("본문 전체 보기", doc_html)]
 for it, q in zip(LESEN5["items"], t5["items"]):
     head = f'<p class="pick">{de(q["stem"])}</p>'
