@@ -304,7 +304,7 @@ SPRECHEN = {
        "points_ko": ["가벼운 증상에 쓰는 여러 가지 민간요법을 묘사하십시오(예: 허브차).", "민간요법 하나를 더 자세히 묘사하십시오.", "장점과 단점을 말하고 평가하십시오."],
        "ideas": [
          ["Bei einer Erkältung trinken viele Leute heiße Zitrone, essen Hühnersuppe, gurgeln mit Salzwasser oder gehen einfach früh ins Bett.", "감기에 걸리면 많은 사람이 뜨거운 레몬차를 마시거나, 닭고기 수프를 먹거나, 소금물로 입안을 헹구거나, 그냥 일찍 잡니다."],
-         ["In Korea trinken viele bei einer Erkältung einen Sud aus Birne und Ingwer. Man kocht beides etwa eine Stunde, gießt das Wasser ab, gibt etwas Honig dazu und trinkt es möglichst warm.", "한국에서는 감기에 걸리면 배와 생강을 달인 물을 많이 마십니다. 둘을 한 시간쯤 끓여 물만 따라 내고, 꿀을 조금 넣어 되도록 따뜻하게 마십니다."],
+         ["In Korea trinken viele bei einer Erkältung einen Sud aus Birne und Ingwer. Man kocht beides etwa eine Stunde, gießt den Sud durch ein Sieb, gibt etwas Honig dazu und trinkt ihn möglichst warm.", "한국에서는 감기에 걸리면 배와 생강을 달인 물을 많이 마십니다. 둘을 한 시간쯤 끓여 체에 거르고, 꿀을 조금 넣어 되도록 따뜻하게 마십니다."],
          ["Hausmittel sind billig und schnell zur Hand, aber sie ersetzen keinen Arzt, wenn es einem schlechter geht. Bei leichten Beschwerden überwiegen für mich die Vorteile.", "민간요법은 싸고 금방 쓸 수 있지만, 몸이 더 나빠질 때 의사를 대신하지는 못합니다. 증상이 가벼울 때는 저에게는 장점이 더 큽니다."]]},
       {"title": "Daten im Internet schützen", "ko": "인터넷에서 개인 정보 지키기",
        "points_ko": ["개인 정보를 지키는 여러 가지 방법을 묘사하십시오(예: 안전한 비밀번호).", "장점과 단점을 말하고 평가하십시오.", "한 가지 방법을 더 자세히 묘사하십시오."],
