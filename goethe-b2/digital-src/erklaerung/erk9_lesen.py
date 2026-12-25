@@ -36,7 +36,7 @@ LESEN1 = {
      "basis": [["Zu meinem sechzigsten Geburtstag habe ich mir eine kleine Schwalbe auf das Handgelenk stechen lassen, genau an die Stelle, an der schon mein Vater eine hatte.", "예순 번째 생일에 손목에 작은 제비를 새겼어요. 아버지도 제비가 있었던 바로 그 자리예요."]],
      "why": "Astrid는 아버지가 제비를 새겼던 바로 그 자리에 제비를 새겼습니다. 아버지가 문항의 Verwandten(친척, 가족)이고, 같은 그림을 같은 자리에 한 것이 zum Vorbild genommen(본보기로 삼았다)입니다.",
      "trap": "d의 Axel도 아내와 아들을 말하지만, 열아홉 살 때 새긴 것은 당시 여자 친구의 이름입니다.",
-     "vocab": [["der/die Verwandte, -n", "친척, 가족"], ["(sich) jemanden zum Vorbild nehmen", "~를 본보기로 삼다"]]},
+     "vocab": [["der/die Verwandte, -n", "친척, 가족"], ["sich jemanden zum Vorbild nehmen", "~를 본보기로 삼다"]]},
     {"no": "5", "ans": "c",
      "stko": "누구의 능력을 어떤 사람이 갑자기 덜 믿게 되었습니까?",
      "basis": [["Eine ältere Kundin hat die Blumen einmal zufällig entdeckt und wollte danach plötzlich wissen, ob ich überhaupt eine richtige Ausbildung habe.", "나이 많은 여자 손님이 한번은 우연히 꽃을 보더니, 그러고 나서 갑자기 제가 제대로 된 교육을 받기는 했느냐고 묻더라고요."]],
