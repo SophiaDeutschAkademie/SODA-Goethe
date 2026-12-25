@@ -7,7 +7,7 @@
 | `template.html` | 시험 화면 코드. 모든 Modelltest가 함께 씁니다 |
 | `data/mtN.json` | Modelltest N의 지문, 문항, 정답, 쓰기 과제, 모범 답안, 목록 페이지용 `index` 블록. 형식은 `SCHEMA.md`. 해설용 `hoertexte`, `kommentar`, `sprechen`은 `erklaerung/pdf-texte.py`가 PDF에서 넣고, `build-digital.py`는 시험 화면에 넣지 않습니다 |
 | `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 주소와 길이는 `audiolib.py`에서 읽습니다 |
-| `audiolib.py`, `audio.json` | 듣기 음원의 주소와 길이. 1–7회 MP3는 앱 폴더, 8회부터는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있습니다. 8회부터의 길이는 `audio.json`에 적혀 있습니다 |
+| `audiolib.py`, `audio.json` | 듣기 음원의 주소와 길이. MP3는 모든 회차가 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있고(1–7회는 2026.12.25에 옮김), 길이는 `audio.json`에 적혀 있습니다 |
 | `audio-src/` | 8–12회 음원을 만든 배역, 읽는 글, 배경음 자료와 스크립트(`audio-src/README.md`) |
 | `open-test.py` | 음원이 준비된 회차를 엽니다. 순서는 `in-arbeit/README.md` |
 | `build-index.py` | `data`, PDF, 음원 길이로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. 다시 만든 뒤에는 저장소 루트에서 `python3 tools/add-sprechen-links.py`, `python3 tools/add-paper-submit.py goethe-b2`를 한 번씩 실행합니다 |

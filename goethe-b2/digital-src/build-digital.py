@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import audiolib  # noqa: E402  (음원 주소와 길이: 1–7회는 이 앱 폴더, 8회부터는 SODA-Goethe-AUDIO 저장소)
+import audiolib  # noqa: E402  (음원 주소와 길이: SODA-Goethe-AUDIO 저장소)
 
 PAGES = {"loesung": 17, "muster": 18, "kommentar": 20, "hoertexte": 22}  # PDF-Seiten (Lösungsschlüssel, Musterlösungen, Kommentar, Hörtexte)
 PAGES_OVERRIDE = {}  # z. B. {6: {"loesung": 18, "muster": 19, "kommentar": 21, "hoertexte": 23}}
@@ -61,7 +61,7 @@ def main():
         d = strip_notes(json.load(open(p, encoding="utf-8")))
         for k in ("hoertexte", "kommentar", "sprechen"):  # nur für die Erklärungen; nicht in die Digital-Prüfung einbetten
             d.pop(k, None)
-        d["audio"] = [{"src": audiolib.src(n, k), "dur": dur} for k, dur in zip(audiolib.TEILE, audiolib.durations(n, a.repo))]
+        d["audio"] = [{"src": audiolib.src(n, k), "dur": dur} for k, dur in zip(audiolib.TEILE, audiolib.durations(n))]
         d["pdf"] = quote(f"Goethe B2 Modelltest {n}.pdf")
         d["pages"] = PAGES_OVERRIDE.get(n, PAGES)
         tests[str(n)] = d

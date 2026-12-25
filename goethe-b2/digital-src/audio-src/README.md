@@ -1,6 +1,6 @@
 # audio-src
 
-Goethe B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있습니다. Modelltest 8–12를 이 스크립트로 만들었습니다(2026.12.25). 1–7회 음원은 앱 폴더에 있고 이 스크립트로 만든 것이 아닙니다.
+Goethe B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있습니다. Modelltest 8–12를 이 스크립트로 만들었습니다(2026.12.25). 1–7회 음원도 같은 폴더에 있지만 이 스크립트로 만든 것이 아닙니다.
 
 Goethe B1의 `goethe-b1/digital-src/audio-src/`와 같은 방식입니다. 다른 곳은 배역, 장면, 재생 순서입니다.
 
