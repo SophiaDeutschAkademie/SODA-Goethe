@@ -18,8 +18,8 @@ Modelltest별 해설 페이지(`Goethe B2 Modelltest N 해설.html`)의 원본�
 앱 폴더(`goethe-b2/`)에서 실행합니다. Pretendard 원본(`PretendardVariable.ttf`, https://github.com/orioncactus/pretendard)이 필요합니다. 페이지에 쓰인 글자만 골라 파일 안에 넣습니다.
 
 ```
-python3 -I digital-src/erklaerung/pdf-texte.py . 1 2 3 4 5 6 7        # PDF가 바뀌었을 때만
-for n in 1 2 3 4 5 6 7; do python3 -I digital-src/erklaerung/build.py . $n PretendardVariable.ttf "Goethe B2 Modelltest $n 해설.html" web; done
+python3 -I digital-src/erklaerung/pdf-texte.py . 1 2 3 4 5 6 7        # PDF가 바뀌었을 때만(8회부터는 아래 설명)
+for n in 1 2 3 4 5 6 7 8 9 10 11 12; do python3 -I digital-src/erklaerung/build.py . $n PretendardVariable.ttf "Goethe B2 Modelltest $n 해설.html" web; done
 python3 -I digital-src/erklaerung/check.py .
 python3 -I digital-src/build-index.py
 (cd .. && python3 tools/add-sprechen-links.py && python3 tools/add-paper-submit.py goethe-b2)
@@ -29,4 +29,5 @@ python3 -I digital-src/build-index.py
 - `build.py`는 만들기 전에 해설의 정답을 `mtN.json`과 대조하고, Lesen·Hören 인용이 본문과 대본(`hoertexte`)에 그대로 있는지, Lesen 1·4 인용이 정답 글에서 왔는지, Hören 3 인용을 정답인 사람이 말했는지, 쓰기 Inhaltspunkt와 모범 답안 문단 수, 말하기 주제가 맞는지 확인합니다. 하나라도 다르면 멈춥니다.
 - 문항 카드의 「함정 유형」은 `mtN.json`의 `kommentar`(시험지 20–21쪽)에서 가져옵니다.
 - `pdf-texte.py`가 넣는 `hoertexte`, `kommentar`, `sprechen`은 해설만 씁니다. `build-digital.py`는 디지털 시험 화면에 이 세 칸을 넣지 않습니다.
+- 8회부터는 `pdf-texte.py`를 그대로 다시 돌리지 않습니다. Hören 4 대본의 문단이 PDF의 단이 바뀌는 곳에서 하나로 합쳐집니다. 다시 돌렸으면 `hoertexte.t4.paragraphs`를 원고의 문단대로 나눕니다(8, 9, 10회 7문단, 11, 12회 8문단).
 - `index.html`은 `build-index.py`가 만듭니다. 해설 파일(`Goethe B2 Modelltest N 해설.html`)이 앱 폴더에 있는 회차에만 Lösungsschlüssel 앞에 「해설」 버튼이 생깁니다.
