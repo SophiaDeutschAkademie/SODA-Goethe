@@ -23,7 +23,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'telc-b2': ('telc B2', 'telc-b2'),
     'telc-c1-hs': ('telc C1 Hochschule', ''),
 }
-SPRECHEN_BIS = {'goethe-b1': 10, 'goethe-b2': 7}   # 말하기 실전 연습이 있는 마지막 회차. 그 뒤 회차에는 말하기 줄을 넣지 않습니다(add-sprechen-links.py와 함께 고칩니다)
+SPRECHEN_BIS = {'goethe-b1': 10, 'goethe-b2': 12}   # 말하기 실전 연습이 있는 마지막 회차. 그 뒤 회차에는 말하기 줄을 넣지 않습니다(add-sprechen-links.py와 함께 고칩니다)
 MARK = 'soda-psub'
 PORTAL_TAG = '<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>'
 
