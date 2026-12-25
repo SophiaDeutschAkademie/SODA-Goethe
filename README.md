@@ -2,12 +2,12 @@
 
 Goethe-Zertifikat A2, B1, B2 모의고사(Modelltest)입니다. 페이퍼 시험(PDF, 듣기 MP3)과 디지털 시험 화면을 함께 제공합니다. Sophia Deutsch Akademie의 SODA Lehrwerk 목차에서 열립니다.
 
-용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. telc 모의고사는 `SODA-TELC` 저장소에 있습니다.
+용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. telc 모의고사는 `SODA-TELC` 저장소에 있습니다. 같은 이유로 새로 만드는 듣기 음원은 `SODA-Goethe-AUDIO` 저장소에 있습니다(Goethe B1은 11회부터).
 
 | 폴더 | 내용 |
 |---|---|
 | `goethe-a2/` | Goethe-Zertifikat A2, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A1 답안을 A2 표현으로 고쳐 쓰기) |
-| `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
+| `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 20개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), Modelltest 1–10 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
 | `goethe-b2/` | Goethe-Zertifikat B2, Modelltest 7개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`) |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |
@@ -40,7 +40,7 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 ## 작업 중인 Modelltest (2026.12.24)
 
-음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 Goethe B1 11–20회와 Goethe B2 8–12회가 그렇습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
+음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 Goethe B2 8–12회가 그렇습니다. Goethe B1 11–20회는 음원이 나와서 2026.12.25에 열었습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
 
 ## 링크 이름 (2026.12.24)
 

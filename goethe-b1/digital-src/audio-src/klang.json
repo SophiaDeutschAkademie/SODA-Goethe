@@ -1,0 +1,296 @@
+{
+"giesserei": {
+"gen": "01TSzZLHWGfDmT7LK1mt",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Old bell foundry workshop, ambience: soft crackling of a furnace, light metal tools being put down now and then, large stone room. No voices, no bell ringing, no loud hammering."
+},
+"bauernhof": {
+"gen": "0AdRhZkzvTeWzDCIQikO",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Farm in the countryside, ambience: light breeze, sparrows chirping, large birds stepping on gravel and ruffling their feathers, a tractor very far away. No voices, no rooster, no music."
+},
+"waschsalon": {
+"gen": "0a5LYnszISHtyu158Eoi",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Laundromat, ambience: several washing machines and dryers turning steadily, soft swishing of water. No voices, no beeps, no music."
+},
+"baeckerei": {
+"gen": "1NVbEaePulkvSSNwrvio",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Small bakery in the morning, ambience: paper bags rustling, bread being cut at some distance, a coffee machine humming softly, blurred murmur of waiting customers. No intelligible words, no music, no "
+},
+"regionalbus": {
+"gen": "2EzxMhzV2kA41vbaOX6F",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Regional bus interior on a country road, ambience: calm engine hum, light rattling, soft wind noise. Very steady. No voices, no announcements, no beeps."
+},
+"schanze": {
+"gen": "46J4zBSGJnuUgByTIofX",
+"sek": 20.0,
+"cr": 33.33,
+"text": "On top of a hill in the mountains in summer, ambience: fresh wind, a few small birds, a chairlift humming very far away. No voices, no cowbells, no music."
+},
+"technikmuseum": {
+"gen": "6NU7NKNVowVAIJPdyZQi",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Museum of technology, large hall, ambience: echoing footsteps, soft blurred murmur of visitors, faint low hum of old machines. No intelligible words, no music."
+},
+"grossraumbuero": {
+"gen": "7aCgdudNMC9z53YlqzUD",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Open-plan office, quiet ambience: soft keyboard typing, a printer far away, light ventilation, a chair moving. Steady background. No speech, no phone ringing, no music."
+},
+"waldrand": {
+"gen": "7jyczE5HMzMZlEmR282v",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Edge of a forest in front of an old mine entrance, ambience: birdsong, light wind in the trees, a faint trickle of water. No voices, no music."
+},
+"segelschiff": {
+"gen": "DtYb4WWTgDSKzZ2XBErW",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Old wooden sailing ship moored in a harbour, ambience: water lapping against the hull, wood creaking softly, rigging clinking in the breeze, seagulls far away. No voices, no engine, no horn."
+},
+"wassermuehle": {
+"gen": "Ew2PRjOskiPfTtzW3x81",
+"sek": 20.0,
+"cr": 33.33,
+"text": "In front of an old water mill, ambience: a big wooden water wheel turning slowly, water splashing steadily, a few birds far away. No voices, no music."
+},
+"hausgarten": {
+"gen": "HIPvRqFez84TNq3VbhzK",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Garden of a family house in the morning, ambience: birdsong, light breeze, a rake moving through grass now and then. No voices, no lawn mower, no music."
+},
+"kaufhaus": {
+"gen": "JGgKIQPuKr9MU4GPQc2o",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Department store sales floor, ambience: soft footsteps on carpet and tiles, clothes hangers sliding, distant blurred murmur of customers, gentle escalator hum. Steady background. No intelligible speec"
+},
+"stadtbus": {
+"gen": "NrTMgf866tILaFPekgLc",
+"sek": 20.0,
+"cr": 33.33,
+"text": "City bus interior while driving slowly, ambience: engine hum, light rattling of windows, a soft brake hiss. No voices, no announcements, no beeps."
+},
+"biergarten": {
+"gen": "OhRyYlYWyUemUm1f4Bzk",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Beer garden under big trees on a summer evening, ambience: glasses and cutlery clinking at some distance, relaxed blurred murmur of guests, leaves rustling. No intelligible words, no music, no laughte"
+},
+"puzzle": {
+"gen": "Oy5RCpL6IM334lsHdXAn",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Large hall during a jigsaw puzzle competition, ambience: many small cardboard pieces being shuffled and clicked on tables, a chair creaking now and then, hushed blurred whispering. No intelligible wor"
+},
+"funkhaus": {
+"gen": "PahIbJfKTxfjE00tGdgN",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Entrance area of a radio station, quiet ambience: light air conditioning, soft footsteps on carpet, a glass door closing far away. No speech, no music."
+},
+"strand": {
+"gen": "QuNRzXYlEG3xqwi1dgnh",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Beach at the Baltic Sea in summer, ambience: small waves washing ashore, a few seagulls far away, very distant blurred voices of people playing. No intelligible words, no music."
+},
+"lobby": {
+"gen": "Sgs98LD605aZqS8nHaT4",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Quiet hotel lobby, ambience: a rolling suitcase far away, soft footsteps on stone floor, faint blurred murmur, light air conditioning. No intelligible speech, no music, no bell."
+},
+"konzertsaal": {
+"gen": "YOCHdTPqzH7MUArd17IP",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Concert hall a few minutes before the concert, ambience: audience taking their seats, soft blurred murmur in a big reverberant hall, programme booklets rustling. No intelligible words, no music, no ap"
+},
+"ubahn": {
+"gen": "Ynolcvosh1WF5NZkhHTA",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Subway train interior while driving, ambience: steady rumble of wheels on rails, electric motor hum, light rattling. No voices, no announcements, no door signals."
+},
+"haltestelle": {
+"gen": "eS4QNTC5lQWBbYVQ8fnM",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Tram and bus stop on a city street, ambience: light traffic passing, footsteps on the pavement, a bicycle rolling by. No voices, no horns, no announcements, no music."
+},
+"planetarium": {
+"gen": "egJ84qVvmDe5BZZPVmjA",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Planetarium hall before the show, ambience: audience sitting down in soft seats, hushed blurred whispering, a low ventilation hum. No intelligible words, no music, no coughing."
+},
+"doppeldecker": {
+"gen": "hk02zEbuU4yrC8VucdWt",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Open-top sightseeing bus standing at a stop in a city street, ambience: idling diesel engine, light traffic passing, a gentle breeze. No voices, no horns, no music."
+},
+"rodelhang": {
+"gen": "jhf90oJFL7o0i4kRD3jJ",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Snowy sledding hill in winter, ambience: wooden sleds sliding over snow, footsteps in snow, light cold wind, children cheering far away and blurred. No intelligible words, no music."
+},
+"einkaufszentrum": {
+"gen": "kpjQKNvc18luqAreabQG",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Large shopping mall atrium in the afternoon, ambience: many footsteps on tiles, distant blurred murmur of shoppers, soft escalator hum, big reverberant space. Steady background. No intelligible speech"
+},
+"fernzug": {
+"gen": "m3mDlARUTYbU5eyb6rU2",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Modern long-distance train interior at high speed, ambience: smooth rolling noise, soft ventilation, faint clatter of rails. Very steady. No voices, no announcements, no horn."
+},
+"flugzeug": {
+"gen": "mAFxN4D7KPORTFxsGThi",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Passenger jet cabin in flight, ambience: constant airflow and engine hum, very steady. No voices, no chimes, no announcements."
+},
+"fernsehturm": {
+"gen": "mMEocqhcEUmdcywF4OVq",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Indoor observation deck high up in a TV tower, ambience: slow footsteps of a few visitors, soft blurred murmur, faint wind outside, light ventilation. No intelligible words, no music."
+},
+"fitness": {
+"gen": "nGwr78SNxMTWGu3GPKrx",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Gym, ambience: a treadmill running at some distance, weights clinking softly, light ventilation. No voices, no music, no grunting."
+},
+"maisfeld": {
+"gen": "p0AI78WPIa1VxANzPiyq",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Inside a corn field in late summer, ambience: dry corn leaves rustling in a light breeze, crickets, a few birds far away. No voices, no music."
+},
+"eishalle": {
+"gen": "pcJ8gifK8WsCKxT33JNp",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Indoor public ice rink, ambience: skate blades gliding and scraping on ice, large cold reverberant hall, distant blurred voices of skaters. No intelligible words, no music, no announcements."
+},
+"windrad": {
+"gen": "pu6wkozAJEeXb3Ca0Q5p",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Standing in an open field under a big wind turbine, ambience: slow rhythmic whoosh of the rotor blades, steady wind, a skylark far away. No voices, no music."
+},
+"friseur": {
+"gen": "qTuq601NfuRV54XXA7k2",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Hair salon, ambience: a hair dryer running softly at some distance, scissors snipping, small bottles being put down. No voices, no music."
+},
+"schule": {
+"gen": "sv1UsVp7w9fbTbvfgmPq",
+"sek": 20.0,
+"cr": 33.33,
+"text": "School corridor heard through an open classroom door, ambience: distant blurred chatter of children, footsteps, a door closing softly. No intelligible words, no bell, no shouting."
+},
+"park": {
+"gen": "umj77JHmXOZCx9sY7OHD",
+"sek": 20.0,
+"cr": 33.33,
+"text": "City park on a mild afternoon, ambience: birdsong, a light breeze in the leaves, footsteps on gravel, children playing very far away and blurred. No intelligible words, no music, no dog."
+},
+"modellbahn": {
+"gen": "vZiBxxU8RWq7jCWJUuz7",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Exhibition hall with a large model railway, ambience: tiny model trains running on tracks with soft whirring and clicking, a few blurred visitors far away. No intelligible words, no music, no train wh"
+},
+"hangar": {
+"gen": "xGGrPL2uJTwaR5HdTxC9",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Helicopter hangar, ambience: light metallic clinks of tools now and then, low ventilation hum, very large reverberant room. No voices, no engine, no radio."
+},
+"strassenbahn": {
+"gen": "xiP5z3GVxQTuHqvHkQvY",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Modern tram interior in the city while driving, ambience: electric motor hum, wheels rolling on rails, a slight squeak in a curve. No voices, no announcements, no bell."
+},
+"m-aufruf": {
+"gen": "1HbkAzenClNsBCDDCC9u",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio campaign, friendly and bright: acoustic guitar, hand claps, ukulele, medium tempo, even volume from start to end. No vocals."
+},
+"m-warnung": {
+"gen": "7h9VQ3KB755kjrwoO9jd",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a serious radio weather warning: low soft synthesizer pads, slow steady pulse, restrained, even volume from start to end. No vocals."
+},
+"m-magazin": {
+"gen": "AZBeZzAvIzOTE7JO4JeU",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio magazine, calm and curious: electric piano, soft bass, light percussion, medium tempo, even volume from start to end. No vocals."
+},
+"m-nachricht": {
+"gen": "QVqeSWTt91JQdLIgfA69",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio news item, neutral and modern: soft electronic pulse, light strings, medium tempo, even volume from start to end. No vocals."
+},
+"m-volk": {
+"gen": "RbZW0tMiiSDUhAMVss1R",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental folk background music for a regional radio programme: fingerpicked acoustic guitar and soft accordion, warm, gentle tempo, even volume from start to end. No vocals."
+},
+"m-talk": {
+"gen": "SK79qpJ0GDnvN8v0kaTu",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental radio talk show theme, confident and warm: piano, soft bass, light brushed drums, clear short melody at the start, medium tempo. Clean studio sound. No vocals."
+},
+"m-morgen": {
+"gen": "UTZEMoLeJMBoKj0RhqrC",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental upbeat pop background music for a morning radio show: clean electric guitar, light drums, cheerful, even volume from start to end. No vocals."
+},
+"m-kultur": {
+"gen": "UgImNx1LifkLVyOcv884",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a radio culture report, light jazz: upright bass, brushed drums, muted piano, relaxed tempo, even volume from start to end. No vocals."
+},
+"m-kinder": {
+"gen": "keRQOPBZnZtvFXnBJTD9",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a children's radio programme: glockenspiel, pizzicato strings, bassoon, playful and light, medium tempo, even volume from start to end. No vocals."
+},
+"garten": {
+"gen": "VllTo724ottZJcAZcdKF",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Quiet garden on a spring morning, ambience: many small songbirds singing near and far, a blackbird, light breeze in the leaves, a bee passing now and then. No voices, no tools, no footsteps, no music."
+}
+}
