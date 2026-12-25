@@ -3,8 +3,8 @@
 
 python3 digital-src/build-index.py        # 저장소 루트의 index.html을 다시 씁니다
 
-필요한 것: 저장소 루트의 `Goethe B2 Modelltest N.pdf`, `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`, digital-src/data/mtN.json
-(`index` 블록: Hören 주제, Schreiben 제목, Sprechen 주제), ffprobe(음원 길이)
+필요한 것: 앱 폴더의 `Goethe B2 Modelltest N.pdf`, digital-src/data/mtN.json(`index` 블록: Hören 주제, Schreiben 제목, Sprechen 주제), ffprobe(음원 길이)
+음원 `Goethe B2 Modelltest N.1.mp3` ~ `N.4.mp3`는 1–7회는 앱 폴더, 8회부터는 SODA-Goethe-AUDIO 저장소에서 읽습니다(audiolib.py).
 음원을 기다리는 Modelltest는 digital-src/in-arbeit/mtN.json에 둡니다. 두 목록에 「작업 중」으로만 나오고 열리지 않습니다.
 """
 import argparse
@@ -19,6 +19,9 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import audiolib  # noqa: E402
+
 LEVEL = "B2"
 PREFIX = "sodaGZB2.v1."
 PDF_PAGES = {"lesen": [2, 4, 5, 7, 8], "hoeren": [9, 10, 11, 12], "schreiben": 13, "sprechen": [14, 15, 16],
@@ -45,12 +48,6 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
-def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    return float(out)
-
-
 def mmss(sec):
     s = int(round(sec))
     return f"{s // 60}:{s % 60:02d}"
@@ -74,17 +71,12 @@ class Test:
         self.d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
         self.nr = str(self.d["id"])
         self.pdf = quote(f"Goethe {LEVEL} Modelltest {n}.pdf")
-        self.dur = []
-        for k in range(1, 5):
-            fp = os.path.join(repo, f"Goethe {LEVEL} Modelltest {n}.{k}.mp3")
-            if not os.path.exists(fp):
-                sys.exit(f"Audio fehlt: {fp}")
-            self.dur.append(duration(fp))
+        self.dur = audiolib.durations(n, repo)
         if not os.path.exists(os.path.join(repo, f"Goethe {LEVEL} Modelltest {n}.pdf")):
             sys.exit(f"PDF fehlt: Modelltest {n}")
 
     def mp3(self, k):
-        return quote(f"Goethe {LEVEL} Modelltest {self.n}.{k}.mp3")
+        return audiolib.src(self.n, k)
 
     def pg(self, p):
         return f'{self.pdf}#page={p}'

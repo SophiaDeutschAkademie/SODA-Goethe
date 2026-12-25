@@ -1,0 +1,248 @@
+{
+"grossraumbuero": {
+"gen": "7aCgdudNMC9z53YlqzUD",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Open-plan office, quiet ambience: soft keyboard typing, a printer far away, light ventilation, a chair moving. Steady background. No speech, no phone ringing, no music.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"park": {
+"gen": "umj77JHmXOZCx9sY7OHD",
+"sek": 20.0,
+"cr": 33.33,
+"text": "City park on a mild afternoon, ambience: birdsong, a light breeze in the leaves, footsteps on gravel, children playing very far away and blurred. No intelligible words, no music, no dog.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"haltestelle": {
+"gen": "eS4QNTC5lQWBbYVQ8fnM",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Tram and bus stop on a city street, ambience: light traffic passing, footsteps on the pavement, a bicycle rolling by. No voices, no horns, no announcements, no music.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"fernzug": {
+"gen": "m3mDlARUTYbU5eyb6rU2",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Modern long-distance train interior at high speed, ambience: smooth rolling noise, soft ventilation, faint clatter of rails. Very steady. No voices, no announcements, no horn.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"lobby": {
+"gen": "Sgs98LD605aZqS8nHaT4",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Quiet hotel lobby, ambience: a rolling suitcase far away, soft footsteps on stone floor, faint blurred murmur, light air conditioning. No intelligible speech, no music, no bell.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-nachricht": {
+"gen": "QVqeSWTt91JQdLIgfA69",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio news item, neutral and modern: soft electronic pulse, light strings, medium tempo, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-aufruf": {
+"gen": "1HbkAzenClNsBCDDCC9u",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio campaign, friendly and bright: acoustic guitar, hand claps, ukulele, medium tempo, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-magazin": {
+"gen": "AZBeZzAvIzOTE7JO4JeU",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a local radio magazine, calm and curious: electric piano, soft bass, light percussion, medium tempo, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-kultur": {
+"gen": "UgImNx1LifkLVyOcv884",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental background music for a radio culture report, light jazz: upright bass, brushed drums, muted piano, relaxed tempo, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-morgen": {
+"gen": "UTZEMoLeJMBoKj0RhqrC",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental upbeat pop background music for a morning radio show: clean electric guitar, light drums, cheerful, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"m-volk": {
+"gen": "RbZW0tMiiSDUhAMVss1R",
+"sek": 30.0,
+"cr": 50.0,
+"text": "Instrumental folk background music for a regional radio programme: fingerpicked acoustic guitar and soft accordion, warm, gentle tempo, even volume from start to end. No vocals.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"garten": {
+"gen": "VllTo724ottZJcAZcdKF",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Quiet garden on a spring morning, ambience: many small songbirds singing near and far, a blackbird, light breeze in the leaves, a bee passing now and then. No voices, no tools, no footsteps, no music.",
+"von": "Goethe B1 Modelltest 11–20 (Fluss RtE4KyUKnBEqSjxo0atA)"
+},
+"kueche": {
+"gen": "a1HsXrjjp9opSXVoAlkL",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Home kitchen in the evening, quiet ambience: refrigerator hum, a spoon stirring in a cup now and then, a drawer closing softly. No voices, no music, no beeping."
+},
+"cafe": {
+"gen": "B0U4dgWVrX0yziCYJykU",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Small cozy café, quiet ambience: cups and saucers put down softly now and then, an espresso machine humming at some distance, blurred low murmur of a few guests. No intelligible words, no music."
+},
+"touristinfo": {
+"gen": "cU5nQyjNSQkLbS67CF9n",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Tourist information office in an old town, quiet ambience: paper brochures taken from a rack now and then, soft footsteps on a wooden floor, muted street behind a closed door. No voices, no phone, no "
+},
+"fabrikhalle": {
+"gen": "95rSdjLng2WSgIRRIR3b",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Food factory heard from the entrance hall, ambience: steady conveyor belts and ventilation at some distance, soft even machine noise. Constant volume. No voices, no alarms, no music."
+},
+"teekueche": {
+"gen": "UbiLhQsexgcNkbFv3QY2",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Small office kitchenette, quiet ambience: refrigerator hum, coffee machine dripping, a mug put down now and then. No voices, no phone, no music."
+},
+"schuster": {
+"gen": "mWOFvp8y8xT98A0mv19r",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Shoe repair workshop, quiet ambience: a polishing machine humming at the back, soft tapping on leather now and then. No voices, no music, no bell."
+},
+"backofen": {
+"gen": "xmy0Hp2au0PwVsNXP4WV",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Home kitchen on a Sunday, quiet ambience: oven fan running, plates put on a table now and then, faint birds through an open window. No voices, no music, no smoke alarm."
+},
+"flughafen": {
+"gen": "gw0NULLbZkvidwN8Waoj",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Airport departure gate, ambience: rolling suitcases passing, soft footsteps, large hall, air conditioning, blurred distant murmur. No intelligible speech, no announcements, no chime, no music."
+},
+"flur": {
+"gen": "QSVJ361TufOYmlzdkqob",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Quiet office corridor in the morning, ambience: ventilation hum, footsteps on carpet far away, a door closing softly. No voices, no phone, no music."
+},
+"strassencafe": {
+"gen": "tj7VAKCgvkNPdLpsgjD4",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Street café terrace in summer, ambience: cups and glasses clinking softly, light traffic far away, sparrows, blurred murmur of other guests. No intelligible words, no music."
+},
+"blumenladen": {
+"gen": "KxDMTe9tUpJ4fQuvqPxO",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Flower shop, quiet ambience: wrapping paper rustling, garden shears cutting a stem now and then, muted street outside. No voices, no music, no door bell."
+},
+"treppenhaus": {
+"gen": "b7MkyVPeHfRcqI03z5Qc",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Stairwell of an old apartment building, quiet ambience: long soft reverb, faint wind at a window, footsteps on stone stairs far below now and then. No voices, no music."
+},
+"kaffeeecke": {
+"gen": "8GnLdoLROBkEmfRSSFFU",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Office coffee corner, quiet ambience: coffee machine brewing softly, keyboards typing in the next room, a chair rolling. No voices, no phone, no music."
+},
+"copyshop": {
+"gen": "GDqIqKKkLP0h4H7wU2L6",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Copy shop, ambience: large photocopier running steadily, paper sheets sliding into a tray. Even volume. No voices, no beeping, no music."
+},
+"wohnzimmer": {
+"gen": "0hNYQFJDeHd5mFLm3c81",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Living room in the evening, quiet ambience: wall clock ticking softly, a cup put down now and then, muted traffic behind closed windows. No voices, no television, no music."
+},
+"hoersaal": {
+"gen": "g758Nspi23XFX05tsSjz",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Large lecture hall with a silent audience, ambience: low room tone, light ventilation, clothes rustling, a chair creaking softly now and then. No speech, no coughing, no applause, no music."
+},
+"saal": {
+"gen": "usogXEgP07cgrjCJUVAJ",
+"sek": 20.0,
+"cr": 33.33,
+"text": "Old library hall during an evening talk, silent audience: quiet room tone, a page turned now and then, a wooden floor creaking softly. No speech, no coughing, no applause, no music."
+},
+"sig-8m": {
+"gen": "tlQyfaHZQh7R6CK81PgE",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio programme about theatre, instrumental: pizzicato strings and playful piano, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-8g": {
+"gen": "7a3qhWH2X891E9FwmoVQ",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio discussion, instrumental: warm electric piano, double bass, brushed drums, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-9m": {
+"gen": "exUz5GWKcoQ8z6oZBDPE",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a science radio programme, instrumental: marimba and soft synthesizer pulse, curious and light, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-9g": {
+"gen": "ewcm1qd1BvM9LaQrT0UW",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio discussion, instrumental: acoustic guitar, bass, light percussion, friendly, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-10m": {
+"gen": "49XsShGFGhhD8hF3fmJH",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio programme about crafts and music, instrumental: solo violin with plucked guitar, warm, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-10g": {
+"gen": "kdeFf6A1QCiCBZjoEtJZ",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio discussion, instrumental: clarinet, piano and light snare drum, cheerful, clear melody from the very first beat, ends with a clean final chord. No vocals."
+},
+"sig-11m": {
+"gen": "1SHJ72xDouJbFsH4CZOa",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a science radio programme, instrumental: plucked double bass, vibraphone, finger snaps, curious, clear melody from the very first beat, ends with a clean final chord. No vocals"
+},
+"sig-11g": {
+"gen": "iggaBStzKctXa826ipj5",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio discussion, instrumental: clean electric guitar, bass and tight drums, lively but light, clear melody from the very first beat, ends with a clean final chord. No vocals"
+},
+"sig-12m": {
+"gen": "kwvVNPMUo0iYgkXv2NdZ",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a cultural radio programme, instrumental: light jazz trio with muted trumpet, upright bass, brushed drums, clear melody from the very first beat, ends with a clean final chord."
+},
+"sig-12g": {
+"gen": "kjGQ0f4s9FjuENDELIeG",
+"sek": 10.0,
+"cr": 16.67,
+"text": "Short signature tune of a radio discussion, instrumental: string quartet and piano, modern and confident, clear melody from the very first beat, ends with a clean final chord. No vocals."
+}
+}
