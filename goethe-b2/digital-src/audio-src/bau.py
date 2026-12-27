@@ -158,7 +158,7 @@ def bau(N, nur=None):
             st = STIMME.get(nm)
             if not st: return y * 10 ** (G[nm] / 20)
             return y * 10 ** (np.interp(np.arange(len(y)), [t_ * SR for _, u, v in st for t_ in (u, v)], [G[i] for i, _, _ in st for _ in (0, 1)]) / 20)
-        for runde in range(6):   # jede Ansage und jede Gesprächszeile in der fertigen MP3 = −16 LUFS (Maßstab ist die Stimme, nicht Musik oder Raum), Spitzen unter −2 dBTP
+        for runde in range(9):   # jede Ansage und jede Gesprächszeile in der fertigen MP3 = −16 LUFS (Maßstab ist die Stimme, nicht Musik oder Raum), Spitzen unter −2 dBTP
             x = np.concatenate([y if nm == 'st' else pegeln(nm, y) for (nm, _), y in zip(T, X)]).astype(np.float32)
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'aresample=176400,alimiter=limit={grenze:.4f}:level=false:attack=3:release=60,aresample=44100', '-c:a', 'libmp3lame', '-b:a', '128k', '-ac', '1',
                             '-metadata', f'title=Goethe B2 Modelltest {N} – Hören Teil {t}', '-metadata', 'artist=Sophia Deutsch Akademie', '-metadata', 'album=Goethe B2 Modelltest', '-metadata', f'track={t}/4', '-id3v2_version', '3', o], input=x.tobytes(), check=True)
