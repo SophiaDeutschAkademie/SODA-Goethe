@@ -24,6 +24,6 @@ python3 digital-src/build-digital.py
 python3 ../tools/seo.py
 ```
 
-글꼴에 없는 글자가 있다는 안내가 나오면 `make-font.py`를 실행하고 `build-digital.py`를 다시 실행합니다. 「해설」 버튼과 「말하기 실전 연습」 줄은 넣지 않습니다. 나중에 해설을 만들면 `../erklaerung/add-buttons.py`가 버튼을 넣습니다.
+글꼴에 없는 글자가 있다는 안내가 나오면 `make-font.py`를 실행하고 `build-digital.py`를 다시 실행합니다. 「해설」 버튼과 「말하기 실전 연습」 줄은 넣지 않습니다. 말하기 실전 연습은 20회까지 있으므로(2026.12.27), 11~20회의 페이지를 다시 만들었으면 저장소 루트에서 `python3 tools/add-sprechen-links.py`를 실행하고 `data-sp`와 말하기 두 줄(다른 회차와 같은 자리)을 다시 넣습니다. 나중에 해설을 만들면 `../erklaerung/add-buttons.py`가 버튼을 넣습니다.
 
 4. 저장소 README, 시작 페이지(`../../../index.html`)와 SODA-Lehrwerk 목차의 개수를 고치고, SODA-Lehrwerk에 공지를 올립니다.
