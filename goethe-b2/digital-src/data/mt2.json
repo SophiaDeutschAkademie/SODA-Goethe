@@ -782,7 +782,7 @@
  },
  "notes": "Aus dem PDF Goethe B2 Modelltest 2 automatisch (Textkoordinaten) übernommen; Antworten aus dem Lösungsschlüssel (S. 17), Beispielantworten aus den markierten Kästchen der Aufgabenseiten, Musterlösungen aus S. 18.",
  "kommentar": {
-  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Das Niveau B2+ entsteht durch tiefere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten. Die Lösung ist nicht systematisch die längste Option.",
+  "intro": "Hinweise für Lehrende. Grundlage sind der offizielle Modellsatz Erwachsene des Goethe-Instituts, die Prüfungshinweise zum modularen Goethe-Zertifikat B2 sowie weitere Übungssätze. Aufgabentypen, Itemzahl, Zeiten und Textlängen entsprechen dem Original. Das Niveau B2+ entsteht durch tiefere Paraphrasen, mehr implizite Informationen und Distraktoren, die ein Schlüsselwort aus dem Text aufgreifen, aber etwas anderes behaupten.",
   "fallen": {
    "P": "Paraphrase – die Lösung steht nie wörtlich im Text (geduldiger → gelassener).",
    "W": "Wortfalle – ein Schlüsselwort aus dem Text steht in der falschen Option.",
@@ -1136,9 +1136,7 @@
    "zählt eigene Erfahrungen und ist zweimal die Lö-",
    "sung; die Runde ist gemischt (zwei Männer, eine",
    "Frau), die Namen fallen regelmäßig.",
-   "Optionen       Die Lösung ist in 0 von 25 Fällen die längste Option,",
-   "in 17 die mittlere, in 8 die kürzeste; Lösungsbuchsta-",
-   "ben a 9 × · b 7 × · c 9 ×."
+   "Optionen       Lösungsbuchstaben a 9 × · b 7 × · c 9 ×."
   ]
  },
  "hoertexte": {
