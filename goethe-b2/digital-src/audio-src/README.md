@@ -1,6 +1,6 @@
 # audio-src
 
-Goethe B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있습니다. Modelltest 8–12를 이 스크립트로 만들었습니다(2026.12.25). 1–7회 음원도 같은 폴더에 있지만 이 스크립트로 만든 것이 아닙니다.
+Goethe B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-Goethe-AUDIO` 저장소의 `goethe-b2/`에 있습니다. Modelltest 8–12를 이 스크립트로 만들었습니다(2026.12.25). 8회는 2026.12.27에 대본의 문장을 쉽게 고치고 네 파일을 모두 다시 만들었습니다(아래 「8회를 고친 일」). 1–7회 음원도 같은 폴더에 있지만 이 스크립트로 만든 것이 아닙니다.
 
 Goethe B1의 `goethe-b1/digital-src/audio-src/`와 같은 방식입니다. 다른 곳은 배역, 장면, 재생 순서입니다.
 
@@ -8,7 +8,7 @@ Goethe B1의 `goethe-b1/digital-src/audio-src/`와 같은 방식입니다. 다�
 |---|---|
 | `besetzung.py`, `stimmen.json` | 배역: 회차와 역할마다 목소리 번호의 앞부분 / 쓴 목소리의 번호와 이름 |
 | `segmente.py` | `mtN.json`의 대본(`hoertexte`)에서 숫자를 글자로 풀어 읽을 글을 만들고 `segmente.json`을 채웁니다. 감정 표시(`[annoyed]` 등)는 `TON`에 있습니다 |
-| `segmente.json` | 녹음 86개: 이름, 목소리, 읽는 글, ElevenLabs 노드(`node`)와 생성 번호(`gen`). 한 글에서 한 사람이 하는 말은 모두 한 녹음에 들어 있습니다. `A`는 다섯 회차가 함께 쓰는 안내입니다 |
+| `segmente.json` | 녹음 86개: 이름, 목소리, 읽는 글, ElevenLabs 노드(`node`)와 생성 번호(`gen`), 나중에 다시 만든 녹음은 `flow`도. 한 글에서 한 사람이 하는 말은 모두 한 녹음에 들어 있습니다. `A`는 다섯 회차가 함께 쓰는 안내입니다 |
 | `holen.py` | 생성이 끝난 녹음을 `roh/`에 내려받고 생성 번호를 적습니다 |
 | `messen.py`, `mit.py`, `mitlesen.c` | 무료 인식기로 받아써 대본과 비교하고, 문장과 대사가 끝나는 때를 `messung.json`에 적습니다 |
 | `luecken.py`, `horch.py`, `zweit.py` | 문장 가운데의 긴 쉼과 글자에 없는 소리를 찾습니다 / 의심스러운 곳을 다섯 번 다시 받아씁니다 / 두 번째 인식기(Whisper turbo)로 확인합니다 |
@@ -74,7 +74,15 @@ Teil 2와 Teil 3의 신호 음악은 회차마다 다릅니다(`sig-8m` ~ `sig-1
 - 빠르기: 1분에 Teil 1 대화 275음절, 한 사람이 말하는 글 262음절, Teil 2 265음절, Teil 3 272음절, Teil 4 255음절까지입니다(1–7회의 위쪽 값). 문장 사이를 먼저 늘리고, 그래도 빠르면 최대 13 %까지만 느리게 합니다.
 - 크레딧: 모두 약 35,700(목소리 약 35,000, 배경음과 음악 27개 약 730). B1에서 만든 배경음과 음악 12개는 크레딧 없이 다시 썼습니다. 목소리 주인이 요금을 따로 정한 목소리(Manuela, Aurel Rieger, Lucy, Elli, Bernadette, Eleonore Reflective)는 2.5배입니다.
 
-녹음과 배경음 파일은 저장소에 올리지 않습니다. `segmente.json`과 `klang.json`의 번호로 ElevenLabs에서 다시 내려받을 수 있습니다(크레딧이 들지 않음). flow는 `FqmW5fWFExnMtVzFqqqB`이고, B1에서 가져온 소리의 flow는 `RtE4KyUKnBEqSjxo0atA`입니다.
+녹음과 배경음 파일은 저장소에 올리지 않습니다. `segmente.json`과 `klang.json`의 번호로 ElevenLabs에서 다시 내려받을 수 있습니다(크레딧이 들지 않음). flow는 `FqmW5fWFExnMtVzFqqqB`이고, 8회에서 다시 만든 녹음 8개의 flow는 `NA5hBaKI7l9jVtOqWbIz`, B1에서 가져온 소리의 flow는 `RtE4KyUKnBEqSjxo0atA`입니다. `creative_get_generations`에 flow 번호와 생성 번호를 네 개씩 넣으면 내려받을 주소(`full_res_url`)가 나옵니다.
+
+## 8회를 고친 일(2026.12.27)
+
+8회 듣기 대본은 관계문과 부문장이 공식 B2 시험보다 훨씬 많았습니다. 문항, 정답, 근거가 되는 문장은 그대로 두고 문장만 나누거나 줄였습니다. 100문장에 있는 부문장 수는 Teil 2 79 → 43(공식 평균 36), Teil 3 63 → 30(30), Teil 4 107 → 72(65)입니다.
+
+- 다시 녹음한 것은 대본이 바뀐 사람 여덟 명뿐입니다: `8p2-Sprecher`, `8p4-Schornsteinfegerin`, `8p5-Frau`, `8m-Engel`, `8g-Moderator`, `8g-Dietrich`, `8g-Sommer`, `8v`. 목소리는 전과 같습니다. 크레딧 4,947.
+- 나머지 녹음과 배경음은 생성 번호로 다시 내려받아 그대로 썼습니다.
+- 순서: `mt8.json` 고치기 → `segmente.py`(글이 바뀐 녹음은 `gen`이 지워짐) → 생성 → `messen.py` → `bau.py 8` → `pruef.py 8`.
 
 ## 새 회차 만들기
 
