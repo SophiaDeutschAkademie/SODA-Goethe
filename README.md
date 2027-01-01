@@ -9,7 +9,7 @@ Goethe-Zertifikat A2, B1, B2 모의고사(Modelltest)입니다. 페이퍼 시험
 | `goethe-a2/` | Goethe-Zertifikat A2, Modelltest 10개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A1 답안을 A2 표현으로 고쳐 쓰기) |
 | `goethe-b1/` | Goethe-Zertifikat B1, Modelltest 20개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`), Modelltest 1–5 작문 연습(`… 작문 연습.html`, A2 답안을 B1 표현으로 고쳐 쓰기) (예전 단일 파일 오프라인 버전 `… offline.html` 포함, 목차에서는 연결하지 않음) |
 | `goethe-b2/` | Goethe-Zertifikat B2, Modelltest 12개와 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`), 회차별 해설(`… 해설.html`) |
-| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
+| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 「이 시험 수업 보기」 링크를 넣는 `kurs-link.py`, 제출하기를 넣는 `add-submit.py`·`set-submit-url.py`, 제출을 메일로 받는 `제출 받기/` |
 | `assets/` | 시작 페이지의 로고와 한글 글꼴, 모든 화면이 부르는 독일어 글씨체(`schrift/`, 아래 「독일어 글씨체」), 학습 포탈 로그인 확인(`portal-login.js`) |
 | `index.html` | 이 저장소의 시작 페이지 (세 앱 목록, Lehrwerk 목차로 가는 링크) |
 
@@ -77,6 +77,21 @@ python3 tools/seo.py
 ## 말하기 실전 연습 링크
 
 모든 Modelltest(A2 1~10회, B1 1~20회, B2 1~12회)의 Sprechen 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 자격증 대비반 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다(2026-12-27부터. 여는 규칙은 말하기 서버 저장소 SODA-SPRECHEN-WORKER의 README). `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다).
+
+## 수업 안내 링크 (2027.01.01)
+
+모의고사 화면의 「이 시험 수업 보기」를 누르면 학원 홈페이지의 Goethe 시험 수업 안내(https://www.sophiadeutsch.com/goethe.html)가 새 창으로 열립니다. 화면마다 작은 글자 링크 하나만 둡니다.
+
+| 화면 | 자리 |
+|---|---|
+| 시작 페이지(`index.html`) | 맨 아래 「SODA Lehrwerk 목차로 돌아가기」와 같은 줄 |
+| 시험 목록(`goethe-b1/index.html` 등) | 표지의 맨 아래 줄, 응시 방식의 안내 글 아래, Modelltest마다 페이퍼 · 디지털 화면의 맨 끝 |
+| 디지털 시험(`digital.html`) | 결과 화면의 맨 아래 「디지털 시험 목록」과 같은 줄. 시험을 보는 동안에는 나오지 않습니다 |
+
+- `tools/kurs-link.py`가 넣습니다. `build-index.py`, `build-digital.py`, `add-paper-submit.py`가 끝날 때 자동으로 부르므로 화면을 다시 만들어도 남습니다.
+- 주소나 글자를 바꿀 때는 그 파일을 고치고 `python3 tools/kurs-link.py`를 한 번 실행합니다. 모두 빼려면 `AN`을 `False`로 바꾸고 실행합니다.
+- 누른 횟수는 접속 집계(GoatCounter)에 시험별로 남습니다: `kurs/goethe-b1`(목록), `kurs/goethe-b1/ergebnis`(결과 화면), `kurs/goethe`(시작 페이지).
+- 시험 가이드, 해설, 작문 연습에는 이 링크가 없습니다. TestDaF의 같은 링크는 SODA-Lehrwerk의 `testdaf/digital-src/`에 있습니다.
 
 ## 같은 주소를 쓰는 저장 공간
 
